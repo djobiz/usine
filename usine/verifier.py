@@ -3,11 +3,11 @@
 
     python3 usine/verifier.py fiches/2026-12-03
 
-Erreurs (sortie 1) : fiche illisible, compte inconnu, id en double ou déjà envoyé, plus de 12 vidéos pour un compte,
+Erreurs (sortie 1) : fiche illisible, compte inconnu, id en double ou déjà envoyé, plus de 15 vidéos pour un compte,
 plus de 2 jeux dans la journée, voix inconnue, une phrase d'un seul mot (Edge Multilingual passe à l'anglais),
 le texte en phrases-clés (calibrage n° 1 de Julien, 02/12/2026 : de vraies phrases, avec le contexte), une légende
 vide, un lien ou un @ dans la légende, une scène sans média.
-Alertes : total loin de 50, une vidéo hors 20-90 s estimés, deux fiches d'un même compte avec la même mise à la suite.
+Alertes : total loin de 150, une vidéo hors 20-90 s estimés, deux fiches d'un même compte avec la même mise à la suite.
 """
 import json, re, sys
 from collections import Counter
@@ -64,9 +64,9 @@ def main():
             if not (q.get("question") and 2 <= len(q.get("choix", [])) <= 4 and 0 <= int(q.get("bonne", -1)) < len(q["choix"])):
                 erreurs.append(f"{n} : jeu mal formé")
     for c, k in par_compte.items():
-        if k > 12: erreurs.append(f"{c} : {k} vidéos (12 au plus : TikTok coupe vers 15 par API)")
+        if k > 15: erreurs.append(f"{c} : {k} vidéos (15 au plus : le plafond TikTok par API)")
     if jeux > 2: erreurs.append(f"{jeux} jeux dans la journée (2 au plus : Julien, 02/12/2026)")
-    if not 40 <= total <= 60: alertes.append(f"{total} fiches (50 visées)")
+    if not 130 <= total <= 155: alertes.append(f"{total} fiches (150 visées : 15 par compte)")
     for a in alertes: print("alerte :", a)
     for e in erreurs: print("ERREUR :", e)
     print(f"{total} fiches, {dict(par_compte)}, {jeux} jeu(x)")

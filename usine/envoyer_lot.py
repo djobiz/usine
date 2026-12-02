@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Depuis la tâche de nuit : attendre que GitHub ait rendu le lot, puis tout programmer sur Upload-Post.
 
-    python3 usine/envoyer_lot.py fiches/2026-12-03 [--attente 150]
+    python3 usine/envoyer_lot.py fiches/2026-12-03 [--attente 110]
 
 Attend le commit « Journal de l'usine, <jour> » (minutes au plus), envoie compte par compte (usine/envoyer.py, qui
 reprend chaque vidéo dans la release `lot-<jour>`), verse les envois au journal et pousse. Une seule commande :
@@ -19,7 +19,7 @@ def sh(*c, **kw): return subprocess.run(list(c), cwd=RACINE, capture_output=True
 def main():
     a = sys.argv[1:]
     d = Path(a[0]).resolve(); jour = d.name
-    attente = int(a[a.index("--attente") + 1]) if "--attente" in a else 150
+    attente = int(a[a.index("--attente") + 1]) if "--attente" in a else 110
     fin = time.time() + attente * 60
     while True:
         sh("git", "pull", "-q", "--rebase")

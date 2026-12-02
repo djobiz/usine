@@ -5,8 +5,8 @@
 
 Lit out/fabrique-<compte>.jsonl (les vidéos rendues), la fiche de chacune (légende, heure voulue), et
 journal/envois.jsonl (jamais deux fois le même id). Créneaux : de 7 h 30 à 22 h 30 chez le public du compte,
-répartis à intervalles réguliers (± 20 min au hasard), 50 min d'écart au moins. Plafond : 12 par compte et par jour
-(TikTok coupe vers 15 par API). Écrit out/envois-<compte>.jsonl (versé au journal par le travail « bilan »).
+répartis à intervalles réguliers (± 20 min au hasard), 50 min d'écart au moins. Plafond : 15 par compte et par jour
+(le plafond TikTok par API ; Julien, 02/12/2026). Écrit out/envois-<compte>.jsonl (versé au journal par le travail « bilan »).
 `--essai` : tout sauf l'envoi.
 """
 import json, os, random, subprocess, sys
@@ -17,7 +17,7 @@ from zoneinfo import ZoneInfo
 RACINE = Path(__file__).resolve().parent.parent
 API = "https://api.upload-post.com/api"
 COMPTES = json.loads((RACINE / "usine" / "comptes.json").read_text())
-PLAFOND = 12
+PLAFOND = 15   # Julien, 02/12/2026 : le maximum, 15 par compte et par jour
 
 
 def api(*args):
@@ -65,12 +65,20 @@ def main():
     if not fab.exists(): fab = RACINE / "journal" / "fabrique.jsonl"   # envoi depuis la tâche de nuit, après le rendu GitHub
     rendues = [json.loads(l) for l in fab.read_text().splitlines() if l.strip()] if fab.exists() else []
     rendues = [r for r in rendues if r.get("etat") == "rendu" and r.get("compte") == compte and r["id"] in fiches]
-    for r in rendues:   # la vidéo n'est pas là : la reprendre dans la release du jour
+    rendues = list({r["id"]: r for r in rendues}.values())   # un id rendu deux fois (fiches repoussées) ne part qu'une fois
+    assets = None
+    for r in rendues:   # la vidéo n'est pas là : la reprendre dans la release du jour (API REST : le GraphQL est fermé ici)
         v = RACINE / r["video"]
         if not v.exists() and not essai:
-            v.parent.mkdir(parents=True, exist_ok=True)
-            subprocess.run(["gh", "release", "download", f"lot-{jour_dir.name}", "-R", "djobiz/usine", "-p", v.name,
-                            "-D", str(v.parent), "--clobber"], capture_output=True)
+            if assets is None:
+                q = subprocess.run(["gh", "api", f"repos/djobiz/usine/releases/tags/lot-{jour_dir.name}", "--jq",
+                                    "[.assets[] | {(.name): .id}] | add"], capture_output=True, text=True)
+                assets = json.loads(q.stdout or "{}") or {}
+            if v.name in assets:
+                v.parent.mkdir(parents=True, exist_ok=True)
+                with open(v, "wb") as o:
+                    subprocess.run(["gh", "api", "-H", "Accept: application/octet-stream",
+                                    f"repos/djobiz/usine/releases/assets/{assets[v.name]}"], stdout=o)
     rendues = [r for r in rendues if essai or (RACINE / r["video"]).exists()]
     faits = deja_envoyes()
     rendues = [r for r in rendues if r["id"] not in faits][:PLAFOND]

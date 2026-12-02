@@ -104,11 +104,32 @@ def assembler(morceaux, dst):
 
 
 # ---------------- les images et vidéos libres ----------------
-def pexels_video(q):
-    if not PEXELS: return None
-    d = json.loads(get(f"https://api.pexels.com/videos/search?query={urllib.parse.quote(q)}&orientation=portrait&per_page=15",
-                       {"Authorization": PEXELS}))
-    for v in d.get("videos", []):
+_PX = {}
+PX_APPELS = [0]
+
+
+def _pexels(kind, q):
+    """Une recherche Pexels, gardée en mémoire : la même requête ne coûte qu'un appel dans la journée
+    (25 000 appels par mois : à 150 vidéos par jour, chaque appel compte)."""
+    if not PEXELS: return []
+    if (kind, q) in _PX: return _PX[(kind, q)]
+    base = "https://api.pexels.com/videos/search" if kind == "v" else "https://api.pexels.com/v1/search"
+    for k in range(6):
+        try:
+            d = json.loads(get(f"{base}?query={urllib.parse.quote(q)}&orientation=portrait&per_page=30", {"Authorization": PEXELS}, tries=1))
+            break
+        except Exception as e:
+            if "429" in str(e): print("  Pexels : trop d'appels, pause 10 min"); time.sleep(600)
+            elif k == 5: raise
+            else: time.sleep(3)
+    PX_APPELS[0] += 1
+    _PX[(kind, q)] = d.get("videos" if kind == "v" else "photos", [])
+    return _PX[(kind, q)]
+
+
+def pexels_video(q, i=0):
+    vs = _pexels("v", q)
+    for v in vs[i:] + vs[:i]:
         if ("pv", v["id"]) in DEJA or v.get("duration", 0) < 4: continue
         fs = [f for f in v["video_files"] if f.get("height") and f.get("width") and f["height"] >= f["width"] and 960 <= f["height"] <= 1920]
         if not fs: continue
@@ -118,11 +139,9 @@ def pexels_video(q):
     return None
 
 
-def pexels_photo(q):
-    if not PEXELS: return None
-    d = json.loads(get(f"https://api.pexels.com/v1/search?query={urllib.parse.quote(q)}&orientation=portrait&per_page=15",
-                       {"Authorization": PEXELS}))
-    for p in d.get("photos", []):
+def pexels_photo(q, i=0):
+    ps = _pexels("p", q)
+    for p in ps[i:] + ps[:i]:
         if ("pp", p["id"]) in DEJA: continue
         DEJA.add(("pp", p["id"]))
         return {"url": p["src"]["portrait"], "type": "image", "credit": f"Pexels — {p.get('photographer', '')}"}
@@ -250,7 +269,7 @@ def fabriquer(fiche_path):
     (d / "props.json").write_text(json.dumps(props, ensure_ascii=False))
     OUT.mkdir(exist_ok=True)
     dst = OUT / f"{eid}.mp4"
-    cmd = ["npx", "remotion", "render", "src/index.ts", "Usine", str(dst), f"--props={d / 'props.json'}", "--log=error"]
+    cmd = ["npx", "remotion", "render", "src/index.ts", "Usine", str(dst), f"--props={d / 'props.json'}", "--log=error", "--crf=25"]
     if os.environ.get("REMOTION_CHROME"): cmd.append(f"--browser-executable={os.environ['REMOTION_CHROME']}")
     subprocess.run(cmd, check=True, cwd=RACINE)
     credits = sorted({s.get("credit", "") for s in scenes if s.get("credit")})

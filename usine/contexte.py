@@ -4,7 +4,7 @@
     python3 usine/contexte.py [nb_annonces_casagiga=8]
 
 1. le dernier bilan des vues (bilan/*.md, le plus récent) ;
-2. les sujets déjà faits par compte (titres des fiches des 21 derniers jours : ne pas les refaire) ;
+2. les sujets déjà faits par compte (titres des fiches des 10 derniers jours : ne pas les refaire) ;
 3. l'actu : Google Actualités, France (à la une, monde, économie, sciences) et États-Unis (top) ;
 4. des annonces CasaGiga tirées au hasard (n°, titre, lieu, couchages, prix dès, nombre de photos).
 """
@@ -27,8 +27,8 @@ def bilan():
 
 
 def sujets():
-    print("\n# Sujets déjà faits (21 jours) — ne pas les refaire")
-    lim = (date.today() - timedelta(days=21)).isoformat()
+    print("\n# Sujets déjà faits (10 jours) — ne pas les refaire")
+    lim = (date.today() - timedelta(days=10)).isoformat()
     par = {}
     for d in sorted((RACINE / "fiches").glob("20*")):
         if d.name < lim: continue

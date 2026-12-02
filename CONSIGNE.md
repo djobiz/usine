@@ -1,4 +1,4 @@
-# La consigne de nuit — écrire les 50 fiches du jour
+# La consigne de nuit — écrire les 150 fiches du jour
 
 > Lue en entier par la tâche Claude de la nuit (1 h – 3 h, heure de Maurice). C'est le **seul** travail de Claude dans
 > l'usine : le rendu et l'envoi tournent seuls en GitHub Actions dès que les fiches sont poussées.
@@ -9,19 +9,22 @@
 
 1. `cd /home/user/usine && git pull -q`.
 2. **Le jour visé** : `python3 -c "from datetime import datetime,timedelta;from zoneinfo import ZoneInfo as Z;n=datetime.now(Z('Europe/Paris'));print((n+timedelta(days=1 if n.hour>=7 else 0)).date())"`.
-   Si `fiches/<jour>/` a déjà 40 fiches ou plus : **ne rien faire**, c'est fini.
+   Si `fiches/<jour>/` a déjà 130 fiches ou plus : **ne rien faire**, c'est fini.
 3. `python3 usine/bilan.py > /dev/null; python3 usine/contexte.py 8` : le bilan des vues (relevé à l'instant), les sujets
    déjà faits, l'actu du jour, 8 annonces CasaGiga.
 4. Lire `usine/comptes.json` (thème, langue, nombre par jour de chaque compte) et le bilan : **ajuster** (voir « Garder ce
-   qui marche »), puis écrire les fiches dans `fiches/<jour>/<compte>-<NN>.json`, **50 au total**.
-5. `python3 usine/medias.py fiches/<jour>` (les images et vidéos Pexels et CasaGiga trouvées d'avance), puis
+   qui marche »), puis écrire les fiches dans `fiches/<jour>/<compte>-<NN>.json` : **15 par compte, 150 au total**
+   (Julien, 02/12/2026 : le maximum, le plafond TikTok par API). Écrire compte par compte, un fichier par fiche.
+5. `python3 usine/medias.py fiches/<jour>` (les images et vidéos Pexels et CasaGiga trouvées d'avance ; en arrière-plan
+   si c'est long, délai 7 200 000 ms), puis
    `python3 usine/verifier.py fiches/<jour>` jusqu'à zéro erreur.
 6. Une ligne dans `JOURNAL.md` (ce qui a été gardé, changé, essayé, et pourquoi), puis
    `git add -A && git commit -m "Fiches du <jour>" && git push` (réessayer 4 fois si le réseau coupe). Le push lance le
    rendu sur GitHub (un travail par compte).
-7. **En arrière-plan** (Bash `run_in_background`, délai 9 000 000 ms) : `python3 usine/envoyer_lot.py fiches/<jour>` ; il
+7. **En arrière-plan** (Bash `run_in_background`, délai 7 200 000 ms) : `python3 usine/envoyer_lot.py fiches/<jour>` ; il
    attend le rendu, programme tout sur Upload-Post, verse le journal et pousse. À sa fin, lire sa dernière ligne
-   (`BILAN : n/50`) ; si ce n'est pas 50/50, regarder les lignes `échec` et les noter au `JOURNAL.md` (un abonnement
+   (`BILAN : n/150`) ; s'il s'est arrêté sur « pas revenu », le relancer une fois (il ne renvoie jamais deux fois
+   la même vidéo) ; si ce n'est pas 150/150, regarder les lignes `échec` et les noter au `JOURNAL.md` (un abonnement
    Upload-Post échu se dit en une ligne, sans rien créer d'autre). Puis terminer.
 
 ## Le calibrage de Julien (n° 1, 02/12/2026) — il prime sur tout
@@ -69,6 +72,9 @@ fête, une famille, un groupe ; le prix par personne contre l'hôtel ; les vraie
 ```
 
 - **id** : `<jour>-<compte>-<NN>` ; **compte** : la place Upload-Post (clé de `comptes.json`).
+- **Économiser Pexels** (25 000 recherches par mois, ~750 par nuit au plus) : 3 ou 4 recherches différentes par vidéo,
+  la même requête resservie avec `"i": 1, 2…` pour un autre plan du même résultat ; `wiki` (gratuit, sans compte) pour
+  tout ce qui est réel (une personne, un lieu, un événement, une œuvre).
 - **scenes** : 4 à 10 en général, **une ou deux phrases chacune** (une scène = un plan, 4 à 8 s). `gros` (facultatif) :
   un chiffre, une date, deux ou trois mots géants au début de la scène.
 - **media** (une recherche par scène, **en anglais**, concrète, ce qu'on voit) :
@@ -79,7 +85,7 @@ fête, une famille, un groupe ; le prix par personne contre l'hôtel ; les vraie
 - **mise** : `plein` (l'image en grand, sous-titres mot à mot), `cadre` (l'image dans un cadre sur fond de couleur),
   `journal` (papier, photo sépia, l'`etiquette` en manchette : l'histoire, les grands destins, la littérature).
 - **voix** : `vivienne` ou `remy` (français), `andrew` ou `ava` (anglais) ; jamais une autre.
-- **Le jeu** (2 par jour au plus, sur `3-secondes` en priorité) : ajouter
+- **Le jeu** (1 ou 2 par jour en tout, sur `3-secondes`) : ajouter
   `"quiz": {"question": "…", "choix": ["…", "…", "…"], "bonne": 1, "chrono": 5, "chrono_apres": 0}` ; la scène
   `chrono_apres` pose la question, puis 5 s de silence avec le compte à rebours, puis les scènes suivantes donnent la
   réponse et l'expliquent.
@@ -106,7 +112,7 @@ fête, une famille, un groupe ; le prix par personne contre l'hôtel ; les vraie
 - Environ **un tiers du lot rejoue ce qui a marché** (le même format, un autre sujet ; un sujet à 1 000 vues et plus peut
   se refaire une semaine après sur un autre compte), **deux tiers explorent** : formats, angles, mises, voix, longueurs
   différents d'une fiche à l'autre (le champ `format` les nomme, pour que le bilan les compare).
-- Un compte qui dépasse les autres reçoit plus de vidéos (12 au plus) ; un compte sous 150 vues de moyenne trois jours de
-  suite change d'angle ; on peut **changer le thème d'un compte** dans `comptes.json` (et l'écrire au journal).
+- Chaque compte est au maximum (15) : ce qui se règle, c'est le thème, les formats et les angles ; un compte sous 150 vues
+  de moyenne trois jours de suite change d'angle ; on peut **changer le thème d'un compte** dans `comptes.json` (et l'écrire au journal).
 - Ce qui monte ailleurs (un format vu dans l'actu des réseaux) se tente le jour même.
-- Total : 50 par jour, jamais plus de 12 par compte (TikTok coupe vers 15 par API).
+- Total : 150 par jour, jamais plus de 15 par compte (le plafond TikTok par API).
