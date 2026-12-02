@@ -1,0 +1,113 @@
+# L'usine : dès que les fiches du jour arrivent (fiches/AAAA-MM-JJ/), un travail par compte rend ses vidéos
+# (Remotion, voix Edge, images libres) et les programme sur Upload-Post ; puis le journal des envois est versé au dépôt.
+name: usine
+
+on:
+  push:
+    branches: [main]
+    paths: ["fiches/20*/**"]
+  workflow_dispatch:
+    inputs:
+      jour:
+        description: "Dossier de fiches (AAAA-MM-JJ) ; vide = le plus récent"
+        required: false
+      compte:
+        description: "Un seul compte (place Upload-Post) ; vide = tous"
+        required: false
+      essai:
+        description: "oui = rendre sans programmer sur TikTok"
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: usine-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      jour: ${{ steps.p.outputs.jour }}
+      comptes: ${{ steps.p.outputs.comptes }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        run: |
+          JOUR="${{ github.event.inputs.jour }}"
+          [ -z "$JOUR" ] && JOUR=$(ls -d fiches/20*/ | sort | tail -1 | xargs basename)
+          [ -d "fiches/$JOUR" ] || { echo "pas de fiches/$JOUR"; echo "comptes=[]" >> $GITHUB_OUTPUT; exit 0; }
+          COMPTE="${{ github.event.inputs.compte }}"
+          COMPTES=$(python3 -c "import json,glob,sys; c=sorted({json.load(open(f))['compte'] for f in glob.glob('fiches/$JOUR/*.json')}); w=sys.argv[1]; print(json.dumps([x for x in c if not w or x==w]))" "$COMPTE")
+          echo "jour=$JOUR" >> $GITHUB_OUTPUT
+          echo "comptes=$COMPTES" >> $GITHUB_OUTPUT
+          echo "Jour $JOUR, comptes $COMPTES"
+
+  rendre:
+    needs: plan
+    if: needs.plan.outputs.comptes != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      max-parallel: 12
+      matrix:
+        compte: ${{ fromJson(needs.plan.outputs.comptes) }}
+    env:
+      PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+      UPLOAD_POST_API_KEY: ${{ secrets.UPLOAD_POST_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Outils
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji > /dev/null
+          npm ci --no-audit --no-fund
+          pip install -q edge-tts
+          npx remotion browser ensure
+      - name: Rendu
+        run: python3 usine/fabriquer.py fiches/${{ needs.plan.outputs.jour }} --compte ${{ matrix.compte }}
+      - name: Programmation sur Upload-Post
+        if: always()
+        run: python3 usine/envoyer.py fiches/${{ needs.plan.outputs.jour }} --compte ${{ matrix.compte }} ${{ github.event.inputs.essai == 'oui' && '--essai' || '' }}
+      - name: Planche de contrôle
+        if: always()
+        run: |
+          mkdir -p out/planches
+          for v in out/*.mp4; do [ -f "$v" ] && ffmpeg -y -loglevel error -i "$v" -vf "fps=1/4,scale=200:-1,tile=8x1" -frames:v 1 "out/planches/$(basename "$v" .mp4).jpg" || true; done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: journal-${{ matrix.compte }}
+          path: |
+            out/*.jsonl
+            out/planches/*.jpg
+          retention-days: 7
+
+  bilan:
+    needs: [plan, rendre]
+    if: always() && needs.plan.outputs.comptes != '[]'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: parts
+      - name: Verser au journal
+        run: |
+          mkdir -p journal planches/${{ needs.plan.outputs.jour }}
+          if [ "${{ github.event.inputs.essai }}" != "oui" ]; then cat parts/*/envois-*.jsonl >> journal/envois.jsonl 2>/dev/null || true; fi
+          cat parts/*/fabrique-*.jsonl >> journal/fabrique.jsonl 2>/dev/null || true
+          cp parts/*/planches/*.jpg planches/${{ needs.plan.outputs.jour }}/ 2>/dev/null || true
+          git config user.name "usine"
+          git config user.email "usine@users.noreply.github.com"
+          git add journal planches
+          git commit -m "Journal de l'usine, ${{ needs.plan.outputs.jour }}" || exit 0
+          for i in 1 2 3 4; do git pull --rebase -q && git push -q && break; sleep $((i*5)); done

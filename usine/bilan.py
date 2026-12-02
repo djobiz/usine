@@ -1,0 +1,74 @@
+#!/usr/bin/env python3
+"""Les vues de chaque vidéo de l'usine (Upload-Post), en un tableau court pour l'écriture de la nuit.
+
+    python3 usine/bilan.py            # écrit bilan/AAAA-MM-JJ.md et ajoute les relevés à bilan/vues.jsonl
+
+Relie chaque envoi du journal (journal/envois.jsonl, 5 derniers jours) à sa vidéo publiée (historique Upload-Post :
+même place, même début de légende), puis lit ses vues. Le .md est ce que Claude lit la nuit : le moins de mots possible.
+"""
+import json, os, subprocess
+from collections import defaultdict
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+RACINE = Path(__file__).resolve().parent.parent
+API = "https://api.upload-post.com/api"
+
+
+def get(path):
+    r = subprocess.run(["curl", "-sS", "-m", "40", "-H", "Authorization: Apikey " + os.environ["UPLOAD_POST_API_KEY"], API + path],
+                       capture_output=True, text=True)
+    try: return json.loads(r.stdout)
+    except Exception: return {}
+
+
+def main():
+    j = RACINE / "journal" / "envois.jsonl"
+    envois = [json.loads(l) for l in j.read_text().splitlines() if l.strip()] if j.exists() else []
+    depuis = datetime.now(timezone.utc) - timedelta(days=5)
+    envois = [e for e in envois if e.get("etat") == "programmé" and datetime.fromisoformat(e["creneau"]) >= depuis]
+    hist = []
+    for page in range(1, 9):
+        lot = get(f"/uploadposts/history?page={page}&limit=50").get("history", [])
+        hist += lot
+        if len(lot) < 50: break
+    lignes, maintenant = [], datetime.now(timezone.utc)
+    for e in envois:
+        h = next((h for h in hist if h.get("profile_username") == e["compte"] and h.get("platform") == "tiktok"
+                  and (h.get("post_title") or "")[:60] == e.get("debut_legende")), None)
+        if not h:
+            lignes.append({**e, "vues": None, "statut": "pas encore en ligne" if datetime.fromisoformat(e["creneau"]) > maintenant else "introuvable"})
+            continue
+        if not h.get("success"):
+            lignes.append({**e, "vues": None, "statut": f"échec : {h.get('error_message')}"}); continue
+        m = get(f"/uploadposts/post-analytics?user={e['compte']}&platform=tiktok&platform_post_id={h['platform_post_id']}")
+        pm = ((m.get("platforms") or {}).get("tiktok") or {}).get("post_metrics") or {}
+        lignes.append({**e, "vues": pm.get("views"), "likes": pm.get("likes"), "commentaires": pm.get("comments"),
+                       "partages": pm.get("shares"), "url": h.get("post_url"), "statut": "en ligne"})
+    jour = datetime.now(timezone(timedelta(hours=4))).date().isoformat()
+    (RACINE / "bilan").mkdir(exist_ok=True)
+    with open(RACINE / "bilan" / "vues.jsonl", "a") as o:
+        for l in lignes:
+            if l.get("vues") is not None:
+                o.write(json.dumps({"releve": maintenant.isoformat(timespec="minutes"), "id": l["id"], "compte": l["compte"],
+                                    "vues": l["vues"], "likes": l.get("likes"), "commentaires": l.get("commentaires"),
+                                    "partages": l.get("partages")}, ensure_ascii=False) + "\n")
+    par = defaultdict(list)
+    for l in lignes: par[l["compte"]].append(l)
+    out = [f"# Bilan de l'usine — {jour}", "", "Vues TikTok des 5 derniers jours (relevé Upload-Post). id · format · mise · vues · likes · comm.", ""]
+    for c, ls in sorted(par.items(), key=lambda kv: -sum((x.get("vues") or 0) for x in kv[1])):
+        vs = [x["vues"] for x in ls if x.get("vues") is not None]
+        out.append(f"## {c} — moyenne {round(sum(vs) / len(vs)) if vs else '—'} sur {len(vs)} en ligne")
+        for x in sorted(ls, key=lambda x: -(x.get("vues") or -1)):
+            out.append(f"- {x['id']} · {x.get('format') or '?'} · {x.get('mise')} · "
+                       + (f"{x['vues']} · {x.get('likes')} · {x.get('commentaires')}" if x.get("vues") is not None else x["statut"]))
+        out.append("")
+    top = sorted([l for l in lignes if l.get("vues")], key=lambda l: -l["vues"])[:8]
+    if top:
+        out += ["## Les 8 meilleures", *[f"- {l['vues']} — {l['id']} ({l['compte']}, {l.get('format')}) : {l.get('angle') or ''}" for l in top], ""]
+    (RACINE / "bilan" / f"{jour}.md").write_text("\n".join(out))
+    print("\n".join(out))
+
+
+if __name__ == "__main__":
+    main()

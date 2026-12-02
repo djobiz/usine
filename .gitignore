@@ -1,0 +1,5 @@
+node_modules/
+public/*
+!public/polices/
+out/
+__pycache__/

@@ -1,0 +1,282 @@
+#!/usr/bin/env python3
+"""Fabriquer les vidéos d'une journée (ou d'un compte) à partir des fiches, sans rien payer.
+
+    python3 usine/fabriquer.py fiches/2026-12-03            # toutes les fiches du jour
+    python3 usine/fabriquer.py fiches/2026-12-03 --compte mars
+    python3 usine/fabriquer.py fiches/2026-12-03/mars-01.json   # une seule
+
+Pour chaque fiche : la voix Edge (gratuite, horodatée mot à mot) scène par scène, les images et vidéos libres
+(Pexels, Wikimedia Commons, photos des annonces CasaGiga), puis le rendu Remotion → out/<id>.mp4.
+Une fiche qui échoue n'arrête pas les autres ; le bilan s'écrit dans out/fabrique-<compte|tout>.jsonl.
+"""
+import asyncio, json, os, re, subprocess, sys, time, urllib.parse, urllib.request, wave, random
+from pathlib import Path
+
+RACINE = Path(__file__).resolve().parent.parent
+PUBLIC, OUT = RACINE / "public", RACINE / "out"
+COMPTES = json.loads((RACINE / "usine" / "comptes.json").read_text())
+VOIX = {
+    "vivienne": ("fr-FR-VivienneMultilingualNeural", "+10%"),
+    "remy": ("fr-FR-RemyMultilingualNeural", "+10%"),
+    "andrew": ("en-US-AndrewMultilingualNeural", "+8%"),
+    "ava": ("en-US-AvaMultilingualNeural", "+8%"),
+}
+INTERDITES = ("Denise", "Henri")   # Julien, 20/11/2026 : robotiques
+UA = "usine-videos/1.0 (https://github.com/djobiz/usine)"
+PEXELS = os.environ.get("PEXELS_API_KEY", "")
+DEJA = set()   # les médias déjà pris aujourd'hui (pas deux fois la même image)
+
+if os.path.exists("/root/.ccr/ca-bundle.crt"):   # le conteneur de Claude passe par un proxy ; GitHub non
+    import certifi
+    certifi.where = lambda: "/root/.ccr/ca-bundle.crt"
+import edge_tts
+
+
+def get(url, headers=None, tries=4):
+    for k in range(tries):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": UA, **(headers or {})})
+            with urllib.request.urlopen(req, timeout=60) as r:
+                return r.read()
+        except Exception as e:
+            if k == tries - 1: raise
+            time.sleep(2 + 3 * k)
+
+
+# ---------------- la voix ----------------
+def pour_la_voix(t):
+    t = t.replace("*", "")
+    t = re.sub(r"\bCasaGiga\b", "Casa Guiga", t)    # Edge écorche « CasaGiga » (creation/voix-essai.md, 20/11/2026)
+    t = re.sub(r"\bCasaGigas\b", "Casa Guiga", t)
+    return t
+
+
+async def _tts(texte, voix, rate, mp3):
+    c = edge_tts.Communicate(texte, voix, rate=rate, boundary="WordBoundary")
+    mots = []
+    with open(mp3, "wb") as f:
+        async for ch in c.stream():
+            if ch["type"] == "audio": f.write(ch["data"])
+            elif ch["type"] == "WordBoundary":
+                mots.append({"t": ch["text"], "d": ch["offset"] / 1e7, "f": (ch["offset"] + ch["duration"]) / 1e7})
+    return mots
+
+
+def tts(texte, voix, rate, mp3):
+    for k in range(4):
+        try:
+            mots = asyncio.run(_tts(texte, voix, rate, mp3))
+            if mots and mp3.stat().st_size > 2000: return mots
+        except Exception as e:
+            print("  voix, nouvel essai :", str(e)[:120])
+        time.sleep(3 + 4 * k)
+    raise RuntimeError("voix Edge injoignable")
+
+
+def recoller(mots):
+    """« Casa » + « Guiga » → « CasaGiga » à l'écran."""
+    out = []
+    for m in mots:
+        if out and out[-1]["t"].lower() == "casa" and m["t"].lower().startswith("guiga"):
+            out[-1] = {"t": "CasaGiga" + m["t"][5:], "d": out[-1]["d"], "f": m["f"]}
+        else:
+            out.append(dict(m))
+    return out
+
+
+def en_wav(src, dst):
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(src), "-ar", "24000", "-ac", "1", str(dst)], check=True)
+
+
+def duree_wav(p):
+    with wave.open(str(p)) as w: return w.getnframes() / w.getframerate()
+
+
+def assembler(morceaux, dst):
+    """morceaux : liste de chemins wav ou de durées de silence (float) → un seul wav."""
+    with wave.open(str(dst), "wb") as o:
+        o.setnchannels(1); o.setsampwidth(2); o.setframerate(24000)
+        for m in morceaux:
+            if isinstance(m, (int, float)):
+                o.writeframes(b"\x00\x00" * int(24000 * m))
+            else:
+                with wave.open(str(m)) as w: o.writeframes(w.readframes(w.getnframes()))
+
+
+# ---------------- les images et vidéos libres ----------------
+def pexels_video(q):
+    if not PEXELS: return None
+    d = json.loads(get(f"https://api.pexels.com/videos/search?query={urllib.parse.quote(q)}&orientation=portrait&per_page=15",
+                       {"Authorization": PEXELS}))
+    for v in d.get("videos", []):
+        if ("pv", v["id"]) in DEJA or v.get("duration", 0) < 4: continue
+        fs = [f for f in v["video_files"] if f.get("height") and f.get("width") and f["height"] >= f["width"] and 960 <= f["height"] <= 1920]
+        if not fs: continue
+        f = max(fs, key=lambda f: f["height"])
+        DEJA.add(("pv", v["id"]))
+        return {"url": f["link"], "type": "video", "vdur": v["duration"], "credit": f"Pexels — {v.get('user', {}).get('name', '')}"}
+    return None
+
+
+def pexels_photo(q):
+    if not PEXELS: return None
+    d = json.loads(get(f"https://api.pexels.com/v1/search?query={urllib.parse.quote(q)}&orientation=portrait&per_page=15",
+                       {"Authorization": PEXELS}))
+    for p in d.get("photos", []):
+        if ("pp", p["id"]) in DEJA: continue
+        DEJA.add(("pp", p["id"]))
+        return {"url": p["src"]["portrait"], "type": "image", "credit": f"Pexels — {p.get('photographer', '')}"}
+    return None
+
+
+def wiki(q):
+    u = ("https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=12"
+         f"&gsrsearch={urllib.parse.quote(q + ' filetype:bitmap')}&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1080")
+    d = json.loads(get(u))
+    pages = sorted((d.get("query") or {}).get("pages", {}).values(), key=lambda p: p.get("index", 99))
+    for p in pages:
+        ii = (p.get("imageinfo") or [{}])[0]
+        if ("wk", p["title"]) in DEJA or ii.get("width", 0) < 500: continue
+        DEJA.add(("wk", p["title"]))
+        lic = ((ii.get("extmetadata") or {}).get("LicenseShortName") or {}).get("value", "")
+        return {"url": ii.get("thumburl") or ii["url"], "type": "image", "credit": f"Wikimedia Commons — {lic}"}
+    return None
+
+
+_CG = {}
+def casagiga(n, i=0):
+    if n not in _CG:
+        html = get(f"https://casagiga.com/fr/casagiga-{n}").decode("utf-8", "ignore")
+        m = re.search(r'"photos":(\[.*?\])', html)
+        _CG[n] = [p["url"].replace("\\/", "/") for p in json.loads(m.group(1))] if m else []
+    ph = _CG[n]
+    if not ph: return None
+    u = ph[i % len(ph)]
+    return {"url": u if u.startswith("http") else "https://casagiga.com" + u, "type": "image", "credit": f"CasaGiga {n}"}
+
+
+def trouver(media, langue):
+    """media : {"video": "q"} | {"photo": "q"} | {"wiki": "q"} | {"casagiga": n, "i": k} | {"url": "..."} ;
+    chaque recherche retombe sur la suivante (vidéo → photo ; archives → photo)."""
+    essais = []
+    if "casagiga" in media: essais.append(lambda: casagiga(int(media["casagiga"]), int(media.get("i", 0))))
+    if "url" in media: essais.append(lambda: {"url": media["url"], "type": "video" if media["url"].endswith(".mp4") else "image", "credit": media.get("credit", "")})
+    if "wiki" in media: essais.append(lambda: wiki(media["wiki"]))
+    if "video" in media: essais.append(lambda: pexels_video(media["video"]))
+    q = media.get("photo") or media.get("video")   # jamais la requête d'archives sur Pexels (une Vierge pour « Mary Celeste »)
+    if q: essais.append(lambda: pexels_photo(q))
+    if media.get("repli"):
+        essais.append(lambda: pexels_video(media["repli"]))
+        essais.append(lambda: pexels_photo(media["repli"]))
+    for e in essais:
+        try:
+            r = e()
+            if r: return r
+        except Exception as ex:
+            print("  média, essai raté :", str(ex)[:120])
+    return None
+
+
+def telecharger(m, dst_sans_ext):
+    ext = ".mp4" if m["type"] == "video" else ".jpg"
+    dst = Path(str(dst_sans_ext) + ext)
+    dst.write_bytes(get(m["url"]))
+    if m["type"] == "image":   # tout en jpg 1080 de large (webp de CasaGiga compris)
+        tmp = dst.with_suffix(".src")
+        dst.rename(tmp)
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(tmp), "-vf", "scale='min(1440,iw)':-2", "-q:v", "3", str(dst)], check=True)
+        tmp.unlink()
+    else:   # vidéo : 1080×1920 max, 12 s max, sans son (plus léger à rendre)
+        tmp = dst.with_suffix(".src.mp4")
+        dst.rename(tmp)
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(tmp), "-t", "14", "-an", "-vf",
+                        "scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30", "-c:v", "libx264",
+                        "-preset", "veryfast", "-crf", "23", str(dst)], check=True)
+        tmp.unlink()
+        m["vdur"] = min(14, float(m.get("vdur") or 14))
+    return dst
+
+
+# ---------------- une fiche ----------------
+def fabriquer(fiche_path):
+    fi = json.loads(Path(fiche_path).read_text())
+    eid, place = fi["id"], fi["compte"]
+    c = COMPTES[place]
+    nom_voix = fi.get("voix") or c["voix"][0]
+    voix, rate = VOIX[nom_voix]
+    if any(x in voix for x in INTERDITES): raise RuntimeError("voix interdite")
+    d = PUBLIC / eid
+    d.mkdir(parents=True, exist_ok=True)
+    morceaux, scenes, t = [], [], 0.25
+    morceaux.append(0.25)
+    quiz = fi.get("quiz")
+    chrono_apres = int(quiz.get("chrono_apres", 0)) if quiz else -1
+    q_info = None
+    for k, s in enumerate(fi["scenes"]):
+        mp3, wav = d / f"v{k}.mp3", d / f"v{k}.wav"
+        mots = recoller(tts(pour_la_voix(s["texte"]), voix, rate, mp3))
+        en_wav(mp3, wav)
+        dur = duree_wav(wav)
+        sc = {"debut": round(t, 3), "mots": [{"t": m["t"], "d": round(t + m["d"], 3), "f": round(t + m["f"], 3)} for m in mots]}
+        if s.get("gros"): sc["gros"] = s["gros"]
+        med = trouver(s.get("media") or {"photo": fi.get("titre", "city night")}, c["langue"])
+        if med:
+            p = telecharger(med, d / f"m{k}")
+            sc["media"] = {"type": med["type"], "src": f"{eid}/{p.name}"}
+            if med.get("vdur"): sc["media"]["vdur"] = med["vdur"]
+            sc["credit"] = med.get("credit", "")
+        morceaux.append(wav); t += dur
+        pause = float(s.get("pause", 0.12))
+        if k == chrono_apres:
+            chrono = float(quiz.get("chrono", 5))
+            q_info = {"question": quiz["question"], "choix": quiz["choix"], "bonne": int(quiz["bonne"]),
+                      "chrono_debut": round(t, 3), "chrono_fin": round(t + chrono, 3)}
+            pause = chrono
+        morceaux.append(pause); t += pause
+        scenes.append(sc)
+    if scenes and "media" not in scenes[0]:
+        raise RuntimeError("aucune image pour la première scène")
+    for k, sc in enumerate(scenes):   # une scène sans média garde celui d'avant
+        if "media" not in sc and k: sc["media"] = scenes[k - 1].get("media")
+    morceaux.append(0.6); t += 0.6
+    assembler(morceaux, d / "voix.wav")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(d / "voix.wav"), "-af", "loudnorm=I=-14:TP=-1.5",
+                    "-c:a", "aac", "-b:a", "160k", str(d / "voix.m4a")], check=True)
+    props = {"duree": round(t, 3), "audio": f"{eid}/voix.m4a", "mise": fi.get("mise", "plein"), "scenes": scenes,
+             "theme": {"couleur": fi.get("couleur") or c["couleur"], "fond": c["fond"]}, "etiquette": fi.get("etiquette")}
+    if q_info: props["mise"], props["quiz"] = "quiz", q_info
+    (d / "props.json").write_text(json.dumps(props, ensure_ascii=False))
+    OUT.mkdir(exist_ok=True)
+    dst = OUT / f"{eid}.mp4"
+    cmd = ["npx", "remotion", "render", "src/index.ts", "Usine", str(dst), f"--props={d / 'props.json'}", "--log=error"]
+    if os.environ.get("REMOTION_CHROME"): cmd.append(f"--browser-executable={os.environ['REMOTION_CHROME']}")
+    subprocess.run(cmd, check=True, cwd=RACINE)
+    credits = sorted({s.get("credit", "") for s in scenes if s.get("credit")})
+    return {"id": eid, "compte": place, "video": str(dst.relative_to(RACINE)), "duree": props["duree"], "voix": nom_voix,
+            "mise": props["mise"], "credits": credits}
+
+
+def main():
+    a = sys.argv[1:]
+    cible = Path(a[0])
+    compte = a[a.index("--compte") + 1] if "--compte" in a else None
+    fiches = [cible] if cible.is_file() else sorted(cible.glob("*.json"))
+    if compte: fiches = [f for f in fiches if json.loads(f.read_text())["compte"] == compte]
+    OUT.mkdir(exist_ok=True)
+    bilan = OUT / f"fabrique-{compte or 'tout'}.jsonl"
+    ok = 0
+    for f in fiches:
+        t0 = time.time()
+        try:
+            r = fabriquer(f); r["etat"] = "rendu"; ok += 1
+        except Exception as e:
+            r = {"id": f.stem, "etat": "échec", "erreur": str(e)[:300]}
+        r["secondes"] = round(time.time() - t0)
+        print(json.dumps(r, ensure_ascii=False))
+        with open(bilan, "a") as o: o.write(json.dumps(r, ensure_ascii=False) + "\n")
+    print(f"{ok}/{len(fiches)} rendues")
+    if fiches and not ok: sys.exit(1)
+
+
+if __name__ == "__main__":
+    main()

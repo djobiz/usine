@@ -1,0 +1,8 @@
+{"id": "essai-jeu-01", "compte": "3-secondes", "titre": "Le pays aux 3 capitales", "format": "jeu question", "voix": "vivienne",
+ "legende": "Tu as trouvé en 5 secondes ? Dis-le en commentaire 👇 #quiz #culturegenerale #jeu",
+ "quiz": {"question": "Quel pays a trois capitales ?", "choix": ["La Suisse", "L'Afrique du Sud", "Le Canada"], "bonne": 1, "chrono": 5, "chrono_apres": 0},
+ "scenes": [
+  {"texte": "Il existe un pays qui a non pas une, mais trois capitales en même temps, et tu as cinq secondes pour le trouver.", "media": {"video": "world map globe"}},
+  {"texte": "C'est l'Afrique du Sud, avec Pretoria pour le gouvernement, Le Cap pour le Parlement et Bloemfontein pour la justice.", "media": {"video": "cape town aerial"}},
+  {"texte": "Un partage décidé en 1910, pour qu'aucune des grandes villes ne se sente oubliée. Tu le savais, toi ?", "media": {"photo": "pretoria union buildings"}}
+ ]}

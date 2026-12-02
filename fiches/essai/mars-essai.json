@@ -1,0 +1,10 @@
+{"id": "essai-mars-01", "compte": "mars", "mise": "plein", "etiquette": "Affaire vraie", "titre": "Le Mary Celeste", "format": "affaire racontée",
+ "legende": "Un navire retrouvé intact, le repas encore sur la table… et personne à bord. Toi, tu penses qu'il s'est passé quoi ? #mystere #histoirevraie #faitdivers",
+ "scenes": [
+  {"texte": "Le 4 décembre 1872, des marins tombent sur un bateau qui avance tout seul, au milieu de l'Atlantique.", "gros": "1872", "media": {"video": "old sailing ship ocean fog"}},
+  {"texte": "Ils montent à bord, et tout est en place : les voiles, six mois de vivres, les affaires de l'équipage bien rangées.", "media": {"wiki": "Mary Celeste ship", "repli": "old wooden ship deck"}},
+  {"texte": "Mais il n'y a plus personne, ni le capitaine, ni sa femme, ni leur petite fille de deux ans, ni les sept marins.", "media": {"video": "empty ship deck storm"}},
+  {"texte": "Le seul canot de sauvetage a disparu : ils sont partis en vitesse, sans rien emporter, et on ne les a jamais revus.", "gros": "10 disparus", "media": {"video": "rowing boat dark sea"}},
+  {"texte": "Ce bateau, c'est le Mary Celeste, et cent cinquante ans plus tard, personne ne sait ce qui les a fait fuir.", "media": {"wiki": "Mary Celeste painting", "repli": "old ship painting storm"}},
+  {"texte": "Une fuite d'alcool qui fait croire à une explosion, une vague géante, une mutinerie : toi, tu crois quoi ?", "media": {"video": "giant wave ocean storm"}}
+ ]}
