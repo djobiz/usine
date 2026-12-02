@@ -1,0 +1,94 @@
+{
+ "id": "2026-12-03-heritier-13",
+ "compte": "heritier",
+ "titre": "Marie Curie, deux Nobel et une lumière verte",
+ "format": "grand destin",
+ "angle": "grand destin",
+ "mise": "journal",
+ "voix": "vivienne",
+ "etiquette": "Grand destin",
+ "legende": "La seule personne à avoir eu des Nobel dans deux sciences différentes. Vous saviez qu'elle gardait ses échantillons dans sa poche ? #mariecurie #science #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Marie_Curie"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 4 juillet 1934, Marie Curie meurt à 66 ans dans un sanatorium de Haute-Savoie, d'une maladie causée par les radiations.",
+   "media": {
+    "wiki": "Marie Curie",
+    "repli": "old laboratory glass",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/10189154/10189154-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 29,
+     "credit": "Pexels — Ron Lach"
+    }
+   },
+   "gros": "1934"
+  },
+  {
+   "texte": "Née à Varsovie en 1867, elle était venue à Paris étudier à la Sorbonne, et elle y avait vécu avec presque rien.",
+   "media": {
+    "wiki": "Marie Curie",
+    "repli": "old paris university",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/26976529/12041176_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Karography"
+    }
+   }
+  },
+  {
+   "texte": "En 1903, elle reçoit le prix Nobel de physique, avec son mari Pierre et Henri Becquerel, pour leurs travaux sur la radioactivité.",
+   "media": {
+    "wiki": "Pierre Curie",
+    "repli": "glowing green glass lab",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/9244375/9244375-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Mikhail Nilov"
+    }
+   }
+  },
+  {
+   "texte": "En 1911, elle obtient un second Nobel, de chimie cette fois, pour avoir découvert le polonium et le radium, et elle reste la seule femme dans ce cas.",
+   "media": {
+    "wiki": "Prix Nobel de chimie",
+    "repli": "laboratory beaker green",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/5741033/5741033-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Artem Podrez"
+    }
+   }
+  },
+  {
+   "texte": "Pendant la Première Guerre mondiale, elle équipe des camions de radiographie, surnommés les petites Curie, pour soigner les blessés sur le front.",
+   "media": {
+    "wiki": "Petites Curie",
+    "repli": "old ambulance war",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/6520236/6520236-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  },
+  {
+   "texte": "Ses carnets sont encore radioactifs aujourd'hui : vous trouvez ça fascinant ou effrayant ?",
+   "media": {
+    "video": "laboratory test tubes glow",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8544770/8544770-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 21,
+     "credit": "Pexels — olia danilevich"
+    }
+   }
+  }
+ ]
+}

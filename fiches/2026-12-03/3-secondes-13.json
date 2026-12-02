@@ -1,0 +1,101 @@
+{
+ "id": "2026-12-03-3-secondes-13",
+ "compte": "3-secondes",
+ "titre": "Quiz : l'animal le plus rapide",
+ "format": "jeu interactif",
+ "angle": "jeu interactif",
+ "mise": "plein",
+ "voix": "remy",
+ "etiquette": "Record",
+ "legende": "Réponse en 5 secondes : quel est l'animal le plus rapide ? Dites-le en commentaire ! #quiz #animaux #jeu",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Faucon_pèlerin"
+ ],
+ "scenes": [
+  {
+   "texte": "Voici un jeu pour vous : quel est l'animal le plus rapide du monde, quand on mesure sa vitesse maximale ?",
+   "media": {
+    "video": "animals speed nature",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/30333087/13002854_720_1366_30fps.mp4",
+     "type": "video",
+     "vdur": 25,
+     "credit": "Pexels — Bharath Kumar  Venkatesh"
+    }
+   },
+   "gros": "Quiz"
+  },
+  {
+   "texte": "La réponse arrive dans quelques secondes, et pour la trouver, gardez bien en tête que la vitesse peut se mesurer au sol ou en plein vol.",
+   "media": {
+    "video": "stopwatch clock",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8322200/8322200-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   }
+  },
+  {
+   "texte": "C'est le faucon pèlerin, qui peut dépasser 300 kilomètres par heure quand il plonge sur sa proie.",
+   "media": {
+    "video": "peregrine falcon flying",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35328824/14968856_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — W4tan"
+    }
+   },
+   "gros": "300 km/h"
+  },
+  {
+   "texte": "Le guépard, lui, est l'animal terrestre le plus rapide, avec environ 100 kilomètres par heure, mais seulement sur quelques centaines de mètres.",
+   "media": {
+    "video": "cheetah running",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34833591/14765117_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 43,
+     "credit": "Pexels — Gabriele Brancati"
+    }
+   }
+  },
+  {
+   "texte": "Le poisson le plus rapide est le voilier, qui nage à plus de 100 kilomètres par heure, mais le faucon reste le champion toutes catégories.",
+   "media": {
+    "video": "sailfish ocean",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/29547478/12718898_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Ne Hayaldesin"
+    }
+   }
+  },
+  {
+   "texte": "Vous aviez trouvé la bonne réponse du premier coup ?",
+   "media": {
+    "video": "peregrine falcon flying#1",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35328816/14968852_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — W4tan"
+    }
+   }
+  }
+ ],
+ "quiz": {
+  "question": "Quel est l'animal le plus rapide du monde ?",
+  "choix": [
+   "Le faucon pèlerin",
+   "Le guépard",
+   "Le poisson-voilier"
+  ],
+  "bonne": 0,
+  "chrono": 5,
+  "chrono_apres": 1
+ }
+}

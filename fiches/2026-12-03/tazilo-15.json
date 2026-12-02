@@ -1,0 +1,57 @@
+{
+ "id": "2026-12-03-tazilo-15",
+ "compte": "tazilo",
+ "titre": "Ada Lovelace wrote the first program",
+ "format": "history story",
+ "angle": "history story",
+ "mise": "journal",
+ "voix": "ava",
+ "etiquette": "True History",
+ "legende": "A woman wrote the first computer program, in 1843, before computers existed. Does that surprise you? #history #adalovelace #computing",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Ada_Lovelace"
+ ],
+ "scenes": [
+  {
+   "texte": "In 1843, an English mathematician named Ada Lovelace published notes that contained what many consider the first computer program, long before any computer existed.",
+   "media": {
+    "wiki": "Ada Lovelace",
+    "repli": "victorian woman portrait"
+   },
+   "gros": "1843"
+  },
+  {
+   "texte": "She was the daughter of the poet Lord Byron, but her mother pushed her to study mathematics and science instead of poetry.",
+   "media": {
+    "wiki": "Lord Byron",
+    "repli": "victorian portrait poet"
+   }
+  },
+  {
+   "texte": "At 17, she met Charles Babbage, who was designing a machine called the Analytical Engine, a mechanical calculator that could follow instructions.",
+   "media": {
+    "wiki": "Charles Babbage",
+    "repli": "victorian machine gears"
+   }
+  },
+  {
+   "texte": "In her notes, she described how it could calculate a series of numbers, and she even imagined that it could one day compose music.",
+   "media": {
+    "wiki": "Analytical Engine",
+    "repli": "mechanical gears brass"
+   }
+  },
+  {
+   "texte": "She died in 1852, at only 36, and the machine was never completed, but her ideas lived on, and a programming language was later named Ada in her honor.",
+   "media": {
+    "video": "computer code screen"
+   }
+  },
+  {
+   "texte": "If you had lived in her time, which invention would you have dreamed of building?",
+   "media": {
+    "video": "victorian library old books"
+   }
+  }
+ ]
+}

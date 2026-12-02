@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-03-mars-04",
+ "compte": "mars",
+ "titre": "Le vol MH370",
+ "format": "affaire racontée",
+ "angle": "affaire racontée",
+ "mise": "plein",
+ "voix": "remy",
+ "etiquette": "Affaire vraie",
+ "legende": "Un Boeing de 239 personnes a disparu des écrans, et on ne l'a jamais retrouvé. Quelle est votre théorie ? #mh370 #mystere #avion",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Vol_Malaysia_Airlines_370"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 8 mars 2014, à 0 h 41, un Boeing 777 de Malaysia Airlines décolle de Kuala Lumpur pour Pékin, avec 239 personnes à bord.",
+   "media": {
+    "video": "airplane takeoff night",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/17804140/17804140-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Pexels User"
+    }
+   },
+   "gros": "2014"
+  },
+  {
+   "texte": "Quarante minutes après le décollage, le dernier message radio est calme : bonne nuit, Malaisie 370, avant que l'avion ne disparaisse des radars.",
+   "media": {
+    "video": "airport control tower night",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/24768494/11896277_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Anh Nguyen"
+    }
+   }
+  },
+  {
+   "texte": "Les données militaires montrent qu'il a fait demi-tour, puis a traversé la péninsule malaise, au lieu de continuer vers la Chine.",
+   "media": {
+    "wiki": "Malaysia Airlines Flight 370",
+    "repli": "radar screen map",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/40822589/17442349_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Amar  Preciado"
+    }
+   }
+  },
+  {
+   "texte": "Les satellites ont ensuite capté des signaux pendant plusieurs heures, ce qui a permis de dessiner un grand arc dans le sud de l'océan Indien.",
+   "media": {
+    "video": "indian ocean aerial",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39507145/16830951_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — Raaif Mohammed"
+    }
+   }
+  },
+  {
+   "texte": "Des débris, dont un morceau d'aile, ont fini par s'échouer à La Réunion, mais la grande partie de l'avion n'a jamais été retrouvée.",
+   "media": {
+    "wiki": "Île de La Réunion",
+    "repli": "beach debris wave",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/37291495/15796630_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Juan Camilo Trujillo  Botero 🇨🇴📸"
+    }
+   }
+  },
+  {
+   "texte": "Dix ans plus tard, personne ne sait pourquoi : accident, geste volontaire, autre chose, qu'en pensez-vous ?",
+   "media": {
+    "video": "ocean waves storm",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/41333752/17719601_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Dr. Mohammad  Hoque"
+    }
+   }
+  }
+ ]
+}

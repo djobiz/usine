@@ -1,0 +1,87 @@
+{
+ "id": "2026-12-03-joba-02",
+ "compte": "joba",
+ "titre": "La pizza à 10 000 bitcoins",
+ "format": "histoire du bitcoin",
+ "angle": "histoire du bitcoin",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "L'argent",
+ "legende": "Deux pizzas payées 10 000 bitcoins : la plus chère de l'histoire. Vous auriez attendu ? #bitcoin #crypto #pizza",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Bitcoin"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 22 mai 2010, un informaticien américain du nom de Laszlo Hanyecz paie deux pizzas avec 10 000 bitcoins, et reste dans l'histoire.",
+   "media": {
+    "video": "pizza box delivery",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7362804/7362804-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   },
+   "gros": "2010"
+  },
+  {
+   "texte": "À l'époque, un bitcoin valait une fraction de centime, et ces deux pizzas coûtaient autour de 25 dollars.",
+   "media": {
+    "photo": "bitcoin coin gold",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/6764554/pexels-photo-6764554.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Alesia  Kozik"
+    }
+   }
+  },
+  {
+   "texte": "Il avait posté une annonce sur un forum, en proposant de l'argent virtuel à qui lui commanderait une pizza en Floride.",
+   "media": {
+    "video": "computer screen code",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/33314914/14188115_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Jakub Zerdzicki"
+    }
+   }
+  },
+  {
+   "texte": "Aujourd'hui, ces 10 000 bitcoins valent plusieurs centaines de millions de dollars, selon le cours du jour.",
+   "media": {
+    "video": "stock chart screen",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35771140/15165652_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Jakub Zerdzicki"
+    }
+   }
+  },
+  {
+   "texte": "Depuis, le 22 mai est devenu le Bitcoin Pizza Day, célébré chaque année par toute la communauté crypto.",
+   "media": {
+    "video": "pizza slice cheese",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6092567/6092567-hd_720_1366_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — ROMAN ODINTSOV"
+    }
+   }
+  },
+  {
+   "texte": "Vous auriez gardé vos bitcoins, ou vous les auriez dépensés tout de suite ?",
+   "media": {
+    "photo": "bitcoin coin gold#1",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/5980221/pexels-photo-5980221.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — kaboompics"
+    }
+   }
+  }
+ ]
+}

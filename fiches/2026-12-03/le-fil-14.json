@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-03-le-fil-14",
+ "compte": "le-fil",
+ "titre": "Warren Buffett's money advice",
+ "format": "US news explained",
+ "angle": "US news explained",
+ "mise": "plein",
+ "voix": "ava",
+ "etiquette": "Today in the US",
+ "legende": "Warren Buffett died at 96 with a fortune of 158 billion dollars. Which of his tips do you actually use? #buffett #money #investing",
+ "sources": [
+  "https://www.ouest-france.fr/"
+ ],
+ "scenes": [
+  {
+   "texte": "Warren Buffett has died at 96, leaving a fortune of 158 billion dollars, according to Ouest-France, which recalled his advice on how to make money.",
+   "media": {
+    "video": "omaha nebraska city",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38997407/16592564_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Uzay Yildirim"
+    }
+   },
+   "gros": "$158B"
+  },
+  {
+   "texte": "He bought his first stock at the age of 11, and he often said that his biggest regret was not starting sooner.",
+   "media": {
+    "video": "stock ticker board",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38431825/16320066_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Zulfugar Karimov"
+    }
+   }
+  },
+  {
+   "texte": "His strategy was simple: buy good companies at a fair price, hold them for a very long time, and ignore short-term noise.",
+   "media": {
+    "video": "calculator coins desk",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7247861/7247861-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Leeloo The First"
+    }
+   }
+  },
+  {
+   "texte": "He lived in the same house in Omaha that he bought in 1958 for 31,500 dollars, and he loved cheap burgers and cola.",
+   "media": {
+    "video": "suburban house street",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/15813181/15813181-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Raunaq Sachdev"
+    }
+   }
+  },
+  {
+   "texte": "He also used to say that the first rule of investing is never lose money, and the second rule is never forget the first.",
+   "media": {
+    "video": "piggy bank coins",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8369976/8369976-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  },
+  {
+   "texte": "Which of his habits could you copy starting this week?",
+   "media": {
+    "video": "omaha nebraska city#1",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35293418/14952900_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Stephen Leonardi"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-03-mars-09",
+ "compte": "mars",
+ "titre": "Le code du tueur du Zodiaque enfin cassé",
+ "format": "affaire racontée",
+ "angle": "affaire racontée",
+ "mise": "plein",
+ "voix": "remy",
+ "etiquette": "Affaire vraie",
+ "legende": "Un message codé de 340 signes a résisté 51 ans. Vous auriez trouvé la clé ? #zodiaque #cryptographie #affairevraie",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Zodiac_(tueur)"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 5 décembre 2020, trois spécialistes annoncent avoir enfin décodé un message vieux de 51 ans, envoyé par le tueur du Zodiaque.",
+   "media": {
+    "wiki": "Zodiac Killer",
+    "repli": "code cipher computer screen",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/40502386/17309877_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Angelo Delgado"
+    }
+   },
+   "gros": "2020"
+  },
+  {
+   "texte": "Ce tueur en série, actif à la fin des années 1960 en Californie, envoyait des lettres codées aux journaux pour narguer la police.",
+   "media": {
+    "wiki": "Zodiac Killer",
+    "repli": "old newspaper letter",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/15394149/15394149-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — hello aesthe"
+    }
+   }
+  },
+  {
+   "texte": "Le premier chiffre, de 408 signes, a été cassé dès 1969 par un couple d'enseignants, mais le suivant, de 340 signes, a résisté.",
+   "media": {
+    "wiki": "Zodiac Killer",
+    "repli": "vintage cipher code paper",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/5491779/5491779-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Le Zodiaque disait avoir commis trente-sept meurtres, mais seuls cinq sont officiellement confirmés par la police.",
+   "media": {
+    "video": "california road night",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/17556266/17556266-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Vitaliy Haiduk"
+    }
+   }
+  },
+  {
+   "texte": "Le message décodé ne donne ni nom ni adresse, et le tueur n'a toujours pas été identifié officiellement.",
+   "media": {
+    "video": "code cipher computer screen",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5377697/5377697-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   }
+  },
+  {
+   "texte": "D'après vous, ce cold case sera un jour résolu, ou restera-t-il un mystère ?",
+   "media": {
+    "video": "detective evidence board",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6100008/6100008-hd_720_1366_30fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — KATRIN  BOLOVTSOVA"
+    }
+   }
+  }
+ ]
+}

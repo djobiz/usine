@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-03-mars-11",
+ "compte": "mars",
+ "titre": "La colonie perdue de Roanoke",
+ "format": "mystère historique",
+ "angle": "mystère historique",
+ "mise": "journal",
+ "voix": "vivienne",
+ "etiquette": "Affaire vraie",
+ "legende": "Cent dix-sept colons disparus, un seul mot gravé dans un arbre. Vous avez une idée de ce que signifie Croatoan ? #roanoke #mystere #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Colonie_de_Roanoke"
+ ],
+ "scenes": [
+  {
+   "texte": "En août 1590, John White, gouverneur d'une petite colonie anglaise, revient sur l'île de Roanoke après trois ans d'absence forcée.",
+   "media": {
+    "wiki": "Roanoke Colony",
+    "repli": "old ship coast island",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/36184236/15345585_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Zb travel"
+    }
+   },
+   "gros": "1590"
+  },
+  {
+   "texte": "Il avait laissé 117 colons, dont sa fille et sa petite-fille, qui avait été la première enfant anglaise née en Amérique du Nord.",
+   "media": {
+    "wiki": "Virginia Dare",
+    "repli": "old colonial settlement",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/40919571/17495463_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Cansu Hangül"
+    }
+   }
+  },
+  {
+   "texte": "À son retour, il ne trouve plus personne, les maisons ont été démontées, et aucune trace de combat n'est visible.",
+   "media": {
+    "video": "abandoned village forest",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/29450499/12677817_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 66,
+     "credit": "Pexels — Matthias Groeneveld"
+    }
+   }
+  },
+  {
+   "texte": "Sur un poteau, un seul mot est gravé : Croatoan, qui pouvait désigner une île voisine ou un peuple amérindien de la région.",
+   "media": {
+    "wiki": "Croatoan",
+    "repli": "old wooden post carved",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34061258/14446442_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Anil Prasad  Shrestha"
+    }
+   }
+  },
+  {
+   "texte": "White n'a jamais pu poursuivre les recherches à cause d'une tempête, et ces colons n'ont jamais été retrouvés.",
+   "media": {
+    "video": "old sailing ship storm",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/19842311/19842311-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Ahmet Bolu"
+    }
+   }
+  },
+  {
+   "texte": "Ils ont été intégrés à une tribu voisine, selon vous, ou ont-ils péri ?",
+   "media": {
+    "video": "forest fog coast",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38542427/16370104_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Ahmet Mert"
+    }
+   }
+  }
+ ]
+}

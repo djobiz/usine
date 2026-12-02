@@ -1,0 +1,90 @@
+{
+ "id": "2026-12-03-absurdistan-11",
+ "compte": "absurdistan",
+ "titre": "Cantona tourne en Chine",
+ "format": "actu du jour",
+ "angle": "actu du jour",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "L'actu",
+ "legende": "Éric Cantona a tourné un film en Chine, et ça fait réagir. Vous en pensez quoi ? #actu #cantona #cinema",
+ "sources": [
+  "https://www.sofoot.com/"
+ ],
+ "scenes": [
+  {
+   "texte": "Éric Cantona, l'ancien footballeur devenu acteur, a tourné un film en Chine qualifié de propagande, selon So Foot.",
+   "media": {
+    "video": "film set camera",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34550102/14640320_1080_1920_50fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — khezez  | خزاز"
+    }
+   },
+   "gros": "Cantona"
+  },
+  {
+   "texte": "Cantona, ancien capitaine de l'équipe de France et star de Manchester United, a ensuite mené une carrière d'acteur, au cinéma et au théâtre.",
+   "media": {
+    "wiki": "Éric Cantona",
+    "repli": "football stadium old",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/16265185/16265185-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 44,
+     "credit": "Pexels — KJeremy"
+    }
+   }
+  },
+  {
+   "texte": "Ce film, selon le média, présenterait un regard favorable sur la Chine, ce qui a provoqué des critiques en ligne.",
+   "media": {
+    "video": "cinema screen movie",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7984185/7984185-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   }
+  },
+  {
+   "texte": "Cantona n'en est pas à sa première prise de position controversée, lui qui a souvent fait parler de lui, sur le terrain et en dehors.",
+   "media": {
+    "video": "newspaper headline desk",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/3944827/3944827-hd_720_1366_50fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Les détails du film et de la production restent à confirmer, et l'acteur n'a pas encore fourni sa version dans les médias.",
+   "media": {
+    "video": "film set camera#1",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34566390/14647367_1080_1920_50fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — khezez  | خزاز"
+    }
+   }
+  },
+  {
+   "texte": "Un acteur doit-il refuser un rôle qui prête à polémique, selon vous ?",
+   "media": {
+    "video": "cinema screen movie#1",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7986772/7986772-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   }
+  }
+ ]
+}

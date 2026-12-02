@@ -1,0 +1,90 @@
+{
+ "id": "2026-12-03-3-secondes-10",
+ "compte": "3-secondes",
+ "titre": "La température la plus haute jamais mesurée",
+ "format": "record",
+ "angle": "record",
+ "mise": "plein",
+ "voix": "remy",
+ "etiquette": "Record",
+ "legende": "56,7 degrés dans la Vallée de la Mort : vous supporteriez ? #record #chaleur #deathvalley",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Vallée_de_la_Mort"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 10 juillet 1913, dans la Vallée de la Mort en Californie, un thermomètre affiche 56,7 degrés, la température la plus élevée jamais mesurée officiellement.",
+   "media": {
+    "video": "desert heat shimmer",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35608524/15090339_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Nadir CHF"
+    }
+   },
+   "gros": "56,7 °C"
+  },
+  {
+   "texte": "Cette vallée est l'un des endroits les plus secs et les plus chauds du globe, et elle descend à 86 mètres sous le niveau de la mer.",
+   "media": {
+    "wiki": "Vallée de la Mort",
+    "repli": "death valley desert",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/33836194/14359610_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Shafiq 🇺🇸"
+    }
+   }
+  },
+  {
+   "texte": "Pourtant, des plantes et des animaux y survivent, comme le coyote, le lézard, et même un petit poisson, le pupfish.",
+   "media": {
+    "video": "desert lizard",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38332762/16278138_1080_1920_50fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Lebetki Fotografia | Białystok"
+    }
+   }
+  },
+  {
+   "texte": "En été, les visiteurs sont avertis de ne pas marcher au soleil, parce que le sol peut brûler les semelles.",
+   "media": {
+    "video": "desert road hot",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/18322766/18322766-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Arpan Bhatia"
+    }
+   }
+  },
+  {
+   "texte": "Certains scientifiques contestent le record de 1913, mais il reste la référence officielle de l'Organisation météorologique mondiale.",
+   "media": {
+    "video": "thermometer sun hot",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/32944694/14040950_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — photography"
+    }
+   }
+  },
+  {
+   "texte": "Vous iriez faire une randonnée là-bas en plein été ?",
+   "media": {
+    "video": "desert heat shimmer#1",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/33679227/14307745_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 41,
+     "credit": "Pexels — Shafiq 🇺🇸"
+    }
+   }
+  }
+ ]
+}

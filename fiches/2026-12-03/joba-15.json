@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-03-joba-15",
+ "compte": "joba",
+ "titre": "Les autoroutes plus chères en 2027",
+ "format": "actu économie",
+ "angle": "actu économie",
+ "mise": "plein",
+ "voix": "remy",
+ "etiquette": "L'argent",
+ "legende": "Le prix des péages va augmenter en moyenne de 2,5 % au 1er février 2027. Ça va changer vos trajets ? #peages #autoroute #economie",
+ "sources": [
+  "https://www.lefigaro.fr/"
+ ],
+ "scenes": [
+  {
+   "texte": "Le prix des péages va augmenter de 2,5 % en moyenne au 1er février 2027, d'après Le Figaro, ce qui touche tous les automobilistes.",
+   "media": {
+    "video": "highway toll booth",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34672583/14696107_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 54,
+     "credit": "Pexels — Gentayangan"
+    }
+   },
+   "gros": "+2,5 %"
+  },
+  {
+   "texte": "Chaque année, les sociétés d'autoroutes ajustent leurs tarifs, selon des contrats signés avec l'État, qui tiennent compte de l'inflation.",
+   "media": {
+    "video": "highway traffic aerial",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/12294370/12294370-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — Altaf Shah"
+    }
+   }
+  },
+  {
+   "texte": "Pour un trajet d'environ 400 kilomètres, une hausse de cet ordre représente quelques euros de plus à chaque passage.",
+   "media": {
+    "video": "car driving highway",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/19696723/19696723-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Hafize  Balcı"
+    }
+   }
+  },
+  {
+   "texte": "Cette hausse revient chaque année et suscite à chaque fois un débat sur le prix des autoroutes et les bénéfices des sociétés concessionnaires.",
+   "media": {
+    "video": "toll gate cars",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35594377/15083882_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — md Jahangir alam"
+    }
+   }
+  },
+  {
+   "texte": "Pour économiser, certains choisissent les routes nationales, mais le temps de trajet peut alors augmenter nettement.",
+   "media": {
+    "video": "country road car",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35077995/14859456_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Videas"
+    }
+   }
+  },
+  {
+   "texte": "Vous prenez l'autoroute régulièrement, ou vous l'évitez pour ne pas payer ?",
+   "media": {
+    "video": "highway toll booth#1",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36153287/15332094_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — RAHULKUMAR R"
+    }
+   }
+  }
+ ]
+}

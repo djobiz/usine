@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-03-absurdistan-14",
+ "compte": "absurdistan",
+ "titre": "Sanchez dénonce des affirmations fausses",
+ "format": "actu du jour",
+ "angle": "actu du jour",
+ "mise": "plein",
+ "voix": "remy",
+ "etiquette": "L'actu",
+ "legende": "Pedro Sanchez est mis en cause dans une enquête sur le Parti socialiste espagnol. Qu'en pensez-vous ? #actu #espagne #politique",
+ "sources": [
+  "https://www.lefigaro.fr/"
+ ],
+ "scenes": [
+  {
+   "texte": "Le Premier ministre espagnol Pedro Sanchez dénonce des affirmations absolument fausses, après avoir été mis en cause dans une enquête sur le Parti socialiste, selon Le Figaro.",
+   "media": {
+    "video": "madrid city parliament",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/40606921/17346246_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Ludovic Delot"
+    }
+   },
+   "gros": "Espagne"
+  },
+  {
+   "texte": "Selon le journal, l'enquête porte sur des soupçons concernant le financement ou le fonctionnement du Parti socialiste, mais les détails restent à confirmer.",
+   "media": {
+    "video": "newspaper politics desk",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38071228/16162328_1080_1920_59fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Tawseef Ahmad"
+    }
+   }
+  },
+  {
+   "texte": "Sanchez gouverne l'Espagne depuis 2018, et il a déjà dû faire face à plusieurs enquêtes visant son entourage.",
+   "media": {
+    "video": "spanish flag government",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/19348998/19348998-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Muhammed Baltakıran"
+    }
+   }
+  },
+  {
+   "texte": "Comme toujours, il convient de rappeler que toute personne mise en cause est présumée innocente tant qu'un tribunal ne l'a pas condamnée.",
+   "media": {
+    "video": "courthouse building",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/19543878/19543878-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Eric Skaggs"
+    }
+   }
+  },
+  {
+   "texte": "La suite dépendra du travail des juges, et de la réaction du Parlement espagnol dans les prochaines semaines.",
+   "media": {
+    "video": "madrid city parliament#1",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/37574156/15922361_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 23,
+     "credit": "Pexels — Paul Bredt"
+    }
+   }
+  },
+  {
+   "texte": "Pour vous, un chef de gouvernement doit-il démissionner dès qu'il est mis en cause ?",
+   "media": {
+    "video": "newspaper politics desk#1",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8134314/8134314-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — kaboompics"
+    }
+   }
+  }
+ ]
+}

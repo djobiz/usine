@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-03-escalade-13",
+ "compte": "escalade",
+ "titre": "Un séminaire d'entreprise loin du bureau",
+ "format": "pro",
+ "angle": "pro",
+ "mise": "cadre",
+ "voix": "remy",
+ "etiquette": "CasaGiga",
+ "legende": "Un séminaire dans une grande maison, plutôt que dans une salle d'hôtel sans âme. Vous tenteriez ? #casagiga #seminaire #equipe",
+ "sources": [
+  "https://casagiga.com"
+ ],
+ "scenes": [
+  {
+   "texte": "Un séminaire d'équipe dans une salle d'hôtel, avec des chaises en plastique et un café tiède, ne donne envie à personne.",
+   "media": {
+    "casagiga": 251,
+    "i": 6,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/1428/photo-07.webp",
+     "type": "image",
+     "credit": "CasaGiga 251"
+    }
+   },
+   "gros": "Équipe"
+  },
+  {
+   "texte": "Dans une grande maison, comme celle des Côtes-d'Armor qui accueille trente et une personnes, l'ambiance est tout de suite plus détendue.",
+   "media": {
+    "casagiga": 251,
+    "i": 7,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/1428/photo-08.webp",
+     "type": "image",
+     "credit": "CasaGiga 251"
+    }
+   }
+  },
+  {
+   "texte": "Le prix démarre à 52 euros par personne et par nuit, d'après l'annonce, ce qui reste raisonnable pour un groupe de collègues.",
+   "media": {
+    "casagiga": 251,
+    "i": 8,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/1428/photo-09.webp",
+     "type": "image",
+     "credit": "CasaGiga 251"
+    }
+   }
+  },
+  {
+   "texte": "Le matin, on travaille autour d'une grande table, l'après-midi on se balade, et le soir on cuisine ensemble comme des amis.",
+   "media": {
+    "casagiga": 251,
+    "i": 9,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/1428/photo-10.webp",
+     "type": "image",
+     "credit": "CasaGiga 251"
+    }
+   }
+  },
+  {
+   "texte": "Les équipes se connaissent mieux dans ces moments-là, et les idées naissent plus facilement qu'en salle de réunion.",
+   "media": {
+    "casagiga": 251,
+    "i": 10,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/1428/photo-11.webp",
+     "type": "image",
+     "credit": "CasaGiga 251"
+    }
+   }
+  },
+  {
+   "texte": "Votre prochain séminaire, vous le feriez au bureau ou dans une maison comme celle-là ?",
+   "media": {
+    "casagiga": 251,
+    "i": 11,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/1428/photo-12.webp",
+     "type": "image",
+     "credit": "CasaGiga 251"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-03-le-fil-11",
+ "compte": "le-fil",
+ "titre": "Two arrested in UK over Iran",
+ "format": "US news explained",
+ "angle": "US news explained",
+ "mise": "plein",
+ "voix": "andrew",
+ "etiquette": "Today in the US",
+ "legende": "Two people were arrested in the UK on suspicion of assisting Iran. What do we know? #uk #iran #news",
+ "sources": [
+  "https://www.bbc.com/"
+ ],
+ "scenes": [
+  {
+   "texte": "Two people have been arrested in the United Kingdom on suspicion of assisting Iran, according to the BBC.",
+   "media": {
+    "video": "london police car night",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/14131504/14131504-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 39,
+     "credit": "Pexels — Boyan Minchev"
+    }
+   },
+   "gros": "UK"
+  },
+  {
+   "texte": "The arrests were made under national security laws, which allow police to investigate people suspected of helping a foreign state.",
+   "media": {
+    "video": "london government building",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/17544811/17544811-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Tony Zohari"
+    }
+   }
+  },
+  {
+   "texte": "Under British law, the term assisting a foreign intelligence service covers activities such as spying, sharing information, or carrying out tasks for another country.",
+   "media": {
+    "video": "documents classified folder",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8141713/8141713-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Alena Darmel"
+    }
+   }
+  },
+  {
+   "texte": "The two suspects have not been charged, and police stress that an arrest does not mean that they are guilty.",
+   "media": {
+    "video": "police station building",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/31219752/13334879_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Enam  Sape"
+    }
+   }
+  },
+  {
+   "texte": "Tensions between Britain and Iran have been high for years, over security, sanctions and the treatment of dual nationals.",
+   "media": {
+    "video": "london big ben",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/29808462/12805762_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — Nature&Travel"
+    }
+   }
+  },
+  {
+   "texte": "Do you think governments should publish details when they make arrests like this one?",
+   "media": {
+    "video": "london police car night#1",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34902568/14786513_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Steven Duque"
+    }
+   }
+  }
+ ]
+}

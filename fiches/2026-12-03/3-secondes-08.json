@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-03-3-secondes-08",
+ "compte": "3-secondes",
+ "titre": "Le Tour de France le plus long",
+ "format": "record",
+ "angle": "record",
+ "mise": "journal",
+ "voix": "remy",
+ "etiquette": "Record",
+ "legende": "5 745 kilomètres en 1926 : un Tour de fous. Vous auriez tenu ? #record #tourdefrance #velo",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Tour_de_France_1926"
+ ],
+ "scenes": [
+  {
+   "texte": "En 1926, le Tour de France était le plus long de son histoire, avec 5 745 kilomètres répartis en dix-sept étapes.",
+   "media": {
+    "wiki": "Tour de France 1926",
+    "repli": "vintage cyclists old photo",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/5058734/5058734-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   },
+   "gros": "1926"
+  },
+  {
+   "texte": "Certaines étapes duraient plus de quinze heures, et les coureurs partaient parfois en pleine nuit, vers trois heures du matin.",
+   "media": {
+    "video": "vintage bicycle road",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/31395153/13396424_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Samar Layek"
+    }
+   }
+  },
+  {
+   "texte": "Les routes étaient souvent en terre ou en cailloux, et les vélos ne comptaient qu'une ou deux vitesses.",
+   "media": {
+    "video": "country dirt road bike",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/33090659/14105239_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Kara Murad"
+    }
+   }
+  },
+  {
+   "texte": "Le Belge Lucien Buysse a gagné cette édition, après une étape dans les Pyrénées sous la pluie, la neige et le froid.",
+   "media": {
+    "wiki": "Lucien Buysse",
+    "repli": "pyrenees mountain rain",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34970904/14813811_1080_1920_32fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — Maryna Pryvalova"
+    }
+   }
+  },
+  {
+   "texte": "Aujourd'hui, le Tour ne dépasse pas 3 500 kilomètres environ, avec vingt-et-une étapes et deux jours de repos.",
+   "media": {
+    "video": "cyclists peloton",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/32563492/13885846_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Efrem  Efre"
+    }
+   }
+  },
+  {
+   "texte": "Vous seriez capable de faire une étape de quinze heures à vélo ?",
+   "media": {
+    "video": "vintage bicycle road#1",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/29485622/12691897_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Samar Layek"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-03-joba-14",
+ "compte": "joba",
+ "titre": "Les taux immobiliers à 4 %",
+ "format": "actu économie",
+ "angle": "actu économie",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "L'argent",
+ "legende": "Les taux d'emprunt atteignent 4 % et les ventes chutent. Vous achetez en ce moment ? #immobilier #taux #economie",
+ "sources": [
+  "https://www.franceinfo.fr/"
+ ],
+ "scenes": [
+  {
+   "texte": "Sur le marché immobilier français, les taux d'emprunt atteignent 4 %, et le nombre de ventes recule, selon franceinfo.",
+   "media": {
+    "video": "house keys real estate",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7817160/7817160-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 22,
+     "credit": "Pexels — Pavel Danilyuk"
+    }
+   },
+   "gros": "4 %"
+  },
+  {
+   "texte": "Quand les taux montent, la mensualité grimpe : pour emprunter 200 000 euros sur vingt ans, on paie plusieurs dizaines d'euros de plus par mois à chaque point.",
+   "media": {
+    "video": "calculator coins desk",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7710753/7710753-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 28,
+     "credit": "Pexels — kaboompics"
+    }
+   }
+  },
+  {
+   "texte": "Résultat, beaucoup de ménages renoncent à acheter ou doivent viser plus petit, plus loin, ou attendre une baisse des taux.",
+   "media": {
+    "video": "suburban houses aerial",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38677971/16429078_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 27,
+     "credit": "Pexels — Septian Dwicahya"
+    }
+   }
+  },
+  {
+   "texte": "Les vendeurs hésitent aussi à baisser leurs prix, ce qui bloque les ventes dans certaines villes.",
+   "media": {
+    "video": "for sale sign house",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7578279/7578279-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Kindel Media"
+    }
+   }
+  },
+  {
+   "texte": "Pendant ce temps, la location devient plus chère, parce que plus de gens restent locataires.",
+   "media": {
+    "video": "apartment building paris",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36533628/15492289_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Alejo R"
+    }
+   }
+  },
+  {
+   "texte": "Dans votre situation, vous préférez acheter malgré tout, ou attendre ?",
+   "media": {
+    "video": "house keys real estate#1",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7647330/7647330-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Anastasia  Shuraeva"
+    }
+   }
+  }
+ ]
+}

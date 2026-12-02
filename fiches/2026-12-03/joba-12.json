@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-03-joba-12",
+ "compte": "joba",
+ "titre": "Le gaz européen part vite",
+ "format": "actu économie",
+ "angle": "actu économie",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "L'argent",
+ "legende": "Les réserves de gaz se vident au rythme le plus rapide depuis dix ans. Vous craignez pour votre facture ? #gaz #energie #economie",
+ "sources": [
+  "https://www.orange.fr/"
+ ],
+ "scenes": [
+  {
+   "texte": "Les réserves européennes de gaz se vident au rythme le plus rapide depuis dix ans, d'après Orange Actualités, en ce début d'hiver 2026.",
+   "media": {
+    "video": "gas pipeline industrial",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35841840/15198559_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — RAHULKUMAR R"
+    }
+   },
+   "gros": "10 ans"
+  },
+  {
+   "texte": "Chaque automne, l'Europe remplit ses stocks souterrains, qui servent à passer l'hiver, quand la demande de chauffage grimpe.",
+   "media": {
+    "video": "storage tanks industrial",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/10040081/10040081-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Los Muertos Crew"
+    }
+   }
+  },
+  {
+   "texte": "Quand les réserves baissent vite, les prix du gaz sur les marchés peuvent monter, et cela finit par se voir sur les factures.",
+   "media": {
+    "video": "stock chart screen",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39006630/16598106_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Jakub Zerdzicki"
+    }
+   }
+  },
+  {
+   "texte": "Depuis 2022 et la guerre en Ukraine, l'Europe a réduit ses achats de gaz russe, et elle dépend davantage du gaz liquéfié importé par bateau.",
+   "media": {
+    "video": "lng tanker ship sea",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38513953/16356256_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 22,
+     "credit": "Pexels — Adem Kömürcü"
+    }
+   }
+  },
+  {
+   "texte": "Un hiver très froid ferait baisser les stocks encore plus vite, alors qu'un hiver doux laisserait de la marge.",
+   "media": {
+    "video": "snow winter city",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35737423/15147608_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Mariam Sharia"
+    }
+   }
+  },
+  {
+   "texte": "Vous chauffez votre logement au gaz, et vous avez déjà pensé à changer ?",
+   "media": {
+    "video": "gas stove flame",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6831473/6831473-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   }
+  }
+ ]
+}

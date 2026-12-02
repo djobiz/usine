@@ -1,0 +1,94 @@
+{
+ "id": "2026-12-03-heritier-08",
+ "compte": "heritier",
+ "titre": "Jeanne d'Arc, le dernier matin",
+ "format": "dernier jour",
+ "angle": "dernier jour",
+ "mise": "journal",
+ "voix": "remy",
+ "etiquette": "Grand destin",
+ "legende": "Elle avait 19 ans, elle a changé l'histoire de France. Vous croyez à son histoire ? #jeannedarc #histoire #moyenage",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Jeanne_d'Arc"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 30 mai 1431, à Rouen, Jeanne d'Arc, 19 ans, est conduite sur la place du Vieux-Marché, devant une foule venue la voir mourir.",
+   "media": {
+    "wiki": "Place du Vieux-Marché (Rouen)",
+    "repli": "rouen old town",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39588113/16873831_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Stephan Leuzinger"
+    }
+   },
+   "gros": "1431"
+  },
+  {
+   "texte": "Deux ans plus tôt, cette jeune paysanne de Domrémy avait fait sacrer Charles VII à Reims et relevé le moral d'une France qui perdait la guerre.",
+   "media": {
+    "wiki": "Jeanne d'Arc",
+    "repli": "medieval castle fog",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/29393132/12660764_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Julien Goettelmann"
+    }
+   }
+  },
+  {
+   "texte": "Capturée par les Bourguignons, vendue aux Anglais, elle a subi un long procès à Rouen, mené par l'évêque Pierre Cauchon.",
+   "media": {
+    "wiki": "Procès de Jeanne d'Arc",
+    "repli": "medieval courtroom",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34535564/14632802_1080_1920_50fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — khezez  | خزاز"
+    }
+   }
+  },
+  {
+   "texte": "Avant de mourir, elle a demandé une croix, et un soldat anglais en a fabriqué une avec deux morceaux de bois pour elle.",
+   "media": {
+    "wiki": "Jeanne d'Arc",
+    "repli": "medieval castle fog#1",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/29393131/12660756_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Julien Goettelmann"
+    }
+   }
+  },
+  {
+   "texte": "En 1456, un second procès l'a déclarée innocente, et en 1920, l'Église en a fait une sainte, cinq siècles après sa mort.",
+   "media": {
+    "wiki": "Cathédrale Notre-Dame de Rouen",
+    "repli": "rouen cathedral",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/29976759/12863332_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Petra Mészáros"
+    }
+   }
+  },
+  {
+   "texte": "Selon vous, qu'est-ce qui a poussé cette jeune fille à tout risquer ?",
+   "media": {
+    "video": "medieval armor sunrise",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/37471461/15876831_1080_1920_50fps.mp4",
+     "type": "video",
+     "vdur": 33,
+     "credit": "Pexels — Burak Bahadır  Büyükkılınç"
+    }
+   }
+  }
+ ]
+}

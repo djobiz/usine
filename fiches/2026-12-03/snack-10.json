@@ -1,0 +1,54 @@
+{
+ "id": "2026-12-03-snack-10",
+ "compte": "snack",
+ "titre": "Ce qui ne me tue pas me rend plus fort",
+ "format": "idée de philo",
+ "angle": "idée de philo",
+ "mise": "journal",
+ "voix": "remy",
+ "etiquette": "Une idée, une bouchée",
+ "legende": "La célèbre phrase de Nietzsche : est-elle vraie ? Qu'est-ce qui vous a rendu plus fort ? #nietzsche #philosophie #resilience",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Le_Crépuscule_des_idoles"
+ ],
+ "scenes": [
+  {
+   "texte": "En 1888, le philosophe allemand Friedrich Nietzsche écrit, dans Le Crépuscule des idoles : ce qui ne me tue pas me rend plus fort.",
+   "media": {
+    "wiki": "Friedrich Nietzsche",
+    "repli": "mountain alps lake"
+   },
+   "gros": "1888"
+  },
+  {
+   "texte": "Il a lui-même passé sa vie malade, avec des migraines, une vue très faible, et des périodes de solitude difficiles.",
+   "media": {
+    "video": "person alone mountain path"
+   }
+  },
+  {
+   "texte": "Pour lui, une épreuve n'est pas un malheur à éviter à tout prix, mais une occasion de se former, de se tester et de grandir.",
+   "media": {
+    "video": "climber mountain rope"
+   }
+  },
+  {
+   "texte": "Attention : il ne dit pas que toute souffrance est utile, mais que celle qu'on traverse peut transformer celui qui s'y confronte.",
+   "media": {
+    "video": "sunrise after storm"
+   }
+  },
+  {
+   "texte": "On pense à un sportif qui se remet d'une blessure, ou à quelqu'un qui reprend sa vie après une rupture, plus solide qu'avant.",
+   "media": {
+    "video": "runner morning road"
+   }
+  },
+  {
+   "texte": "Et vous, quelle épreuve vous a rendu plus fort, finalement ?",
+   "media": {
+    "video": "mountain alps lake"
+   }
+  }
+ ]
+}

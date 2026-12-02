@@ -1,0 +1,55 @@
+{
+ "id": "2026-12-03-snack-09",
+ "compte": "snack",
+ "titre": "Gregor Samsa se réveille insecte",
+ "format": "un livre en une bouchée",
+ "angle": "un livre en une bouchée",
+ "mise": "journal",
+ "voix": "vivienne",
+ "etiquette": "Une idée, une bouchée",
+ "legende": "Un matin, vous vous réveillez transformé. Vous vous reconnaîtriez ? #kafka #lametamorphose #litterature",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/La_Métamorphose_(Kafka)"
+ ],
+ "scenes": [
+  {
+   "texte": "Dans La Métamorphose, publiée en 1915, Franz Kafka écrit une première phrase devenue célèbre : Gregor Samsa se réveille un matin transformé en un monstrueux insecte.",
+   "media": {
+    "wiki": "La Métamorphose (Kafka)",
+    "repli": "old prague bedroom"
+   },
+   "gros": "1915"
+  },
+  {
+   "texte": "Gregor est un commis voyageur qui travaille sans relâche pour payer les dettes de ses parents, et sa première inquiétude, c'est d'être en retard au travail.",
+   "media": {
+    "video": "alarm clock bed morning"
+   }
+  },
+  {
+   "texte": "Sa famille, d'abord effrayée, essaie de s'occuper de lui, mais peu à peu l'insecte devient un fardeau dont on a honte.",
+   "media": {
+    "video": "old apartment door closed"
+   }
+  },
+  {
+   "texte": "Son père le blesse avec une pomme, sa sœur ne veut plus le voir, et Gregor s'éteint, seul, dans sa chambre.",
+   "media": {
+    "video": "window light dusty room"
+   }
+  },
+  {
+   "texte": "Beaucoup y voient une image de l'aliénation moderne : quand on ne sert plus à rien, on n'est plus regardé comme un être humain.",
+   "media": {
+    "video": "office worker tired"
+   }
+  },
+  {
+   "texte": "Pour vous, ce livre parle de quoi : du travail, de la famille, ou de tout à la fois ?",
+   "media": {
+    "wiki": "Franz Kafka",
+    "repli": "old typewriter desk"
+   }
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-03-mars-01",
+ "compte": "mars",
+ "titre": "Le Mary Celeste",
+ "format": "affaire racontée",
+ "angle": "affaire racontée",
+ "mise": "plein",
+ "voix": "remy",
+ "etiquette": "Affaire vraie",
+ "legende": "Un navire retrouvé intact… et personne à bord. Toi, tu penses qu'il s'est passé quoi ? #mystere #histoirevraie",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Mary_Celeste"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 4 décembre 1872, des marins tombent sur un bateau qui avance tout seul, au milieu de l'Atlantique, entre les Açores et le Portugal.",
+   "media": {
+    "video": "old sailing ship ocean fog",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/20285560/20285560-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Sourav S"
+    }
+   },
+   "gros": "1872"
+  },
+  {
+   "texte": "Ils montent à bord du Mary Celeste, et tout est en place : les voiles, six mois de vivres, les affaires personnelles de l'équipage.",
+   "media": {
+    "wiki": "Mary Celeste",
+    "repli": "old wooden ship deck",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39635051/16896210_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Joolsmagools  ®️"
+    }
+   }
+  },
+  {
+   "texte": "Il manque pourtant le canot de sauvetage, les instruments de navigation, et les dix personnes qui étaient censées être à bord.",
+   "media": {
+    "video": "empty ship deck ocean",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/19166767/19166767-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Ahmed ؜"
+    }
+   }
+  },
+  {
+   "texte": "Parmi elles, le capitaine Benjamin Briggs, sa femme Sarah et leur petite fille, partis de New York le 7 novembre avec un chargement d'alcool.",
+   "media": {
+    "wiki": "Benjamin Briggs",
+    "repli": "new york harbor old",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/35194304/14909824_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Jose Luis Araya Picado"
+    }
+   }
+  },
+  {
+   "texte": "Personne n'a jamais retrouvé la moindre trace de ces dix personnes, et les explications, de la tempête à la peur d'une explosion, restent des hypothèses.",
+   "media": {
+    "video": "old sailing ship ocean fog#1",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/20067095/20067095-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — Şiyar  AKBALIK"
+    }
+   }
+  },
+  {
+   "texte": "Toi, tu penses qu'il s'est passé quoi à bord de ce navire ?",
+   "media": {
+    "video": "empty ship deck ocean#1",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/30681506/13128821_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — Yuksel Ozkasap"
+    }
+   }
+  }
+ ]
+}

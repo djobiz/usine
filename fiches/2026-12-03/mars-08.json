@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-03-mars-08",
+ "compte": "mars",
+ "titre": "Le casse du siècle au musée Gardner",
+ "format": "affaire racontée",
+ "angle": "affaire racontée",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "Affaire vraie",
+ "legende": "Treize œuvres volées en 81 minutes, et une valeur de 500 millions de dollars. Où sont-elles, selon vous ? #vol #art #affairevraie",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Isabella_Stewart_Gardner_Museum"
+ ],
+ "scenes": [
+  {
+   "texte": "Dans la nuit du 18 mars 1990, à Boston, deux hommes déguisés en policiers sonnent à la porte du musée Isabella Stewart Gardner.",
+   "media": {
+    "wiki": "Isabella Stewart Gardner Museum",
+    "repli": "boston museum night",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/36326783/15406100_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Richard Lathrop"
+    }
+   },
+   "gros": "1990"
+  },
+  {
+   "texte": "Les deux gardiens les laissent entrer, ils sont ligotés dans la cave, puis les voleurs restent 81 minutes dans les salles.",
+   "media": {
+    "video": "museum corridor dark",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/27258261/12104481_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Orhan Pergel"
+    }
+   }
+  },
+  {
+   "texte": "Ils repartent avec treize œuvres, dont un Vermeer, un Rembrandt et un Manet, estimées à plus de 500 millions de dollars.",
+   "media": {
+    "wiki": "The Concert (Vermeer)",
+    "repli": "vermeer painting museum",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/27954736/12272380_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Alyona Nagel"
+    }
+   }
+  },
+  {
+   "texte": "Les cadres vides sont toujours accrochés au mur du musée, comme pour attendre le retour des tableaux.",
+   "media": {
+    "wiki": "Isabella Stewart Gardner Museum",
+    "repli": "empty picture frame museum",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/7317422/7317422-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Angela Roma"
+    }
+   }
+  },
+  {
+   "texte": "Plus de trente ans après, le FBI offre dix millions de dollars de récompense, et aucune des œuvres n'a été retrouvée.",
+   "media": {
+    "video": "museum corridor dark#1",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/15365457/15365457-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Matthias Groeneveld"
+    }
+   }
+  },
+  {
+   "texte": "Pour vous, elles dorment dans un coffre, ou bien dans un salon privé quelque part ?",
+   "media": {
+    "video": "locked safe vault",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/33117478/14115812_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Anh Nguyen"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-03-joba-03",
+ "compte": "joba",
+ "titre": "La Rolex qui vaut 17,8 millions",
+ "format": "luxe et montres",
+ "angle": "luxe et montres",
+ "mise": "cadre",
+ "voix": "remy",
+ "etiquette": "L'argent",
+ "legende": "Une montre à 17,8 millions de dollars, c'est la plus chère de sa marque. Vous la porteriez au poignet ? #rolex #montres #luxe",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Rolex_Daytona"
+ ],
+ "scenes": [
+  {
+   "texte": "En octobre 2017, à New York, une Rolex Daytona est vendue aux enchères pour 17,8 millions de dollars, un record pour la marque.",
+   "media": {
+    "video": "luxury watch closeup",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/11267671/11267671-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Anton Kudryashov"
+    }
+   },
+   "gros": "17,8 M$"
+  },
+  {
+   "texte": "C'est la Daytona Paul Newman, offerte à l'acteur par sa femme Joanne Woodward, qui avait fait graver au dos : Drive carefully me, conduis prudemment.",
+   "media": {
+    "wiki": "Paul Newman",
+    "repli": "vintage racing watch",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39421370/16784984_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 57,
+     "credit": "Pexels — Stephen Leonardi"
+    }
+   }
+  },
+  {
+   "texte": "Newman l'avait portée pendant des années sur les circuits automobiles, et il l'a ensuite offerte à son gendre, qui l'a revendue.",
+   "media": {
+    "wiki": "Paul Newman",
+    "repli": "vintage racing car",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/40481550/17298987_1080_1920_50fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — kachKonst channel"
+    }
+   }
+  },
+  {
+   "texte": "À l'origine, cette Daytona se vendait mal, parce que son cadran était jugé trop chargé, et les boutiques la bradaient.",
+   "media": {
+    "video": "watch dial mechanism",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8321899/8321899-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 84,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   }
+  },
+  {
+   "texte": "Avec le temps, les collectionneurs sont tombés amoureux de ses chiffres colorés, et les prix ont explosé.",
+   "media": {
+    "video": "luxury watch closeup#1",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/29280252/12629244_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Fot. Arkadiusz T"
+    }
+   }
+  },
+  {
+   "texte": "Pour vous, une montre peut valoir autant qu'une maison, ou ça n'a aucun sens ?",
+   "media": {
+    "video": "watch collection display",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/41044293/17564422_1080_1920_37fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Ninety Seven Years"
+    }
+   }
+  }
+ ]
+}

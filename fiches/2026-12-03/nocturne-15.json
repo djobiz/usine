@@ -1,0 +1,53 @@
+{
+ "id": "2026-12-03-nocturne-15",
+ "compte": "nocturne",
+ "titre": "Le Soleil dans 5 milliards d'années",
+ "format": "avenir du monde",
+ "angle": "avenir du monde",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "Le saviez-vous",
+ "legende": "Dans 5 milliards d'années, le Soleil va gonfler et avaler la Terre. Ça vous fait peur ? #soleil #espace #futur",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Soleil"
+ ],
+ "scenes": [
+  {
+   "texte": "Dans environ cinq milliards d'années, le Soleil aura épuisé l'hydrogène de son cœur, et il commencera à gonfler pour devenir une géante rouge.",
+   "media": {
+    "video": "sun red giant animation"
+   },
+   "gros": "5 mds"
+  },
+  {
+   "texte": "Bien avant cela, d'ici un milliard d'années, il sera devenu assez brillant pour faire s'évaporer les océans de la Terre.",
+   "media": {
+    "video": "ocean sunset waves"
+   }
+  },
+  {
+   "texte": "Il engloutira sans doute Mercure et Vénus, et la Terre sera peut-être avalée ou brûlée par sa chaleur.",
+   "media": {
+    "photo": "sun solar flare orange"
+   }
+  },
+  {
+   "texte": "À la fin, il perdra ses couches externes et laissera un cœur très dense, une naine blanche, de la taille de la Terre.",
+   "media": {
+    "video": "nebula colorful space"
+   }
+  },
+  {
+   "texte": "Les humains, s'ils existent encore, devront avoir trouvé un autre endroit où vivre bien avant ce moment-là.",
+   "media": {
+    "video": "spaceship launch rocket"
+   }
+  },
+  {
+   "texte": "Vous pensez que l'humanité sera encore là pour voir ça ?",
+   "media": {
+    "video": "sun red giant animation#1"
+   }
+  }
+ ]
+}

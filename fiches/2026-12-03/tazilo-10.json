@@ -1,0 +1,55 @@
+{
+ "id": "2026-12-03-tazilo-10",
+ "compte": "tazilo",
+ "titre": "Cleopatra and the moon landing",
+ "format": "history story",
+ "angle": "history story",
+ "mise": "journal",
+ "voix": "andrew",
+ "etiquette": "True History",
+ "legende": "Cleopatra lived closer to the moon landing than to the building of the pyramids. History is weird, isn't it? #history #cleopatra #egypt",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Cleopatra"
+ ],
+ "scenes": [
+  {
+   "texte": "Cleopatra lived closer in time to the Moon landing in 1969 than to the construction of the Great Pyramid of Giza.",
+   "media": {
+    "wiki": "Cleopatra",
+    "repli": "egypt pyramids sunset"
+   },
+   "gros": "?!"
+  },
+  {
+   "texte": "The Great Pyramid was built around 2560 BC, while Cleopatra was born in 69 BC, which means about 2,500 years separate the two.",
+   "media": {
+    "video": "pyramid stones close"
+   }
+  },
+  {
+   "texte": "Between Cleopatra's death in 30 BC and the moon landing in 1969 there are about 2,000 years, which is a shorter gap.",
+   "media": {
+    "wiki": "Apollo 11",
+    "repli": "moon landing astronaut"
+   }
+  },
+  {
+   "texte": "In other words, the pyramids were already ancient monuments for the people of her time, who visited them as tourists.",
+   "media": {
+    "video": "egypt tourists pyramids"
+   }
+  },
+  {
+   "texte": "Our sense of the past is flattened, and ancient Egypt lasted for far longer than we imagine, with thousands of years between its main periods.",
+   "media": {
+    "video": "egypt temple columns"
+   }
+  },
+  {
+   "texte": "What other historical fact has made your brain hurt like this one?",
+   "media": {
+    "video": "pyramid stones close#1"
+   }
+  }
+ ]
+}

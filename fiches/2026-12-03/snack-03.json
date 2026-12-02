@@ -1,0 +1,56 @@
+{
+ "id": "2026-12-03-snack-03",
+ "compte": "snack",
+ "titre": "Que sais-je ?",
+ "format": "idée de philo",
+ "angle": "idée de philo",
+ "mise": "journal",
+ "voix": "vivienne",
+ "etiquette": "Une idée, une bouchée",
+ "legende": "Une devise de 1580 qui reste valable : l'art de douter. Qu'est-ce dont vous doutez aujourd'hui ? #montaigne #philosophie #doute",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Michel_de_Montaigne"
+ ],
+ "scenes": [
+  {
+   "texte": "Dans sa bibliothèque du Périgord, au château de Montaigne, Michel de Montaigne fait peindre sur une poutre la devise Que sais-je ?",
+   "media": {
+    "wiki": "Michel de Montaigne",
+    "repli": "medieval library tower"
+   },
+   "gros": "1580"
+  },
+  {
+   "texte": "En 1580, il publie ses Essais, un livre où il parle de lui-même, de ses lectures, de ses peurs et de sa vie quotidienne, sans rien cacher.",
+   "media": {
+    "wiki": "Essais (Montaigne)",
+    "repli": "old book pages"
+   }
+  },
+  {
+   "texte": "Il avait vécu les guerres de religion, qui déchiraient la France, et il en avait tiré une conviction : personne ne détient seul la vérité.",
+   "media": {
+    "video": "medieval castle france"
+   }
+  },
+  {
+   "texte": "Pour lui, douter n'est pas une faiblesse, c'est une façon de rester ouvert, de se laisser surprendre et de ne pas juger trop vite.",
+   "media": {
+    "video": "person thinking window"
+   }
+  },
+  {
+   "texte": "Il se méfiait des experts qui parlent trop fort, et il préférait écouter, observer, et changer d'avis quand il le fallait.",
+   "media": {
+    "wiki": "Michel de Montaigne",
+    "repli": "medieval library tower#1"
+   }
+  },
+  {
+   "texte": "Et vous, sur quoi avez-vous changé d'avis récemment, grâce à un doute ?",
+   "media": {
+    "video": "old library books"
+   }
+  }
+ ]
+}

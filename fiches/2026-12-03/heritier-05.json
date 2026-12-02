@@ -1,0 +1,94 @@
+{
+ "id": "2026-12-03-heritier-05",
+ "compte": "heritier",
+ "titre": "Les obsèques de Victor Hugo",
+ "format": "jour de gloire",
+ "angle": "jour de gloire",
+ "mise": "journal",
+ "voix": "vivienne",
+ "etiquette": "Grand destin",
+ "legende": "Deux millions de personnes pour enterrer un poète : ça ne s'est jamais revu. Vous connaissez un vers de Hugo par cœur ? #victorhugo #histoire #poesie",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Victor_Hugo"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 1er juin 1885, deux millions de personnes, presque autant que la population de Paris, se massent dans les rues pour accompagner Victor Hugo.",
+   "media": {
+    "wiki": "Funérailles de Victor Hugo",
+    "repli": "paris crowd old photo",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39596976/16878578_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Smitha Nittur"
+    }
+   },
+   "gros": "1885"
+  },
+  {
+   "texte": "Il était mort dix jours plus tôt, à 83 ans, en laissant ces mots : donner cinquante mille francs aux pauvres, et être enterré dans leur corbillard.",
+   "media": {
+    "wiki": "Victor Hugo",
+    "repli": "old writer desk",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/9569467/9569467-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 34,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   }
+  },
+  {
+   "texte": "La République a refusé : son cercueil a veillé une nuit sous l'Arc de Triomphe, drapé de noir, entouré de torches et de gardes.",
+   "media": {
+    "wiki": "Arc de Triomphe",
+    "repli": "arc de triomphe night torches",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/30253698/12969745_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Samar Layek"
+    }
+   }
+  },
+  {
+   "texte": "Le lendemain, un cortège de plusieurs heures a traversé Paris jusqu'au Panthéon, que l'on venait de rendre à sa fonction de temple des grands hommes.",
+   "media": {
+    "wiki": "Panthéon (Paris)",
+    "repli": "pantheon paris dome",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/35859072/15206713_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Valentina Bešker"
+    }
+   }
+  },
+  {
+   "texte": "Hugo avait été exilé dix-neuf ans pour avoir combattu Napoléon III : ce jour-là, la France entière lui disait enfin merci.",
+   "media": {
+    "wiki": "Victor Hugo",
+    "repli": "old writer desk#1",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/5921007/5921007-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 52,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Quel écrivain aujourd'hui pourrait rassembler une foule pareille, selon vous ?",
+   "media": {
+    "video": "crowd street candles",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38381772/16299775_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Sergei Starostin"
+    }
+   }
+  }
+ ]
+}

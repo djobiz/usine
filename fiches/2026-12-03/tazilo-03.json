@@ -1,0 +1,55 @@
+{
+ "id": "2026-12-03-tazilo-03",
+ "compte": "tazilo",
+ "titre": "The Christmas Truce of 1914",
+ "format": "history story",
+ "angle": "history story",
+ "mise": "journal",
+ "voix": "ava",
+ "etiquette": "True History",
+ "legende": "On Christmas Eve 1914, enemy soldiers put down their guns and played soccer. Could that happen today? #history #ww1 #christmas",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Christmas_truce"
+ ],
+ "scenes": [
+  {
+   "texte": "On Christmas Eve 1914, along the Western Front in Belgium and France, German soldiers began singing carols and putting candles on their trenches.",
+   "media": {
+    "wiki": "Christmas truce",
+    "repli": "ww1 trenches christmas"
+   },
+   "gros": "1914"
+  },
+  {
+   "texte": "British soldiers across the muddy field listened, and then they started singing their own songs back to the enemy.",
+   "media": {
+    "video": "trench snow soldiers"
+   }
+  },
+  {
+   "texte": "On Christmas morning, men from both sides climbed out of their trenches, shook hands, and traded cigarettes, chocolate and buttons.",
+   "media": {
+    "wiki": "Christmas truce",
+    "repli": "soldiers shaking hands old photo"
+   }
+  },
+  {
+   "texte": "In some places, they played soccer in no man's land, and they used the pause to bury their dead.",
+   "media": {
+    "video": "soccer ball field winter"
+   }
+  },
+  {
+   "texte": "The truce did not last: the generals ordered the soldiers to start fighting again, and the war went on for almost four more years.",
+   "media": {
+    "video": "war memorial poppies"
+   }
+  },
+  {
+   "texte": "More than a century later, do you think ordinary people can still stop a war, even for a night?",
+   "media": {
+    "video": "candles night snow"
+   }
+  }
+ ]
+}

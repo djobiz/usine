@@ -1,0 +1,87 @@
+{
+ "id": "2026-12-03-nocturne-09",
+ "compte": "nocturne",
+ "titre": "La banane est radioactive",
+ "format": "fait étonnant",
+ "angle": "fait étonnant",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "Le saviez-vous",
+ "legende": "Votre banane émet un peu de radioactivité, et c'est sans danger. Vous en mangez combien par semaine ? #banane #science #radioactivite",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Potassium_40"
+ ],
+ "scenes": [
+  {
+   "texte": "Une banane est légèrement radioactive, parce qu'elle contient du potassium, dont une toute petite partie est du potassium 40.",
+   "media": {
+    "photo": "banana bunch yellow",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/30543146/pexels-photo-30543146.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Claudia Almeida"
+    }
+   },
+   "gros": "K-40"
+  },
+  {
+   "texte": "Ce potassium est présent dans la nature depuis la formation de la Terre, et il se trouve dans presque tous les aliments.",
+   "media": {
+    "video": "fruit market bananas",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36024510/15276969_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Airam Dato-on"
+    }
+   }
+  },
+  {
+   "texte": "Les scientifiques ont même inventé une unité informelle, la dose équivalente banane, pour expliquer ces faibles niveaux de radioactivité.",
+   "media": {
+    "video": "laboratory scientist geiger",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8326454/8326454-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Kindel Media"
+    }
+   }
+  },
+  {
+   "texte": "Il faudrait manger des millions de bananes d'un coup pour que la dose devienne dangereuse, ce qui est évidemment impossible.",
+   "media": {
+    "video": "banana peel closeup",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/4453002/4453002-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — alleksana"
+    }
+   }
+  },
+  {
+   "texte": "Votre propre corps est lui aussi un peu radioactif, avec plusieurs milliers de désintégrations chaque seconde.",
+   "media": {
+    "video": "human body scan",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7089941/7089941-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — MART  PRODUCTION"
+    }
+   }
+  },
+  {
+   "texte": "Vous mangeriez une banane en sachant ça, ou vous allez hésiter ?",
+   "media": {
+    "photo": "banana bunch yellow#1",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/33045683/pexels-photo-33045683.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Topi Satin"
+    }
+   }
+  }
+ ]
+}

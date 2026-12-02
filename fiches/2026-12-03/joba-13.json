@@ -1,0 +1,94 @@
+{
+ "id": "2026-12-03-joba-13",
+ "compte": "joba",
+ "titre": "Le diamant Cullinan",
+ "format": "luxe et objets rares",
+ "angle": "luxe et objets rares",
+ "mise": "journal",
+ "voix": "remy",
+ "etiquette": "L'argent",
+ "legende": "Le plus gros diamant jamais trouvé pesait 3 106 carats. Vous savez où il est aujourd'hui ? #diamant #cullinan #luxe",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Cullinan_(diamant)"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 26 janvier 1905, dans une mine d'Afrique du Sud, un contremaître découvre dans la paroi un diamant géant de 3 106 carats.",
+   "media": {
+    "wiki": "Diamant Cullinan",
+    "repli": "diamond rough closeup",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8516679/8516679-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Hanna Pad"
+    }
+   },
+   "gros": "1905"
+  },
+  {
+   "texte": "Cette pierre, grosse comme un poing, est restée la plus grosse jamais trouvée, et elle a été nommée d'après le propriétaire de la mine, Thomas Cullinan.",
+   "media": {
+    "wiki": "Thomas Cullinan",
+    "repli": "south africa mine old",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/17285277/17285277-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Siarhei Dalivelia"
+    }
+   }
+  },
+  {
+   "texte": "En 1907, le gouvernement du Transvaal l'offre au roi Édouard VII d'Angleterre, et la pierre est envoyée par bateau à Londres.",
+   "media": {
+    "wiki": "Édouard VII",
+    "repli": "royal palace london",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/4686172/4686172-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Atul Saini"
+    }
+   }
+  },
+  {
+   "texte": "Elle est taillée à Amsterdam par Joseph Asscher, qui a étudié la pierre pendant des mois avant de donner le premier coup.",
+   "media": {
+    "wiki": "Joseph Asscher",
+    "repli": "diamond cutter workshop",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/7220852/7220852-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 25,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "De ce diamant naissent neuf grosses pierres et quatre-vingt-seize plus petites, dont les deux plus grandes ornent aujourd'hui les joyaux de la Couronne britannique.",
+   "media": {
+    "wiki": "Joyaux de la Couronne britannique",
+    "repli": "crown jewels diamond",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8516555/8516555-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Hanna Pad"
+    }
+   }
+  },
+  {
+   "texte": "Vous préféreriez un diamant comme celui-là, ou le prix qu'il vaut ?",
+   "media": {
+    "video": "diamond sparkle",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8516639/8516639-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Hanna Pad"
+    }
+   }
+  }
+ ]
+}

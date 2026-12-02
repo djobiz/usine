@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-03-3-secondes-12",
+ "compte": "3-secondes",
+ "titre": "Le train le plus long du monde",
+ "format": "record",
+ "angle": "record",
+ "mise": "plein",
+ "voix": "remy",
+ "etiquette": "Record",
+ "legende": "9 289 kilomètres de rails : le Transsibérien relie Moscou à Vladivostok. Vous feriez le voyage ? #record #transsiberien #train",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Transsibérien"
+ ],
+ "scenes": [
+  {
+   "texte": "Le Transsibérien, qui relie Moscou à Vladivostok, parcourt 9 289 kilomètres, la plus longue ligne de chemin de fer du monde.",
+   "media": {
+    "video": "train snow siberia",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35535448/15054665_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Ulku KOSDAS"
+    }
+   },
+   "gros": "9 289 km"
+  },
+  {
+   "texte": "Le voyage dure environ sept jours, avec huit fuseaux horaires traversés, et près de quatre-vingt-dix villes sur le trajet.",
+   "media": {
+    "wiki": "Transsibérien",
+    "repli": "train landscape russia",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/36320055/15402682_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — Kirill  Moiseev"
+    }
+   }
+  },
+  {
+   "texte": "Sa construction a commencé en 1891, sur ordre du tsar Alexandre III, et il a fallu plus de vingt-cinq ans pour l'achever.",
+   "media": {
+    "wiki": "Alexandre III de Russie",
+    "repli": "old railway construction",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/32064370/13667234_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — Calvin Seng"
+    }
+   }
+  },
+  {
+   "texte": "Sur la route, il longe le lac Baïkal, le lac le plus profond du monde, avec ses 1 642 mètres de profondeur.",
+   "media": {
+    "wiki": "Lac Baïkal",
+    "repli": "lake baikal winter",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/7127925/7127925-hd_1048_1872_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Nadezhda Moryak"
+    }
+   }
+  },
+  {
+   "texte": "Dans les wagons, les passagers dorment, mangent et discutent pendant toute la semaine, comme dans une petite ville roulante.",
+   "media": {
+    "video": "train interior bunk",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7824422/7824422-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — George Pak"
+    }
+   }
+  },
+  {
+   "texte": "Vous seriez partant pour une semaine entière dans un train ?",
+   "media": {
+    "video": "train snow siberia#1",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36298414/15392716_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Efrem  Efre"
+    }
+   }
+  }
+ ]
+}

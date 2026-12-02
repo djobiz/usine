@@ -1,0 +1,54 @@
+{
+ "id": "2026-12-03-snack-04",
+ "compte": "snack",
+ "titre": "Sénèque et le temps qu'on perd",
+ "format": "idée de philo",
+ "angle": "idée de philo",
+ "mise": "journal",
+ "voix": "remy",
+ "etiquette": "Une idée, une bouchée",
+ "legende": "Nous avons assez de temps, dit Sénèque, mais nous le gaspillons. Où perdez-vous le vôtre ? #seneque #stoicisme #temps",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Sénèque"
+ ],
+ "scenes": [
+  {
+   "texte": "Vers l'an 49 de notre ère, le philosophe romain Sénèque écrit un petit livre, De la brièveté de la vie, à l'attention d'un ami.",
+   "media": {
+    "wiki": "Sénèque",
+    "repli": "ancient rome roman forum"
+   },
+   "gros": "49"
+  },
+  {
+   "texte": "Sa thèse est simple : la vie n'est pas courte, c'est nous qui en perdons une grande partie, à ne rien faire d'important.",
+   "media": {
+    "video": "hourglass sand time"
+   }
+  },
+  {
+   "texte": "Il prend l'exemple de ceux qui courent après les honneurs, l'argent ou les plaisirs, et qui se retrouvent vieux sans avoir vécu.",
+   "media": {
+    "video": "business people rush street"
+   }
+  },
+  {
+   "texte": "Selon lui, on protège ses biens avec soin, mais on laisse n'importe qui voler nos heures, alors qu'elles sont notre bien le plus précieux.",
+   "media": {
+    "video": "clock ticking close"
+   }
+  },
+  {
+   "texte": "Sa solution : se demander chaque soir ce qu'on a fait de sa journée, et se garder du temps pour la réflexion, les amis et l'étude.",
+   "media": {
+    "video": "person journal writing evening"
+   }
+  },
+  {
+   "texte": "Sur une semaine, quelle activité vous prend du temps sans vous apporter grand-chose ?",
+   "media": {
+    "video": "hourglass sand time#1"
+   }
+  }
+ ]
+}

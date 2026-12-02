@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-03-escalade-01",
+ "compte": "escalade",
+ "titre": "Une maison pour 15, à 44 euros",
+ "format": "concept",
+ "angle": "concept",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "CasaGiga",
+ "legende": "Une maison entière pour 15, avec piscine, à partir de 44 euros par personne et par nuit. Vous la remplissez avec qui ? #casagiga #maisonagroupe #vacances",
+ "sources": [
+  "https://casagiga.com"
+ ],
+ "scenes": [
+  {
+   "texte": "Vous voulez partir à quinze amis ou en famille, mais vous ne trouvez aucun logement assez grand pour tout le monde au même endroit.",
+   "media": {
+    "casagiga": 317,
+    "i": 0,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p317_5e92d0c221afeb74.jpg",
+     "type": "image",
+     "credit": "CasaGiga 317"
+    }
+   },
+   "gros": "15"
+  },
+  {
+   "texte": "CasaGiga, c'est le site où l'on loue une grande maison entière, à plusieurs, pour une fête, une famille ou un groupe.",
+   "media": {
+    "casagiga": 317,
+    "i": 1,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/1600/photo-05.webp",
+     "type": "image",
+     "credit": "CasaGiga 317"
+    }
+   }
+  },
+  {
+   "texte": "Cette maison avec piscine, en Loire-Atlantique, accueille quinze personnes, à partir de 44 euros par personne et par nuit.",
+   "media": {
+    "casagiga": 317,
+    "i": 2,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p317_c435847abfbfd989.jpg",
+     "type": "image",
+     "credit": "CasaGiga 317"
+    }
+   }
+  },
+  {
+   "texte": "Pour quinze personnes, ça fait environ 660 euros la nuit pour toute la maison, au lieu de payer des chambres d'hôtel séparées.",
+   "media": {
+    "casagiga": 317,
+    "i": 3,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/1600/photo-06.webp",
+     "type": "image",
+     "credit": "CasaGiga 317"
+    }
+   }
+  },
+  {
+   "texte": "Et surtout, vous êtes tous sous le même toit : une seule table, une seule cuisine, une seule piscine.",
+   "media": {
+    "casagiga": 317,
+    "i": 4,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p317_41b3c149294b03bc.jpg",
+     "type": "image",
+     "credit": "CasaGiga 317"
+    }
+   }
+  },
+  {
+   "texte": "Avec qui rempliriez-vous cette maison, si vous deviez choisir quinze personnes ?",
+   "media": {
+    "casagiga": 317,
+    "i": 5,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/1600/photo-07.webp",
+     "type": "image",
+     "credit": "CasaGiga 317"
+    }
+   }
+  }
+ ]
+}

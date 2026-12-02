@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-03-3-secondes-06",
+ "compte": "3-secondes",
+ "titre": "L'animal le plus grand de tous les temps",
+ "format": "record",
+ "angle": "record",
+ "mise": "plein",
+ "voix": "remy",
+ "etiquette": "Record",
+ "legende": "30 mètres, 150 tonnes : la baleine bleue bat tous les records. Vous en avez déjà vu une ? #record #baleinebleue #animaux",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Baleine_bleue"
+ ],
+ "scenes": [
+  {
+   "texte": "La baleine bleue, qui peut mesurer trente mètres et peser jusqu'à 150 tonnes, est le plus grand animal ayant jamais vécu sur Terre.",
+   "media": {
+    "video": "blue whale ocean",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/32800188/13982445_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 59,
+     "credit": "Pexels — Raymundo Guerrero"
+    }
+   },
+   "gros": "30 m"
+  },
+  {
+   "texte": "Son cœur pèse environ 180 kilos, autant qu'un scooter, et on peut l'entendre battre à plusieurs kilomètres.",
+   "media": {
+    "video": "whale underwater",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/14146693/14146693-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 25,
+     "credit": "Pexels — Ivan Stecko"
+    }
+   }
+  },
+  {
+   "texte": "Pourtant, elle se nourrit presque exclusivement de krill, de minuscules crevettes, dont elle avale quatre tonnes par jour.",
+   "media": {
+    "video": "krill ocean swarm",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/10372502/10372502-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 37,
+     "credit": "Pexels — Cheng"
+    }
+   }
+  },
+  {
+   "texte": "À la naissance, un baleineau mesure déjà environ sept mètres, et il boit des centaines de litres de lait chaque jour.",
+   "media": {
+    "video": "whale calf mother",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/14146660/14146660-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Ivan Stecko"
+    }
+   }
+  },
+  {
+   "texte": "Chassée presque jusqu'à la disparition au vingtième siècle, elle est aujourd'hui protégée, et sa population remonte doucement.",
+   "media": {
+    "video": "whale tail ocean",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/30987951/13247816_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 59,
+     "credit": "Pexels — silvia lusetti"
+    }
+   }
+  },
+  {
+   "texte": "Vous aimeriez nager à côté d'une baleine bleue ?",
+   "media": {
+    "video": "blue whale ocean#1",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/26202778/11938847_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 22,
+     "credit": "Pexels — Anastasia Shmeleva"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-03-escalade-11",
+ "compte": "escalade",
+ "titre": "Votre hôtel vous prend pour un con",
+ "format": "grossier",
+ "angle": "grossier",
+ "mise": "plein",
+ "voix": "remy",
+ "etiquette": "CasaGiga",
+ "legende": "Quinze chambres d'hôtel contre une seule maison : faites le calcul, c'est choquant. Vous payez trop cher ? #casagiga #hotel #arnaque",
+ "sources": [
+  "https://casagiga.com"
+ ],
+ "scenes": [
+  {
+   "texte": "Soyons honnêtes : payer cent euros la chambre d'hôtel pour dormir dans un cube sans âme, c'est un peu se faire avoir.",
+   "media": {
+    "casagiga": 317,
+    "i": 12,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/1600/photo-17.webp",
+     "type": "image",
+     "credit": "CasaGiga 317"
+    }
+   },
+   "gros": "100 €"
+  },
+  {
+   "texte": "Pour quinze personnes, ça fait quinze chambres, soit environ 1 500 euros la nuit, sans cuisine, sans salon et sans piscine.",
+   "media": {
+    "casagiga": 317,
+    "i": 13,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/1600/photo-18.webp",
+     "type": "image",
+     "credit": "CasaGiga 317"
+    }
+   }
+  },
+  {
+   "texte": "Pendant ce temps, une maison entière avec piscine en Loire-Atlantique coûte à partir de 44 euros par personne et par nuit, soit environ 660 euros pour quinze.",
+   "media": {
+    "casagiga": 317,
+    "i": 14,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/1600/photo-19.webp",
+     "type": "image",
+     "credit": "CasaGiga 317"
+    }
+   }
+  },
+  {
+   "texte": "Vous économisez plus de moitié, vous avez de l'espace pour toute la bande, et vous ne mangez pas un petit déjeuner industriel.",
+   "media": {
+    "casagiga": 317,
+    "i": 15,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p317_f5200d69d6d0ef28.jpg",
+     "type": "image",
+     "credit": "CasaGiga 317"
+    }
+   }
+  },
+  {
+   "texte": "Évidemment, les prix varient selon les dates et les maisons, mais la comparaison vaut le coup d'être faite avant de réserver.",
+   "media": {
+    "casagiga": 317,
+    "i": 16,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p317_b0f757756b9234dd.jpg",
+     "type": "image",
+     "credit": "CasaGiga 317"
+    }
+   }
+  },
+  {
+   "texte": "Alors, vous continuez à payer l'hôtel pour tout le monde, ou vous passez à la maison ?",
+   "media": {
+    "casagiga": 317,
+    "i": 17,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p317_fc8a713f9873fd04.jpg",
+     "type": "image",
+     "credit": "CasaGiga 317"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "id": "2026-12-03-tazilo-12",
+ "compte": "tazilo",
+ "titre": "The press conference that broke the Wall",
+ "format": "history story",
+ "angle": "history story",
+ "mise": "plein",
+ "voix": "andrew",
+ "etiquette": "True History",
+ "legende": "A confused official read the wrong note, and the Berlin Wall fell that night. History can be wild. #history #berlinwall #1989",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Berlin_Wall"
+ ],
+ "scenes": [
+  {
+   "texte": "On the evening of November 9, 1989, a spokesman for East Germany's government, Günter Schabowski, held a press conference that changed history.",
+   "media": {
+    "wiki": "Berlin Wall",
+    "repli": "berlin wall graffiti"
+   },
+   "gros": "1989"
+  },
+  {
+   "texte": "At the end, he was handed a note about new travel rules, and he read that the rules would take effect immediately.",
+   "media": {
+    "video": "press conference microphones"
+   }
+  },
+  {
+   "texte": "A journalist asked when, and Schabowski, who had not been properly briefed, shrugged and said he thought it was right away.",
+   "media": {
+    "wiki": "Günter Schabowski",
+    "repli": "vintage press conference 1989"
+   }
+  },
+  {
+   "texte": "That night, thousands of East Berliners went to the border crossings, and the overwhelmed guards finally opened the gates.",
+   "media": {
+    "video": "crowd border checkpoint night"
+   }
+  },
+  {
+   "texte": "People climbed on the Wall, celebrated, and chipped away at it with hammers, and the Cold War division of Berlin was over.",
+   "media": {
+    "video": "berlin wall celebration"
+   }
+  },
+  {
+   "texte": "Where were your parents or grandparents when the Wall fell?",
+   "media": {
+    "video": "brandenburg gate berlin"
+   }
+  }
+ ]
+}

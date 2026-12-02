@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-03-nocturne-12",
+ "compte": "nocturne",
+ "titre": "Une éruption solaire géante il y a 14 300 ans",
+ "format": "actu science",
+ "angle": "actu science",
+ "mise": "plein",
+ "voix": "remy",
+ "etiquette": "Le saviez-vous",
+ "legende": "Des traces dans les glaces de l'Antarctique racontent une tempête solaire hors norme. Et si elle revenait ? #soleil #espace #science",
+ "sources": [
+  "https://www.lemonde.fr/"
+ ],
+ "scenes": [
+  {
+   "texte": "Des chercheurs ont repéré dans les glaces de l'Antarctique les traces d'une éruption solaire exceptionnelle, survenue il y a environ 14 300 ans.",
+   "media": {
+    "video": "antarctica ice landscape",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/41071113/17579066_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Selim A"
+    }
+   },
+   "gros": "14 300"
+  },
+  {
+   "texte": "Quand le Soleil projette de grosses particules vers la Terre, elles laissent dans la glace des atomes particuliers, comme le béryllium.",
+   "media": {
+    "video": "ice core laboratory",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8326542/8326542-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Kindel Media"
+    }
+   }
+  },
+  {
+   "texte": "Cette tempête dépasse tout ce qu'on a observé à l'époque moderne, d'après l'étude relayée par Le Monde.",
+   "media": {
+    "video": "sun solar flare",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/40247704/17190445_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Nicola Narracci"
+    }
+   }
+  },
+  {
+   "texte": "Une tempête comparable aujourd'hui pourrait perturber les satellites, les réseaux électriques et les communications partout sur la planète.",
+   "media": {
+    "video": "power lines sunset",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/32555566/13882847_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — iPhone Snaps 🇨🇦"
+    }
+   }
+  },
+  {
+   "texte": "En 1859, une tempête bien plus faible avait déjà enflammé des câbles télégraphiques, ce qui laisse imaginer les dégâts d'aujourd'hui.",
+   "media": {
+    "video": "telegraph old wires",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/26691103/11987827_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Manoo Media"
+    }
+   }
+  },
+  {
+   "texte": "Vous pensez qu'on est prêts à affronter une tempête solaire de cette taille ?",
+   "media": {
+    "video": "aurora borealis sky",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/25988225/11925565_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Mohammed Abubakr"
+    }
+   }
+  }
+ ]
+}

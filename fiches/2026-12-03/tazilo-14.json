@@ -1,0 +1,56 @@
+{
+ "id": "2026-12-03-tazilo-14",
+ "compte": "tazilo",
+ "titre": "Twelve seconds at Kitty Hawk",
+ "format": "history story",
+ "angle": "history story",
+ "mise": "plein",
+ "voix": "andrew",
+ "etiquette": "True History",
+ "legende": "On December 17, 1903, two brothers flew for twelve seconds. Would you have dared to try? #history #wrightbrothers #aviation",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Wright_brothers"
+ ],
+ "scenes": [
+  {
+   "texte": "On December 17, 1903, on a windy beach at Kitty Hawk, North Carolina, Orville Wright lay down on a flimsy wooden machine and took off.",
+   "media": {
+    "wiki": "Wright brothers",
+    "repli": "first flight kitty hawk"
+   },
+   "gros": "1903"
+  },
+  {
+   "texte": "The flight lasted only twelve seconds, and it covered about 120 feet, shorter than the wingspan of a modern jumbo jet.",
+   "media": {
+    "video": "airplane wing sky"
+   }
+  },
+  {
+   "texte": "Orville and his brother Wilbur had built the plane themselves in their bicycle shop in Ohio, and tested their ideas in a homemade wind tunnel.",
+   "media": {
+    "wiki": "Wright brothers",
+    "repli": "vintage bicycle shop workshop"
+   }
+  },
+  {
+   "texte": "That same day, they made three more flights, and the longest one, with Wilbur at the controls, lasted 59 seconds.",
+   "media": {
+    "video": "vintage biplane field"
+   }
+  },
+  {
+   "texte": "Just 66 years later, humans walked on the Moon, which shows how fast an invention can change the world.",
+   "media": {
+    "wiki": "Apollo 11",
+    "repli": "moon astronaut"
+   }
+  },
+  {
+   "texte": "What invention of the last 50 years do you think will change the world as much?",
+   "media": {
+    "video": "airplane sunrise clouds"
+   }
+  }
+ ]
+}

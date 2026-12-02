@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-03-escalade-14",
+ "compte": "escalade",
+ "titre": "Comment ça marche, CasaGiga ?",
+ "format": "concept",
+ "angle": "concept",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "CasaGiga",
+ "legende": "En trois étapes, vous trouvez une maison pour votre groupe. Vous voulez qu'on vous explique les prix ? #casagiga #concept #vacances",
+ "sources": [
+  "https://casagiga.com"
+ ],
+ "scenes": [
+  {
+   "texte": "CasaGiga, ça marche en trois étapes très simples : vous choisissez une grande maison, vous la louez entière, et vous la partagez à plusieurs.",
+   "media": {
+    "casagiga": 317,
+    "i": 18,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p317_ec9398b71705973d.jpg",
+     "type": "image",
+     "credit": "CasaGiga 317"
+    }
+   },
+   "gros": "3"
+  },
+  {
+   "texte": "Chaque annonce indique le nombre de personnes que la maison peut accueillir, le prix par personne et par nuit, et de vraies photos du lieu.",
+   "media": {
+    "casagiga": 730,
+    "i": 12,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/224/photo-13.webp",
+     "type": "image",
+     "credit": "CasaGiga 730"
+    }
+   }
+  },
+  {
+   "texte": "Par exemple, cette maison de Haute-Garonne affiche à partir de 54 euros par personne et par nuit pour quinze personnes.",
+   "media": {
+    "casagiga": 730,
+    "i": 13,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/224/photo-14.webp",
+     "type": "image",
+     "credit": "CasaGiga 730"
+    }
+   }
+  },
+  {
+   "texte": "Vous multipliez par le nombre de personnes, vous divisez entre amis, et vous savez tout de suite combien chacun devra payer.",
+   "media": {
+    "casagiga": 730,
+    "i": 14,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/224/photo-15.webp",
+     "type": "image",
+     "credit": "CasaGiga 730"
+    }
+   }
+  },
+  {
+   "texte": "Comme la maison est entière, vous avez la cuisine, le salon, le jardin ou la piscine pour vous tout seul, sans partager avec d'autres voyageurs.",
+   "media": {
+    "casagiga": 730,
+    "i": 15,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/224/photo-16.webp",
+     "type": "image",
+     "credit": "CasaGiga 730"
+    }
+   }
+  },
+  {
+   "texte": "Pour votre prochain week-end en groupe, vous choisiriez la mer, la montagne ou la campagne ?",
+   "media": {
+    "casagiga": 730,
+    "i": 16,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/224/photo-17.webp",
+     "type": "image",
+     "credit": "CasaGiga 730"
+    }
+   }
+  }
+ ]
+}

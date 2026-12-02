@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-03-absurdistan-09",
+ "compte": "absurdistan",
+ "titre": "Une bague pour identifier un alpiniste",
+ "format": "actu du jour",
+ "angle": "actu du jour",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "L'actu",
+ "legende": "Une bague en or gravée pourrait identifier un alpiniste en Suisse. Vous la reconnaissez ? #actu #suisse #alpinisme",
+ "sources": [
+  "https://www.ledauphine.com/"
+ ],
+ "scenes": [
+  {
+   "texte": "En Suisse, la police lance un appel à témoins : une bague en or gravée pourrait aider à identifier le corps d'un alpiniste, selon Le Dauphiné Libéré.",
+   "media": {
+    "video": "swiss alps mountain snow",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/37838779/16050604_1080_1596_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Marlon Castor"
+    }
+   },
+   "gros": "Suisse"
+  },
+  {
+   "texte": "Retrouver l'identité d'un alpiniste est parfois très difficile, surtout lorsqu'il a été découvert longtemps après sa disparition, ou à haute altitude.",
+   "media": {
+    "video": "alpine glacier mountain",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39820730/16984821_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Andrey Denin"
+    }
+   }
+  },
+  {
+   "texte": "La bague pourrait porter des initiales, une date ou un nom, et la police espère que quelqu'un la reconnaîtra.",
+   "media": {
+    "video": "gold ring closeup",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6624511/6624511-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Alex Green"
+    }
+   }
+  },
+  {
+   "texte": "En montagne, les glaciers en recul rendent parfois des corps et des objets disparus depuis des décennies.",
+   "media": {
+    "video": "glacier melting alps",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/18187411/18187411-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — cristian rossa"
+    }
+   }
+  },
+  {
+   "texte": "Si vous avez des informations, les autorités invitent à les transmettre aux services de police compétents.",
+   "media": {
+    "video": "police station sign switzerland",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/10476419/10476419-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Vous avez déjà entendu parler d'une histoire comme celle-là, en montagne ?",
+   "media": {
+    "video": "swiss alps mountain snow#1",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38087912/16171041_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Ali Büyükkahraman"
+    }
+   }
+  }
+ ]
+}

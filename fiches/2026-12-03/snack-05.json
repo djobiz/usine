@@ -1,0 +1,54 @@
+{
+ "id": "2026-12-03-snack-05",
+ "compte": "snack",
+ "titre": "On ne voit bien qu'avec le cœur",
+ "format": "un livre en une bouchée",
+ "angle": "un livre en une bouchée",
+ "mise": "journal",
+ "voix": "vivienne",
+ "etiquette": "Une idée, une bouchée",
+ "legende": "Le plus beau secret du Petit Prince tient en une phrase. Quelle est la vôtre, dans ce livre ? #petitprince #litterature #saintexupery",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Le_Petit_Prince"
+ ],
+ "scenes": [
+  {
+   "texte": "Le Petit Prince paraît à New York en 1943, alors que son auteur, Antoine de Saint-Exupéry, vit en exil, loin de la France occupée.",
+   "media": {
+    "wiki": "Le Petit Prince",
+    "repli": "old book illustration prince"
+   },
+   "gros": "1943"
+  },
+  {
+   "texte": "Le narrateur, un aviateur tombé en panne dans le désert du Sahara, y rencontre un petit garçon blond venu d'une minuscule planète.",
+   "media": {
+    "video": "desert plane sahara"
+   }
+  },
+  {
+   "texte": "Le petit prince lui raconte ses voyages, et sa rose, qu'il a laissée derrière lui, et qu'il aime plus qu'il ne le croyait.",
+   "media": {
+    "video": "rose flower closeup"
+   }
+  },
+  {
+   "texte": "C'est là qu'un renard lui apprend un secret : on ne voit bien qu'avec le cœur, l'essentiel est invisible pour les yeux.",
+   "media": {
+    "video": "fox forest golden"
+   }
+  },
+  {
+   "texte": "Le renard lui explique aussi que c'est le temps passé avec sa rose qui la rend si importante, pas sa beauté.",
+   "media": {
+    "video": "rose flower closeup#1"
+   }
+  },
+  {
+   "texte": "Et vous, quelle est la personne ou la chose à laquelle vous avez consacré du temps, et qui est devenue irremplaçable ?",
+   "media": {
+    "video": "stars night desert"
+   }
+  }
+ ]
+}

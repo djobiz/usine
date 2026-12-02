@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-03-absurdistan-06",
+ "compte": "absurdistan",
+ "titre": "Lidl devra payer 23 millions à Carrefour",
+ "format": "actu du jour",
+ "angle": "actu du jour",
+ "mise": "plein",
+ "voix": "remy",
+ "etiquette": "L'actu",
+ "legende": "Lidl condamné à verser 23 millions d'euros à Carrefour après une bataille publicitaire. Vous aviez remarqué ces pubs ? #actu #lidl #carrefour",
+ "sources": [
+  "https://www.lsa-conso.fr/"
+ ],
+ "scenes": [
+  {
+   "texte": "Lidl a été condamné à verser 23 millions d'euros à Carrefour, d'après LSA, à l'issue d'une longue bataille publicitaire.",
+   "media": {
+    "video": "supermarket aisle shopping",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8799885/8799885-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 31,
+     "credit": "Pexels — Gayan Prakash"
+    }
+   },
+   "gros": "23 M€"
+  },
+  {
+   "texte": "Le désaccord portait sur des publicités comparatives, dans lesquelles Lidl comparait ses prix à ceux de Carrefour, ce que la justice a jugé trompeur.",
+   "media": {
+    "video": "advertising billboard street",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/31397167/13396616_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Hkn clk"
+    }
+   }
+  },
+  {
+   "texte": "En France, la publicité comparative est autorisée, mais seulement si elle est objective, vérifiable et pas trompeuse.",
+   "media": {
+    "video": "courthouse building",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/18699645/18699645-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Ahmed ؜"
+    }
+   }
+  },
+  {
+   "texte": "Les deux enseignes se disputent les clients depuis longtemps, dans un contexte où les prix alimentaires pèsent lourd dans le budget des ménages.",
+   "media": {
+    "video": "grocery cart supermarket",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/4398957/4398957-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 31,
+     "credit": "Pexels — Peggy Anke"
+    }
+   }
+  },
+  {
+   "texte": "Lidl peut encore faire appel, selon les règles de procédure, et l'affaire n'est donc peut-être pas totalement terminée.",
+   "media": {
+    "video": "supermarket aisle shopping#1",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/9015595/9015595-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Kevin  Malik"
+    }
+   }
+  },
+  {
+   "texte": "Vous faites vos courses plutôt chez Lidl ou chez Carrefour, et pourquoi ?",
+   "media": {
+    "video": "supermarket cashier",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8027663/8027663-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Ivan S"
+    }
+   }
+  }
+ ]
+}

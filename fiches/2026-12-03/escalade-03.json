@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-03-escalade-03",
+ "compte": "escalade",
+ "titre": "Un week-end à Bergame pour 21",
+ "format": "destination",
+ "angle": "destination",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "CasaGiga",
+ "legende": "Une maison pour 21 près de Bergame, à partir de 60 euros par personne. Vous partiriez à combien ? #casagiga #italie #bergame",
+ "sources": [
+  "https://casagiga.com"
+ ],
+ "scenes": [
+  {
+   "texte": "Un week-end en Italie à vingt et un, sans se marcher dessus : c'est possible avec une maison près de Bergame.",
+   "media": {
+    "casagiga": 4075,
+    "i": 0,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p4075_6ba2aa4d184603ed.jpg",
+     "type": "image",
+     "credit": "CasaGiga 4075"
+    }
+   },
+   "gros": "21"
+  },
+  {
+   "texte": "Cette maison accueille vingt et une personnes, à partir de 60 euros par personne et par nuit, selon l'annonce.",
+   "media": {
+    "casagiga": 4075,
+    "i": 1,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p4075_e1d0da5cffb30632.jpg",
+     "type": "image",
+     "credit": "CasaGiga 4075"
+    }
+   }
+  },
+  {
+   "texte": "Bergame est à une heure environ de Milan, avec une vieille ville perchée sur la colline, des restaurants et des pâtes à volonté.",
+   "media": {
+    "casagiga": 4075,
+    "i": 2,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p4075_1019efbae57e67e5.jpg",
+     "type": "image",
+     "credit": "CasaGiga 4075"
+    }
+   }
+  },
+  {
+   "texte": "Pour vingt et un invités, cela fait environ 1 260 euros la nuit pour toute la maison, au lieu de multiplier les chambres d'hôtel.",
+   "media": {
+    "casagiga": 4075,
+    "i": 3,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p4075_1454a38e9f80d466.jpg",
+     "type": "image",
+     "credit": "CasaGiga 4075"
+    }
+   }
+  },
+  {
+   "texte": "Vous pouvez cuisiner ensemble, dîner à la même grande table, et rentrer tard sans déranger d'autres voyageurs.",
+   "media": {
+    "casagiga": 4075,
+    "i": 4,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p4075_c3e0bcca4f7514ec.jpg",
+     "type": "image",
+     "credit": "CasaGiga 4075"
+    }
+   }
+  },
+  {
+   "texte": "Si vous partiez en Italie avec votre bande, vous choisiriez quelle ville ?",
+   "media": {
+    "casagiga": 4075,
+    "i": 5,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p4075_72afd4c5edf5945d.jpg",
+     "type": "image",
+     "credit": "CasaGiga 4075"
+    }
+   }
+  }
+ ]
+}

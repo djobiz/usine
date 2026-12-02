@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-03-3-secondes-09",
+ "compte": "3-secondes",
+ "titre": "Le plus petit pays du monde",
+ "format": "record",
+ "angle": "record",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "Record",
+ "legende": "Moins d'un demi-kilomètre carré : c'est le Vatican. Vous y êtes déjà allé ? #record #vatican #pays",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Cité_du_Vatican"
+ ],
+ "scenes": [
+  {
+   "texte": "Le plus petit pays du monde, le Vatican, ne fait que 0,44 kilomètre carré, soit environ cinquante terrains de football.",
+   "media": {
+    "wiki": "Cité du Vatican",
+    "repli": "vatican st peters square",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/37834012/16047932_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Na"
+    }
+   },
+   "gros": "0,44 km²"
+  },
+  {
+   "texte": "Il se trouve en plein cœur de Rome, entouré de murs, et il compte environ 800 habitants seulement.",
+   "media": {
+    "video": "rome aerial city",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34686551/14702187_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Nicoló Monterotondo"
+    }
+   }
+  },
+  {
+   "texte": "Il possède sa propre monnaie, son propre timbre, sa propre gare, et même sa propre armée, la Garde suisse.",
+   "media": {
+    "wiki": "Garde suisse pontificale",
+    "repli": "swiss guard vatican",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/37471588/15872047_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Na"
+    }
+   }
+  },
+  {
+   "texte": "Il abrite aussi la chapelle Sixtine, peinte par Michel-Ange, que des millions de visiteurs viennent voir chaque année.",
+   "media": {
+    "wiki": "Chapelle Sixtine",
+    "repli": "sistine chapel ceiling",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/38405591/16308093_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Ch  Jawad"
+    }
+   }
+  },
+  {
+   "texte": "On peut le traverser à pied en dix minutes environ, d'un bout à l'autre, sans se presser.",
+   "media": {
+    "video": "tourists square rome",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36524087/15487147_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Corina T"
+    }
+   }
+  },
+  {
+   "texte": "Vous visiteriez un pays si petit, ou vous préférez les grands voyages ?",
+   "media": {
+    "wiki": "Cité du Vatican",
+    "repli": "vatican st peters square#1",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39152396/16660353_1080_1920_59fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — C1 Superstar"
+    }
+   }
+  }
+ ]
+}

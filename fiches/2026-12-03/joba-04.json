@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-03-joba-04",
+ "compte": "joba",
+ "titre": "Le garage de Jeff Bezos",
+ "format": "naissance d'une fortune",
+ "angle": "naissance d'une fortune",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "L'argent",
+ "legende": "Un des hommes les plus riches du monde a commencé par vendre des livres depuis un garage. Vous auriez osé ? #amazon #bezos #business",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Jeff_Bezos"
+ ],
+ "scenes": [
+  {
+   "texte": "En 1994, Jeff Bezos quitte un emploi bien payé à New York pour partir vers l'Ouest américain, avec l'idée de vendre des livres sur Internet.",
+   "media": {
+    "wiki": "Jeff Bezos",
+    "repli": "garage startup desk",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/33812577/14351086_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Alex Moliski"
+    }
+   },
+   "gros": "1994"
+  },
+  {
+   "texte": "Il installe son entreprise dans le garage d'une maison de location, près de Seattle, avec trois ordinateurs et quelques étagères.",
+   "media": {
+    "wiki": "Jeff Bezos",
+    "repli": "garage workshop old",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/4488705/4488705-hd_720_1366_50fps.mp4",
+     "type": "video",
+     "vdur": 45,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Il l'appelle Amazon, comme le fleuve, parce qu'il veut qu'elle soit la plus grande du monde dans son domaine.",
+   "media": {
+    "wiki": "Amazon (entreprise)",
+    "repli": "amazon river aerial",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/35527402/15050728_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 23,
+     "credit": "Pexels — MELQUIZEDEQUE ALMEIDA"
+    }
+   }
+  },
+  {
+   "texte": "En 1995, le site vend son premier livre, et dans les semaines qui suivent, il expédie des colis dans les cinquante États et dans plus de quarante pays.",
+   "media": {
+    "video": "cardboard boxes packing",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/4553200/4553200-hd_720_1366_50fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Les premières années, Amazon perd de l'argent chaque trimestre, et Bezos répète qu'il pense à très long terme.",
+   "media": {
+    "video": "stock chart screen",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8480284/8480284-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 30,
+     "credit": "Pexels — ArtHouse Studio"
+    }
+   }
+  },
+  {
+   "texte": "Quelle idée aurait pu devenir votre Amazon, selon vous ?",
+   "media": {
+    "wiki": "Jeff Bezos",
+    "repli": "garage startup desk#1",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/7252622/7252622-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Ivan S"
+    }
+   }
+  }
+ ]
+}

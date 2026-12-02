@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-03-escalade-12",
+ "compte": "escalade",
+ "titre": "Un enterrement de vie de garçon qui claque",
+ "format": "fête",
+ "angle": "fête",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "CasaGiga",
+ "legende": "Un EVG ou un EVJF dans une grande maison, avec piscine et 21 places. Vous accepteriez d'en être le témoin ? #casagiga #evg #evjf",
+ "sources": [
+  "https://casagiga.com"
+ ],
+ "scenes": [
+  {
+   "texte": "Le témoin a une mission : organiser l'enterrement de vie de garçon ou de jeune fille, avec une dizaine d'amis, et sans se ruiner.",
+   "media": {
+    "casagiga": 9,
+    "i": 6,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p9_4b60c2f88e4bd777.jpg",
+     "type": "image",
+     "credit": "CasaGiga 9"
+    }
+   },
+   "gros": "EVG"
+  },
+  {
+   "texte": "La grande maison de l'Oise, avec piscine, accueille vingt et une personnes, à partir de 109 euros par personne et par nuit.",
+   "media": {
+    "casagiga": 9,
+    "i": 7,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p9_f16ace8d80472988.jpg",
+     "type": "image",
+     "credit": "CasaGiga 9"
+    }
+   }
+  },
+  {
+   "texte": "Le groupe peut cuisiner, jouer, danser et rire à voix haute dans la maison, sans craindre de réveiller des voisins de chambre.",
+   "media": {
+    "casagiga": 9,
+    "i": 8,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p9_609c7ca69723ffbc.jpg",
+     "type": "image",
+     "credit": "CasaGiga 9"
+    }
+   }
+  },
+  {
+   "texte": "Pour dix invités, la répartition se fait vite, et chacun sait exactement ce qu'il paie avant de partir.",
+   "media": {
+    "casagiga": 9,
+    "i": 9,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p9_6f52736715c2a78f.jpg",
+     "type": "image",
+     "credit": "CasaGiga 9"
+    }
+   }
+  },
+  {
+   "texte": "Et le mariage approche, la maison peut aussi servir à réunir la famille et les témoins la veille de la cérémonie.",
+   "media": {
+    "casagiga": 9,
+    "i": 10,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p9_0c098dc37421d566.jpg",
+     "type": "image",
+     "credit": "CasaGiga 9"
+    }
+   }
+  },
+  {
+   "texte": "Vous êtes plutôt EVG ou EVJF, pour fêter la dernière soirée avant le mariage ?",
+   "media": {
+    "casagiga": 9,
+    "i": 11,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p9_68aeae24b4659bde.jpg",
+     "type": "image",
+     "credit": "CasaGiga 9"
+    }
+   }
+  }
+ ]
+}

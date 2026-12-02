@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-03-nocturne-11",
+ "compte": "nocturne",
+ "titre": "Gaia dessine la Voie lactée",
+ "format": "actu science",
+ "angle": "actu science",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "Le saviez-vous",
+ "legende": "Le télescope Gaia livre la carte la plus complète de notre galaxie. Vous vous êtes déjà perdu dans les étoiles ? #gaia #espace #galaxie",
+ "sources": [
+  "https://www.lemonde.fr/"
+ ],
+ "scenes": [
+  {
+   "texte": "Le télescope spatial Gaia vient de livrer la cartographie la plus complète de la Voie lactée jamais réalisée, selon Le Monde.",
+   "media": {
+    "video": "milky way night sky",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/27638338/12191402_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Orhan Pergel"
+    }
+   },
+   "gros": "Gaia"
+  },
+  {
+   "texte": "Lancé en 2013 par l'Agence spatiale européenne, Gaia a passé des années à mesurer la position et le mouvement de milliards d'étoiles.",
+   "media": {
+    "wiki": "Gaia (satellite)",
+    "repli": "space telescope satellite",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/18308552/18308552-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 45,
+     "credit": "Pexels — Matthias Groeneveld"
+    }
+   }
+  },
+  {
+   "texte": "Grâce à lui, les astronomes savent désormais comment les étoiles se déplacent, et d'où elles viennent.",
+   "media": {
+    "video": "stars time lapse",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/30039749/12886534_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Alejandro De Roa"
+    }
+   }
+  },
+  {
+   "texte": "Notre galaxie contient plusieurs centaines de milliards d'étoiles, et le Soleil n'est qu'une petite étoile dans l'un de ses bras.",
+   "media": {
+    "photo": "milky way galaxy",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/36633067/pexels-photo-36633067.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Talha Resitoglu"
+    }
+   }
+  },
+  {
+   "texte": "Ces données aident aussi à repérer des étoiles venues d'autres galaxies absorbées par la nôtre il y a des milliards d'années.",
+   "media": {
+    "video": "galaxy collision space",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39576850/16868604_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Nicola Narracci"
+    }
+   }
+  },
+  {
+   "texte": "Vous aimeriez avoir une carte de la Voie lactée chez vous, accrochée au mur ?",
+   "media": {
+    "video": "milky way night sky#1",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/32349013/13800911_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Ali Marwan"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-03-joba-08",
+ "compte": "joba",
+ "titre": "Le sac Birkin à 8,6 millions",
+ "format": "luxe et objets rares",
+ "angle": "luxe et objets rares",
+ "mise": "cadre",
+ "voix": "vivienne",
+ "etiquette": "L'argent",
+ "legende": "Un sac à main vendu 8,6 millions d'euros, le plus cher de l'histoire. Vous y voyez un chef-d'œuvre ou un caprice ? #birkin #hermes #luxe",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Birkin_(sac)"
+ ],
+ "scenes": [
+  {
+   "texte": "En juillet 2025, à Paris, le tout premier sac Birkin, celui de Jane Birkin elle-même, a été adjugé 8,6 millions d'euros chez Sotheby's.",
+   "media": {
+    "wiki": "Birkin (sac)",
+    "repli": "luxury handbag leather",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/6649434/6649434-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 30,
+     "credit": "Pexels — cottonbro studio"
+    }
+   },
+   "gros": "8,6 M€"
+  },
+  {
+   "texte": "Tout a commencé en 1983, dans un avion Paris-Londres, quand Jane Birkin, assise à côté du patron d'Hermès Jean-Louis Dumas, a laissé tomber son panier.",
+   "media": {
+    "wiki": "Jane Birkin",
+    "repli": "airplane window vintage",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/19253778/19253778-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Afif Ramdhasuma"
+    }
+   }
+  },
+  {
+   "texte": "Elle lui a expliqué qu'elle ne trouvait aucun sac pratique, et Dumas lui a proposé d'en dessiner un ensemble, sur un sac pour le mal de l'air.",
+   "media": {
+    "wiki": "Jean-Louis Dumas",
+    "repli": "sketch drawing paper",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/6594016/6594016-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Pavel Danilyuk"
+    }
+   }
+  },
+  {
+   "texte": "Hermès fabrique chaque Birkin à la main, dans ses ateliers, et il faut des heures de travail pour un seul sac.",
+   "media": {
+    "video": "leather craft workshop",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34740034/14727150_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 50,
+     "credit": "Pexels — Sururi Ballıdağ Director"
+    }
+   }
+  },
+  {
+   "texte": "Aujourd'hui, la liste d'attente pour en obtenir un est devenue célèbre, et les modèles les plus rares s'arrachent aux enchères.",
+   "media": {
+    "video": "luxury handbag leather",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6648424/6648424-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 39,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Pour vous, un objet peut valoir autant ? Qu'est-ce qui fait sa valeur ?",
+   "media": {
+    "video": "luxury boutique paris",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35640358/15104247_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Alexandre Henry Alves"
+    }
+   }
+  }
+ ]
+}

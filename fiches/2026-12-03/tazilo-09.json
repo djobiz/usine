@@ -1,0 +1,54 @@
+{
+ "id": "2026-12-03-tazilo-09",
+ "compte": "tazilo",
+ "titre": "The Great Emu War",
+ "format": "history story",
+ "angle": "history story",
+ "mise": "plein",
+ "voix": "ava",
+ "etiquette": "True History",
+ "legende": "In 1932, the Australian army fought a war against birds, and lost. How is that even possible? #history #australia #funny",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Emu_War"
+ ],
+ "scenes": [
+  {
+   "texte": "In November 1932, the Australian army sent soldiers with machine guns into the countryside of Western Australia to fight a war against emus.",
+   "media": {
+    "wiki": "Emu War",
+    "repli": "emu australia outback"
+   },
+   "gros": "1932"
+  },
+  {
+   "texte": "Farmers, many of them veterans of the First World War, had asked for help, since some 20,000 emus were trampling and eating their wheat.",
+   "media": {
+    "video": "wheat field australia farm"
+   }
+  },
+  {
+   "texte": "The soldiers fired thousands of rounds, but the emus scattered in small groups, and they ran so fast that the soldiers could barely hit them.",
+   "media": {
+    "video": "emu running field"
+   }
+  },
+  {
+   "texte": "After about a week, the army pulled out, and the officer in charge reported that the birds had won the first round.",
+   "media": {
+    "video": "australia outback road"
+   }
+  },
+  {
+   "texte": "The operation was widely mocked in the press, and a later bounty program killed far more birds than the soldiers did.",
+   "media": {
+    "video": "newspaper vintage headline"
+   }
+  },
+  {
+   "texte": "Do you think the army was wrong to go to war with birds, or the farmers were right?",
+   "media": {
+    "video": "emu running field#1"
+   }
+  }
+ ]
+}

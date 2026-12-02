@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-03-escalade-15",
+ "compte": "escalade",
+ "titre": "L'été prochain, une maison pour la famille",
+ "format": "famille",
+ "angle": "famille",
+ "mise": "plein",
+ "voix": "remy",
+ "etiquette": "CasaGiga",
+ "legende": "Réunir la famille entière l'été prochain dans une maison avec piscine. Qui serait le plus bruyant ? #casagiga #famille #ete",
+ "sources": [
+  "https://casagiga.com"
+ ],
+ "scenes": [
+  {
+   "texte": "Tous les étés, c'est le même casse-tête : les grands-parents, les oncles, les cousins, et personne qui n'habite au même endroit.",
+   "media": {
+    "casagiga": 251,
+    "i": 12,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/1428/photo-13.webp",
+     "type": "image",
+     "credit": "CasaGiga 251"
+    }
+   },
+   "gros": "Été"
+  },
+  {
+   "texte": "Avec une maison de trente et une places, comme celle des Côtes-d'Armor, toute la famille peut enfin se retrouver sous le même toit.",
+   "media": {
+    "casagiga": 251,
+    "i": 13,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/1428/photo-14.webp",
+     "type": "image",
+     "credit": "CasaGiga 251"
+    }
+   }
+  },
+  {
+   "texte": "À partir de 52 euros par personne et par nuit, d'après l'annonce, le budget se partage facilement entre les familles.",
+   "media": {
+    "casagiga": 251,
+    "i": 14,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/1428/photo-15.webp",
+     "type": "image",
+     "credit": "CasaGiga 251"
+    }
+   }
+  },
+  {
+   "texte": "Les enfants jouent dans la piscine, les parents discutent à la table du jardin, et les grands-parents racontent leurs vieilles histoires.",
+   "media": {
+    "casagiga": 251,
+    "i": 15,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/1428/photo-16.webp",
+     "type": "image",
+     "credit": "CasaGiga 251"
+    }
+   }
+  },
+  {
+   "texte": "Et le soir, les photos de famille se prennent sur la terrasse, avec tout le monde au complet, pour une fois.",
+   "media": {
+    "casagiga": 251,
+    "i": 16,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/1428/photo-17.webp",
+     "type": "image",
+     "credit": "CasaGiga 251"
+    }
+   }
+  },
+  {
+   "texte": "Dans votre famille, qui est le plus bruyant, et qui est le premier couché ?",
+   "media": {
+    "casagiga": 251,
+    "i": 17,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/1428/photo-18.webp",
+     "type": "image",
+     "credit": "CasaGiga 251"
+    }
+   }
+  }
+ ]
+}

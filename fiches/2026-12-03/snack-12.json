@@ -1,0 +1,54 @@
+{
+ "id": "2026-12-03-snack-12",
+ "compte": "snack",
+ "titre": "La cigale et la fourmi",
+ "format": "un livre en une bouchée",
+ "angle": "un livre en une bouchée",
+ "mise": "journal",
+ "voix": "remy",
+ "etiquette": "Une idée, une bouchée",
+ "legende": "Une fable de 1668 qui parle encore de notre époque. Vous êtes plutôt cigale ou fourmi ? #lafontaine #fable #litterature",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/La_Cigale_et_la_Fourmi"
+ ],
+ "scenes": [
+  {
+   "texte": "En 1668, Jean de La Fontaine publie ses premières Fables, dont La Cigale et la Fourmi, qui a marqué des générations d'écoliers.",
+   "media": {
+    "wiki": "Jean de La Fontaine",
+    "repli": "old french garden summer"
+   },
+   "gros": "1668"
+  },
+  {
+   "texte": "La cigale a chanté tout l'été, et quand la bise est venue, elle se retrouve sans une seule provision dans le garde-manger.",
+   "media": {
+    "video": "cicada tree summer"
+   }
+  },
+  {
+   "texte": "Elle va frapper à la porte de sa voisine la fourmi, pour lui demander de quoi manger jusqu'à la saison nouvelle.",
+   "media": {
+    "video": "ants closeup forest"
+   }
+  },
+  {
+   "texte": "La fourmi, qui a travaillé tout l'été, répond sèchement : vous chantiez, j'en suis fort aise, eh bien, dansez maintenant.",
+   "media": {
+    "video": "winter snow field"
+   }
+  },
+  {
+   "texte": "La morale paraît dure, mais La Fontaine nous laisse libres : certains y voient un éloge du travail, d'autres une critique du manque de générosité.",
+   "media": {
+    "video": "ants closeup forest#1"
+   }
+  },
+  {
+   "texte": "Vous êtes de quel côté, celui de la cigale, ou celui de la fourmi ?",
+   "media": {
+    "video": "cicada tree summer#1"
+   }
+  }
+ ]
+}

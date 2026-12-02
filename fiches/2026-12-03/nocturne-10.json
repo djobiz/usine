@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-03-nocturne-10",
+ "compte": "nocturne",
+ "titre": "Combien de cellules dans votre corps ?",
+ "format": "fait étonnant",
+ "angle": "fait étonnant",
+ "mise": "plein",
+ "voix": "remy",
+ "etiquette": "Le saviez-vous",
+ "legende": "Environ 37 000 milliards de cellules : de quoi donner le vertige. Vous le saviez ? #corpshumain #science #cellules",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Cellule_(biologie)"
+ ],
+ "scenes": [
+  {
+   "texte": "Votre corps compte environ 37 000 milliards de cellules, d'après des estimations publiées en 2013 par des chercheurs italiens.",
+   "media": {
+    "video": "cells microscope blue",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34913285/14789490_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Nicola Narracci"
+    }
+   },
+   "gros": "37 000 mds"
+  },
+  {
+   "texte": "Chaque seconde, des millions de ces cellules meurent et sont remplacées par de nouvelles, sans que vous le remarquiez.",
+   "media": {
+    "video": "blood cells animation",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34914562/14789841_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Nicola Narracci"
+    }
+   }
+  },
+  {
+   "texte": "Les globules rouges sont les plus nombreuses : elles représentent à elles seules environ les deux tiers de ce total.",
+   "media": {
+    "video": "red blood cells flow",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39693220/16923998_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Nicola Narracci"
+    }
+   }
+  },
+  {
+   "texte": "Votre corps abrite aussi à peu près autant de bactéries que de cellules humaines, surtout dans l'intestin.",
+   "media": {
+    "video": "bacteria microscope",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34912747/14789318_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Nicola Narracci"
+    }
+   }
+  },
+  {
+   "texte": "Au total, vous êtes une sorte d'écosystème ambulant, dont une partie ne porte même pas votre ADN.",
+   "media": {
+    "video": "human body anatomy",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8108850/8108850-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — kaboompics"
+    }
+   }
+  },
+  {
+   "texte": "Ça change votre façon de voir votre propre corps, non ?",
+   "media": {
+    "video": "cells microscope blue#1",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34912823/14789362_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Nicola Narracci"
+    }
+   }
+  }
+ ]
+}

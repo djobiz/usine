@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-03-3-secondes-01",
+ "compte": "3-secondes",
+ "titre": "La plus haute tour du monde",
+ "format": "record",
+ "angle": "record",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "Record",
+ "legende": "828 mètres de haut : vous monteriez tout en haut ? #record #burjkhalifa #dubai",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Burj_Khalifa"
+ ],
+ "scenes": [
+  {
+   "texte": "La plus haute tour du monde, le Burj Khalifa à Dubaï, atteint 828 mètres de hauteur depuis son inauguration en 2010.",
+   "media": {
+    "wiki": "Burj Khalifa",
+    "repli": "dubai skyscraper",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/18316572/18316572-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Tom Shutkin"
+    }
+   },
+   "gros": "828 m"
+  },
+  {
+   "texte": "Il compte plus de 160 étages, et ses ascenseurs montent à environ dix mètres par seconde, soit 36 kilomètres par heure.",
+   "media": {
+    "video": "skyscraper elevator city",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/30291144/12985225_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — David Pickup |  Advertising & Marketing  🇬🇧"
+    }
+   }
+  },
+  {
+   "texte": "Sa forme en spirale, inspirée d'une fleur du désert, aide à réduire la prise au vent à cette hauteur.",
+   "media": {
+    "video": "desert flower dubai",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8865825/8865825-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — MART  PRODUCTION"
+    }
+   }
+  },
+  {
+   "texte": "Par temps clair, on peut le voir depuis très loin, et le coucher de soleil s'y regarde deux fois, en bas puis en haut.",
+   "media": {
+    "video": "sunset skyline city",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34504957/14619605_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 34,
+     "credit": "Pexels — İrfan Simsar"
+    }
+   }
+  },
+  {
+   "texte": "Il a coûté environ 1,5 milliard de dollars, et il a été achevé en six ans seulement.",
+   "media": {
+    "wiki": "Burj Khalifa",
+    "repli": "dubai skyscraper#1",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/7168631/7168631-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   }
+  },
+  {
+   "texte": "Vous oseriez regarder en bas depuis les 828 mètres ?",
+   "media": {
+    "video": "skyscraper view down",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/14032231/14032231-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 32,
+     "credit": "Pexels — CoolPlaces4K  JC"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "id": "2026-12-03-snack-06",
+ "compte": "snack",
+ "titre": "La madeleine ou la mémoire involontaire",
+ "format": "un livre en une bouchée",
+ "angle": "un livre en une bouchée",
+ "mise": "journal",
+ "voix": "remy",
+ "etiquette": "Une idée, une bouchée",
+ "legende": "Une odeur, un goût, et tout le passé ressurgit. Quel goût vous ramène à l'enfance ? #proust #litterature #memoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Du_côté_de_chez_Swann"
+ ],
+ "scenes": [
+  {
+   "texte": "Dans Du côté de chez Swann, paru en 1913, Marcel Proust décrit un adulte fatigué, qui trempe un petit gâteau dans une tasse de thé.",
+   "media": {
+    "wiki": "Du côté de chez Swann",
+    "repli": "madeleine tea cup"
+   },
+   "gros": "1913"
+  },
+  {
+   "texte": "Au moment où le goût touche son palais, il frissonne, un plaisir immense l'envahit, et il ne comprend pas d'où il vient.",
+   "media": {
+    "video": "tea cup steam"
+   }
+  },
+  {
+   "texte": "Peu à peu, il se souvient : ce goût est celui des madeleines que sa tante Léonie lui offrait, le dimanche matin, à Combray.",
+   "media": {
+    "video": "french village countryside"
+   }
+  },
+  {
+   "texte": "Tout son enfance revient alors d'un seul coup, les rues, la maison, le jardin, comme si le passé n'avait jamais disparu.",
+   "media": {
+    "video": "old garden childhood"
+   }
+  },
+  {
+   "texte": "Proust appelle ça la mémoire involontaire : on ne peut pas la forcer, elle surgit toute seule, déclenchée par un détail.",
+   "media": {
+    "video": "old photos desk"
+   }
+  },
+  {
+   "texte": "Quel détail, une odeur, un air de musique, un goût, fait ressurgir votre enfance, d'un seul coup ?",
+   "media": {
+    "wiki": "Madeleine (pâtisserie)",
+    "repli": "madeleine tea cup#1"
+   }
+  }
+ ]
+}

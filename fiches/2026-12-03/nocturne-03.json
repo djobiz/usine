@@ -1,0 +1,87 @@
+{
+ "id": "2026-12-03-nocturne-03",
+ "compte": "nocturne",
+ "titre": "Le miel ne se périme jamais",
+ "format": "fait étonnant",
+ "angle": "fait étonnant",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "Le saviez-vous",
+ "legende": "Du miel vieux de 3 000 ans, encore comestible : comment c'est possible ? Vous en mangez souvent ? #miel #science #fait",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Miel"
+ ],
+ "scenes": [
+  {
+   "texte": "Des archéologues ont trouvé dans des tombes égyptiennes des pots de miel vieux de plus de 3 000 ans, et il était encore comestible.",
+   "media": {
+    "video": "honey jar golden",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39216516/16687097_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Deeana Arts 🇵🇷"
+    }
+   },
+   "gros": "3000"
+  },
+  {
+   "texte": "Le miel contient très peu d'eau, ce qui empêche les bactéries de se développer, car elles ont besoin d'humidité pour vivre.",
+   "media": {
+    "photo": "honey drip spoon",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/15926833/pexels-photo-15926833.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Yeager Anderson"
+    }
+   }
+  },
+  {
+   "texte": "Il est aussi très acide, avec un pH d'environ 4, ce qui rend la vie difficile à la plupart des micro-organismes.",
+   "media": {
+    "video": "honey dripping closeup",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36182861/15344911_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 28,
+     "credit": "Pexels — Canan İldeniz"
+    }
+   }
+  },
+  {
+   "texte": "Les abeilles ajoutent même une enzyme, la glucose oxydase, qui produit un peu de peroxyde d'hydrogène, un désinfectant naturel.",
+   "media": {
+    "video": "bee honeycomb",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34308474/14534464_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Марина Кулясова"
+    }
+   }
+  },
+  {
+   "texte": "Avec le temps, il peut cristalliser, mais il suffit de le chauffer doucement pour qu'il redevienne liquide.",
+   "media": {
+    "photo": "honey crystallized jar",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/5857820/pexels-photo-5857820.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Avez-vous déjà goûté du miel vraiment ancien, ou seulement celui du supermarché ?",
+   "media": {
+    "video": "honey jar golden#1",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7663581/7663581-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — ArtHouse Studio"
+    }
+   }
+  }
+ ]
+}

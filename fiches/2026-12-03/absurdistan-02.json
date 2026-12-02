@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-03-absurdistan-02",
+ "compte": "absurdistan",
+ "titre": "Plus de 100 migrants morts en mer",
+ "format": "actu du jour",
+ "angle": "actu du jour",
+ "mise": "plein",
+ "voix": "remy",
+ "etiquette": "L'actu",
+ "legende": "Plus de 100 migrants seraient morts en tentant de rejoindre les Canaries. Qu'est-ce qu'on peut faire ? #actu #migrants #canaries",
+ "sources": [
+  "https://www.leparisien.fr/"
+ ],
+ "scenes": [
+  {
+   "texte": "Plus de cent migrants seraient morts, sans eau ni nourriture, lors d'une traversée du Sénégal vers les îles Canaries, selon Le Parisien.",
+   "media": {
+    "video": "ocean boat horizon",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36635330/15532356_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — Kakada Chuon"
+    }
+   },
+   "gros": "100+"
+  },
+  {
+   "texte": "Ces traversées se font souvent sur de grandes pirogues en bois, avec des dizaines de personnes serrées à bord, sur plus de mille kilomètres d'Atlantique.",
+   "media": {
+    "video": "wooden boat sea",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/27740661/12215572_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Ersan Yılmaz"
+    }
+   }
+  },
+  {
+   "texte": "Les passeurs promettent un voyage de quelques jours, mais un moteur en panne ou des courants contraires peuvent faire dériver le bateau pendant des semaines.",
+   "media": {
+    "video": "ocean waves wide",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38047186/16150381_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 29,
+     "credit": "Pexels — Engin Akyurt"
+    }
+   }
+  },
+  {
+   "texte": "La route de l'Atlantique est l'une des plus dangereuses au monde, et les ONG estiment que beaucoup de naufrages ne sont jamais recensés.",
+   "media": {
+    "video": "coast guard rescue boat",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/32336067/13794185_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 40,
+     "credit": "Pexels — Betül  Taşdemir"
+    }
+   }
+  },
+  {
+   "texte": "Le bilan exact reste à confirmer, et les autorités sénégalaises et espagnoles n'ont pas fini de recouper les informations.",
+   "media": {
+    "video": "newspaper headline desk",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5905281/5905281-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Dziana Hasanbekava"
+    }
+   }
+  },
+  {
+   "texte": "Comment pensez-vous qu'on pourrait réduire le nombre de morts sur cette route ?",
+   "media": {
+    "video": "ocean boat horizon#1",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/33768429/14334806_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Kemal Can"
+    }
+   }
+  }
+ ]
+}

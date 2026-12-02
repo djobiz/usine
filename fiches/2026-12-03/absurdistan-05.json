@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-03-absurdistan-05",
+ "compte": "absurdistan",
+ "titre": "Huit réacteurs pour l'IA",
+ "format": "actu du jour",
+ "angle": "actu du jour",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "L'actu",
+ "legende": "Macron promet huit nouveaux réacteurs pour alimenter les géants de l'IA. Vous trouvez ça logique ? #actu #nucleaire #ia",
+ "sources": [
+  "https://www.ladepeche.fr/"
+ ],
+ "scenes": [
+  {
+   "texte": "Emmanuel Macron a promis huit nouveaux réacteurs nucléaires, dont des gros, comme l'EPR, pour alimenter les géants de l'intelligence artificielle, selon La Dépêche.",
+   "media": {
+    "video": "nuclear power plant cooling",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/27412952/12138531_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Harish R"
+    }
+   },
+   "gros": "8 réacteurs"
+  },
+  {
+   "texte": "L'IA a besoin de centres de données qui consomment énormément d'électricité, et cette demande va augmenter dans les prochaines années.",
+   "media": {
+    "video": "data center server room",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/28709421/12457750_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 21,
+     "credit": "Pexels — Kuiyibo Campos"
+    }
+   }
+  },
+  {
+   "texte": "Huit géants industriels européens, dont Airbus et Siemens, se sont aussi engagés à travailler ensemble sur des projets d'IA, selon BFM.",
+   "media": {
+    "video": "factory robots industrial",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/41300847/17701197_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — rescriptt  rescriptt"
+    }
+   }
+  },
+  {
+   "texte": "Macron a déclaré que l'Europe pouvait gagner cette course, face aux États-Unis et à la Chine, qui investissent des sommes colossales.",
+   "media": {
+    "video": "eiffel tower paris night",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/31946407/13609707_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Vera"
+    }
+   }
+  },
+  {
+   "texte": "Reste à savoir comment seront financés ces réacteurs, qui prennent souvent plus de dix ans à construire.",
+   "media": {
+    "video": "construction crane industrial",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34298563/14530741_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 55,
+     "credit": "Pexels — SHOX ART"
+    }
+   }
+  },
+  {
+   "texte": "À votre avis, la France a-t-elle raison de miser sur le nucléaire pour l'IA ?",
+   "media": {
+    "video": "nuclear power plant cooling#1",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/15536876/15536876-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 21,
+     "credit": "Pexels — Yauheni Anhaliuk"
+    }
+   }
+  }
+ ]
+}

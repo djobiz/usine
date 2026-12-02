@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-03-mars-06",
+ "compte": "mars",
+ "titre": "Landru, le séducteur de Gambais",
+ "format": "affaire racontée",
+ "angle": "affaire racontée",
+ "mise": "journal",
+ "voix": "remy",
+ "etiquette": "Affaire vraie",
+ "legende": "Il répondait aux petites annonces pour trouver ses victimes. Vous méfiez-vous des inconnus en ligne ? #landru #affairevraie #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Henri_Désiré_Landru"
+ ],
+ "scenes": [
+  {
+   "texte": "Entre 1914 et 1919, onze personnes, dix femmes et un jeune homme, disparaissent après avoir rencontré un certain monsieur Dupont ou Guillet.",
+   "media": {
+    "wiki": "Henri Désiré Landru",
+    "repli": "old paris 1915 street",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/35221463/14921216_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Samar Layek"
+    }
+   },
+   "gros": "1919"
+  },
+  {
+   "texte": "Cet homme, de son vrai nom Henri Désiré Landru, publiait de petites annonces dans les journaux pour trouver des veuves aisées prêtes à se remarier.",
+   "media": {
+    "wiki": "Henri Désiré Landru",
+    "repli": "old newspaper classified",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/10057670/10057670-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 26,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Il se faisait passer pour un veuf sérieux, gagnait leur confiance, puis se faisait donner leurs biens avant qu'elles ne disparaissent.",
+   "media": {
+    "video": "vintage letters desk",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7341230/7341230-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 40,
+     "credit": "Pexels — MART  PRODUCTION"
+    }
+   }
+  },
+  {
+   "texte": "Il a été arrêté en 1919, grâce à la sœur de l'une des disparues, qui l'a reconnu dans la rue à Paris.",
+   "media": {
+    "wiki": "Henri Désiré Landru",
+    "repli": "vintage police paris",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/17629031/17629031-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Uncle mom’s"
+    }
+   }
+  },
+  {
+   "texte": "Pendant son procès, en 1921, il a toujours nié, avec un humour glacial, et il est resté silencieux jusqu'à son exécution en février 1922.",
+   "media": {
+    "wiki": "Procès de Landru",
+    "repli": "old courtroom",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/5637947/5637947-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Sora Shimazaki"
+    }
+   }
+  },
+  {
+   "texte": "Aujourd'hui, on appellerait ça une arnaque amoureuse : vous avez déjà croisé une histoire pareille ?",
+   "media": {
+    "video": "old letter envelope",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39597264/16878742_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — Tolga deniz Aran"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "id": "2026-12-03-joba-09",
+ "compte": "joba",
+ "titre": "Netflix a dit non à Blockbuster… à l'envers",
+ "format": "erreur historique",
+ "angle": "erreur historique",
+ "mise": "plein",
+ "voix": "remy",
+ "etiquette": "L'argent",
+ "legende": "Blockbuster a refusé de racheter Netflix pour 50 millions de dollars. Quelle est la pire erreur de business que vous connaissez ? #netflix #blockbuster #business",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Netflix"
+ ],
+ "scenes": [
+  {
+   "texte": "En 2000, les fondateurs de Netflix proposent à Blockbuster de leur vendre leur entreprise pour 50 millions de dollars, et sont poliment éconduits.",
+   "media": {
+    "video": "video rental store",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6864478/6864478-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 39,
+     "credit": "Pexels — cottonbro studio"
+    }
+   },
+   "gros": "2000"
+  },
+  {
+   "texte": "Blockbuster était alors le roi de la location de films, avec plus de 9 000 magasins et des milliards de dollars de chiffre d'affaires.",
+   "media": {
+    "wiki": "Blockbuster LLC",
+    "repli": "video rental store aisle",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/4334323/4334323-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 31,
+     "credit": "Pexels — Peggy Anke"
+    }
+   }
+  },
+  {
+   "texte": "Netflix envoyait alors des DVD par la poste, puis a misé sur le streaming à partir de 2007, quand Internet est devenu assez rapide.",
+   "media": {
+    "video": "dvd mailer envelope",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7317430/7317430-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Angela Roma"
+    }
+   }
+  },
+  {
+   "texte": "Blockbuster a continué à compter sur ses frais de retard, qui représentaient une grande part de ses revenus.",
+   "media": {
+    "video": "video rental store#1",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6865907/6865907-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 25,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "En 2010, Blockbuster a fait faillite, tandis que Netflix valait plusieurs dizaines de milliards de dollars.",
+   "media": {
+    "video": "streaming tv remote",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/37833296/16047737_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Ardina Setiorini"
+    }
+   }
+  },
+  {
+   "texte": "Quel changement manquez-vous aujourd'hui, comme Blockbuster à l'époque ?",
+   "media": {
+    "video": "video rental store#2",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6864482/6864482-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  }
+ ]
+}

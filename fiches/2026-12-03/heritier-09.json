@@ -1,0 +1,94 @@
+{
+ "id": "2026-12-03-heritier-09",
+ "compte": "heritier",
+ "titre": "Saint-Exupéry, la disparition",
+ "format": "mystère d'un destin",
+ "angle": "mystère d'un destin",
+ "mise": "journal",
+ "voix": "vivienne",
+ "etiquette": "Grand destin",
+ "legende": "L'auteur du Petit Prince a disparu en mer, et on a mis un demi-siècle à comprendre où. Vous l'avez lu quand, le Petit Prince ? #saintexupery #petitprince",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Antoine_de_Saint-Exupéry"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 31 juillet 1944, Antoine de Saint-Exupéry décolle de Corse pour une mission de reconnaissance au-dessus du sud de la France, et il ne revient jamais.",
+   "media": {
+    "wiki": "Antoine de Saint-Exupéry",
+    "repli": "propeller plane sunrise",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/20620707/20620707-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Lies"
+    }
+   },
+   "gros": "1944"
+  },
+  {
+   "texte": "Il avait 44 ans, il était l'auteur du Petit Prince, et il avait supplié l'armée de l'autoriser à voler malgré son âge et ses blessures.",
+   "media": {
+    "wiki": "Le Petit Prince",
+    "repli": "old propeller plane",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/33800545/14346448_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Giannis Brakopoulos"
+    }
+   }
+  },
+  {
+   "texte": "Pendant plus de cinquante ans, personne n'a su ce qui s'était passé, et toutes les théories ont circulé : accident, tir ennemi, ou autre chose.",
+   "media": {
+    "wiki": "Antoine de Saint-Exupéry",
+    "repli": "sea waves mediterranean",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/36480067/15468765_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Rüveyda Akkaya"
+    }
+   }
+  },
+  {
+   "texte": "En 1998, un pêcheur marseillais remonte dans ses filets une gourmette gravée au nom de l'écrivain et de sa femme Consuelo.",
+   "media": {
+    "wiki": "Gourmette de Saint-Exupéry",
+    "repli": "silver bracelet old",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8087609/8087609-hd_720_1366_24fps.mp4",
+     "type": "video",
+     "vdur": 30,
+     "credit": "Pexels — Yaroslav Shuraev"
+    }
+   }
+  },
+  {
+   "texte": "Puis des plongeurs ont retrouvé au large de Marseille des morceaux de son avion, un Lightning P-38, sur le fond de la Méditerranée.",
+   "media": {
+    "wiki": "Lockheed P-38 Lightning",
+    "repli": "underwater ocean diver",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/37665791/15967193_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — JUN HO LEE"
+    }
+   }
+  },
+  {
+   "texte": "Aujourd'hui, quand vous relisez Le Petit Prince, vous le lisez autrement, sachant qu'il est parti sans retour ?",
+   "media": {
+    "video": "desert stars night",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39848125/16998537_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Youhana Nassif"
+    }
+   }
+  }
+ ]
+}

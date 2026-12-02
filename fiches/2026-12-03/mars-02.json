@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-03-mars-02",
+ "compte": "mars",
+ "titre": "D. B. Cooper, le pirate de l'air",
+ "format": "affaire racontée",
+ "angle": "affaire racontée",
+ "mise": "plein",
+ "voix": "remy",
+ "etiquette": "Affaire vraie",
+ "legende": "Il a sauté d'un avion avec 200 000 dollars et n'a jamais été retrouvé. Vous le pensez mort ou bien caché ? #dbcooper #affairevraie #mystere",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/D._B._Cooper"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 24 novembre 1971, un homme en costume sombre saute d'un Boeing 727 en plein orage, avec 200 000 dollars attachés à la taille.",
+   "media": {
+    "video": "airplane night storm clouds",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/17238361/17238361-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Teju"
+    }
+   },
+   "gros": "1971"
+  },
+  {
+   "texte": "Une heure plus tôt, dans l'avion qui reliait Portland à Seattle, il avait remis une note à l'hôtesse en disant qu'il avait une bombe dans sa mallette.",
+   "media": {
+    "wiki": "Boeing 727",
+    "repli": "airplane cabin interior",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34769092/14740643_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Shuttercraftsman"
+    }
+   }
+  },
+  {
+   "texte": "Il avait obtenu l'argent et quatre parachutes à l'aéroport de Seattle, puis il avait demandé à l'équipage de repartir vers le Mexique.",
+   "media": {
+    "video": "airport tarmac night",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35655240/15109370_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — Z"
+    }
+   }
+  },
+  {
+   "texte": "Il a sauté par l'escalier arrière, dans le noir, au-dessus des forêts de l'État de Washington, et on ne l'a jamais revu.",
+   "media": {
+    "video": "dark forest night aerial",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39258859/16703744_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 37,
+     "credit": "Pexels — Fu Shan Un"
+    }
+   }
+  },
+  {
+   "texte": "En 1980, un garçon de huit ans a trouvé sur les berges de la Columbia River quelques liasses de billets, dont les numéros correspondaient à la rançon.",
+   "media": {
+    "wiki": "Columbia River",
+    "repli": "river bank forest",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39903605/17022320_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Gaetan THURIN"
+    }
+   }
+  },
+  {
+   "texte": "Le FBI a clos l'enquête en 2016 sans trouver l'homme : à votre avis, il a survécu ?",
+   "media": {
+    "video": "parachute jump sky",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/32187305/13726002_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Muhammed siyad"
+    }
+   }
+  }
+ ]
+}

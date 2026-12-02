@@ -1,0 +1,94 @@
+{
+ "id": "2026-12-03-mars-05",
+ "compte": "mars",
+ "titre": "Le vol de la Joconde",
+ "format": "affaire racontée",
+ "angle": "affaire racontée",
+ "mise": "journal",
+ "voix": "vivienne",
+ "etiquette": "Affaire vraie",
+ "legende": "Un tableau volé en pleine journée, retrouvé deux ans plus tard dans une valise. Vous auriez volé la Joconde ? #joconde #louvre #affairevraie",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Vol_de_La_Joconde"
+ ],
+ "scenes": [
+  {
+   "texte": "Le lundi 21 août 1911, le Louvre est fermé, et un ouvrier italien du nom de Vincenzo Peruggia y entre tranquillement en blouse blanche.",
+   "media": {
+    "wiki": "Musée du Louvre",
+    "repli": "louvre paris old",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/26761204/12001720_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Samar Layek"
+    }
+   },
+   "gros": "1911"
+  },
+  {
+   "texte": "Il décroche la Joconde de sa place, enlève le cadre dans un escalier de service, cache le tableau sous sa blouse et repart sans que personne le remarque.",
+   "media": {
+    "wiki": "La Joconde",
+    "repli": "renaissance painting museum",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34648915/14685494_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 33,
+     "credit": "Pexels — Jovana De Obaldia"
+    }
+   }
+  },
+  {
+   "texte": "Le vol n'est découvert que le lendemain, et la presse mondiale s'enflamme, tandis que la police soupçonne même Pablo Picasso et le poète Apollinaire.",
+   "media": {
+    "wiki": "Pablo Picasso",
+    "repli": "old newspaper paris",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/25957041/11923740_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Esra Erdem"
+    }
+   }
+  },
+  {
+   "texte": "Peruggia garde le tableau pendant plus de deux ans dans sa chambre, à Paris, dans une valise à double fond.",
+   "media": {
+    "wiki": "Vincenzo Peruggia",
+    "repli": "old suitcase bedroom",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/9153378/9153378-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Timur Weber"
+    }
+   }
+  },
+  {
+   "texte": "En décembre 1913, il tente de le vendre à un antiquaire de Florence, qui alerte la police, et la Joconde est enfin retrouvée.",
+   "media": {
+    "wiki": "Florence",
+    "repli": "florence old town",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/36704807/15557970_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 31,
+     "credit": "Pexels — Nicoló Monterotondo"
+    }
+   }
+  },
+  {
+   "texte": "Peruggia disait avoir voulu rendre le tableau à l'Italie : excuse sincère, ou simple mensonge ?",
+   "media": {
+    "video": "museum visitors painting",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35499062/15038588_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Zakhar Vozhdaienko"
+    }
+   }
+  }
+ ]
+}

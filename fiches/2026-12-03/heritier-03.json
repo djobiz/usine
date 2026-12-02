@@ -1,0 +1,95 @@
+{
+ "id": "2026-12-03-heritier-03",
+ "compte": "heritier",
+ "titre": "Napoléon, derniers jours à Sainte-Hélène",
+ "format": "dernière nuit",
+ "angle": "dernière nuit",
+ "mise": "journal",
+ "voix": "remy",
+ "etiquette": "Grand destin",
+ "legende": "Il avait dominé l'Europe, il est mort sur un rocher perdu dans l'Atlantique. Vous le voyez comment, Napoléon ? #napoleon #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Napoléon_Ier"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 5 mai 1821, sur l'île de Sainte-Hélène, au milieu de l'Atlantique sud, Napoléon meurt à 51 ans pendant une tempête.",
+   "media": {
+    "wiki": "Napoléon Bonaparte",
+    "repli": "stormy ocean island",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/4836659/4836659-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — David Ramirez"
+    }
+   },
+   "gros": "1821"
+  },
+  {
+   "texte": "Six ans plus tôt, après Waterloo, les Anglais l'avaient envoyé aussi loin que possible de l'Europe, sur une île battue par le vent.",
+   "media": {
+    "wiki": "Saint Helena",
+    "repli": "island cliffs ocean",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/31071158/13278121_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Atlantic Ambience"
+    }
+   }
+  },
+  {
+   "texte": "Il vivait à Longwood, une maison humide, entouré de quelques fidèles, et dictait ses souvenirs pour écrire lui-même sa légende.",
+   "media": {
+    "wiki": "Longwood House",
+    "repli": "old house rain",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39918438/17032534_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 29,
+     "credit": "Pexels — Nothing Ahead"
+    }
+   }
+  },
+  {
+   "texte": "Ses derniers mots rapportés parlent d'armée et de France, comme si l'empereur continuait à diriger ses troupes dans son délire.",
+   "media": {
+    "wiki": "Napoléon Bonaparte",
+    "repli": "stormy ocean island#1",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/26459261/11953607_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Minh Tiến - MT Phan"
+    }
+   }
+  },
+  {
+   "texte": "En 1840, ses cendres sont ramenées à Paris, et plus d'un million de personnes se pressent dans le froid pour le voir passer.",
+   "media": {
+    "wiki": "Retour des cendres",
+    "repli": "paris invalides winter",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/17981286/17981286-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 4,
+     "credit": "Pexels — BAE  JUN"
+    }
+   }
+  },
+  {
+   "texte": "Aujourd'hui il repose aux Invalides : héros, tyran, ou un peu des deux, vous en pensez quoi ?",
+   "media": {
+    "wiki": "Tombeau de Napoléon Ier",
+    "repli": "golden dome paris",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/35751621/15155505_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Yunus KARA"
+    }
+   }
+  }
+ ]
+}

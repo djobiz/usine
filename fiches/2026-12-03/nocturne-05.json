@@ -1,0 +1,88 @@
+{
+ "id": "2026-12-03-nocturne-05",
+ "compte": "nocturne",
+ "titre": "Le sucre d'étoile à neutrons",
+ "format": "fait étonnant",
+ "angle": "fait étonnant",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "Le saviez-vous",
+ "legende": "Une cuillère à café qui pèse un milliard de tonnes. Vous arrivez à l'imaginer ? #espace #etoileaneutrons #science",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Étoile_à_neutrons"
+ ],
+ "scenes": [
+  {
+   "texte": "Une seule cuillère à café de matière d'une étoile à neutrons pèserait environ un milliard de tonnes, autant qu'une grande montagne.",
+   "media": {
+    "video": "neutron star space animation",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39576931/16868648_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Nicola Narracci"
+    }
+   },
+   "gros": "1 milliard"
+  },
+  {
+   "texte": "Ces étoiles naissent quand une étoile massive explose en supernova, et que son cœur s'effondre sur lui-même.",
+   "media": {
+    "video": "supernova explosion space",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39600301/16880420_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Nicola Narracci"
+    }
+   }
+  },
+  {
+   "texte": "Elles font à peine vingt kilomètres de diamètre, mais contiennent plus de matière que notre Soleil.",
+   "media": {
+    "photo": "star galaxy space",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/17954395/pexels-photo-17954395.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Ademir Mattos"
+    }
+   }
+  },
+  {
+   "texte": "Certaines tournent sur elles-mêmes des centaines de fois par seconde, et on les appelle des pulsars, comme des phares cosmiques.",
+   "media": {
+    "video": "pulsar lighthouse space",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39994913/17065860_1080_1920_120fps.mp4",
+     "type": "video",
+     "vdur": 22,
+     "credit": "Pexels — Ömer Akdemir"
+    }
+   }
+  },
+  {
+   "texte": "Leur champ magnétique est des milliards de fois plus fort que celui de la Terre, assez pour déformer des atomes.",
+   "media": {
+    "video": "galaxy stars nebula",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/30450505/13049989_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Nicola Narracci"
+    }
+   }
+  },
+  {
+   "texte": "Vous trouvez ça effrayant ou fascinant, qu'un objet si petit soit si lourd ?",
+   "media": {
+    "video": "neutron star space animation#1",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39604947/16881168_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Nicola Narracci"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "id": "2026-12-03-le-fil-06",
+ "compte": "le-fil",
+ "titre": "Rockefeller Center tree lighting",
+ "format": "US news explained",
+ "angle": "US news explained",
+ "mise": "plein",
+ "voix": "ava",
+ "etiquette": "Today in the US",
+ "legende": "The Rockefeller Center Christmas tree is lighting up. Have you ever seen it in person? #christmas #newyork #rockefeller",
+ "sources": [
+  "https://www.nbcnews.com/"
+ ],
+ "scenes": [
+  {
+   "texte": "The Rockefeller Center Christmas tree lighting is one of New York's most watched traditions, and NBC News has a guide on how to watch it this year.",
+   "media": {
+    "wiki": "Rockefeller Center Christmas Tree",
+    "repli": "rockefeller center christmas tree",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/35419220/15006400_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — CAPTKHO kho"
+    }
+   },
+   "gros": "NYC"
+  },
+  {
+   "texte": "The tradition goes back to 1931, when construction workers during the Great Depression put up a small tree on the site.",
+   "media": {
+    "video": "great depression construction workers",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8965542/8965542-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Mikael Blomkvist"
+    }
+   }
+  },
+  {
+   "texte": "Today the tree is usually a Norway spruce, about 75 feet tall, and it is decorated with tens of thousands of LED lights.",
+   "media": {
+    "video": "christmas tree lights night",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35061290/14852166_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — C1 Superstar"
+    }
+   }
+  },
+  {
+   "texte": "At the top sits a Swarovski star, which weighs hundreds of pounds and is covered in thousands of crystals.",
+   "media": {
+    "video": "christmas star crystal",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6098629/6098629-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Laura James"
+    }
+   }
+  },
+  {
+   "texte": "Millions of people visit Midtown Manhattan during the holiday season, and millions more watch the lighting on television.",
+   "media": {
+    "video": "new york winter crowd",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35131030/14882317_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Nadya  2525"
+    }
+   }
+  },
+  {
+   "texte": "Is the tree on your bucket list, or is it too crowded for you?",
+   "media": {
+    "video": "christmas tree lights night#1",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35149176/14889940_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Dara"
+    }
+   }
+  }
+ ]
+}

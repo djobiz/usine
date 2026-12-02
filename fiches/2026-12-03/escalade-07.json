@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-03-escalade-07",
+ "compte": "escalade",
+ "titre": "Piscine et 15 amis en Haute-Garonne",
+ "format": "concept",
+ "angle": "concept",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "CasaGiga",
+ "legende": "Une maison avec piscine pour 15, près de Toulouse, à partir de 54 euros par personne. Vous réservez quand ? #casagiga #toulouse #piscine",
+ "sources": [
+  "https://casagiga.com"
+ ],
+ "scenes": [
+  {
+   "texte": "Quinze amis, une piscine, un week-end de soleil : voilà le genre de plan qui change de l'hôtel et des chambres séparées.",
+   "media": {
+    "casagiga": 730,
+    "i": 0,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/224/photo-01.webp",
+     "type": "image",
+     "credit": "CasaGiga 730"
+    }
+   },
+   "gros": "15"
+  },
+  {
+   "texte": "Cette maison avec piscine, en Haute-Garonne, accueille quinze personnes, à partir de 54 euros par personne et par nuit.",
+   "media": {
+    "casagiga": 730,
+    "i": 1,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/224/photo-02.webp",
+     "type": "image",
+     "credit": "CasaGiga 730"
+    }
+   }
+  },
+  {
+   "texte": "Pour quinze personnes, la nuit revient à environ 810 euros pour toute la maison, soit 54 euros chacun.",
+   "media": {
+    "casagiga": 730,
+    "i": 2,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/224/photo-03.webp",
+     "type": "image",
+     "credit": "CasaGiga 730"
+    }
+   }
+  },
+  {
+   "texte": "La Haute-Garonne, c'est Toulouse et ses briques roses, mais aussi des villages, des vignobles et des routes tranquilles pour se balader.",
+   "media": {
+    "casagiga": 730,
+    "i": 3,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/224/photo-04.webp",
+     "type": "image",
+     "credit": "CasaGiga 730"
+    }
+   }
+  },
+  {
+   "texte": "Vous organisez un barbecue, vous jouez dans la piscine, vous vous retrouvez le soir autour d'une grande table.",
+   "media": {
+    "casagiga": 730,
+    "i": 4,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/224/photo-05.webp",
+     "type": "image",
+     "credit": "CasaGiga 730"
+    }
+   }
+  },
+  {
+   "texte": "Vous seriez plutôt du genre à plonger le premier, ou à regarder les autres ?",
+   "media": {
+    "casagiga": 730,
+    "i": 5,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/224/photo-06.webp",
+     "type": "image",
+     "credit": "CasaGiga 730"
+    }
+   }
+  }
+ ]
+}

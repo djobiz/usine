@@ -1,0 +1,94 @@
+{
+ "id": "2026-12-03-heritier-14",
+ "compte": "heritier",
+ "titre": "Proust et sa madeleine",
+ "format": "destin d'écrivain",
+ "angle": "destin d'écrivain",
+ "mise": "journal",
+ "voix": "vivienne",
+ "etiquette": "Grand destin",
+ "legende": "Un biscuit trempé dans du thé a donné trois mille pages. Quel goût vous ramène à votre enfance ? #proust #litterature #madeleine",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Marcel_Proust"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 18 novembre 1922, Marcel Proust meurt à Paris, à 51 ans, après avoir passé ses dernières années enfermé dans sa chambre.",
+   "media": {
+    "wiki": "Marcel Proust",
+    "repli": "old paris bedroom",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/41087574/17587847_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Ipek Kurnaz"
+    }
+   },
+   "gros": "1922"
+  },
+  {
+   "texte": "Il vivait la nuit, dans une chambre tapissée de liège pour étouffer les bruits, et il écrivait au lit, sur des cahiers.",
+   "media": {
+    "wiki": "Marcel Proust",
+    "repli": "old notebook writing bed",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/7599000/7599000-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Miriam Alonso"
+    }
+   }
+  },
+  {
+   "texte": "Son grand roman, À la recherche du temps perdu, compte sept volumes et plus de trois mille pages.",
+   "media": {
+    "wiki": "À la recherche du temps perdu",
+    "repli": "old books stack",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/40140425/17143114_1080_1920_50fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Ali  Jafar"
+    }
+   }
+  },
+  {
+   "texte": "Tout part d'une scène célèbre : le narrateur goûte une madeleine trempée dans du thé, et son enfance à Combray lui revient d'un coup.",
+   "media": {
+    "wiki": "Madeleine (pâtisserie)",
+    "repli": "madeleine cake tea",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/12929787/12929787-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — sandrin"
+    }
+   }
+  },
+  {
+   "texte": "Ce roman a fini par obtenir le prix Goncourt en 1919 pour le deuxième volume, À l'ombre des jeunes filles en fleurs.",
+   "media": {
+    "wiki": "Prix Goncourt",
+    "repli": "old books library",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/11384843/11384843-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Sahil Sharma"
+    }
+   }
+  },
+  {
+   "texte": "Et vous, quel goût, quelle odeur, ou quelle chanson vous ramène instantanément dans le passé ?",
+   "media": {
+    "video": "tea pouring cup",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35857758/15205987_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Canshotz"
+    }
+   }
+  }
+ ]
+}

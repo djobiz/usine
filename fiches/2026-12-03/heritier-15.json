@@ -1,0 +1,94 @@
+{
+ "id": "2026-12-03-heritier-15",
+ "compte": "heritier",
+ "titre": "Cléopâtre, le dernier jour d'une reine",
+ "format": "dernier jour",
+ "angle": "dernier jour",
+ "mise": "journal",
+ "voix": "remy",
+ "etiquette": "Grand destin",
+ "legende": "Elle n'était même pas égyptienne d'origine, et elle a pourtant marqué l'Égypte pour toujours. Vous la voyez comment ? #cleopatre #egypte #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Cléopâtre_VII"
+ ],
+ "scenes": [
+  {
+   "texte": "En août de l'an 30 avant notre ère, à Alexandrie, Cléopâtre VII, dernière reine d'Égypte, se donne la mort à 39 ans.",
+   "media": {
+    "wiki": "Cléopâtre VII",
+    "repli": "alexandria ancient egypt",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/38952093/16567962_1440_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — İbrahim KARASU"
+    }
+   },
+   "gros": "30 av. J.-C."
+  },
+  {
+   "texte": "Elle descendait des Ptolémées, une dynastie grecque installée en Égypte depuis Alexandre le Grand, et elle était la première à parler égyptien.",
+   "media": {
+    "wiki": "Dynastie lagide",
+    "repli": "ancient egypt statue",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/40144034/17145983_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 21,
+     "credit": "Pexels — Anil  Sharma"
+    }
+   }
+  },
+  {
+   "texte": "Elle avait séduit Jules César puis Marc Antoine pour sauver son royaume, mais Octave, le futur Auguste, a fini par les vaincre à Actium.",
+   "media": {
+    "wiki": "Bataille d'Actium",
+    "repli": "ancient roman ship",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39310488/16726836_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Mahmut Yılmaz"
+    }
+   }
+  },
+  {
+   "texte": "Quand Octave est entré à Alexandrie, elle a préféré mourir plutôt que de défiler enchaînée dans les rues de Rome.",
+   "media": {
+    "wiki": "Cléopâtre VII",
+    "repli": "alexandria ancient egypt#1",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/11276523/11276523-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 4,
+     "credit": "Pexels — Артём Старшинов"
+    }
+   }
+  },
+  {
+   "texte": "Une légende raconte qu'elle s'est fait mordre par un aspic, mais personne ne sait vraiment comment elle est morte.",
+   "media": {
+    "wiki": "Aspic",
+    "repli": "egyptian cobra snake",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/35786469/15172143_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Thanzeena Husain"
+    }
+   }
+  },
+  {
+   "texte": "Avec elle, trois mille ans d'Égypte des pharaons s'éteignent : vous trouvez ça triste, ou inévitable ?",
+   "media": {
+    "video": "pyramids egypt sunset",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/19555656/19555656-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Sutha Hasan"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "id": "2026-12-03-nocturne-01",
+ "compte": "nocturne",
+ "titre": "La pieuvre a trois cœurs",
+ "format": "fait étonnant",
+ "angle": "fait étonnant",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "Le saviez-vous",
+ "legende": "Trois cœurs, du sang bleu, neuf cerveaux ou presque. Vous la trouvez géniale ou flippante ? #pieuvre #animaux #science",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Pieuvre"
+ ],
+ "scenes": [
+  {
+   "texte": "Une pieuvre possède trois cœurs : deux qui envoient le sang vers les branchies, et un troisième qui l'envoie dans le reste du corps.",
+   "media": {
+    "video": "octopus underwater",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/17836505/17836505-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Entdecker Fuchs"
+    }
+   },
+   "gros": "3"
+  },
+  {
+   "texte": "Son sang est bleu, parce qu'il contient de l'hémocyanine, une molécule à base de cuivre, et non du fer comme chez nous.",
+   "media": {
+    "photo": "octopus blue ocean",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/18446920/pexels-photo-18446920.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — isabel  ph"
+    }
+   }
+  },
+  {
+   "texte": "Cette molécule transporte mieux l'oxygène dans les eaux froides, ce qui est très utile dans les grandes profondeurs.",
+   "media": {
+    "video": "deep sea blue",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/14160253/14160253-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 36,
+     "credit": "Pexels — Engin Akyurt"
+    }
+   }
+  },
+  {
+   "texte": "Quand la pieuvre nage, le cœur qui irrigue le corps s'arrête, ce qui explique pourquoi elle préfère ramper plutôt que nager longtemps.",
+   "media": {
+    "video": "octopus underwater#1",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35819882/15187666_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — JUN HO LEE"
+    }
+   }
+  },
+  {
+   "texte": "Elle possède aussi un cerveau central et des neurones dans chacun de ses huit bras, qui peuvent presque agir seuls.",
+   "media": {
+    "photo": "octopus tentacle close",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/31329010/pexels-photo-31329010.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Elena Selaru"
+    }
+   }
+  },
+  {
+   "texte": "Après ça, vous la trouvez plus intelligente que certains animaux de compagnie, non ?",
+   "media": {
+    "video": "octopus underwater#2",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35819970/15187742_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — JUN HO LEE"
+    }
+   }
+  }
+ ]
+}

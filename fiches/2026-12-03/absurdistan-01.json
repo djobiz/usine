@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-03-absurdistan-01",
+ "compte": "absurdistan",
+ "titre": "Le 49.3 autorisé",
+ "format": "actu du jour",
+ "angle": "actu du jour",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "L'actu",
+ "legende": "Le recours au 49.3 est autorisé, et le gouvernement se retrouve à la merci du RN. Vous comprenez où ça mène ? #actu #49.3 #politique",
+ "sources": [
+  "https://www.20minutes.fr/"
+ ],
+ "scenes": [
+  {
+   "texte": "Le recours à l'article 49.3 a été autorisé ce mercredi 2 décembre, selon 20 Minutes, ce qui place le Premier ministre Sébastien Lecornu dans une position délicate.",
+   "media": {
+    "video": "national assembly paris",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/19368466/19368466-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Aniestla✨ ‎"
+    }
+   },
+   "gros": "49.3"
+  },
+  {
+   "texte": "Cet article de la Constitution permet au gouvernement de faire adopter un texte sans vote des députés, à moins qu'une motion de censure ne le renverse.",
+   "media": {
+    "video": "parliament hemicycle",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38374245/16296360_720_1282_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Ch  Jawad"
+    }
+   }
+  },
+  {
+   "texte": "Dans ce cas, le sort du gouvernement dépend du Rassemblement national, dont les voix peuvent décider du succès d'une censure.",
+   "media": {
+    "video": "vote ballot box",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5925167/5925167-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Sora Shimazaki"
+    }
+   }
+  },
+  {
+   "texte": "Ce n'est pas la première fois que ce mécanisme est utilisé, mais il fait toujours monter la tension dans l'hémicycle.",
+   "media": {
+    "video": "national assembly paris#1",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/37535049/15903946_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Ludovic Delot"
+    }
+   }
+  },
+  {
+   "texte": "L'issue dépendra des prochains jours, et des calculs de chaque groupe politique avant un éventuel vote.",
+   "media": {
+    "video": "newspaper politics headline",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/30471021/13057023_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Esra Afşar"
+    }
+   }
+  },
+  {
+   "texte": "Vous trouvez que le 49.3 est un outil normal, ou un passage en force ?",
+   "media": {
+    "video": "parliament hemicycle#1",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34649739/14685997_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Jovana De Obaldia"
+    }
+   }
+  }
+ ]
+}

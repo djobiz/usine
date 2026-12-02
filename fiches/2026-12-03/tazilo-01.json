@@ -1,0 +1,57 @@
+{
+ "id": "2026-12-03-tazilo-01",
+ "compte": "tazilo",
+ "titre": "The Great Fire of London",
+ "format": "history story",
+ "angle": "history story",
+ "mise": "journal",
+ "voix": "andrew",
+ "etiquette": "True History",
+ "legende": "In 1666, a small fire in a bakery burned most of London. Would you have run, or stayed to fight it? #history #london #greatfire",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Great_Fire_of_London"
+ ],
+ "scenes": [
+  {
+   "texte": "In the early hours of September 2, 1666, a fire broke out in a baker's shop on Pudding Lane in London, and by the end of the week, most of the city was gone.",
+   "media": {
+    "wiki": "Great Fire of London",
+    "repli": "london fire 1666 painting"
+   },
+   "gros": "1666"
+  },
+  {
+   "texte": "The baker, Thomas Farriner, said he had put out his oven before bed, but a spark somehow set fire to a pile of firewood.",
+   "media": {
+    "wiki": "Pudding Lane",
+    "repli": "old london street"
+   }
+  },
+  {
+   "texte": "The houses were made of wood and pitch, and they were packed so close together that the flames jumped from roof to roof.",
+   "media": {
+    "video": "fire flames old houses"
+   }
+  },
+  {
+   "texte": "Samuel Pepys, a government official, wrote in his diary that he buried his wine and a wheel of cheese in his garden to save them.",
+   "media": {
+    "wiki": "Samuel Pepys",
+    "repli": "old diary writing"
+   }
+  },
+  {
+   "texte": "In four days, the fire destroyed about 13,000 houses and 87 churches, including the old St Paul's Cathedral, but only a handful of deaths were officially recorded.",
+   "media": {
+    "wiki": "St Paul's Cathedral",
+    "repli": "london st pauls cathedral"
+   }
+  },
+  {
+   "texte": "Afterward, London was rebuilt with brick and stone: do you think a city can ever be truly ready for a disaster like this?",
+   "media": {
+    "video": "london skyline sunset"
+   }
+  }
+ ]
+}

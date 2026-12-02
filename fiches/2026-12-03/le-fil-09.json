@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-03-le-fil-09",
+ "compte": "le-fil",
+ "titre": "A failed case against ICE protesters",
+ "format": "US news explained",
+ "angle": "US news explained",
+ "mise": "plein",
+ "voix": "andrew",
+ "etiquette": "Today in the US",
+ "legende": "A case against ICE protesters in Chicago fell apart, and now the prosecutor is under scrutiny. What happened? #chicago #ice #news",
+ "sources": [
+  "https://apnews.com/"
+ ],
+ "scenes": [
+  {
+   "texte": "A case against protesters at an ICE facility has failed in court, and it puts Donald Trump's top federal prosecutor in Chicago under scrutiny, according to the Associated Press.",
+   "media": {
+    "video": "chicago skyline courthouse",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/25913827/11920730_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Allen Boguslavsky"
+    }
+   },
+   "gros": "Chicago"
+  },
+  {
+   "texte": "ICE stands for Immigration and Customs Enforcement, the agency that arrests and deports people living in the country without legal status.",
+   "media": {
+    "video": "ice facility building protest",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8890657/8890657-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Lara Jameson"
+    }
+   }
+  },
+  {
+   "texte": "Prosecutors had accused a group of protesters of crimes tied to demonstrations outside the facility, but the evidence did not hold up.",
+   "media": {
+    "video": "courtroom judge gavel",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6101349/6101349-hd_720_1366_30fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — KATRIN  BOLOVTSOVA"
+    }
+   }
+  },
+  {
+   "texte": "When a case collapses like this one, a judge or jury often points to weak evidence, which puts pressure on the office that brought the charges.",
+   "media": {
+    "video": "courtroom empty",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6101348/6101348-hd_720_1366_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — KATRIN  BOLOVTSOVA"
+    }
+   }
+  },
+  {
+   "texte": "The prosecutor's office has defended its work, and supporters say it is only enforcing the law.",
+   "media": {
+    "video": "us attorney office building",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6101152/6101152-hd_720_1366_30fps.mp4",
+     "type": "video",
+     "vdur": 29,
+     "credit": "Pexels — KATRIN  BOLOVTSOVA"
+    }
+   }
+  },
+  {
+   "texte": "Do you think protesters should face criminal charges in cases like this, or not?",
+   "media": {
+    "video": "chicago skyline courthouse#1",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39481166/16817508_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Airam Dato-on"
+    }
+   }
+  }
+ ]
+}

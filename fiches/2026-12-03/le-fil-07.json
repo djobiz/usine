@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-03-le-fil-07",
+ "compte": "le-fil",
+ "titre": "What went wrong before the ground stop",
+ "format": "US news explained",
+ "angle": "US news explained",
+ "mise": "plein",
+ "voix": "andrew",
+ "etiquette": "Today in the US",
+ "legende": "The Transportation Secretary says oversight fell short before a nationwide ground stop. Does that worry you before flying? #aviation #faa #news",
+ "sources": [
+  "https://www.nytimes.com/"
+ ],
+ "scenes": [
+  {
+   "texte": "The Transportation Secretary has acknowledged that oversight fell short before a nationwide ground stop of flights, according to The New York Times.",
+   "media": {
+    "video": "airport terminal planes grounded",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/11992932/11992932-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Altaf Shah"
+    }
+   },
+   "gros": "Ground stop"
+  },
+  {
+   "texte": "A ground stop is when the Federal Aviation Administration orders planes to stay on the ground, usually because of a safety or technical problem.",
+   "media": {
+    "video": "airplane tarmac airport",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/13830214/13830214-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 26,
+     "credit": "Pexels — K"
+    }
+   }
+  },
+  {
+   "texte": "When it happens, delays spread quickly across the country, because every plane and crew is part of a connected schedule.",
+   "media": {
+    "video": "departure board delayed flights",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35904845/15230034_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Goran Mustafa"
+    }
+   }
+  },
+  {
+   "texte": "The secretary's statement suggests the government will look at its own procedures, and not only at the failure of the system itself.",
+   "media": {
+    "video": "government building washington",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/29199226/12607241_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Natalia S"
+    }
+   }
+  },
+  {
+   "texte": "Travelers are asking whether it could happen again, especially at a busy time of year for holiday travel.",
+   "media": {
+    "video": "holiday travelers airport crowd",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34782556/14746092_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Emrul Kausar Emon"
+    }
+   }
+  },
+  {
+   "texte": "Do you feel confident flying this holiday season?",
+   "media": {
+    "video": "airport terminal planes grounded#1",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36800162/15594034_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Ramazan Ataş"
+    }
+   }
+  }
+ ]
+}

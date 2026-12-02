@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-03-mars-03",
+ "compte": "mars",
+ "titre": "Agatha Christie a disparu",
+ "format": "affaire racontée",
+ "angle": "affaire racontée",
+ "mise": "cadre",
+ "voix": "vivienne",
+ "etiquette": "Affaire vraie",
+ "legende": "Il y a exactement cent ans, la reine du mystère devenait elle-même un mystère. Vous croyez à sa perte de mémoire ? #agathachristie #mystere #affairevraie",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Agatha_Christie"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 3 décembre 1926, Agatha Christie quitte sa maison de l'Angleterre rurale en voiture, en pleine nuit, et on ne la revoit plus.",
+   "media": {
+    "wiki": "Agatha Christie",
+    "repli": "old car night road",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/29451053/12678032_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Mihman Duğanlı"
+    }
+   },
+   "gros": "1926"
+  },
+  {
+   "texte": "Le lendemain, on retrouve sa voiture abandonnée au bord d'un étang, les phares allumés, avec son manteau et son permis dedans.",
+   "media": {
+    "video": "foggy pond night",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/30364705/13014377_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 60,
+     "credit": "Pexels — David Saurik"
+    }
+   }
+  },
+  {
+   "texte": "Plus d'un millier de policiers, des avions et des centaines de bénévoles fouillent la campagne, et toute la presse du pays s'empare de l'affaire.",
+   "media": {
+    "wiki": "Agatha Christie",
+    "repli": "old newspaper headlines",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8558752/8558752-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Onze jours plus tard, un musicien de l'hôtel Swan Hydropathic, à Harrogate, la reconnaît sous le nom de Teresa Neele, du nom de la maîtresse de son mari.",
+   "media": {
+    "wiki": "Harrogate",
+    "repli": "victorian hotel exterior",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/30763147/13159173_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — Lindsey Mateo"
+    }
+   }
+  },
+  {
+   "texte": "Elle disait ne plus se souvenir de rien, et elle n'a jamais voulu s'expliquer, même dans son autobiographie.",
+   "media": {
+    "wiki": "Agatha Christie",
+    "repli": "old typewriter",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/27451031/12146751_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Furkan Elveren"
+    }
+   }
+  },
+  {
+   "texte": "Perte de mémoire, chagrin ou coup monté : à votre avis, qu'est-ce qui s'est vraiment passé ?",
+   "media": {
+    "video": "old typewriter mystery",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/27333682/12120309_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Furkan Elveren"
+    }
+   }
+  }
+ ]
+}

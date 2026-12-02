@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-03-absurdistan-03",
+ "compte": "absurdistan",
+ "titre": "Epstein : le Congrès force la publication",
+ "format": "actu du jour",
+ "angle": "actu du jour",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "L'actu",
+ "legende": "Le Congrès américain adopte une nouvelle loi pour forcer la publication des documents de l'affaire Epstein. Vous y croyez ? #actu #epstein #usa",
+ "sources": [
+  "https://www.franceinfo.fr/"
+ ],
+ "scenes": [
+  {
+   "texte": "Le Congrès américain a adopté une nouvelle loi pour forcer la publication de documents sur l'affaire Epstein, annonce franceinfo.",
+   "media": {
+    "video": "us capitol building",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/29549360/12719952_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Nika Navi"
+    }
+   },
+   "gros": "Epstein"
+  },
+  {
+   "texte": "Jeffrey Epstein, un financier américain, avait été arrêté en 2019 pour trafic sexuel de mineures, et il est mort en prison la même année.",
+   "media": {
+    "video": "prison corridor dark",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/30308829/12992572_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 4,
+     "credit": "Pexels — Ravi Kant"
+    }
+   }
+  },
+  {
+   "texte": "Depuis, l'affaire alimente des soupçons sur les puissants qui l'auraient fréquenté, et réclame de la transparence aux autorités.",
+   "media": {
+    "video": "newspaper stack headlines",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/10449873/10449873-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Deepa Godiawala"
+    }
+   }
+  },
+  {
+   "texte": "Le texte, voté à l'unanimité au Sénat, oblige le ministère de la Justice à rendre publics des dossiers jusqu'ici restés confidentiels.",
+   "media": {
+    "video": "senate chamber vote",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/1585622/1585622-hd_720_1280_30fps.mp4",
+     "type": "video",
+     "vdur": 21,
+     "credit": "Pexels — Salomé Renard"
+    }
+   }
+  },
+  {
+   "texte": "Il reste à voir ce qui sera réellement publié, et quand, car des informations sur des victimes pourraient être protégées.",
+   "media": {
+    "video": "documents folder files",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8135783/8135783-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — kaboompics"
+    }
+   }
+  },
+  {
+   "texte": "Selon vous, ces documents changeront-ils quelque chose, ou resteront-ils sans conséquences ?",
+   "media": {
+    "video": "us capitol building#1",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35288164/14950036_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 80,
+     "credit": "Pexels — Stephen Leonardi"
+    }
+   }
+  }
+ ]
+}

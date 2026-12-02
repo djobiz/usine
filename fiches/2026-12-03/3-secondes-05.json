@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-03-3-secondes-05",
+ "compte": "3-secondes",
+ "titre": "Le tableau le plus cher du monde",
+ "format": "record",
+ "angle": "record",
+ "mise": "journal",
+ "voix": "vivienne",
+ "etiquette": "Record",
+ "legende": "450 millions de dollars pour un seul tableau : le record absolu. Vous l'auriez acheté ? #record #davinci #art",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Salvator_Mundi_(Léonard_de_Vinci)"
+ ],
+ "scenes": [
+  {
+   "texte": "En novembre 2017, à New York, le Salvator Mundi de Léonard de Vinci est adjugé 450 millions de dollars, le prix le plus élevé jamais payé pour un tableau.",
+   "media": {
+    "wiki": "Salvator Mundi (Léonard de Vinci)",
+    "repli": "renaissance painting christ",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/41228869/17664602_1080_1920_32fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Lucía"
+    }
+   },
+   "gros": "450 M$"
+  },
+  {
+   "texte": "Le tableau avait été vendu seulement 1 175 livres en 1958, car on croyait alors qu'il s'agissait d'une copie.",
+   "media": {
+    "video": "art auction gavel",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8347848/8347848-hd_720_1366_30fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — ROMAN ODINTSOV"
+    }
+   }
+  },
+  {
+   "texte": "Après une restauration minutieuse, des experts ont conclu qu'il était de la main de Léonard, vers l'an 1500.",
+   "media": {
+    "video": "art restoration painting",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/27954738/12272376_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — Alyona Nagel"
+    }
+   }
+  },
+  {
+   "texte": "Il y a moins de vingt tableaux de Léonard de Vinci connus dans le monde, ce qui explique l'énorme prix.",
+   "media": {
+    "wiki": "Léonard de Vinci",
+    "repli": "renaissance painting museum",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/37273773/15790522_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Ludovic Delot"
+    }
+   }
+  },
+  {
+   "texte": "Son propriétaire actuel est discret, et on ignore même où il se trouve aujourd'hui.",
+   "media": {
+    "video": "art auction gavel#1",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34536748/14633437_1080_1920_50fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — khezez  | خزاز"
+    }
+   }
+  },
+  {
+   "texte": "Vous pensez qu'un tableau peut vraiment valoir autant ?",
+   "media": {
+    "video": "museum visitors painting",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7857475/7857475-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Greta Hoffman"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "id": "2026-12-03-snack-07",
+ "compte": "snack",
+ "titre": "Je pense, donc je suis",
+ "format": "idée de philo",
+ "angle": "idée de philo",
+ "mise": "journal",
+ "voix": "vivienne",
+ "etiquette": "Une idée, une bouchée",
+ "legende": "Une phrase de quatre mots qui change tout : et vous, de quoi êtes-vous sûr ? #descartes #philosophie #cogito",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Discours_de_la_méthode"
+ ],
+ "scenes": [
+  {
+   "texte": "En 1637, dans le Discours de la méthode, le philosophe René Descartes décide de douter de tout ce qu'il croyait savoir.",
+   "media": {
+    "wiki": "René Descartes",
+    "repli": "old study room candle"
+   },
+   "gros": "1637"
+  },
+  {
+   "texte": "Il se dit que ses sens peuvent le tromper, que ses rêves ressemblent à la réalité, et que même les mathématiques pourraient être une illusion.",
+   "media": {
+    "video": "person dreaming night"
+   }
+  },
+  {
+   "texte": "Mais il remarque une chose : même s'il se trompe sur tout, il doit exister pour pouvoir se tromper.",
+   "media": {
+    "video": "mirror reflection person"
+   }
+  },
+  {
+   "texte": "D'où sa formule célèbre, cogito, ergo sum, qui veut dire en latin : je pense, donc je suis.",
+   "media": {
+    "wiki": "René Descartes",
+    "repli": "old book latin"
+   }
+  },
+  {
+   "texte": "À partir de cette première certitude, il essaie de rebâtir toute la connaissance, comme on reconstruit une maison sur un sol solide.",
+   "media": {
+    "video": "construction foundation building"
+   }
+  },
+  {
+   "texte": "Et vous, quelle est la première chose dont vous êtes absolument certain ?",
+   "media": {
+    "video": "person thinking window"
+   }
+  }
+ ]
+}

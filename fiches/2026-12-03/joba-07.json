@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-03-joba-07",
+ "compte": "joba",
+ "titre": "Le krach de 1929",
+ "format": "crise financière",
+ "angle": "crise financière",
+ "mise": "journal",
+ "voix": "remy",
+ "etiquette": "L'argent",
+ "legende": "En quelques jours, la bourse de New York a perdu des milliards. Vous gardez votre sang-froid en cas de crise ? #krach1929 #bourse #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Krach_de_1929"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 29 octobre 1929, appelé le mardi noir, la bourse de New York s'effondre, et 16 millions d'actions changent de mains en une seule journée.",
+   "media": {
+    "wiki": "Krach de 1929",
+    "repli": "wall street 1929 crowd",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/27786373/12224377_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 22,
+     "credit": "Pexels — Zane Jimenez"
+    }
+   },
+   "gros": "1929"
+  },
+  {
+   "texte": "Pendant les années 1920, les Américains avaient acheté des actions à crédit, convaincus que les cours ne pouvaient que monter.",
+   "media": {
+    "wiki": "Wall Street",
+    "repli": "vintage stock ticker",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8667847/8667847-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 23,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Quand les prix ont commencé à baisser, tout le monde a voulu vendre en même temps, et les cours se sont écroulés.",
+   "media": {
+    "video": "wall street crowd old",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36107905/15312738_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Abdul Wali Khan"
+    }
+   }
+  },
+  {
+   "texte": "Les banques ont fait faillite, des millions d'Américains ont perdu leurs économies, et le chômage a dépassé 20 % dans les années suivantes.",
+   "media": {
+    "wiki": "Grande Dépression",
+    "repli": "great depression breadline",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/9484823/9484823-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Timur Weber"
+    }
+   }
+  },
+  {
+   "texte": "La crise s'est étendue à l'Europe, et elle a contribué à la montée des régimes autoritaires dans les années 1930.",
+   "media": {
+    "video": "old newspaper headline",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/4962798/4962798-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   }
+  },
+  {
+   "texte": "Vous pensez qu'une crise de cette ampleur pourrait encore arriver aujourd'hui ?",
+   "media": {
+    "video": "stock market down red#2",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/37684920/15977924_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Jakub Zerdzicki"
+    }
+   }
+  }
+ ]
+}

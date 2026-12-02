@@ -1,0 +1,90 @@
+{
+ "id": "2026-12-03-joba-05",
+ "compte": "joba",
+ "titre": "100 euros par mois pendant 30 ans",
+ "format": "épargne et intérêts",
+ "angle": "épargne et intérêts",
+ "mise": "plein",
+ "voix": "remy",
+ "etiquette": "L'argent",
+ "legende": "100 euros par mois, c'est 36 000 euros versés, mais pas 36 000 récupérés. Vous commencez quand ? #epargne #bourse #argent",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Intérêt_composé"
+ ],
+ "scenes": [
+  {
+   "texte": "Si vous placez 100 euros par mois pendant trente ans, vous aurez versé 36 000 euros, mais vous pourriez récupérer bien davantage.",
+   "media": {
+    "video": "piggy bank coins",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6282309/6282309-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Monstera Production"
+    }
+   },
+   "gros": "36 000 €"
+  },
+  {
+   "texte": "Avec un rendement moyen de 7 % par an, comme celui qu'on a souvent observé en bourse sur le long terme, ce capital monte à environ 122 000 euros.",
+   "media": {
+    "video": "stock chart screen",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35417493/15005769_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 22,
+     "credit": "Pexels — Jakub Zerdzicki"
+    }
+   }
+  },
+  {
+   "texte": "La différence, environ 86 000 euros, ce sont les intérêts composés : chaque année, vous gagnez des intérêts sur vos intérêts.",
+   "media": {
+    "video": "calculator coins desk",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34828872/14764400_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — Jakub Zerdzicki"
+    }
+   }
+  },
+  {
+   "texte": "Einstein aurait appelé ça la huitième merveille du monde, même s'il n'est pas sûr qu'il l'ait dit un jour.",
+   "media": {
+    "wiki": "Albert Einstein",
+    "repli": "old scientist blackboard",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/3825395/3825395-hd_720_1366_50fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Attention, ce rendement n'est pas garanti : la bourse peut baisser pendant des années, et il faut accepter cette incertitude.",
+   "media": {
+    "video": "stock market down red",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35606045/15089453_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Jakub Zerdzicki"
+    }
+   }
+  },
+  {
+   "texte": "Et vous, quel serait votre montant à mettre de côté chaque mois ?",
+   "media": {
+    "video": "piggy bank coins#1",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/3943961/3943961-hd_720_1366_50fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  }
+ ]
+}

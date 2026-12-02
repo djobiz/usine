@@ -1,0 +1,95 @@
+{
+ "id": "2026-12-03-heritier-06",
+ "compte": "heritier",
+ "titre": "Molière meurt sur scène… ou presque",
+ "format": "dernière nuit",
+ "angle": "dernière nuit",
+ "mise": "journal",
+ "voix": "remy",
+ "etiquette": "Grand destin",
+ "legende": "Il a fait rire jusqu'à son dernier souffle. Quelle comédie de Molière vous fait le plus rire ? #moliere #theatre #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Molière"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 17 février 1673, à Paris, Molière monte sur scène pour la quatrième représentation du Malade imaginaire, alors qu'il est vraiment malade.",
+   "media": {
+    "wiki": "Molière",
+    "repli": "old theatre stage candles",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/6899898/6899898-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 29,
+     "credit": "Pexels — cottonbro studio"
+    }
+   },
+   "gros": "1673"
+  },
+  {
+   "texte": "Il tousse, il a de la fièvre, ses amis le supplient d'annuler, mais il répond que cinquante ouvriers vivent de cette représentation.",
+   "media": {
+    "wiki": "Le Malade imaginaire",
+    "repli": "theatre curtain red",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/6899895/6899895-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Dans la pièce, il joue un hypocondriaque, et au moment de prononcer le mot juro, il est pris d'une convulsion, qu'il masque sous un rire forcé.",
+   "media": {
+    "wiki": "Molière",
+    "repli": "old theatre stage candles#1",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/6899950/6899950-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 41,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Le public croit à un trait de génie, mais Molière est ramené chez lui, rue de Richelieu, où il meurt quelques heures plus tard.",
+   "media": {
+    "wiki": "Molière",
+    "repli": "old paris street night",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/35113001/14875982_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Guillaume Boulanger"
+    }
+   }
+  },
+  {
+   "texte": "Comme les comédiens étaient mal vus de l'Église, il a eu droit à un enterrement de nuit, presque en cachette, sans cérémonie publique.",
+   "media": {
+    "wiki": "Cimetière du Père-Lachaise",
+    "repli": "old cemetery night",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34435183/14590427_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Helin Gezer"
+    }
+   }
+  },
+  {
+   "texte": "Aujourd'hui la Comédie-Française s'appelle la Maison de Molière : un beau retour de bâton, non ?",
+   "media": {
+    "wiki": "Comédie-Française",
+    "repli": "french theatre interior",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/6896047/6896047-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 28,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  }
+ ]
+}

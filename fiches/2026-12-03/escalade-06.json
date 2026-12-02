@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-03-escalade-06",
+ "compte": "escalade",
+ "titre": "Un gîte pour 6 dans l'Aude",
+ "format": "destination",
+ "angle": "destination",
+ "mise": "cadre",
+ "voix": "remy",
+ "etiquette": "CasaGiga",
+ "legende": "Un gîte pour 6 dans l'Aude, à partir de 67 euros par personne. Vous partiriez avec qui ? #casagiga #aude #gite",
+ "sources": [
+  "https://casagiga.com"
+ ],
+ "scenes": [
+  {
+   "texte": "Vous voulez partir à six, entre deux couples et un couple d'amis, mais vous ne voulez pas dormir dans trois chambres d'hôtel séparées.",
+   "media": {
+    "casagiga": 3766,
+    "i": 0,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3766_13ca83cef709d264.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3766"
+    }
+   },
+   "gros": "6"
+  },
+  {
+   "texte": "Ce gîte de l'Aude accueille six personnes, à partir de 67 euros par personne et par nuit.",
+   "media": {
+    "casagiga": 3766,
+    "i": 1,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3766_af1bcd3b2c5f0fec.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3766"
+    }
+   }
+  },
+  {
+   "texte": "Pour six personnes, la nuit revient à environ 400 euros pour tout le gîte, soit 67 euros chacun.",
+   "media": {
+    "casagiga": 3766,
+    "i": 2,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3766_a3d94874392db131.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3766"
+    }
+   }
+  },
+  {
+   "texte": "L'Aude, c'est le pays cathare, des châteaux perchés, la cité de Carcassonne, des vignes et un soleil très présent.",
+   "media": {
+    "casagiga": 3766,
+    "i": 3,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3766_2682027ad16d79fb.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3766"
+    }
+   }
+  },
+  {
+   "texte": "Le soir, vous cuisinez tous ensemble, vous mangez dehors si le temps le permet, et personne ne reste seul dans sa chambre.",
+   "media": {
+    "casagiga": 3766,
+    "i": 4,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3766_0d9a47fdf9b23ff2.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3766"
+    }
+   }
+  },
+  {
+   "texte": "Qui seraient vos cinq compagnons pour un week-end comme celui-là ?",
+   "media": {
+    "casagiga": 3766,
+    "i": 5,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3766_82ace5e41f5dab08.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3766"
+    }
+   }
+  }
+ ]
+}

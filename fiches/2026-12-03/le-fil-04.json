@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-03-le-fil-04",
+ "compte": "le-fil",
+ "titre": "Los Angeles braces for dangerous flooding",
+ "format": "US news explained",
+ "angle": "US news explained",
+ "mise": "plein",
+ "voix": "ava",
+ "etiquette": "Today in the US",
+ "legende": "Los Angeles is on alert for potentially deadly floods. If you live there, are you ready? #losangeles #flood #weather",
+ "sources": [
+  "https://www.france24.com/"
+ ],
+ "scenes": [
+  {
+   "texte": "Los Angeles is on alert for potentially deadly flooding, as a powerful storm moves in, reports France 24.",
+   "media": {
+    "video": "los angeles storm rain",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34764935/14738843_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 99,
+     "credit": "Pexels — Logan Voss"
+    }
+   },
+   "gros": "LA"
+  },
+  {
+   "texte": "Heavy rain falling on hillsides that burned in recent wildfires can trigger mudslides and debris flows, even from a short burst of storms.",
+   "media": {
+    "video": "hillside mudslide rain",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/40990804/17534069_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Rajesh rewired"
+    }
+   }
+  },
+  {
+   "texte": "City officials urge residents in flood-prone areas to be ready to move, and to avoid driving through flooded roads.",
+   "media": {
+    "video": "flooded road car",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/30894672/13208929_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Djimmer Koster"
+    }
+   }
+  },
+  {
+   "texte": "The National Weather Service uses flood watches and warnings, and a warning means that flooding is happening or about to happen.",
+   "media": {
+    "video": "weather radar storm map",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39623398/16890113_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Nicola Narracci"
+    }
+   }
+  },
+  {
+   "texte": "Crews are clearing storm drains and placing sandbags in neighborhoods most at risk.",
+   "media": {
+    "video": "sandbags flood prevention",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/29420097/12668022_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Doğan Alpaslan  Demir"
+    }
+   }
+  },
+  {
+   "texte": "If a storm like this hit your town, what is the first thing you would do?",
+   "media": {
+    "video": "los angeles storm rain#1",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34764932/14738705_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 49,
+     "credit": "Pexels — Logan Voss"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "id": "2026-12-03-tazilo-08",
+ "compte": "tazilo",
+ "titre": "Mansa Musa, the richest man ever",
+ "format": "history story",
+ "angle": "history story",
+ "mise": "plein",
+ "voix": "andrew",
+ "etiquette": "True History",
+ "legende": "He gave away so much gold that he crashed the price of it. How rich would you be? #history #mali #mansamusa",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Mansa_Musa"
+ ],
+ "scenes": [
+  {
+   "texte": "In 1324, Mansa Musa, the emperor of the West African empire of Mali, set out on a pilgrimage to Mecca with tens of thousands of followers and a huge amount of gold.",
+   "media": {
+    "wiki": "Mansa Musa",
+    "repli": "mali empire gold caravan"
+   },
+   "gros": "1324"
+  },
+  {
+   "texte": "Mali was one of the richest empires in the world, thanks to its gold mines and its control of the trade across the Sahara.",
+   "media": {
+    "video": "sahara desert caravan camels"
+   }
+  },
+  {
+   "texte": "When Musa reached Cairo, he gave away so much gold that its value fell for years, according to historians who wrote about it.",
+   "media": {
+    "wiki": "Cairo",
+    "repli": "cairo old city"
+   }
+  },
+  {
+   "texte": "Back home, he built mosques and a center of learning at Timbuktu, which became famous across the Islamic world and Europe.",
+   "media": {
+    "wiki": "Timbuktu",
+    "repli": "timbuktu mosque mud"
+   }
+  },
+  {
+   "texte": "Historians say his wealth is almost impossible to measure, but some have called him the richest person in history.",
+   "media": {
+    "video": "gold coins treasure"
+   }
+  },
+  {
+   "texte": "If you had wealth like his, what is the first thing you would build?",
+   "media": {
+    "video": "desert sunset caravan"
+   }
+  }
+ ]
+}

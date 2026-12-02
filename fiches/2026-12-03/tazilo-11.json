@@ -1,0 +1,55 @@
+{
+ "id": "2026-12-03-tazilo-11",
+ "compte": "tazilo",
+ "titre": "The Black Death arrives",
+ "format": "history story",
+ "angle": "history story",
+ "mise": "journal",
+ "voix": "ava",
+ "etiquette": "True History",
+ "legende": "In 1347, ships carrying sailors who were dying docked in Sicily. What followed changed Europe forever. #history #blackdeath #medieval",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Black_Death"
+ ],
+ "scenes": [
+  {
+   "texte": "In October 1347, twelve ships from the Black Sea docked at the port of Messina in Sicily, and most of the sailors on board were dead or dying.",
+   "media": {
+    "wiki": "Black Death",
+    "repli": "medieval ship port"
+   },
+   "gros": "1347"
+  },
+  {
+   "texte": "The sailors carried a disease later known as the plague, which spread through fleas on rats and sailed along trade routes.",
+   "media": {
+    "video": "medieval port city"
+   }
+  },
+  {
+   "texte": "In the next five years, it killed between a third and half of the people of Europe, which means tens of millions of people.",
+   "media": {
+    "video": "medieval village empty"
+   }
+  },
+  {
+   "texte": "Whole villages were abandoned, and there were so few workers left that peasants could demand higher wages for the first time.",
+   "media": {
+    "video": "medieval farm field"
+   }
+  },
+  {
+   "texte": "Over time, this shortage of labor helped weaken feudalism, and some historians link it to the beginning of the Renaissance.",
+   "media": {
+    "wiki": "Renaissance",
+    "repli": "florence renaissance architecture"
+   }
+  },
+  {
+   "texte": "Do you think a pandemic could change society that much again today?",
+   "media": {
+    "video": "medieval port city#1"
+   }
+  }
+ ]
+}

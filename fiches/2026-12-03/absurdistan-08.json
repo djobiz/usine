@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-03-absurdistan-08",
+ "compte": "absurdistan",
+ "titre": "La BRED frappée par une cyberattaque",
+ "format": "actu du jour",
+ "angle": "actu du jour",
+ "mise": "plein",
+ "voix": "remy",
+ "etiquette": "L'actu",
+ "legende": "La BRED Banque Populaire a subi une cyberattaque, selon Les Échos. Comment protéger vos données ? #actu #cyberattaque #banque",
+ "sources": [
+  "https://www.lesechos.fr/"
+ ],
+ "scenes": [
+  {
+   "texte": "La BRED Banque Populaire a été frappée par une cyberattaque, annonce Les Échos, qui n'a pas détaillé l'ampleur exacte des dégâts.",
+   "media": {
+    "video": "hacker computer screen code",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5377683/5377683-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 30,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   },
+   "gros": "BRED"
+  },
+  {
+   "texte": "Ce type d'attaque cherche souvent à bloquer des systèmes ou à voler des données, pour demander ensuite de l'argent à la victime.",
+   "media": {
+    "video": "computer code green screen",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/33315117/14188163_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Jakub Zerdzicki"
+    }
+   }
+  },
+  {
+   "texte": "Quand une banque est touchée, ses clients doivent surveiller leurs comptes, et se méfier des mails ou des SMS qui prétendent venir d'elle.",
+   "media": {
+    "video": "smartphone message alert",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7822022/7822022-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  },
+  {
+   "texte": "En règle générale, une banque ne vous demandera jamais votre code confidentiel ni votre mot de passe par message ou par téléphone.",
+   "media": {
+    "video": "bank card hand",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6650781/6650781-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Anna Shvets"
+    }
+   }
+  },
+  {
+   "texte": "Les détails de l'incident restent à confirmer, et les enquêteurs doivent encore déterminer ce qui a été touché.",
+   "media": {
+    "video": "server room cables",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39918565/17032444_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Nothing Ahead"
+    }
+   }
+  },
+  {
+   "texte": "Vous avez déjà reçu un faux message d'une banque, et comment avez-vous réagi ?",
+   "media": {
+    "video": "hacker computer screen code#1",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8720746/8720746-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 33,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  }
+ ]
+}

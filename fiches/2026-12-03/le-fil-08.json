@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-03-le-fil-08",
+ "compte": "le-fil",
+ "titre": "Iowa Army plant: no lead contamination",
+ "format": "US news explained",
+ "angle": "US news explained",
+ "mise": "plein",
+ "voix": "ava",
+ "etiquette": "Today in the US",
+ "legende": "Independent scientists say they found no lead contamination after the Iowa Army blast. Do you trust the findings? #iowa #news #science",
+ "sources": [
+  "https://www.nytimes.com/"
+ ],
+ "scenes": [
+  {
+   "texte": "Independent scientists have found no lead contamination after a blast at an Army plant in Iowa, reports The New York Times.",
+   "media": {
+    "video": "industrial plant smoke iowa",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/10967336/10967336-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Vladimir  Gladkov"
+    }
+   },
+   "gros": "Iowa"
+  },
+  {
+   "texte": "People living near the site had worried that a cloud of smoke might have carried lead, a metal that is especially dangerous for children.",
+   "media": {
+    "video": "smoke cloud sky town",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36880755/15623379_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 38,
+     "credit": "Pexels — Matthias Groeneveld"
+    }
+   }
+  },
+  {
+   "texte": "To check, the scientists collected samples of soil and dust from the area, and tested them in an independent laboratory.",
+   "media": {
+    "video": "soil sample laboratory",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8852736/8852736-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Mikhail Nilov"
+    }
+   }
+  },
+  {
+   "texte": "Their results found no sign of lead contamination, but residents are still asking for more testing over time.",
+   "media": {
+    "video": "scientist lab testing",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8852384/8852384-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Mikhail Nilov"
+    }
+   }
+  },
+  {
+   "texte": "The investigation into what caused the blast continues, and the Army has promised to share more information.",
+   "media": {
+    "video": "military base gate",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/40721084/17394997_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Hoàng Thanh Hòa"
+    }
+   }
+  },
+  {
+   "texte": "When something like this happens near you, who do you trust to tell you the truth?",
+   "media": {
+    "video": "industrial plant smoke iowa#1",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/33122065/14117628_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — Matthias Groeneveld"
+    }
+   }
+  }
+ ]
+}

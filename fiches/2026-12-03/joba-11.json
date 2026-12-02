@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-03-joba-11",
+ "compte": "joba",
+ "titre": "1083 en redressement judiciaire",
+ "format": "actu économie",
+ "angle": "actu économie",
+ "mise": "plein",
+ "voix": "remy",
+ "etiquette": "L'argent",
+ "legende": "Une marque de jean made in France en difficulté : un vrai coup dur. Vous achetez français, vous ? #1083 #madeinfrance #economie",
+ "sources": [
+  "https://www.ledauphine.com/"
+ ],
+ "scenes": [
+  {
+   "texte": "La marque de jean français 1083 a été placée en redressement judiciaire, selon Le Dauphiné Libéré, une nouvelle qui touche toute l'industrie du made in France.",
+   "media": {
+    "video": "jeans denim fabric",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6764158/6764158-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — cottonbro studio"
+    }
+   },
+   "gros": "1083"
+  },
+  {
+   "texte": "Son nom vient du nombre de kilomètres qui séparent les deux points les plus éloignés de l'Hexagone, et la marque voulait fabriquer au plus près.",
+   "media": {
+    "video": "france map drawing",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7431504/7431504-hd_720_1366_30fps.mp4",
+     "type": "video",
+     "vdur": 30,
+     "credit": "Pexels — Monstera Production"
+    }
+   }
+  },
+  {
+   "texte": "Le fondateur, Thomas Huriez, a résumé la situation en disant : ce n'est ni la honte, ni la mort.",
+   "media": {
+    "video": "denim jeans factory",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/4440961/4440961-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Polina Tankilevitch"
+    }
+   }
+  },
+  {
+   "texte": "Un redressement judiciaire ne veut pas dire la fin : l'entreprise continue à travailler, tandis qu'un tribunal cherche un plan de sauvetage.",
+   "media": {
+    "video": "courthouse building",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/19543875/19543875-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Eric Skaggs"
+    }
+   }
+  },
+  {
+   "texte": "Produire en France coûte plus cher, et beaucoup de consommateurs hésitent à payer plus pour un jean fabriqué à côté de chez eux.",
+   "media": {
+    "video": "jeans denim fabric#1",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6764154/6764154-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 41,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Combien seriez-vous prêt à payer en plus pour un jean fabriqué en France ?",
+   "media": {
+    "video": "clothes shop jeans",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5947622/5947622-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Ivan S"
+    }
+   }
+  }
+ ]
+}

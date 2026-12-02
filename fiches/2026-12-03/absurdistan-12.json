@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-03-absurdistan-12",
+ "compte": "absurdistan",
+ "titre": "Les taux d'emprunt à 4 %",
+ "format": "actu du jour",
+ "angle": "actu du jour",
+ "mise": "plein",
+ "voix": "remy",
+ "etiquette": "L'actu",
+ "legende": "Les taux d'emprunt immobilier atteignent 4 % et les ventes chutent. Vous achetez ou vous attendez ? #actu #immobilier #taux",
+ "sources": [
+  "https://www.franceinfo.fr/"
+ ],
+ "scenes": [
+  {
+   "texte": "Les taux d'emprunt immobilier atteignent 4 % et le nombre de ventes chute, selon franceinfo, ce qui complique les projets de nombreux ménages.",
+   "media": {
+    "video": "house keys real estate",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8293116/8293116-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   },
+   "gros": "4 %"
+  },
+  {
+   "texte": "Un point de taux en plus peut représenter des dizaines d'euros de mensualité supplémentaires sur un prêt de plusieurs centaines de milliers d'euros.",
+   "media": {
+    "video": "calculator coins desk",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8869996/8869996-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — MART  PRODUCTION"
+    }
+   }
+  },
+  {
+   "texte": "Résultat, beaucoup de candidats à l'achat renoncent, ou réduisent leur budget, et les agences immobilières voient les visites baisser.",
+   "media": {
+    "video": "for sale sign house",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8293132/8293132-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  },
+  {
+   "texte": "Les prix, eux, ne baissent pas toujours aussi vite que les ventes, ce qui coince le marché dans certaines villes.",
+   "media": {
+    "video": "apartment building street",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6047750/6047750-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 22,
+     "credit": "Pexels — Anna Shvets"
+    }
+   }
+  },
+  {
+   "texte": "Les professionnels attendent une éventuelle détente des taux avant de relancer le marché, mais personne ne sait quand.",
+   "media": {
+    "video": "bank building finance",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/29587248/12735338_1080_1920_16fps.mp4",
+     "type": "video",
+     "vdur": 56,
+     "credit": "Pexels — SHOX ART"
+    }
+   }
+  },
+  {
+   "texte": "Dans votre cas, vous préféreriez acheter maintenant, ou attendre une baisse ?",
+   "media": {
+    "video": "house keys real estate#1",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7578277/7578277-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Kindel Media"
+    }
+   }
+  }
+ ]
+}

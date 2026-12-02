@@ -1,0 +1,55 @@
+{
+ "id": "2026-12-03-snack-08",
+ "compte": "snack",
+ "titre": "Épictète : ce qui dépend de nous",
+ "format": "idée de philo",
+ "angle": "idée de philo",
+ "mise": "journal",
+ "voix": "remy",
+ "etiquette": "Une idée, une bouchée",
+ "legende": "Un ancien esclave qui explique comment ne plus s'inquiéter. Qu'est-ce qui dépend de vous aujourd'hui ? #epictete #stoicisme #philosophie",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Épictète"
+ ],
+ "scenes": [
+  {
+   "texte": "Épictète est né esclave, vers l'an 50, en Phrygie, dans l'actuelle Turquie, et il boitait à cause d'une blessure causée par son maître.",
+   "media": {
+    "wiki": "Épictète",
+    "repli": "ancient greek ruins"
+   },
+   "gros": "50"
+  },
+  {
+   "texte": "Après avoir été libéré, il enseigne la philosophie à Rome, puis en Grèce, où ses élèves notent ses paroles dans un livre, le Manuel.",
+   "media": {
+    "wiki": "Manuel d'Épictète",
+    "repli": "ancient scroll papyrus"
+   }
+  },
+  {
+   "texte": "Son idée centrale est simple : certaines choses dépendent de nous, comme nos opinions et nos actes, d'autres non, comme la météo ou le regard des autres.",
+   "media": {
+    "video": "cloudy sky rain window"
+   }
+  },
+  {
+   "texte": "Il conseille de se concentrer sur ce qu'on peut changer, et d'accepter le reste avec calme, sans s'épuiser en colère.",
+   "media": {
+    "video": "person calm sea shore"
+   }
+  },
+  {
+   "texte": "Un exemple : si vous êtes coincé dans un embouteillage, vous ne pouvez pas faire disparaître les voitures, mais vous pouvez choisir comment réagir.",
+   "media": {
+    "video": "traffic jam car"
+   }
+  },
+  {
+   "texte": "Dans votre journée, qu'est-ce qui vous énerve et qui ne dépend pas de vous ?",
+   "media": {
+    "video": "person calm sea shore#1"
+   }
+  }
+ ]
+}

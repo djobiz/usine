@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-03-absurdistan-15",
+ "compte": "absurdistan",
+ "titre": "Les réserves de gaz s'épuisent vite",
+ "format": "actu du jour",
+ "angle": "actu du jour",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "L'actu",
+ "legende": "Les réserves européennes de gaz se vident au rythme le plus rapide depuis dix ans. Votre chauffage vous inquiète ? #actu #gaz #hiver",
+ "sources": [
+  "https://www.orange.fr/"
+ ],
+ "scenes": [
+  {
+   "texte": "Les réserves européennes de gaz se vident au rythme le plus rapide depuis dix ans, d'après Orange Actualités, alors que l'hiver commence à peine.",
+   "media": {
+    "video": "gas storage tank industrial",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/31580934/13458468_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Nicoló Monterotondo"
+    }
+   },
+   "gros": "10 ans"
+  },
+  {
+   "texte": "L'Europe stocke du gaz à la fin de l'été dans de grandes cavités souterraines, pour ne pas manquer pendant les mois froids.",
+   "media": {
+    "video": "underground pipe industrial",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/40197522/17173489_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 29,
+     "credit": "Pexels — Messiedo Xadinho"
+    }
+   }
+  },
+  {
+   "texte": "Quand les stocks baissent plus vite que prévu, les marchés s'inquiètent, et les prix du gaz peuvent grimper rapidement.",
+   "media": {
+    "video": "stock chart screen",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/37676204/15972793_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Jakub Zerdzicki"
+    }
+   }
+  },
+  {
+   "texte": "Pour les ménages, cela peut se traduire par des factures plus élevées, surtout pour ceux qui se chauffent au gaz.",
+   "media": {
+    "video": "heating radiator home",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6374173/6374173-hd_720_1366_30fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — KATRIN  BOLOVTSOVA"
+    }
+   }
+  },
+  {
+   "texte": "Les autorités rappellent que baisser le chauffage d'un degré permet d'économiser environ 7 % d'énergie.",
+   "media": {
+    "video": "thermostat wall hand",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6353472/6353472-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 21,
+     "credit": "Pexels — Anete Lusina"
+    }
+   }
+  },
+  {
+   "texte": "Vous avez déjà baissé votre chauffage cet hiver, pour économiser ?",
+   "media": {
+    "video": "gas storage tank industrial#1",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39009970/16599313_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — Okan DEMİRCAN"
+    }
+   }
+  }
+ ]
+}

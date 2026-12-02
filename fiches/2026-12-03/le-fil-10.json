@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-03-le-fil-10",
+ "compte": "le-fil",
+ "titre": "What Modi's parliament plan could mean",
+ "format": "US news explained",
+ "angle": "US news explained",
+ "mise": "plein",
+ "voix": "ava",
+ "etiquette": "Today in the US",
+ "legende": "India wants a bigger Parliament and redrawn districts. Why does that matter? #india #modi #news",
+ "sources": [
+  "https://www.npr.org/"
+ ],
+ "scenes": [
+  {
+   "texte": "India's Prime Minister Narendra Modi has a plan for a bigger Parliament and redrawn districts, reports NPR.",
+   "media": {
+    "video": "india parliament building delhi",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/20006775/20006775-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 32,
+     "credit": "Pexels — Nitin Khajotia"
+    }
+   },
+   "gros": "India"
+  },
+  {
+   "texte": "India is the world's most populous country, with more than 1.4 billion people, and its lower house has had about 543 seats for decades.",
+   "media": {
+    "video": "india crowd street city",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35040035/14843139_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — md Jahangir alam"
+    }
+   }
+  },
+  {
+   "texte": "Redrawing districts, a process called delimitation, would change how many seats each state gets, based on population.",
+   "media": {
+    "video": "india map states",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8829606/8829606-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Lara Jameson"
+    }
+   }
+  },
+  {
+   "texte": "Southern states, which have slowed their population growth, worry they could lose influence compared to the more populous north.",
+   "media": {
+    "video": "southern india city",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/41139176/17615892_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 24,
+     "credit": "Pexels — Arshad Ahamed"
+    }
+   }
+  },
+  {
+   "texte": "Supporters say the change is needed to represent a larger population fairly, while critics see a risk to the balance between regions.",
+   "media": {
+    "video": "india voting election",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5925171/5925171-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Sora Shimazaki"
+    }
+   }
+  },
+  {
+   "texte": "When a country grows, how do you think it should decide who gets more power?",
+   "media": {
+    "video": "india parliament building delhi#1",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35112206/14875274_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — md Jahangir alam"
+    }
+   }
+  }
+ ]
+}

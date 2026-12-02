@@ -1,0 +1,55 @@
+{
+ "id": "2026-12-03-tazilo-05",
+ "compte": "tazilo",
+ "titre": "Hannibal crosses the Alps",
+ "format": "history story",
+ "angle": "history story",
+ "mise": "plein",
+ "voix": "ava",
+ "etiquette": "True History",
+ "legende": "Hannibal marched elephants over the Alps to attack Rome. Would you have followed him? #history #hannibal #rome",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Hannibal"
+ ],
+ "scenes": [
+  {
+   "texte": "In the fall of 218 BC, the Carthaginian general Hannibal led around 30,000 soldiers and 37 war elephants over the Alps, to attack Rome from the north.",
+   "media": {
+    "wiki": "Hannibal",
+    "repli": "alps snow mountains army"
+   },
+   "gros": "218 BC"
+  },
+  {
+   "texte": "Rome expected him to come by sea, and had its forces waiting for him in the wrong place.",
+   "media": {
+    "video": "ancient roman army"
+   }
+  },
+  {
+   "texte": "The mountain passes were icy and steep, and local tribes attacked his men from above, rolling rocks onto the narrow paths.",
+   "media": {
+    "video": "alps snow mountain pass"
+   }
+  },
+  {
+   "texte": "He lost many men to the cold and the fighting, and when he reached Italy he had about half of his army and only a few elephants left.",
+   "media": {
+    "video": "elephant snow"
+   }
+  },
+  {
+   "texte": "Even so, he won a series of huge victories, including the Battle of Cannae in 216 BC, where he destroyed a Roman army twice his size.",
+   "media": {
+    "wiki": "Battle of Cannae",
+    "repli": "ancient battle ancient roman"
+   }
+  },
+  {
+   "texte": "Rome survived and eventually won the war: do you think he made a mistake by not attacking the city itself?",
+   "media": {
+    "video": "rome colosseum sunset"
+   }
+  }
+ ]
+}

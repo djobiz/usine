@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-03-joba-10",
+ "compte": "joba",
+ "titre": "La Patek à 31 millions",
+ "format": "luxe et montres",
+ "angle": "luxe et montres",
+ "mise": "cadre",
+ "voix": "vivienne",
+ "etiquette": "L'argent",
+ "legende": "La montre la plus compliquée du monde a été vendue 31 millions de francs suisses. Elle vous fait rêver ? #patekphilippe #montres #luxe",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Patek_Philippe"
+ ],
+ "scenes": [
+  {
+   "texte": "En novembre 2019, à Genève, une Patek Philippe Grandmaster Chime a été adjugée pour 31 millions de francs suisses, un record pour une montre-bracelet.",
+   "media": {
+    "video": "luxury watch mechanism",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35590899/15082543_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — Hassan Abid"
+    }
+   },
+   "gros": "31 M CHF"
+  },
+  {
+   "texte": "Cette pièce unique, réalisée pour une vente de charité, rassemble vingt complications mécaniques, c'est-à-dire vingt fonctions horlogères.",
+   "media": {
+    "wiki": "Patek Philippe",
+    "repli": "swiss watchmaker workshop",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8321909/8321909-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 44,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   }
+  },
+  {
+   "texte": "Elle sonne l'heure avec des carillons, affiche un calendrier perpétuel, et son mécanisme compte plus de 1 300 pièces.",
+   "media": {
+    "video": "watch mechanism gears closeup",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8322145/8322145-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   }
+  },
+  {
+   "texte": "Patek Philippe a été fondée à Genève en 1839, et ses montres sont devenues un placement pour les collectionneurs.",
+   "media": {
+    "wiki": "Genève",
+    "repli": "geneva lake city",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/15879997/15879997-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Evgenij Mikhailov"
+    }
+   }
+  },
+  {
+   "texte": "Chaque montre se fabrique à la main, et une seule peut demander plusieurs années de travail.",
+   "media": {
+    "video": "watchmaker workshop",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8322202/8322202-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   }
+  },
+  {
+   "texte": "Vous préféreriez une montre unique à 31 millions, ou une belle maison ?",
+   "media": {
+    "video": "luxury watch mechanism#1",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/12976047/12976047-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Quang Viet Nguyen"
+    }
+   }
+  }
+ ]
+}

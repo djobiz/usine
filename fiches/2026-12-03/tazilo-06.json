@@ -1,0 +1,55 @@
+{
+ "id": "2026-12-03-tazilo-06",
+ "compte": "tazilo",
+ "titre": "Apollo 13: a successful failure",
+ "format": "history story",
+ "angle": "history story",
+ "mise": "plein",
+ "voix": "andrew",
+ "etiquette": "True History",
+ "legende": "Three astronauts, one broken spacecraft, and a miracle. Could you have kept your cool? #history #apollo13 #nasa",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Apollo_13"
+ ],
+ "scenes": [
+  {
+   "texte": "On April 13, 1970, about 200,000 miles from Earth, an oxygen tank exploded on the spacecraft Apollo 13, and three astronauts suddenly faced a fight for survival.",
+   "media": {
+    "wiki": "Apollo 13",
+    "repli": "apollo spacecraft space"
+   },
+   "gros": "1970"
+  },
+  {
+   "texte": "Jim Lovell, Jack Swigert and Fred Haise had been on their way to the Moon, and they had to abandon their plan to land.",
+   "media": {
+    "wiki": "Jim Lovell",
+    "repli": "astronauts nasa 1970"
+   }
+  },
+  {
+   "texte": "They moved into the lunar module, a tiny craft built for two men for two days, and used it as a lifeboat for four days.",
+   "media": {
+    "video": "lunar module spacecraft"
+   }
+  },
+  {
+   "texte": "On the ground, engineers in Houston had to invent a way to fit a square air filter into a round hole, using only the items the astronauts had on board.",
+   "media": {
+    "video": "mission control nasa vintage"
+   }
+  },
+  {
+   "texte": "On April 17, the capsule splashed down safely in the Pacific, and the whole world watched the astronauts come home alive.",
+   "media": {
+    "video": "ocean splashdown capsule"
+   }
+  },
+  {
+   "texte": "Would you have stayed calm in a situation like that, in space, so far from home?",
+   "media": {
+    "video": "earth from space"
+   }
+  }
+ ]
+}

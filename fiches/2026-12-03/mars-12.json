@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-03-mars-12",
+ "compte": "mars",
+ "titre": "L'homme de Somerton",
+ "format": "affaire racontée",
+ "angle": "affaire racontée",
+ "mise": "plein",
+ "voix": "remy",
+ "etiquette": "Affaire vraie",
+ "legende": "Un inconnu sur une plage, un bout de papier avec deux mots persans. Vous le croyez espion ? #somerton #mystere #affairevraie",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Homme_de_Somerton"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 1er décembre 1948, à Adélaïde, en Australie, on retrouve un homme mort sur la plage de Somerton, en costume, cravate et chaussures cirées.",
+   "media": {
+    "video": "beach morning empty adelaide",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36738347/15569492_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — David Pickup |  Advertising & Marketing  🇬🇧"
+    }
+   },
+   "gros": "1948"
+  },
+  {
+   "texte": "Il n'avait ni portefeuille ni papiers, et toutes les étiquettes de ses vêtements avaient été soigneusement coupées.",
+   "media": {
+    "wiki": "Homme de Somerton",
+    "repli": "vintage suit shoes",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8718609/8718609-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Ron Lach"
+    }
+   }
+  },
+  {
+   "texte": "Dans une poche, la police trouve un petit bout de papier, arraché d'un livre, avec ces mots persans : Tamam Shud, qui signifie c'est fini.",
+   "media": {
+    "wiki": "Tamam Shud",
+    "repli": "old book paper torn",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/7235113/7235113-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Artem Podrez"
+    }
+   }
+  },
+  {
+   "texte": "Le livre d'où il venait, un recueil de poèmes persans, porte au dos un code que personne n'a jamais réussi à déchiffrer.",
+   "media": {
+    "wiki": "Rubaiyat of Omar Khayyam",
+    "repli": "old poetry book",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/27375353/12127668_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Furkan Elveren"
+    }
+   }
+  },
+  {
+   "texte": "Plus de soixante-dix ans plus tard, son identité a été avancée par des chercheurs, mais l'affaire n'est toujours pas close.",
+   "media": {
+    "video": "detective evidence board",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8369880/8369880-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 50,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Pour vous, c'était un espion de la guerre froide, ou un amoureux déçu ?",
+   "media": {
+    "video": "beach waves night",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/19683564/19683564-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 50,
+     "credit": "Pexels — Antje Urban"
+    }
+   }
+  }
+ ]
+}

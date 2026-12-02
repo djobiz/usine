@@ -1,0 +1,88 @@
+{
+ "id": "2026-12-03-nocturne-02",
+ "compte": "nocturne",
+ "titre": "Une journée plus longue qu'une année",
+ "format": "fait étonnant",
+ "angle": "fait étonnant",
+ "mise": "plein",
+ "voix": "remy",
+ "etiquette": "Le saviez-vous",
+ "legende": "Sur Vénus, le jour dure plus longtemps que l'année. Vous voudriez y passer vos vacances ? #venus #espace #science",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Vénus_(planète)"
+ ],
+ "scenes": [
+  {
+   "texte": "Sur Vénus, une journée entière, du lever au lever du soleil, dure plus longtemps qu'une année complète sur la même planète.",
+   "media": {
+    "video": "venus planet space",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/37723918/15998994_1080_1920_29fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Earth Photart"
+    }
+   },
+   "gros": "243"
+  },
+  {
+   "texte": "Vénus tourne très lentement sur elle-même : il lui faut environ 243 jours terrestres pour faire un seul tour.",
+   "media": {
+    "photo": "venus planet clouds",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/15917104/pexels-photo-15917104.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Dee Onederer"
+    }
+   }
+  },
+  {
+   "texte": "Pourtant, elle fait le tour du Soleil en seulement 225 jours terrestres, donc son année est plus courte que son jour.",
+   "media": {
+    "video": "planet orbit sun",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/20349219/20349219-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Iceberg San"
+    }
+   }
+  },
+  {
+   "texte": "Et en plus, elle tourne à l'envers par rapport à presque toutes les autres planètes, si bien que le Soleil s'y lève à l'ouest.",
+   "media": {
+    "video": "sunrise horizon space",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35965013/15247894_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 45,
+     "credit": "Pexels — Matthias Groeneveld"
+    }
+   }
+  },
+  {
+   "texte": "Sa surface atteint environ 460 degrés, assez chaud pour faire fondre le plomb, et les nuages sont faits d'acide sulfurique.",
+   "media": {
+    "video": "volcano lava glow",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/9340000/9340000-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Marina Leonova"
+    }
+   }
+  },
+  {
+   "texte": "Vous préférez visiter Vénus ou Mars, malgré tout ?",
+   "media": {
+    "video": "venus planet space#1",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/18226789/18226789-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — ren lavsad"
+    }
+   }
+  }
+ ]
+}

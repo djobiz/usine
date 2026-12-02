@@ -1,0 +1,94 @@
+{
+ "id": "2026-12-03-heritier-07",
+ "compte": "heritier",
+ "titre": "Coco Chanel, une vie au Ritz",
+ "format": "grand destin",
+ "angle": "grand destin",
+ "mise": "journal",
+ "voix": "vivienne",
+ "etiquette": "Grand destin",
+ "legende": "Orpheline à douze ans, reine de la mode à quarante : Chanel a écrit toute seule sa légende. Vous la portez, vous, la petite robe noire ? #chanel #mode #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Coco_Chanel"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 10 janvier 1971, Coco Chanel s'éteint à 87 ans dans sa chambre de l'hôtel Ritz, à Paris, où elle vivait depuis plus de trente ans.",
+   "media": {
+    "wiki": "Coco Chanel",
+    "repli": "ritz paris hotel",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/18284447/18284447-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Thao Huynh Vo"
+    }
+   },
+   "gros": "1971"
+  },
+  {
+   "texte": "Elle était née dans la pauvreté, avait grandi dans un orphelinat à Aubazine, et y avait appris à coudre avec les religieuses.",
+   "media": {
+    "wiki": "Abbaye d'Aubazine",
+    "repli": "old stone abbey",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/29372892/12654312_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 44,
+     "credit": "Pexels — David Pickup |  Advertising & Marketing  🇬🇧"
+    }
+   }
+  },
+  {
+   "texte": "En 1910, elle ouvre sa première boutique de chapeaux à Paris, puis libère les femmes du corset avec des tenues simples, en jersey.",
+   "media": {
+    "wiki": "Coco Chanel",
+    "repli": "vintage fashion atelier",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8516600/8516600-hd_720_1366_24fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Yaroslav Shuraev"
+    }
+   }
+  },
+  {
+   "texte": "Elle invente la petite robe noire en 1926 et lance le Chanel N° 5 en 1921, un parfum qui se vend encore partout dans le monde.",
+   "media": {
+    "wiki": "Chanel No. 5",
+    "repli": "perfume bottle luxury",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8447672/8447672-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — MART  PRODUCTION"
+    }
+   }
+  },
+  {
+   "texte": "Le dimanche de sa mort, un jour où la maison était fermée, elle a dit à sa femme de chambre qu'on meurt ainsi.",
+   "media": {
+    "wiki": "Coco Chanel",
+    "repli": "ritz paris hotel#1",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/32382192/13812145_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Nelemson G"
+    }
+   }
+  },
+  {
+   "texte": "Vous pensez qu'on peut encore réussir comme elle, en partant de rien ?",
+   "media": {
+    "video": "fashion model runway",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/19862866/19862866-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 48,
+     "credit": "Pexels — Bubble Media"
+    }
+   }
+  }
+ ]
+}

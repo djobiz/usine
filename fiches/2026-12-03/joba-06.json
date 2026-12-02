@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-03-joba-06",
+ "compte": "joba",
+ "titre": "La tulipomanie de 1637",
+ "format": "bulle historique",
+ "angle": "bulle historique",
+ "mise": "journal",
+ "voix": "vivienne",
+ "etiquette": "L'argent",
+ "legende": "Un oignon de fleur vendu au prix d'une maison, c'est la première bulle de l'histoire. Vous pensez qu'on recommence ? #tulipe #bulle #finance",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Tulipomanie"
+ ],
+ "scenes": [
+  {
+   "texte": "En février 1637, à Amsterdam, un bulbe de tulipe pouvait se vendre plus cher qu'une maison, selon les chroniques de l'époque.",
+   "media": {
+    "video": "tulip field colorful",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/16681540/16681540-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 42,
+     "credit": "Pexels — Matthias Groeneveld"
+    }
+   },
+   "gros": "1637"
+  },
+  {
+   "texte": "Les Pays-Bas étaient alors le pays le plus riche d'Europe, et les tulipes, importées de l'Empire ottoman, étaient devenues un symbole de statut.",
+   "media": {
+    "wiki": "Tulipomanie",
+    "repli": "amsterdam old canal",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34704500/14709971_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Karography"
+    }
+   }
+  },
+  {
+   "texte": "Des marchands s'échangeaient des contrats sur des bulbes encore enfouis sous terre, et les prix montaient de semaine en semaine.",
+   "media": {
+    "wiki": "Tulipomanie",
+    "repli": "old tavern merchants",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/41044356/17564470_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Ninety Seven Years"
+    }
+   }
+  },
+  {
+   "texte": "Début février 1637, lors d'une vente à Haarlem, les acheteurs ne sont plus venus, et les prix se sont effondrés d'un coup.",
+   "media": {
+    "video": "tulip field colorful#1",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/24801671/11896990_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 58,
+     "credit": "Pexels — Matthias Groeneveld"
+    }
+   }
+  },
+  {
+   "texte": "Certains historiens pensent que cette crise a été exagérée après coup, et qu'elle a touché surtout quelques spéculateurs.",
+   "media": {
+    "video": "old dutch painting",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/30581252/13096543_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 24,
+     "credit": "Pexels — Tamas Babai"
+    }
+   }
+  },
+  {
+   "texte": "Aujourd'hui, vous voyez des bulles comparables : dans la crypto, l'immobilier, ou ailleurs ?",
+   "media": {
+    "video": "stock market down red#1",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6120121/6120121-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Nataliya Vaitkevich"
+    }
+   }
+  }
+ ]
+}

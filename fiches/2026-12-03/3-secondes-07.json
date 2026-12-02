@@ -1,0 +1,88 @@
+{
+ "id": "2026-12-03-3-secondes-07",
+ "compte": "3-secondes",
+ "titre": "Le sommet le plus haut du monde",
+ "format": "record",
+ "angle": "record",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "Record",
+ "legende": "8 849 mètres au-dessus de la mer : vous monteriez ? #record #everest #montagne",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Everest"
+ ],
+ "scenes": [
+  {
+   "texte": "L'Everest, à la frontière du Népal et du Tibet, culmine à 8 849 mètres, selon la mesure officielle de 2020, et c'est le plus haut sommet du monde.",
+   "media": {
+    "photo": "mount everest peak",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/33328810/pexels-photo-33328810.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Nepal Visuals"
+    }
+   },
+   "gros": "8 849 m"
+  },
+  {
+   "texte": "Le 29 mai 1953, le Néo-Zélandais Edmund Hillary et le Népalais Tenzing Norgay sont les premiers à atteindre le sommet.",
+   "media": {
+    "wiki": "Edmund Hillary",
+    "repli": "everest summit climbers",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/32693345/13938114_1080_1918_30fps.mp4",
+     "type": "video",
+     "vdur": 52,
+     "credit": "Pexels — Alex Chasiguano"
+    }
+   }
+  },
+  {
+   "texte": "À cette altitude, l'air contient environ trois fois moins d'oxygène qu'au niveau de la mer, et beaucoup d'alpinistes utilisent des bouteilles.",
+   "media": {
+    "video": "mountain climbers snow",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36061762/15293315_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 53,
+     "credit": "Pexels — Nicholaus Choi"
+    }
+   }
+  },
+  {
+   "texte": "Chaque année, des centaines de personnes tentent l'ascension, et les files d'attente près du sommet posent de vrais problèmes de sécurité.",
+   "media": {
+    "video": "himalaya expedition camp",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/19983368/19983368-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 24,
+     "credit": "Pexels — Ex Route Adventures"
+    }
+   }
+  },
+  {
+   "texte": "La montagne continue de grandir de quelques millimètres par an, à cause de la poussée des plaques tectoniques.",
+   "media": {
+    "video": "himalaya mountains aerial",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34635906/14680041_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 60,
+     "credit": "Pexels — Peter Smit"
+    }
+   }
+  },
+  {
+   "texte": "Vous tenteriez l'ascension de l'Everest, si on vous le proposait ?",
+   "media": {
+    "photo": "mount everest peak#1",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/9242953/pexels-photo-9242953.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Ashok Sharma"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "id": "2026-12-03-heritier-11",
+ "compte": "heritier",
+ "titre": "Louis XIV, 72 ans de règne",
+ "format": "grand destin",
+ "angle": "grand destin",
+ "mise": "journal",
+ "voix": "remy",
+ "etiquette": "Grand destin",
+ "legende": "Soixante-douze ans sur le trône : personne n'a fait mieux en Europe. Vous auriez aimé vivre à Versailles ? #louisxiv #versailles #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Louis_XIV"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 1er septembre 1715, à Versailles, Louis XIV meurt à 76 ans, après avoir régné soixante-douze ans, le plus long règne de l'histoire de France.",
+   "media": {
+    "wiki": "Louis XIV",
+    "repli": "palace of versailles gold",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/29720084/12778683_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Aniestla✨ ‎"
+    }
+   },
+   "gros": "1715"
+  },
+  {
+   "texte": "Il était monté sur le trône à quatre ans et demi, et avait connu une enfance marquée par la Fronde, une révolte qui l'avait fait fuir Paris.",
+   "media": {
+    "wiki": "Fronde",
+    "repli": "old paris street",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/29576694/12731112_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Karography"
+    }
+   }
+  },
+  {
+   "texte": "Une fois adulte, il a choisi le soleil comme emblème, a fait bâtir Versailles et a installé toute la noblesse autour de lui.",
+   "media": {
+    "wiki": "Château de Versailles",
+    "repli": "versailles hall of mirrors",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34602661/14664716_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Fernanda Aguirre"
+    }
+   }
+  },
+  {
+   "texte": "Sur son lit de mort, il aurait dit à son arrière-petit-fils, âgé de cinq ans, de ne pas l'imiter dans son goût des bâtiments et de la guerre.",
+   "media": {
+    "wiki": "Louis XV",
+    "repli": "royal bedroom gold",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39936361/17042764_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Fernanda Neitzel"
+    }
+   }
+  },
+  {
+   "texte": "Son règne a laissé la France puissante, mais endettée, fatiguée par les guerres, et prête à basculer dans le siècle suivant.",
+   "media": {
+    "wiki": "Louis XIV",
+    "repli": "palace of versailles gold#1",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/28721183/12460441_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — BAE  JUN"
+    }
+   }
+  },
+  {
+   "texte": "Selon vous, était-il un grand roi ou un monarque trop sûr de lui ?",
+   "media": {
+    "video": "versailles gardens fountain",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38843995/16511926_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — BAE  JUN"
+    }
+   }
+  }
+ ]
+}

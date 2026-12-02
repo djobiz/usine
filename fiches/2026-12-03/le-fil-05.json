@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-03-le-fil-05",
+ "compte": "le-fil",
+ "titre": "The world's largest wildlife crossing",
+ "format": "US news explained",
+ "angle": "US news explained",
+ "mise": "plein",
+ "voix": "andrew",
+ "etiquette": "Today in the US",
+ "legende": "A freeway near Los Angeles now has the world's largest wildlife bridge. Would you walk across it? #wildlife #california #news",
+ "sources": [
+  "https://apnews.com/"
+ ],
+ "scenes": [
+  {
+   "texte": "Over a freeway near Los Angeles, animals can now cross safely, thanks to what is described as the world's largest wildlife crossing, reports the Associated Press.",
+   "media": {
+    "video": "freeway bridge aerial california",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/29491664/12694431_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Shafiq 🇺🇸"
+    }
+   },
+   "gros": "World's largest"
+  },
+  {
+   "texte": "The bridge spans the busy Highway 101 in Agoura Hills, a road that cars use by the hundreds of thousands every day.",
+   "media": {
+    "video": "highway 101 traffic aerial",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/11372905/11372905-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 32,
+     "credit": "Pexels — Altaf Shah"
+    }
+   }
+  },
+  {
+   "texte": "Mountain lions, deer and other animals were trapped in small patches of nature, which cut them off from the mates and territory they need.",
+   "media": {
+    "video": "mountain lion wildlife",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35919679/15238361_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 24,
+     "credit": "Pexels — Irina Fedotova"
+    }
+   }
+  },
+  {
+   "texte": "Scientists say that isolation can cause inbreeding, and that crossings like this one give populations a chance to survive.",
+   "media": {
+    "video": "deer forest",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8552767/8552767-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  },
+  {
+   "texte": "The bridge is covered with native plants, and it was built with private donations and public funds over many years.",
+   "media": {
+    "video": "green bridge plants",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/41357487/17735225_1080_1920_29fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Roshan Chhetri"
+    }
+   }
+  },
+  {
+   "texte": "Would you donate to a project like this one in your state?",
+   "media": {
+    "video": "freeway bridge aerial california#1",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/13369617/13369617-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 26,
+     "credit": "Pexels — calvin lee"
+    }
+   }
+  }
+ ]
+}

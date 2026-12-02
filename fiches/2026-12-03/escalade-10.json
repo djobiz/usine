@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-03-escalade-10",
+ "compte": "escalade",
+ "titre": "Les 40 ans de Karim, le grand projet",
+ "format": "fête",
+ "angle": "fête",
+ "mise": "plein",
+ "voix": "remy",
+ "etiquette": "CasaGiga",
+ "legende": "Organiser un anniversaire pour 21, sans galère, ça existe. Vous êtes plutôt organisateur ou invité ? #casagiga #anniversaire #groupe",
+ "sources": [
+  "https://casagiga.com"
+ ],
+ "scenes": [
+  {
+   "texte": "Karim fête ses quarante ans, il a invité vingt et un amis, et il cherche un endroit où personne ne devra repartir à minuit.",
+   "media": {
+    "casagiga": 4075,
+    "i": 6,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p4075_03129c913c7a9540.jpg",
+     "type": "image",
+     "credit": "CasaGiga 4075"
+    }
+   },
+   "gros": "40 ans"
+  },
+  {
+   "texte": "Il trouve sur CasaGiga une maison près de Bergame, en Italie, qui accueille vingt et une personnes, à partir de 60 euros par personne et par nuit.",
+   "media": {
+    "casagiga": 4075,
+    "i": 7,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p4075_0d39bda42b139875.jpg",
+     "type": "image",
+     "credit": "CasaGiga 4075"
+    }
+   }
+  },
+  {
+   "texte": "Chaque invité paie sa part, et personne n'a à avancer la totalité du prix, car l'addition se divise facilement.",
+   "media": {
+    "casagiga": 4075,
+    "i": 8,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p4075_07477a03c747af7e.jpg",
+     "type": "image",
+     "credit": "CasaGiga 4075"
+    }
+   }
+  },
+  {
+   "texte": "Le samedi, ils font une grande table, un barbecue, de la musique, et un gâteau à quarante bougies sur la terrasse.",
+   "media": {
+    "casagiga": 4075,
+    "i": 9,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p4075_fcb81d8dcd64771f.jpg",
+     "type": "image",
+     "credit": "CasaGiga 4075"
+    }
+   }
+  },
+  {
+   "texte": "Ce qui change tout, c'est que personne ne rentre : on dort sur place, on se réveille ensemble, on prend un café dans la cuisine.",
+   "media": {
+    "casagiga": 4075,
+    "i": 10,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p4075_911319057e412674.jpg",
+     "type": "image",
+     "credit": "CasaGiga 4075"
+    }
+   }
+  },
+  {
+   "texte": "Pour vos quarante ans, vous voudriez une fête comme celle de Karim ?",
+   "media": {
+    "casagiga": 4075,
+    "i": 11,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p4075_5ec45d5059f4a0ec.jpg",
+     "type": "image",
+     "credit": "CasaGiga 4075"
+    }
+   }
+  }
+ ]
+}

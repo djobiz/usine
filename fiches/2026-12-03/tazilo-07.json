@@ -1,0 +1,55 @@
+{
+ "id": "2026-12-03-tazilo-07",
+ "compte": "tazilo",
+ "titre": "The last day of Pompeii",
+ "format": "history story",
+ "angle": "history story",
+ "mise": "journal",
+ "voix": "ava",
+ "etiquette": "True History",
+ "legende": "In the year 79, a volcano buried a Roman city in hours. Would you have escaped in time? #history #pompeii #volcano",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Pompeii"
+ ],
+ "scenes": [
+  {
+   "texte": "In the year 79, the volcano Mount Vesuvius erupted in southern Italy, and it buried the Roman city of Pompeii under ash and rock in less than a day.",
+   "media": {
+    "wiki": "Pompeii",
+    "repli": "pompeii ruins vesuvius"
+   },
+   "gros": "79"
+  },
+  {
+   "texte": "Pompeii was a lively city of around 12,000 people, with shops, bars, theaters and bakeries, just a few miles from the mountain.",
+   "media": {
+    "video": "ancient roman street ruins"
+   }
+  },
+  {
+   "texte": "First came a column of ash and pumice, which rained down for hours, and many people tried to flee while others sheltered indoors.",
+   "media": {
+    "video": "volcano eruption ash cloud"
+   }
+  },
+  {
+   "texte": "Then, early the next morning, super-hot clouds of gas and ash raced down the slopes, and killed the people who had stayed behind.",
+   "media": {
+    "wiki": "Mount Vesuvius",
+    "repli": "volcano eruption lava"
+   }
+  },
+  {
+   "texte": "The city lay hidden for nearly 1,700 years, until excavations began in the 1700s, and its ruins gave us a snapshot of Roman daily life.",
+   "media": {
+    "video": "pompeii ruins archaeology"
+   }
+  },
+  {
+   "texte": "If you were in Pompeii that morning, would you have run away, or stayed home?",
+   "media": {
+    "video": "vesuvius mountain sunset"
+   }
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-03-le-fil-13",
+ "compte": "le-fil",
+ "titre": "Nvidia's CEO goes to Congress",
+ "format": "US news explained",
+ "angle": "US news explained",
+ "mise": "plein",
+ "voix": "andrew",
+ "etiquette": "Today in the US",
+ "legende": "Jensen Huang testified before Congress, and China was a big topic. Do you think AI chips should be restricted? #nvidia #ai #congress",
+ "sources": [
+  "https://www.lefigaro.fr/"
+ ],
+ "scenes": [
+  {
+   "texte": "Nvidia CEO Jensen Huang testified before Congress, and one big topic was China, reports Le Figaro.",
+   "media": {
+    "video": "us congress hearing room",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6101362/6101362-hd_720_1366_30fps.mp4",
+     "type": "video",
+     "vdur": 24,
+     "credit": "Pexels — KATRIN  BOLOVTSOVA"
+    }
+   },
+   "gros": "Nvidia"
+  },
+  {
+   "texte": "Lawmakers pressed him on whether selling advanced chips to China helps a rival, or if the company's sales support American business.",
+   "media": {
+    "video": "computer chip closeup",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6755168/6755168-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 24,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   }
+  },
+  {
+   "texte": "The United States has limited exports of the most powerful AI chips, because they can be used in military and surveillance systems.",
+   "media": {
+    "video": "data center servers",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7579943/7579943-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   }
+  },
+  {
+   "texte": "Huang has argued that too many limits could push China to build its own chips, and hurt American companies in the long run.",
+   "media": {
+    "video": "semiconductor factory",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35980846/15256851_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 30,
+     "credit": "Pexels — Aero Drone"
+    }
+   }
+  },
+  {
+   "texte": "Nvidia is now one of the most valuable companies on Earth, thanks to the global demand for AI.",
+   "media": {
+    "video": "stock chart screen",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/32536829/13875323_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Jakub Zerdzicki"
+    }
+   }
+  },
+  {
+   "texte": "Should the US sell its best AI chips to China, or hold them back?",
+   "media": {
+    "video": "us congress hearing room#1",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8348311/8348311-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Kampus Production"
+    }
+   }
+  }
+ ]
+}

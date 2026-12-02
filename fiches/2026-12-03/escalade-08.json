@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-03-escalade-08",
+ "compte": "escalade",
+ "titre": "Noël à 15 sous le même toit",
+ "format": "famille",
+ "angle": "famille",
+ "mise": "plein",
+ "voix": "remy",
+ "etiquette": "CasaGiga",
+ "legende": "Noël à quinze, dans une maison avec piscine en Loire-Atlantique, à partir de 44 euros par personne. Qui invitez-vous ? #casagiga #noel #famille",
+ "sources": [
+  "https://casagiga.com"
+ ],
+ "scenes": [
+  {
+   "texte": "À Noël, tout le monde veut être ensemble, mais les grands-parents, les cousins et les enfants ne tiennent jamais dans une seule maison.",
+   "media": {
+    "casagiga": 317,
+    "i": 6,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/1600/photo-08.webp",
+     "type": "image",
+     "credit": "CasaGiga 317"
+    }
+   },
+   "gros": "Noël"
+  },
+  {
+   "texte": "Une grande maison entière, comme celle-ci en Loire-Atlantique, peut accueillir quinze personnes à partir de 44 euros par personne et par nuit.",
+   "media": {
+    "casagiga": 317,
+    "i": 7,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/1600/photo-10.webp",
+     "type": "image",
+     "credit": "CasaGiga 317"
+    }
+   }
+  },
+  {
+   "texte": "Pour une nuit, cela fait 660 euros partagés entre toute la famille, soit moins que le prix de deux ou trois chambres d'hôtel de luxe.",
+   "media": {
+    "casagiga": 317,
+    "i": 8,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/1600/photo-13.webp",
+     "type": "image",
+     "credit": "CasaGiga 317"
+    }
+   }
+  },
+  {
+   "texte": "Chacun apporte un plat, on cuisine ensemble, on ouvre les cadeaux devant la cheminée, et personne n'a à rentrer en voiture le soir.",
+   "media": {
+    "casagiga": 317,
+    "i": 9,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/1600/photo-14.webp",
+     "type": "image",
+     "credit": "CasaGiga 317"
+    }
+   }
+  },
+  {
+   "texte": "C'est aussi plus simple pour les parents, qui n'ont pas à courir de maison en maison avec des enfants fatigués.",
+   "media": {
+    "casagiga": 317,
+    "i": 10,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/1600/photo-15.webp",
+     "type": "image",
+     "credit": "CasaGiga 317"
+    }
+   }
+  },
+  {
+   "texte": "Et chez vous, le repas de Noël réunit combien de personnes ?",
+   "media": {
+    "casagiga": 317,
+    "i": 11,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/1600/photo-16.webp",
+     "type": "image",
+     "credit": "CasaGiga 317"
+    }
+   }
+  }
+ ]
+}

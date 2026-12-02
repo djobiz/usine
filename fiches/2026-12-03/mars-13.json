@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-03-mars-13",
+ "compte": "mars",
+ "titre": "Le col Dyatlov",
+ "format": "mystère jamais résolu",
+ "angle": "mystère jamais résolu",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "Affaire vraie",
+ "legende": "Neuf randonneurs sont sortis de leur tente en pleine nuit, par moins 30 degrés. Qu'est-ce qui les a fait fuir ? #dyatlov #mystere #affairevraie",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Incident_du_col_Dyatlov"
+ ],
+ "scenes": [
+  {
+   "texte": "Dans la nuit du 1er au 2 février 1959, neuf jeunes randonneurs russes campent sur les pentes du mont Kholat Siakhl, dans l'Oural.",
+   "media": {
+    "video": "snow mountain night tent",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/31797909/13546428_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 78,
+     "credit": "Pexels — levi yac yac"
+    }
+   },
+   "gros": "1959"
+  },
+  {
+   "texte": "Quelque chose les pousse à couper leur tente de l'intérieur et à s'enfuir à moitié habillés, sous un froid d'environ moins trente degrés.",
+   "media": {
+    "wiki": "Incident du col Dyatlov",
+    "repli": "snow tent night",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/6831467/6831467-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   }
+  },
+  {
+   "texte": "Quand les secours retrouvent la tente, quelques semaines plus tard, elle est déchirée, mais leurs affaires sont encore à l'intérieur.",
+   "media": {
+    "video": "snow tent abandoned",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34292650/14527752_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — VENTARA FILMS"
+    }
+   }
+  },
+  {
+   "texte": "Les enquêteurs ont conclu à la mort par le froid et à une force naturelle irrésistible, sans donner plus de détails.",
+   "media": {
+    "video": "russian mountains winter",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39399518/16774967_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Adit Syahfiar"
+    }
+   }
+  },
+  {
+   "texte": "Des scientifiques ont depuis avancé l'hypothèse d'une avalanche à plaque, mais certains détails restent inexpliqués.",
+   "media": {
+    "wiki": "Oural",
+    "repli": "snow avalanche mountain",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39581392/16871024_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Nur Rochmah"
+    }
+   }
+  },
+  {
+   "texte": "Vous, vous pensez à une avalanche, ou à autre chose ?",
+   "media": {
+    "video": "snow mountain night tent#1",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6831463/6831463-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   }
+  }
+ ]
+}

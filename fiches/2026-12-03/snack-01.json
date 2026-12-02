@@ -1,0 +1,55 @@
+{
+ "id": "2026-12-03-snack-01",
+ "compte": "snack",
+ "titre": "L'allégorie de la caverne",
+ "format": "idée de philo",
+ "angle": "idée de philo",
+ "mise": "journal",
+ "voix": "vivienne",
+ "etiquette": "Une idée, une bouchée",
+ "legende": "Imaginez que tout ce que vous voyez soit une ombre. Qu'est-ce qui vous ferait sortir de la caverne ? #platon #philosophie #caverne",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Allégorie_de_la_caverne"
+ ],
+ "scenes": [
+  {
+   "texte": "Imaginez des hommes enchaînés depuis l'enfance dans une caverne, qui ne voient que des ombres projetées sur le mur du fond.",
+   "media": {
+    "wiki": "Platon",
+    "repli": "dark cave shadows wall"
+   },
+   "gros": "380 av. J.-C."
+  },
+  {
+   "texte": "Pour eux, ces ombres sont la réalité tout entière, car ils n'ont jamais rien vu d'autre, et ils s'amusent à les nommer.",
+   "media": {
+    "video": "shadows wall flame"
+   }
+  },
+  {
+   "texte": "Un jour, l'un d'eux est libéré et monte vers la sortie : la lumière du soleil lui fait mal aux yeux, et il veut revenir dans l'ombre.",
+   "media": {
+    "video": "cave exit light"
+   }
+  },
+  {
+   "texte": "Petit à petit, il découvre les vrais objets, puis le soleil lui-même, et il comprend que tout ce qu'il croyait n'était qu'une image.",
+   "media": {
+    "video": "sunrise landscape hills"
+   }
+  },
+  {
+   "texte": "Quand il revient raconter la vérité à ses anciens compagnons, ils se moquent de lui, et ils sont prêts à le tuer.",
+   "media": {
+    "video": "crowd silhouette shadow"
+   }
+  },
+  {
+   "texte": "Platon l'écrit dans La République vers 380 avant notre ère : et vous, quelle ombre prenez-vous encore pour la réalité ?",
+   "media": {
+    "wiki": "Platon",
+    "repli": "dark cave shadows wall#1"
+   }
+  }
+ ]
+}

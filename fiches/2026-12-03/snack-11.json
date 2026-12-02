@@ -1,0 +1,55 @@
+{
+ "id": "2026-12-03-snack-11",
+ "compte": "snack",
+ "titre": "L'enfer, c'est les autres",
+ "format": "un livre en une bouchée",
+ "angle": "un livre en une bouchée",
+ "mise": "journal",
+ "voix": "vivienne",
+ "etiquette": "Une idée, une bouchée",
+ "legende": "Trois personnes, une pièce, pas de porte de sortie. Vous supporteriez ? #sartre #huisclos #theatre",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Huis_clos_(pièce_de_théâtre)"
+ ],
+ "scenes": [
+  {
+   "texte": "En 1944, dans la pièce Huis clos de Jean-Paul Sartre, trois inconnus se retrouvent enfermés dans un salon, après leur mort.",
+   "media": {
+    "wiki": "Huis clos",
+    "repli": "theatre stage dark room"
+   },
+   "gros": "1944"
+  },
+  {
+   "texte": "Garcin, Inès et Estelle s'attendent à des tortures, mais il n'y a ni bourreau, ni flammes, seulement une pièce et trois personnes.",
+   "media": {
+    "video": "old room three chairs"
+   }
+  },
+  {
+   "texte": "Au fil de la conversation, ils se jugent, se jalousent, se manipulent, et chacun devient le miroir impitoyable des deux autres.",
+   "media": {
+    "video": "mirror reflection dark"
+   }
+  },
+  {
+   "texte": "La porte finit par s'ouvrir, mais aucun ne part, car chacun a besoin du regard de l'autre pour exister, même s'il le fait souffrir.",
+   "media": {
+    "video": "open door light"
+   }
+  },
+  {
+   "texte": "C'est là que Garcin lâche la phrase célèbre : l'enfer, c'est les autres, c'est-à-dire le jugement qu'on ne peut pas fuir.",
+   "media": {
+    "wiki": "Jean-Paul Sartre",
+    "repli": "paris cafe 1940"
+   }
+  },
+  {
+   "texte": "Et vous, quel regard sur vous est-il le plus difficile à supporter ?",
+   "media": {
+    "video": "theatre stage dark room"
+   }
+  }
+ ]
+}

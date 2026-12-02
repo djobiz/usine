@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-03-le-fil-02",
+ "compte": "le-fil",
+ "titre": "Hundreds of missing ballots found in Ohio",
+ "format": "US news explained",
+ "angle": "US news explained",
+ "mise": "plein",
+ "voix": "ava",
+ "etiquette": "Today in the US",
+ "legende": "An Ohio county just found hundreds of missing ballots that appear to change an election result. Should this worry you? #ohio #election #news",
+ "sources": [
+  "https://www.nbcnews.com/"
+ ],
+ "scenes": [
+  {
+   "texte": "An Ohio county has found hundreds of missing ballots that appear to change the result of a local election, according to NBC News.",
+   "media": {
+    "video": "ballot box voting",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5925192/5925192-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Sora Shimazaki"
+    }
+   },
+   "gros": "Ohio"
+  },
+  {
+   "texte": "Election officials say the ballots had been set aside by mistake and were never counted when the votes were first tallied.",
+   "media": {
+    "video": "election worker counting ballots",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8847913/8847913-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 23,
+     "credit": "Pexels — Mikhail Nilov"
+    }
+   }
+  },
+  {
+   "texte": "Counties in the United States usually run an official canvass, a careful check of the totals, which is where errors like this can come to light.",
+   "media": {
+    "video": "office desk paperwork",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8814707/8814707-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Kampus Production"
+    }
+   }
+  },
+  {
+   "texte": "Because the margin was small, the extra ballots appear to be enough to flip who won the race.",
+   "media": {
+    "video": "voting booth closeup",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8847861/8847861-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 23,
+     "credit": "Pexels — Mikhail Nilov"
+    }
+   }
+  },
+  {
+   "texte": "The result will need to be certified again, and the people involved can ask for a recount or a review.",
+   "media": {
+    "video": "courthouse building",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/19543876/19543876-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Eric Skaggs"
+    }
+   }
+  },
+  {
+   "texte": "Does this make you trust local elections more, because the system caught it, or less?",
+   "media": {
+    "video": "ballot box voting#1",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5925174/5925174-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Sora Shimazaki"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-03-le-fil-12",
+ "compte": "le-fil",
+ "titre": "German embassy in Kyiv hit by drone",
+ "format": "US news explained",
+ "angle": "US news explained",
+ "mise": "plein",
+ "voix": "ava",
+ "etiquette": "Today in the US",
+ "legende": "The German embassy in Kyiv was damaged in a Russian drone attack. How far could this go? #ukraine #kyiv #news",
+ "sources": [
+  "https://www.bbc.com/"
+ ],
+ "scenes": [
+  {
+   "texte": "The German embassy in Kyiv was damaged in a Russian drone attack that also killed at least eight people in Ukraine, reports the BBC.",
+   "media": {
+    "video": "kyiv city street",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36945128/15651480_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Evgenij Mikhailov"
+    }
+   },
+   "gros": "Kyiv"
+  },
+  {
+   "texte": "Ukraine says Russia launched a wave of drones overnight, hitting several areas and causing dozens of fires.",
+   "media": {
+    "video": "drone night sky city",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/12108471/12108471-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 59,
+     "credit": "Pexels — Altaf Shah"
+    }
+   }
+  },
+  {
+   "texte": "Embassies are protected under international law, so an attack that damages one can cause serious diplomatic tension.",
+   "media": {
+    "video": "embassy building flag",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/14120613/14120613-hd_1080_1620_60fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Beyza Kaplan"
+    }
+   }
+  },
+  {
+   "texte": "The United States has warned that Russia's war against Ukraine could spread to other countries, according to The Guardian.",
+   "media": {
+    "video": "us state department building",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/31176715/13318317_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Teju"
+    }
+   }
+  },
+  {
+   "texte": "Germany is one of Ukraine's biggest supporters in Europe, and it has sent weapons and billions of euros in aid since 2022.",
+   "media": {
+    "video": "berlin brandenburg gate",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35059201/14851383_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Travel with  Lenses"
+    }
+   }
+  },
+  {
+   "texte": "Do you think the West should do more to protect Ukraine, or less?",
+   "media": {
+    "video": "kyiv city street#1",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/40455916/17286679_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Tugay Ekinci"
+    }
+   }
+  }
+ ]
+}

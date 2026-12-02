@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-03-3-secondes-02",
+ "compte": "3-secondes",
+ "titre": "L'homme le plus rapide du monde",
+ "format": "record",
+ "angle": "record",
+ "mise": "plein",
+ "voix": "remy",
+ "etiquette": "Record",
+ "legende": "9 secondes 58 : personne n'a fait mieux. Vous courez, vous ? #record #usainbolt #athletisme",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Usain_Bolt"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 16 août 2009, à Berlin, Usain Bolt court le 100 mètres en 9 secondes 58, un record du monde que personne n'a battu depuis.",
+   "media": {
+    "wiki": "Usain Bolt",
+    "repli": "sprinter stadium track",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/11123558/11123558-hd_720_1282_50fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — Vera Piastro"
+    }
+   },
+   "gros": "9,58 s"
+  },
+  {
+   "texte": "Il avait déjà battu le record l'année précédente aux Jeux de Pékin, en 9 secondes 69, en ralentissant avant la ligne d'arrivée.",
+   "media": {
+    "wiki": "Jeux olympiques d'été de 2008",
+    "repli": "olympic stadium beijing",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/18999864/18999864-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Eddson Lens"
+    }
+   }
+  },
+  {
+   "texte": "Pendant sa course à Berlin, il a atteint une pointe de vitesse d'environ 44 kilomètres par heure.",
+   "media": {
+    "video": "sprinter starting block",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/32067871/13668496_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Airam Dato-on"
+    }
+   }
+  },
+  {
+   "texte": "Le Jamaïcain a aussi détenu le record du 200 mètres, en 19 secondes 19, établi lui aussi à Berlin.",
+   "media": {
+    "video": "running track stadium",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/29996514/12870655_1080_1920_28fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — Mharee Lynn Eulanda Guillena"
+    }
+   }
+  },
+  {
+   "texte": "Il a remporté huit titres olympiques, et il a pris sa retraite en 2017 après les championnats du monde de Londres.",
+   "media": {
+    "wiki": "Usain Bolt",
+    "repli": "sprinter stadium track#1",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/30997018/13249548_1080_1920_28fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Mharee Lynn Eulanda Guillena"
+    }
+   }
+  },
+  {
+   "texte": "Vous pensez que ce record sera battu un jour, et par qui ?",
+   "media": {
+    "video": "sprinter starting block#1",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/31229040/13338959_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 103,
+     "credit": "Pexels — Mharee Lynn Eulanda Guillena"
+    }
+   }
+  }
+ ]
+}

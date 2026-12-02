@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-03-escalade-05",
+ "compte": "escalade",
+ "titre": "Un gîte à Teruel, pour 11",
+ "format": "destination",
+ "angle": "destination",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "CasaGiga",
+ "legende": "Un gîte pour 11 en Espagne, à partir de 72 euros par personne. Vous aimeriez une escapade comme ça ? #casagiga #espagne #teruel",
+ "sources": [
+  "https://casagiga.com"
+ ],
+ "scenes": [
+  {
+   "texte": "Teruel, en Aragon, est une petite ville espagnole que presque personne ne connaît, et c'est justement ce qui en fait le charme.",
+   "media": {
+    "casagiga": 3539,
+    "i": 0,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3539_e290a1160f585732.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3539"
+    }
+   },
+   "gros": "11"
+  },
+  {
+   "texte": "Ce gîte accueille onze personnes, à partir de 72 euros par personne et par nuit, d'après l'annonce.",
+   "media": {
+    "casagiga": 3539,
+    "i": 1,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3539_251d47d7e31f911d.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3539"
+    }
+   }
+  },
+  {
+   "texte": "L'annonce comporte une quarantaine de photos, qui montrent les pièces et les extérieurs avant de réserver.",
+   "media": {
+    "casagiga": 3539,
+    "i": 2,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3539_a891b114bfdacf8b.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3539"
+    }
+   }
+  },
+  {
+   "texte": "Pour onze personnes, cela fait environ 790 euros la nuit pour tout le gîte, soit 72 euros par personne.",
+   "media": {
+    "casagiga": 3539,
+    "i": 3,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3539_991abb55ec9a5b1b.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3539"
+    }
+   }
+  },
+  {
+   "texte": "C'est une bonne option pour un week-end entre amis ou pour une famille qui veut se retrouver loin de la foule.",
+   "media": {
+    "casagiga": 3539,
+    "i": 4,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3539_eb1d1e709ad9370a.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3539"
+    }
+   }
+  },
+  {
+   "texte": "Vous l'aimeriez plutôt pour une escapade tranquille, ou pour une grosse fête ?",
+   "media": {
+    "casagiga": 3539,
+    "i": 5,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3539_ab30673fb93af34d.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3539"
+    }
+   }
+  }
+ ]
+}

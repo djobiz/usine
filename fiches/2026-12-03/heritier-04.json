@@ -1,0 +1,94 @@
+{
+ "id": "2026-12-03-heritier-04",
+ "compte": "heritier",
+ "titre": "Le dernier matin de Louis XVI",
+ "format": "dernier jour",
+ "angle": "dernier jour",
+ "mise": "journal",
+ "voix": "remy",
+ "etiquette": "Grand destin",
+ "legende": "Le 21 janvier 1793, un roi s'est réveillé à cinq heures du matin. Vous auriez fait quoi, à sa place ? #louisxvi #revolution #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Louis_XVI"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 21 janvier 1793, à cinq heures du matin, Louis XVI se réveille dans la prison du Temple, à Paris, en sachant que c'est son dernier jour.",
+   "media": {
+    "wiki": "Louis XVI",
+    "repli": "dark prison tower",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/10475372/10475372-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Ron Lach"
+    }
+   },
+   "gros": "1793"
+  },
+  {
+   "texte": "La veille, il a dit adieu à sa femme, à ses enfants et à sa sœur, en leur promettant de les revoir le lendemain, ce qu'il ne pourra pas faire.",
+   "media": {
+    "wiki": "Tour du Temple",
+    "repli": "old prison cell",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/10472895/10472895-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Ron Lach"
+    }
+   }
+  },
+  {
+   "texte": "Il entend la messe, confie une dernière mission à son valet Cléry, puis monte dans la voiture qui traverse un Paris silencieux et armé.",
+   "media": {
+    "wiki": "Louis XVI",
+    "repli": "foggy paris street morning",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/19638767/19638767-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — Teju"
+    }
+   }
+  },
+  {
+   "texte": "Place de la Révolution, il veut parler à la foule, mais les tambours couvrent sa voix avant qu'il puisse finir sa phrase.",
+   "media": {
+    "wiki": "Place de la Concorde",
+    "repli": "old square crowd",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/37649032/15958888_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — Marlon Castor"
+    }
+   }
+  },
+  {
+   "texte": "Il avait 38 ans, il régnait depuis 1774, et il est devenu le premier roi de France jugé et condamné par son propre peuple.",
+   "media": {
+    "wiki": "Louis XVI",
+    "repli": "royal palace gold",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34047239/14439268_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — BAE  JUN"
+    }
+   }
+  },
+  {
+   "texte": "Selon vous, la Révolution pouvait-elle encore s'arrêter avant ce jour-là ?",
+   "media": {
+    "video": "french revolution flag",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/9467029/9467029-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 28,
+     "credit": "Pexels — Mikhail Nilov"
+    }
+   }
+  }
+ ]
+}

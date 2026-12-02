@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-03-nocturne-07",
+ "compte": "nocturne",
+ "titre": "Voyager 1, le messager le plus lointain",
+ "format": "fait étonnant",
+ "angle": "fait étonnant",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "Le saviez-vous",
+ "legende": "Une sonde de 1977 envoie encore des messages depuis plus de 24 milliards de kilomètres. Vous en pensez quoi ? #voyager #espace #nasa",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Voyager_1"
+ ],
+ "scenes": [
+  {
+   "texte": "La sonde Voyager 1, lancée en 1977, est l'objet fabriqué par l'humanité le plus lointain, à plus de 24 milliards de kilomètres de nous.",
+   "media": {
+    "wiki": "Voyager 1",
+    "repli": "space probe deep space",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/20349634/20349634-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Iceberg San"
+    }
+   },
+   "gros": "1977"
+  },
+  {
+   "texte": "Ses messages mettent plus de 22 heures à nous parvenir, alors que la lumière va à 300 000 kilomètres par seconde.",
+   "media": {
+    "video": "radio antenna dish",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/18308550/18308550-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 60,
+     "credit": "Pexels — Matthias Groeneveld"
+    }
+   }
+  },
+  {
+   "texte": "Elle a quitté le système solaire en 2012 et navigue maintenant dans l'espace interstellaire, entre les étoiles.",
+   "media": {
+    "video": "stars space travel",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/37988519/16121386_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Nicola Narracci"
+    }
+   }
+  },
+  {
+   "texte": "À bord, elle transporte un disque d'or avec des sons, des images et des salutations en cinquante-cinq langues, à l'adresse d'éventuels extraterrestres.",
+   "media": {
+    "wiki": "Voyager Golden Record",
+    "repli": "golden record vinyl",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39253971/16701446_1080_1920_41fps.mp4",
+     "type": "video",
+     "vdur": 25,
+     "credit": "Pexels — Juan Camilo Trujillo  Botero 🇨🇴📸"
+    }
+   }
+  },
+  {
+   "texte": "Son ordinateur est des millions de fois moins puissant qu'un téléphone, et pourtant il fonctionne depuis près de cinquante ans.",
+   "media": {
+    "video": "old computer circuit",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/4708340/4708340-hd_720_1366_50fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Qu'est-ce que vous aimeriez envoyer dans un disque comme celui-là ?",
+   "media": {
+    "wiki": "Voyager 1",
+    "repli": "space probe deep space#1",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39267198/16707611_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Nicola Narracci"
+    }
+   }
+  }
+ ]
+}

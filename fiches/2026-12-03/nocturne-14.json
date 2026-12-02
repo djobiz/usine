@@ -1,0 +1,53 @@
+{
+ "id": "2026-12-03-nocturne-14",
+ "compte": "nocturne",
+ "titre": "Le cœur ne s'arrête jamais",
+ "format": "fait étonnant",
+ "angle": "fait étonnant",
+ "mise": "plein",
+ "voix": "remy",
+ "etiquette": "Le saviez-vous",
+ "legende": "Votre cœur bat environ 100 000 fois par jour. Vous le sentez en ce moment ? #coeur #corpshumain #science",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Cœur"
+ ],
+ "scenes": [
+  {
+   "texte": "Votre cœur bat environ 100 000 fois chaque jour, ce qui fait plus de trois milliards de battements au cours d'une vie de quatre-vingts ans.",
+   "media": {
+    "video": "heart beat animation"
+   },
+   "gros": "100 000"
+  },
+  {
+   "texte": "Il pompe environ cinq litres de sang par minute, et ce sang parcourt tout le corps en moins d'une minute.",
+   "media": {
+    "video": "blood flow animation"
+   }
+  },
+  {
+   "texte": "Ses battements viennent d'un petit groupe de cellules, le nœud sinusal, qui envoie un signal électrique sans avoir besoin du cerveau.",
+   "media": {
+    "video": "heart medical scan"
+   }
+  },
+  {
+   "texte": "Un cœur isolé du corps peut continuer à battre pendant quelques minutes, tant qu'il reçoit de l'oxygène.",
+   "media": {
+    "video": "laboratory medical equipment"
+   }
+  },
+  {
+   "texte": "Pendant le sport, il peut doubler, voire tripler son rythme pour alimenter vos muscles.",
+   "media": {
+    "video": "runner morning jog"
+   }
+  },
+  {
+   "texte": "Vous êtes plutôt cœur calme, ou cœur qui s'emballe pour un rien ?",
+   "media": {
+    "video": "heart beat animation#1"
+   }
+  }
+ ]
+}

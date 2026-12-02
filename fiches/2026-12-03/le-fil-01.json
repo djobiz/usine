@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-03-le-fil-01",
+ "compte": "le-fil",
+ "titre": "Supreme Court weighs AR-15 bans",
+ "format": "US news explained",
+ "angle": "US news explained",
+ "mise": "plein",
+ "voix": "andrew",
+ "etiquette": "Today in the US",
+ "legende": "The Supreme Court seemed skeptical of AR-15 bans today. Where do you land on this one? #supremecourt #news #guns",
+ "sources": [
+  "https://www.nbcnews.com/"
+ ],
+ "scenes": [
+  {
+   "texte": "The conservative justices on the Supreme Court sounded skeptical today about state bans on AR-15 style rifles, according to NBC News.",
+   "media": {
+    "video": "supreme court building washington",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/16378750/16378750-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Milan Vaghasia"
+    }
+   },
+   "gros": "AR-15"
+  },
+  {
+   "texte": "The case asks whether states can prohibit certain semi-automatic rifles without violating the Second Amendment of the Constitution.",
+   "media": {
+    "video": "us constitution document",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8847526/8847526-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 28,
+     "credit": "Pexels — Mikhail Nilov"
+    }
+   }
+  },
+  {
+   "texte": "Several states, including Illinois and California, have passed bans on so-called assault weapons, and they argue those laws reduce mass shootings.",
+   "media": {
+    "video": "state capitol building",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35288165/14950008_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 26,
+     "credit": "Pexels — Stephen Leonardi"
+    }
+   }
+  },
+  {
+   "texte": "Gun rights groups say these rifles are among the most popular in the country, and that owning one is a protected right.",
+   "media": {
+    "video": "gun store shelf",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39844714/16997666_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Gönüldenbirkare"
+    }
+   }
+  },
+  {
+   "texte": "A ruling is expected by the end of June, and it could reshape gun laws across the whole country.",
+   "media": {
+    "video": "supreme court building washington#1",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36190723/15348458_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Tatianaa Co"
+    }
+   }
+  },
+  {
+   "texte": "Do you think states should be allowed to ban these rifles, or not?",
+   "media": {
+    "video": "us flag courthouse",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36073614/15298543_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 56,
+     "credit": "Pexels — T W"
+    }
+   }
+  }
+ ]
+}

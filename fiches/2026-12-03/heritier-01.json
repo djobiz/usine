@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-03-heritier-01",
+ "compte": "heritier",
+ "titre": "Le dernier Requiem de Mozart",
+ "format": "dernière nuit",
+ "angle": "dernière nuit",
+ "mise": "journal",
+ "voix": "remy",
+ "etiquette": "Grand destin",
+ "legende": "Mozart est mort en écrivant sa propre messe des morts… ou presque. Vous l'écoutez comment, le Requiem ? #mozart #histoire #classique",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Requiem_(Mozart)"
+ ],
+ "scenes": [
+  {
+   "texte": "Dans la nuit du 5 décembre 1791, à Vienne, Mozart s'éteint à 35 ans, avec les partitions de son Requiem encore étalées près de son lit.",
+   "media": {
+    "wiki": "Wolfgang Amadeus Mozart",
+    "repli": "old vienna street night",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/35363249/14983221_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — HAMZA AL HASSON"
+    }
+   },
+   "gros": "1791"
+  },
+  {
+   "texte": "Quelques mois plus tôt, un messager inconnu était venu lui commander une messe des morts, sans jamais dire qui l'envoyait.",
+   "media": {
+    "video": "candle manuscript night",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/13096728/13096728-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — beytlik"
+    }
+   }
+  },
+  {
+   "texte": "Mozart, malade et épuisé, s'est mis à croire qu'il écrivait sa propre musique funèbre, et il y travaillait jour et nuit.",
+   "media": {
+    "wiki": "Mozart Requiem manuscript",
+    "repli": "sheet music candle",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/30827836/13184237_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Yeşim Çolak"
+    }
+   }
+  },
+  {
+   "texte": "La veille de sa mort, il chantait encore des passages à ses amis réunis autour de lui, en leur expliquant comment finir l'œuvre.",
+   "media": {
+    "video": "candle manuscript night#1",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34804381/14756846_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Sonila Emini"
+    }
+   }
+  },
+  {
+   "texte": "Sa femme Constanze a ensuite confié les pages à son élève Süssmayr, et c'est lui qui a écrit la fin que le monde entier connaît.",
+   "media": {
+    "wiki": "Constanze Mozart",
+    "repli": "old piano keys",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/10222348/10222348-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Quand vous entendez le Lacrimosa, vous imaginez un homme qui compose contre la montre, ou un adieu déjà écrit ?",
+   "media": {
+    "video": "orchestra conductor",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/29660629/12760003_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Nemika F"
+    }
+   }
+  }
+ ]
+}

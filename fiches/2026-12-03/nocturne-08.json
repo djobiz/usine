@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-03-nocturne-08",
+ "compte": "nocturne",
+ "titre": "Le cerveau se nettoie pendant le sommeil",
+ "format": "fait étonnant",
+ "angle": "fait étonnant",
+ "mise": "plein",
+ "voix": "remy",
+ "etiquette": "Le saviez-vous",
+ "legende": "Chaque nuit, votre cerveau fait son ménage. Vous dormez assez, vous ? #sommeil #cerveau #sante",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Système_glymphatique"
+ ],
+ "scenes": [
+  {
+   "texte": "Chaque nuit, pendant que vous dormez, votre cerveau lance un grand nettoyage, qui élimine des déchets accumulés durant la journée.",
+   "media": {
+    "video": "sleeping person night",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7593906/7593906-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Miriam Alonso"
+    }
+   },
+   "gros": "8 h"
+  },
+  {
+   "texte": "Ce système, découvert en 2012 chez la souris par des chercheurs américains, s'appelle le système glymphatique.",
+   "media": {
+    "video": "brain scan medical",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6010950/6010950-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   }
+  },
+  {
+   "texte": "Pendant le sommeil profond, les espaces entre les cellules du cerveau s'élargissent, et le liquide cérébral y circule plus facilement.",
+   "media": {
+    "video": "brain animation neurons",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35003022/14828954_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Nicola Narracci"
+    }
+   }
+  },
+  {
+   "texte": "Parmi ces déchets, on trouve la protéine bêta-amyloïde, que l'on retrouve en excès dans la maladie d'Alzheimer.",
+   "media": {
+    "video": "laboratory scientist microscope",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8533280/8533280-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Artem Podrez"
+    }
+   }
+  },
+  {
+   "texte": "Dormir moins de six heures de façon régulière pourrait donc fatiguer ce système, même si les recherches continuent.",
+   "media": {
+    "video": "alarm clock bed morning",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7593903/7593903-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Miriam Alonso"
+    }
+   }
+  },
+  {
+   "texte": "Vous avez déjà essayé de vous coucher plus tôt pendant une semaine, pour voir la différence ?",
+   "media": {
+    "video": "sleeping person night#1",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6541179/6541179-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Polina ⠀"
+    }
+   }
+  }
+ ]
+}

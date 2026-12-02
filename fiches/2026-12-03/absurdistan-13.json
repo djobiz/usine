@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-03-absurdistan-13",
+ "compte": "absurdistan",
+ "titre": "L'Ukraine sous les drones",
+ "format": "actu du jour",
+ "angle": "actu du jour",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "L'actu",
+ "legende": "Au moins 24 personnes ont été tuées en Ukraine, et l'ambassade d'Allemagne à Kiev a été endommagée. Qu'en pensez-vous ? #actu #ukraine #guerre",
+ "sources": [
+  "https://www.lemonde.fr/"
+ ],
+ "scenes": [
+  {
+   "texte": "Au moins 24 personnes ont été tuées dans tout le pays par des attaques russes, selon Le Monde, tandis que l'ambassade d'Allemagne à Kiev a été endommagée par un drone.",
+   "media": {
+    "video": "kyiv city skyline",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/40455901/17286691_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 23,
+     "credit": "Pexels — Tugay Ekinci"
+    }
+   },
+   "gros": "Ukraine"
+  },
+  {
+   "texte": "Ces attaques combinent des drones et des missiles, et visent souvent des villes, des quartiers résidentiels et des infrastructures énergétiques.",
+   "media": {
+    "video": "city night drone sky",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34382888/14565966_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Efrem  Efre"
+    }
+   }
+  },
+  {
+   "texte": "L'ambassade d'Allemagne, située à Kiev, a subi des dégâts matériels, d'après les informations rapportées par le journal.",
+   "media": {
+    "video": "german embassy building flag",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/32478264/13850090_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Nirjhar Basak"
+    }
+   }
+  },
+  {
+   "texte": "Le secrétaire d'État américain, Marco Rubio, a averti l'OTAN du risque d'une extension du conflit à d'autres pays, selon BFM.",
+   "media": {
+    "video": "nato flags headquarters",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38818423/16500297_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — mustafa alsyajel"
+    }
+   }
+  },
+  {
+   "texte": "La guerre dure depuis février 2022, et les négociations pour y mettre fin n'ont jusqu'ici abouti à aucun accord durable.",
+   "media": {
+    "video": "kyiv city skyline#1",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35451342/15019395_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Kateryna Hnidash"
+    }
+   }
+  },
+  {
+   "texte": "Selon vous, comment cette guerre peut-elle se terminer ?",
+   "media": {
+    "video": "newspaper war headline",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6636744/6636744-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 40,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  }
+ ]
+}

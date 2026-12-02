@@ -1,0 +1,94 @@
+{
+ "id": "2026-12-03-heritier-12",
+ "compte": "heritier",
+ "titre": "Kafka et ses manuscrits à brûler",
+ "format": "destin d'écrivain",
+ "angle": "destin d'écrivain",
+ "mise": "journal",
+ "voix": "remy",
+ "etiquette": "Grand destin",
+ "legende": "Il a demandé qu'on brûle tout ce qu'il avait écrit, et son meilleur ami a refusé. Vous auriez obéi ? #kafka #litterature #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Franz_Kafka"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 3 juin 1924, Franz Kafka meurt de la tuberculose, à 40 ans, dans un sanatorium près de Vienne, en laissant une demande étonnante.",
+   "media": {
+    "wiki": "Franz Kafka",
+    "repli": "old typewriter desk",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/28315382/12358404_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Kuiyibo Campos"
+    }
+   },
+   "gros": "1924"
+  },
+  {
+   "texte": "Il avait écrit à son ami Max Brod de brûler tous ses manuscrits, sans les lire et sans en garder une seule page.",
+   "media": {
+    "wiki": "Max Brod",
+    "repli": "old letter handwriting",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/27613480/12185878_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Şeyma  Gül"
+    }
+   }
+  },
+  {
+   "texte": "Brod savait que ces textes étaient extraordinaires, et il a décidé de désobéir à son meilleur ami, en les gardant précieusement.",
+   "media": {
+    "wiki": "Franz Kafka",
+    "repli": "old typewriter desk#1",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/28315385/12358410_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 4,
+     "credit": "Pexels — Kuiyibo Campos"
+    }
+   }
+  },
+  {
+   "texte": "C'est grâce à lui que le monde a pu lire Le Procès, Le Château et L'Amérique, publiés après la mort de Kafka.",
+   "media": {
+    "wiki": "Le Procès",
+    "repli": "old books library",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/38530094/16364115_1080_1920_23fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Filip Aurel Vlček"
+    }
+   }
+  },
+  {
+   "texte": "Pendant la guerre, Brod a fui Prague en 1939 avec une valise pleine de papiers, à l'arrivée des nazis.",
+   "media": {
+    "wiki": "Prague",
+    "repli": "prague old town night",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/17550934/17550934-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Alizada Saleh"
+    }
+   }
+  },
+  {
+   "texte": "Devant un tel choix, vous auriez trahi la promesse faite à un ami, ou sauvé l'œuvre ?",
+   "media": {
+    "video": "burning paper match",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8618706/8618706-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Solo World"
+    }
+   }
+  }
+ ]
+}

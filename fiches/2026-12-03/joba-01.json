@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-03-joba-01",
+ "compte": "joba",
+ "titre": "Warren Buffett et ses conseils",
+ "format": "grand destin d'argent",
+ "angle": "grand destin d'argent",
+ "mise": "plein",
+ "voix": "remy",
+ "etiquette": "L'argent",
+ "legende": "Buffett est mort à 96 ans avec 158 milliards de dollars. Quel est son conseil que vous appliquez ? #buffett #argent #bourse",
+ "sources": [
+  "https://www.ouest-france.fr/"
+ ],
+ "scenes": [
+  {
+   "texte": "Warren Buffett est mort à 96 ans, avec une fortune de 158 milliards de dollars, selon Ouest-France, qui rappelle ses conseils pour gagner de l'argent.",
+   "media": {
+    "wiki": "Warren Buffett",
+    "repli": "new york stock exchange",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/13801277/13801277-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Mizuno K"
+    }
+   },
+   "gros": "158 mds"
+  },
+  {
+   "texte": "Il avait acheté sa première action à onze ans, et il a toujours dit qu'il regrettait de ne pas avoir commencé plus tôt.",
+   "media": {
+    "wiki": "Warren Buffett",
+    "repli": "vintage stock ticker",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/41341945/17722752_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Mesut  Yalçın"
+    }
+   }
+  },
+  {
+   "texte": "Sa méthode tenait en peu de mots : acheter des entreprises solides à un prix raisonnable, et les garder très longtemps.",
+   "media": {
+    "video": "stock market screens",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8348727/8348727-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Kampus Production"
+    }
+   }
+  },
+  {
+   "texte": "Il vivait pourtant dans la même maison d'Omaha, achetée en 1958 pour 31 500 dollars, et mangeait volontiers au fast-food.",
+   "media": {
+    "wiki": "Omaha",
+    "repli": "suburban house street",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/40360884/17243602_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 28,
+     "credit": "Pexels — Matthias Groeneveld"
+    }
+   }
+  },
+  {
+   "texte": "Il répétait que la règle numéro un est de ne jamais perdre d'argent, et la règle numéro deux de ne pas oublier la première.",
+   "media": {
+    "video": "calculator coins desk",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6781912/6781912-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Artem Podrez"
+    }
+   }
+  },
+  {
+   "texte": "Et vous, vous avez déjà appliqué un conseil de Buffett dans votre vie ?",
+   "media": {
+    "wiki": "Warren Buffett",
+    "repli": "new york stock exchange#1",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/5635831/5635831-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Ono  Kosuki"
+    }
+   }
+  }
+ ]
+}

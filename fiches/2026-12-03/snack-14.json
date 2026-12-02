@@ -1,0 +1,56 @@
+{
+ "id": "2026-12-03-snack-14",
+ "compte": "snack",
+ "titre": "Marc Aurèle écrit pour lui-même",
+ "format": "un livre en une bouchée",
+ "angle": "un livre en une bouchée",
+ "mise": "journal",
+ "voix": "remy",
+ "etiquette": "Une idée, une bouchée",
+ "legende": "Un empereur qui se parle à lui-même pour rester humain. À qui écririez-vous ? #marcaurele #stoicisme #litterature",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Pensées_pour_moi-même"
+ ],
+ "scenes": [
+  {
+   "texte": "Vers l'an 170, l'empereur romain Marc Aurèle campe au bord du Danube, en pleine guerre, et il écrit des notes pour lui seul.",
+   "media": {
+    "wiki": "Marc Aurèle",
+    "repli": "roman military camp night"
+   },
+   "gros": "170"
+  },
+  {
+   "texte": "Ces notes, publiées ensuite sous le titre Pensées pour moi-même, ne sont pas destinées au public, mais à son propre usage.",
+   "media": {
+    "wiki": "Pensées pour moi-même",
+    "repli": "ancient scroll writing"
+   }
+  },
+  {
+   "texte": "Il se rappelle chaque matin qu'il rencontrera des gens ingrats, arrogants ou menteurs, et qu'il ne doit pas s'en offusquer.",
+   "media": {
+    "video": "sunrise tent morning"
+   }
+  },
+  {
+   "texte": "Il se dit aussi qu'il est mortel, que tout passe, et qu'il faut faire son devoir sans attendre de compliments.",
+   "media": {
+    "wiki": "Marc Aurèle",
+    "repli": "roman statue emperor"
+   }
+  },
+  {
+   "texte": "Dix-huit siècles plus tard, des dirigeants, des sportifs et des soldats lisent encore ce petit livre pour tenir bon.",
+   "media": {
+    "video": "old book open reading"
+   }
+  },
+  {
+   "texte": "Si vous deviez écrire un message pour vous-même chaque matin, que vous diriez-vous ?",
+   "media": {
+    "video": "journal writing morning"
+   }
+  }
+ ]
+}

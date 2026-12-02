@@ -1,0 +1,54 @@
+{
+ "id": "2026-12-03-snack-13",
+ "compte": "snack",
+ "titre": "Rester seul dans une chambre",
+ "format": "idée de philo",
+ "angle": "idée de philo",
+ "mise": "journal",
+ "voix": "vivienne",
+ "etiquette": "Une idée, une bouchée",
+ "legende": "Tout le malheur des hommes viendrait de là. Vous pourriez rester une heure sans téléphone ? #pascal #philosophie #solitude",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Pensées_(Pascal)"
+ ],
+ "scenes": [
+  {
+   "texte": "Au dix-septième siècle, le philosophe Blaise Pascal écrit dans ses Pensées : tout le malheur des hommes vient d'une seule chose, ne savoir pas demeurer en repos dans une chambre.",
+   "media": {
+    "wiki": "Blaise Pascal",
+    "repli": "old room desk candle"
+   },
+   "gros": "1660"
+  },
+  {
+   "texte": "Pour Pascal, nous fuyons le silence parce qu'il nous force à penser à nos peurs, à notre mort, à notre solitude.",
+   "media": {
+    "video": "person alone window"
+   }
+  },
+  {
+   "texte": "C'est pourquoi, dit-il, nous courons après le divertissement : les jeux, les chasses, les fêtes, tout ce qui nous distrait de nous-mêmes.",
+   "media": {
+    "video": "crowd party lights"
+   }
+  },
+  {
+   "texte": "Des chercheurs ont testé cette idée en 2014 : beaucoup de participants préféraient se donner de légers chocs électriques plutôt que de rester seuls avec leurs pensées pendant quinze minutes.",
+   "media": {
+    "video": "laboratory experiment people"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, notre téléphone joue le rôle du divertissement : un écran toujours à portée de main, pour ne jamais s'ennuyer.",
+   "media": {
+    "video": "smartphone scrolling hand"
+   }
+  },
+  {
+   "texte": "Et vous, combien de minutes tiendriez-vous seul dans une pièce, sans écran et sans rien d'autre ?",
+   "media": {
+    "video": "person alone window#1"
+   }
+  }
+ ]
+}

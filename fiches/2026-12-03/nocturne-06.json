@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-03-nocturne-06",
+ "compte": "nocturne",
+ "titre": "La Lune s'éloigne de nous",
+ "format": "fait étonnant",
+ "angle": "fait étonnant",
+ "mise": "plein",
+ "voix": "remy",
+ "etiquette": "Le saviez-vous",
+ "legende": "Chaque année, la Lune s'éloigne de 3,8 centimètres. Dans combien de temps on ne la verra plus ? #lune #espace #science",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Lune"
+ ],
+ "scenes": [
+  {
+   "texte": "Chaque année, la Lune s'éloigne de la Terre d'environ 3,8 centimètres, à peu près la vitesse à laquelle poussent vos ongles.",
+   "media": {
+    "video": "moon rising night",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36898365/15630516_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 45,
+     "credit": "Pexels — Deti riyanti"
+    }
+   },
+   "gros": "3,8 cm"
+  },
+  {
+   "texte": "On le sait grâce aux miroirs laissés sur la Lune par les astronautes d'Apollo, sur lesquels on envoie des lasers depuis la Terre.",
+   "media": {
+    "wiki": "Apollo 11",
+    "repli": "apollo astronaut moon",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/7169782/7169782-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Ce phénomène vient des marées : la Lune soulève les océans, et cette énergie l'envoie peu à peu sur une orbite plus lointaine.",
+   "media": {
+    "video": "ocean tide waves",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/30474698/13058520_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 22,
+     "credit": "Pexels — Çağrı KANMAZ"
+    }
+   }
+  },
+  {
+   "texte": "Il y a 4 milliards d'années, la Lune était beaucoup plus proche, et elle paraissait immense dans le ciel.",
+   "media": {
+    "video": "moon rising night#1",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/11415806/11415806-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Adrian Regeci"
+    }
+   }
+  },
+  {
+   "texte": "Un jour, dans des centaines de millions d'années, les éclipses totales du Soleil ne seront plus possibles.",
+   "media": {
+    "video": "solar eclipse total",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39244252/16699746_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 56,
+     "credit": "Pexels — paashuu"
+    }
+   }
+  },
+  {
+   "texte": "Vous aimeriez voir à quoi ressemblait le ciel il y a 4 milliards d'années ?",
+   "media": {
+    "photo": "moon full night sky",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/5226087/pexels-photo-5226087.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Ahmet Polat"
+    }
+   }
+  }
+ ]
+}

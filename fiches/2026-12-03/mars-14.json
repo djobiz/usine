@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-03-mars-14",
+ "compte": "mars",
+ "titre": "Le casse du train postal de 1963",
+ "format": "affaire racontée",
+ "angle": "affaire racontée",
+ "mise": "plein",
+ "voix": "remy",
+ "etiquette": "Affaire vraie",
+ "legende": "Quinze hommes, 2,6 millions de livres et un train arrêté par un faux signal. Vous auriez osé ? #braquage #affairevraie #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Attaque_du_train_postal_de_Glasgow_à_Londres"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 8 août 1963, vers trois heures du matin, un train postal qui roule de Glasgow vers Londres est arrêté par un faux feu rouge.",
+   "media": {
+    "wiki": "Great Train Robbery",
+    "repli": "vintage train night signal",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/16068246/16068246-hd_1080_1920_50fps.mp4",
+     "type": "video",
+     "vdur": 22,
+     "credit": "Pexels — taro"
+    }
+   },
+   "gros": "1963"
+  },
+  {
+   "texte": "Les voleurs, une quinzaine d'hommes, ont placé un gant sur le feu vert et branché une pile sur le feu rouge pour tromper le conducteur.",
+   "media": {
+    "video": "train signal night red",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36182455/15344799_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Teju"
+    }
+   }
+  },
+  {
+   "texte": "Ils détachent deux wagons et vident près de 120 sacs de billets, soit 2,6 millions de livres, un butin colossal pour l'époque.",
+   "media": {
+    "wiki": "Great Train Robbery",
+    "repli": "old postal train bags",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34458618/14601027_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 71,
+     "credit": "Pexels — David Pickup |  Advertising & Marketing  🇬🇧"
+    }
+   }
+  },
+  {
+   "texte": "Ils s'enfuient vers une ferme isolée, où ils jouent au Monopoly avec de vrais billets en attendant que la police se calme.",
+   "media": {
+    "video": "old farmhouse night",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38924096/16553941_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — Anton Lukin"
+    }
+   }
+  },
+  {
+   "texte": "Quelques semaines plus tard, la police retrouve leurs empreintes sur un pot de ketchup, et la plupart des voleurs sont condamnés à trente ans de prison.",
+   "media": {
+    "wiki": "Bruce Reynolds",
+    "repli": "vintage police evidence",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/10482312/10482312-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Admirable ou condamnable : qu'est-ce qui vous marque le plus dans ce casse ?",
+   "media": {
+    "video": "vintage train station night",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/31946877/13609891_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — John Deka"
+    }
+   }
+  }
+ ]
+}

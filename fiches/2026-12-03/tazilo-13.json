@@ -1,0 +1,55 @@
+{
+ "id": "2026-12-03-tazilo-13",
+ "compte": "tazilo",
+ "titre": "December 7, 1941",
+ "format": "history story",
+ "angle": "history story",
+ "mise": "journal",
+ "voix": "ava",
+ "etiquette": "True History",
+ "legende": "On a quiet Sunday morning, the United States was pulled into a world war. How do nations recover from a day like this? #history #pearlharbor #ww2",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Attack_on_Pearl_Harbor"
+ ],
+ "scenes": [
+  {
+   "texte": "On the morning of December 7, 1941, Japanese planes attacked the American naval base at Pearl Harbor, in Hawaii, just before eight o'clock.",
+   "media": {
+    "wiki": "Attack on Pearl Harbor",
+    "repli": "pearl harbor 1941 ships"
+   },
+   "gros": "1941"
+  },
+  {
+   "texte": "In less than two hours, the attack sank or damaged eight battleships and killed more than 2,400 Americans.",
+   "media": {
+    "video": "battleship sea smoke"
+   }
+  },
+  {
+   "texte": "The next day, President Franklin D. Roosevelt asked Congress to declare war, in a speech about a date which will live in infamy.",
+   "media": {
+    "wiki": "Franklin D. Roosevelt",
+    "repli": "vintage radio speech"
+   }
+  },
+  {
+   "texte": "Until then, many Americans wanted to stay out of the war in Europe and Asia, but the attack changed opinion almost overnight.",
+   "media": {
+    "video": "vintage newspaper headline"
+   }
+  },
+  {
+   "texte": "Within days, Germany and Italy also declared war on the United States, and the conflict became a truly global war.",
+   "media": {
+    "video": "world map vintage"
+   }
+  },
+  {
+   "texte": "Do you think a country can ever be truly prepared for a surprise attack?",
+   "media": {
+    "video": "memorial ocean flag"
+   }
+  }
+ ]
+}

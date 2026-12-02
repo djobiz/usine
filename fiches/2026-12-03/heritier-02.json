@@ -1,0 +1,94 @@
+{
+ "id": "2026-12-03-heritier-02",
+ "compte": "heritier",
+ "titre": "Le dernier été de Van Gogh",
+ "format": "dernier jour",
+ "angle": "dernier jour",
+ "mise": "journal",
+ "voix": "vivienne",
+ "etiquette": "Grand destin",
+ "legende": "Il a peint plus de 70 toiles en 70 jours, puis tout s'est arrêté. Votre Van Gogh préféré, c'est lequel ? #vangogh #art #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Vincent_van_Gogh"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 27 juillet 1890, à Auvers-sur-Oise, Vincent van Gogh rentre à l'auberge Ravoux avec une balle dans la poitrine.",
+   "media": {
+    "wiki": "Auberge Ravoux",
+    "repli": "french village summer",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39820251/16984559_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Andrey Denin"
+    }
+   },
+   "gros": "1890"
+  },
+  {
+   "texte": "Il avait 37 ans, il n'avait vendu presque aucun tableau, et pourtant il venait de peindre plus de 70 toiles en à peine deux mois.",
+   "media": {
+    "wiki": "Vincent van Gogh",
+    "repli": "wheat field crows",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/38752410/16464352_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Anna Lupa"
+    }
+   }
+  },
+  {
+   "texte": "Son frère Théo accourt de Paris et reste à son chevet pendant deux jours, en lui parlant en néerlandais.",
+   "media": {
+    "wiki": "Theo van Gogh",
+    "repli": "old bedroom candle",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/13454912/13454912-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — hello aesthe"
+    }
+   }
+  },
+  {
+   "texte": "Le 29 juillet, Vincent meurt dans ses bras, et ses derniers mots rapportés sont : la tristesse durera toujours.",
+   "media": {
+    "wiki": "Vincent van Gogh",
+    "repli": "wheat field crows#1",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34251910/14513727_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — Matthias Groeneveld"
+    }
+   }
+  },
+  {
+   "texte": "Théo ne lui survivra que six mois, et les deux frères reposent aujourd'hui côte à côte, sous le même lierre, à Auvers.",
+   "media": {
+    "wiki": "Cimetière d'Auvers-sur-Oise",
+    "repli": "ivy cemetery",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/35180206/14904077_1080_1512_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Teju"
+    }
+   }
+  },
+  {
+   "texte": "Aujourd'hui ses toiles valent des centaines de millions : vous trouvez ça juste, ou terriblement cruel ?",
+   "media": {
+    "video": "museum painting visitors",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/33377697/14210281_1080_1920_59fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Vero Lova"
+    }
+   }
+  }
+ ]
+}

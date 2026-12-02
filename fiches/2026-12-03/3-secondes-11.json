@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-03-3-secondes-11",
+ "compte": "3-secondes",
+ "titre": "La plus grande pyramide d'Égypte",
+ "format": "record",
+ "angle": "record",
+ "mise": "journal",
+ "voix": "vivienne",
+ "etiquette": "Record",
+ "legende": "Pendant 3 800 ans, Khéops a été le plus haut monument du monde. Vous l'avez visitée ? #record #pyramide #egypte",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Pyramide_de_Khéops"
+ ],
+ "scenes": [
+  {
+   "texte": "Pendant près de 3 800 ans, la grande pyramide de Khéops, haute d'environ 146 mètres à l'origine, a été la plus haute construction du monde.",
+   "media": {
+    "wiki": "Pyramide de Khéops",
+    "repli": "pyramid giza egypt",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/19502488/19502488-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Sutha Hasan"
+    }
+   },
+   "gros": "146 m"
+  },
+  {
+   "texte": "Elle a été construite vers 2560 avant notre ère, et elle est composée d'environ deux millions et demi de blocs de pierre.",
+   "media": {
+    "video": "pyramid stones close",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/30514510/13073506_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Jesus  Alfonso"
+    }
+   }
+  },
+  {
+   "texte": "Chaque bloc pèse en moyenne deux tonnes et demie, et les ouvriers les déplaçaient sans roue, sans fer, et sans grue.",
+   "media": {
+    "video": "egypt workers ancient",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34208468/14498549_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 21,
+     "credit": "Pexels — Bssm Officiel"
+    }
+   }
+  },
+  {
+   "texte": "Les ouvriers n'étaient probablement pas des esclaves, mais des paysans et des artisans payés et nourris.",
+   "media": {
+    "wiki": "Gizeh",
+    "repli": "pyramids desert camel",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34939275/14799856_1080_1920_32fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Mohammed  Alsufi"
+    }
+   }
+  },
+  {
+   "texte": "Elle n'a été dépassée qu'au quatorzième siècle, par la cathédrale de Lincoln, en Angleterre.",
+   "media": {
+    "video": "medieval cathedral spire",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39560659/16858402_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 27,
+     "credit": "Pexels — David Pickup |  Advertising & Marketing  🇬🇧"
+    }
+   }
+  },
+  {
+   "texte": "Selon vous, comment ces bâtisseurs ont-ils réussi à la construire ?",
+   "media": {
+    "video": "pyramid giza sunset",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/31579288/13457945_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 25,
+     "credit": "Pexels — Israyosoy S."
+    }
+   }
+  }
+ ]
+}

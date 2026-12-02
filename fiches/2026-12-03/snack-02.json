@@ -1,0 +1,57 @@
+{
+ "id": "2026-12-03-snack-02",
+ "compte": "snack",
+ "titre": "Sisyphe heureux",
+ "format": "idée de philo",
+ "angle": "idée de philo",
+ "mise": "journal",
+ "voix": "remy",
+ "etiquette": "Une idée, une bouchée",
+ "legende": "Rouler un rocher pour toujours, et pourtant être heureux : Camus y croit. Et vous, quel est votre rocher ? #camus #philosophie #sisyphe",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Le_Mythe_de_Sisyphe"
+ ],
+ "scenes": [
+  {
+   "texte": "Dans la mythologie grecque, Sisyphe est condamné à pousser éternellement un rocher en haut d'une colline, qui retombe chaque fois avant d'arriver.",
+   "media": {
+    "wiki": "Sisyphe",
+    "repli": "man pushing boulder hill"
+   },
+   "gros": "1942"
+  },
+  {
+   "texte": "En 1942, l'écrivain Albert Camus reprend cette image dans Le Mythe de Sisyphe, pour parler de l'absurde de notre existence.",
+   "media": {
+    "wiki": "Albert Camus",
+    "repli": "old paris cafe writer"
+   }
+  },
+  {
+   "texte": "L'absurde, selon lui, naît du fossé entre notre besoin de sens et le silence du monde, qui ne répond à aucune de nos questions.",
+   "media": {
+    "video": "foggy landscape lonely"
+   }
+  },
+  {
+   "texte": "Pourtant, Camus ne conclut pas au désespoir : pour lui, la lutte elle-même suffit à remplir un cœur d'homme.",
+   "media": {
+    "video": "climber summit sunrise"
+   }
+  },
+  {
+   "texte": "Il écrit donc cette phrase célèbre : il faut imaginer Sisyphe heureux, car il a fait de son rocher sa propre affaire.",
+   "media": {
+    "wiki": "Le Mythe de Sisyphe",
+    "repli": "old book open"
+   }
+  },
+  {
+   "texte": "Dans votre vie de tous les jours, quel est votre rocher, et que pourriez-vous y trouver de beau ?",
+   "media": {
+    "wiki": "Sisyphe",
+    "repli": "man pushing boulder hill#1"
+   }
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-03-mars-10",
+ "compte": "mars",
+ "titre": "Jimmy Hoffa, volatilisé",
+ "format": "disparition célèbre",
+ "angle": "disparition célèbre",
+ "mise": "plein",
+ "voix": "remy",
+ "etiquette": "Affaire vraie",
+ "legende": "Un des hommes les plus puissants d'Amérique disparaît un après-midi d'été, sans laisser de trace. Que lui est-il arrivé ? #hoffa #mystere #affairevraie",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Jimmy_Hoffa"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 30 juillet 1975, Jimmy Hoffa, ancien patron du syndicat des camionneurs, quitte un restaurant près de Détroit, et personne ne le reverra jamais.",
+   "media": {
+    "video": "old restaurant parking lot",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39445437/16798932_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 32,
+     "credit": "Pexels — Mahmut Yılmaz"
+    }
+   },
+   "gros": "1975"
+  },
+  {
+   "texte": "Il avait été président du syndicat des Teamsters, qui comptait plus de deux millions de membres, et avait fait de la prison pour corruption.",
+   "media": {
+    "wiki": "Jimmy Hoffa",
+    "repli": "vintage truck highway",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39889194/17013185_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 24,
+     "credit": "Pexels — Altaf Shah"
+    }
+   }
+  },
+  {
+   "texte": "Ce jour-là, il avait rendez-vous avec deux hommes liés à la mafia, mais personne n'est venu le chercher, et sa voiture est restée sur le parking.",
+   "media": {
+    "wiki": "Jimmy Hoffa",
+    "repli": "vintage car parking lot",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8078695/8078695-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 42,
+     "credit": "Pexels — MART  PRODUCTION"
+    }
+   }
+  },
+  {
+   "texte": "Le FBI a fouillé des champs, des entrepôts et des chantiers, et toutes les pistes ont fini en impasse.",
+   "media": {
+    "video": "excavator digging field",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34521517/14626390_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 26,
+     "credit": "Pexels — Sergei Starostin"
+    }
+   }
+  },
+  {
+   "texte": "Il a été déclaré mort officiellement en 1982, mais son corps n'a jamais été retrouvé.",
+   "media": {
+    "wiki": "Jimmy Hoffa",
+    "repli": "vintage truck highway#1",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/33679220/14307691_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Shafiq 🇺🇸"
+    }
+   }
+  },
+  {
+   "texte": "Selon vous, qui avait intérêt à le faire disparaître ?",
+   "media": {
+    "video": "old detective files desk",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7230788/7230788-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 25,
+     "credit": "Pexels — MART  PRODUCTION"
+    }
+   }
+  }
+ ]
+}

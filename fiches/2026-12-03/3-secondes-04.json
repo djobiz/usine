@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-03-3-secondes-04",
+ "compte": "3-secondes",
+ "titre": "Jeanne Calment, 122 ans",
+ "format": "record",
+ "angle": "record",
+ "mise": "journal",
+ "voix": "remy",
+ "etiquette": "Record",
+ "legende": "La doyenne de l'humanité a vécu 122 ans et 164 jours. Quel est le secret, selon vous ? #record #jeannecalment #longevite",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Jeanne_Calment"
+ ],
+ "scenes": [
+  {
+   "texte": "Jeanne Calment, née à Arles en 1875 et morte en 1997, est la personne dont l'âge a été le mieux documenté : 122 ans et 164 jours.",
+   "media": {
+    "wiki": "Jeanne Calment",
+    "repli": "arles old town provence",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34299492/14531259_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Stephan Leuzinger"
+    }
+   },
+   "gros": "122 ans"
+  },
+  {
+   "texte": "Elle avait rencontré Vincent van Gogh enfant, dans la boutique de son oncle, et elle disait qu'il était laid et mal élevé.",
+   "media": {
+    "wiki": "Vincent van Gogh",
+    "repli": "provence village old",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/35743311/15150953_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Paul Bredt"
+    }
+   }
+  },
+  {
+   "texte": "Elle a vu la tour Eiffel être construite, la Première Guerre mondiale, l'arrivée d'Internet et le passage à l'an 2000 presque.",
+   "media": {
+    "wiki": "Tour Eiffel",
+    "repli": "eiffel tower old",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/36154964/15332717_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 26,
+     "credit": "Pexels — Melike"
+    }
+   }
+  },
+  {
+   "texte": "Elle faisait du vélo à plus de cent ans, et elle a arrêté de fumer à 117 ans, à cause d'une vue trop faible.",
+   "media": {
+    "video": "old woman bicycle",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8416563/8416563-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — SHVETS production"
+    }
+   }
+  },
+  {
+   "texte": "Son record n'a jamais été battu, même si certains chercheurs en ont contesté l'authenticité, ce que la plupart des experts rejettent.",
+   "media": {
+    "video": "old woman portrait",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8724453/8724453-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 25,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   }
+  },
+  {
+   "texte": "Vous aimeriez vivre jusqu'à 122 ans, si vous pouviez ?",
+   "media": {
+    "video": "arles old town provence",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/15822341/15822341-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — BAE  JUN"
+    }
+   }
+  }
+ ]
+}

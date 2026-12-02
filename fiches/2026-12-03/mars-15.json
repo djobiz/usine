@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-03-mars-15",
+ "compte": "mars",
+ "titre": "Jack l'Éventreur, l'automne de 1888",
+ "format": "affaire racontée",
+ "angle": "affaire racontée",
+ "mise": "journal",
+ "voix": "vivienne",
+ "etiquette": "Affaire vraie",
+ "legende": "Cinq meurtres en dix semaines et aucun coupable : l'affaire hante Londres depuis 1888. Vous avez un suspect favori ? #jacklventreur #londres #affairevraie",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Jack_l'Éventreur"
+ ],
+ "scenes": [
+  {
+   "texte": "Entre août et novembre 1888, dans le quartier pauvre de Whitechapel, à Londres, cinq femmes sont tuées par un assassin jamais identifié.",
+   "media": {
+    "wiki": "Whitechapel",
+    "repli": "victorian london street night",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/35818190/15186900_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 44,
+     "credit": "Pexels — Yousaf Abbasi"
+    }
+   },
+   "gros": "1888"
+  },
+  {
+   "texte": "La presse l'appelle Jack l'Éventreur, après une lettre signée de ce nom qui défie la police, sans que l'on sache si elle est authentique.",
+   "media": {
+    "wiki": "Jack l'Éventreur",
+    "repli": "victorian newspaper old",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/41343979/17724553_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 40,
+     "credit": "Pexels — Tomy R.  Putra"
+    }
+   }
+  },
+  {
+   "texte": "Plus de mille lettres de fausses confessions et d'accusations arrivent à Scotland Yard, qui ne parvient pas à suivre la bonne piste.",
+   "media": {
+    "wiki": "Scotland Yard",
+    "repli": "victorian police london",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/13772943/13772943-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 43,
+     "credit": "Pexels — Boyan Minchev"
+    }
+   }
+  },
+  {
+   "texte": "Les médecins, les bouchers, les marins, et même un membre de la famille royale ont été soupçonnés au fil des enquêtes.",
+   "media": {
+    "video": "london fog gaslight",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35991478/15261316_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Tatianaa Co"
+    }
+   }
+  },
+  {
+   "texte": "Après le dernier meurtre, le 9 novembre 1888, les crimes s'arrêtent d'un coup, et l'assassin disparaît sans laisser de nom.",
+   "media": {
+    "video": "london fog gaslight#1",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/30340086/13005388_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Sketch Benjamin"
+    }
+   }
+  },
+  {
+   "texte": "Plus de 130 ans plus tard, vous croyez qu'on saura un jour qui il était ?",
+   "media": {
+    "video": "foggy street old lamp",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/29725270/12779360_1080_1920_50fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Ekam Juneja"
+    }
+   }
+  }
+ ]
+}

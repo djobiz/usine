@@ -1,0 +1,56 @@
+{
+ "id": "2026-12-03-tazilo-02",
+ "compte": "tazilo",
+ "titre": "The 300 at Thermopylae",
+ "format": "history story",
+ "angle": "history story",
+ "mise": "plein",
+ "voix": "andrew",
+ "etiquette": "True History",
+ "legende": "Three hundred Spartans held the line against a giant army. Would you have stayed? #history #sparta #thermopylae",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Battle_of_Thermopylae"
+ ],
+ "scenes": [
+  {
+   "texte": "In August of 480 BC, King Leonidas of Sparta led 300 of his own soldiers and several thousand other Greeks to a narrow mountain pass called Thermopylae.",
+   "media": {
+    "wiki": "Battle of Thermopylae",
+    "repli": "mountain pass greece"
+   },
+   "gros": "480 BC"
+  },
+  {
+   "texte": "The Persian king Xerxes was marching toward Greece with an enormous army, perhaps more than a hundred thousand men, and he wanted to conquer it.",
+   "media": {
+    "wiki": "Xerxes I",
+    "repli": "ancient persian army"
+   }
+  },
+  {
+   "texte": "In the narrow pass, the Greek soldiers could fight in tight lines, which meant the Persians could not use their numbers.",
+   "media": {
+    "video": "ancient battle shields spears"
+   }
+  },
+  {
+   "texte": "For two days, the Greeks held the line, but then a local man named Ephialtes showed the Persians a path around the mountain.",
+   "media": {
+    "video": "mountain path greece"
+   }
+  },
+  {
+   "texte": "Leonidas sent most of the army home and stayed behind with his 300 Spartans and a few hundred others, and they fought until the end.",
+   "media": {
+    "wiki": "Leonidas I",
+    "repli": "spartan helmet statue"
+   }
+  },
+  {
+   "texte": "Their sacrifice gave Greece time to prepare, and a year later the Greeks won the war: would you have stayed behind with Leonidas?",
+   "media": {
+    "video": "greek ruins sunset"
+   }
+  }
+ ]
+}

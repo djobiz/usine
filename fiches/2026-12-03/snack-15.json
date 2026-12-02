@@ -1,0 +1,56 @@
+{
+ "id": "2026-12-03-snack-15",
+ "compte": "snack",
+ "titre": "On ne naît pas femme, on le devient",
+ "format": "un livre en une bouchée",
+ "angle": "un livre en une bouchée",
+ "mise": "journal",
+ "voix": "vivienne",
+ "etiquette": "Une idée, une bouchée",
+ "legende": "Une phrase de 1949 qui a changé le regard sur les femmes. Elle vous parle ? #beauvoir #feminisme #litterature",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Le_Deuxième_Sexe"
+ ],
+ "scenes": [
+  {
+   "texte": "En 1949, Simone de Beauvoir publie Le Deuxième Sexe, un livre en deux volumes, qui fait scandale dès sa sortie en France.",
+   "media": {
+    "wiki": "Simone de Beauvoir",
+    "repli": "paris cafe 1949 writer"
+   },
+   "gros": "1949"
+  },
+  {
+   "texte": "Elle y écrit une phrase devenue célèbre : on ne naît pas femme, on le devient, pour dire que le rôle des femmes est largement construit par la société.",
+   "media": {
+    "wiki": "Le Deuxième Sexe",
+    "repli": "old book cover"
+   }
+  },
+  {
+   "texte": "Selon elle, dès l'enfance, les filles reçoivent des jouets, des conseils et des interdits différents de ceux des garçons.",
+   "media": {
+    "video": "children toys playing"
+   }
+  },
+  {
+   "texte": "Le Vatican a mis le livre à l'index, et certains écrivains l'ont violemment critiqué, mais il s'est vendu à des milliers d'exemplaires.",
+   "media": {
+    "video": "old library books"
+   }
+  },
+  {
+   "texte": "Il est devenu une référence pour les mouvements féministes des années 1970, en France et dans le monde.",
+   "media": {
+    "video": "women march street vintage"
+   }
+  },
+  {
+   "texte": "Plus de soixante-dix ans après, pensez-vous que cette phrase reste vraie ?",
+   "media": {
+    "wiki": "Simone de Beauvoir",
+    "repli": "paris cafe 1949 writer#1"
+   }
+  }
+ ]
+}

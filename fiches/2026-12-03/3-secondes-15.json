@@ -1,0 +1,90 @@
+{
+ "id": "2026-12-03-3-secondes-15",
+ "compte": "3-secondes",
+ "titre": "Le plus grand océan",
+ "format": "record",
+ "angle": "record",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "Record",
+ "legende": "165 millions de kilomètres carrés : le Pacifique, c'est énorme. Vous l'avez déjà traversé ? #record #ocean #pacifique",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Océan_Pacifique"
+ ],
+ "scenes": [
+  {
+   "texte": "Le plus grand océan de la planète, le Pacifique, couvre environ 165 millions de kilomètres carrés, soit plus que toutes les terres émergées réunies.",
+   "media": {
+    "video": "pacific ocean aerial",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6734777/6734777-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 30,
+     "credit": "Pexels — Ruvim M"
+    }
+   },
+   "gros": "165 M km²"
+  },
+  {
+   "texte": "Il contient aussi le point le plus profond, la fosse des Mariannes, et une grande partie des volcans actifs de la planète.",
+   "media": {
+    "video": "ocean volcano island",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/40079926/17110211_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 29,
+     "credit": "Pexels — Nothing Ahead"
+    }
+   }
+  },
+  {
+   "texte": "Son nom vient de Magellan, qui l'a traversé en 1520 et l'a trouvé calme après une tempête dans le détroit, d'où le mot pacifique.",
+   "media": {
+    "wiki": "Fernand de Magellan",
+    "repli": "old sailing ship ocean",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/38087063/16170427_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — K"
+    }
+   }
+  },
+  {
+   "texte": "Il abrite plus de vingt-cinq mille îles, plus que dans tous les autres océans réunis.",
+   "media": {
+    "video": "tropical island aerial",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/28615730/12437102_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 37,
+     "credit": "Pexels — Logan Voss"
+    }
+   }
+  },
+  {
+   "texte": "Il rétrécit pourtant de quelques centimètres par an, parce que les plaques tectoniques le referment peu à peu.",
+   "media": {
+    "video": "pacific ocean waves",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36133287/15323142_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Nguyễn Trung  Phúc"
+    }
+   }
+  },
+  {
+   "texte": "Quelle île du Pacifique rêvez-vous de visiter un jour ?",
+   "media": {
+    "video": "pacific ocean aerial#1",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/27902648/12257941_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 81,
+     "credit": "Pexels — Logan Voss"
+    }
+   }
+  }
+ ]
+}

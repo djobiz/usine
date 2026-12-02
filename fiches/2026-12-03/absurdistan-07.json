@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-03-absurdistan-07",
+ "compte": "absurdistan",
+ "titre": "Les péages montent en 2027",
+ "format": "actu du jour",
+ "angle": "actu du jour",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "L'actu",
+ "legende": "Les péages augmentent de 2,5 % en moyenne au 1er février 2027. Qu'est-ce que ça vous coûte ? #actu #peages #budget",
+ "sources": [
+  "https://www.lefigaro.fr/"
+ ],
+ "scenes": [
+  {
+   "texte": "Le prix des péages va augmenter de 2,5 % en moyenne au 1er février 2027, d'après Le Figaro, ce qui concerne tous les automobilistes.",
+   "media": {
+    "video": "highway toll booth",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36153290/15332112_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — RAHULKUMAR R"
+    }
+   },
+   "gros": "+2,5 %"
+  },
+  {
+   "texte": "Cette hausse est fixée chaque année en fonction des contrats entre l'État et les sociétés d'autoroutes, qui tiennent compte de l'inflation.",
+   "media": {
+    "video": "highway traffic aerial",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/12015544/12015544-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 47,
+     "credit": "Pexels — Altaf Shah"
+    }
+   }
+  },
+  {
+   "texte": "Pour une famille qui part en vacances, un trajet de plusieurs centaines de kilomètres peut ainsi coûter quelques euros de plus.",
+   "media": {
+    "video": "car family road trip",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36828748/15603831_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 21,
+     "credit": "Pexels — Altaf Shah"
+    }
+   }
+  },
+  {
+   "texte": "Chaque hausse relance le débat sur les bénéfices des sociétés concessionnaires et sur la gestion des autoroutes en France.",
+   "media": {
+    "video": "toll gate cars",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/29842321/12815355_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Marian Croitoru"
+    }
+   }
+  },
+  {
+   "texte": "D'ici février, vous pouvez comparer les itinéraires, ou regarder si un abonnement est intéressant pour vos trajets quotidiens.",
+   "media": {
+    "video": "highway driving morning",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/29750021/12787047_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Pal Monics"
+    }
+   }
+  },
+  {
+   "texte": "Vous trouvez que les péages sont trop chers, ou que ce prix est justifié ?",
+   "media": {
+    "video": "highway toll booth#1",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36153288/15332100_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — RAHULKUMAR R"
+    }
+   }
+  }
+ ]
+}

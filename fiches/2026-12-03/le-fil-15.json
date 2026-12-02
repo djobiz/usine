@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-03-le-fil-15",
+ "compte": "le-fil",
+ "titre": "Runners arrested near ancient desert art",
+ "format": "US news explained",
+ "angle": "US news explained",
+ "mise": "plein",
+ "voix": "ava",
+ "etiquette": "Today in the US",
+ "legende": "Fourteen runners were arrested after a sponsor posted a video near ancient desert artwork. Was it worth it? #running #arizona #news",
+ "sources": [
+  "https://www.cleveland.com/"
+ ],
+ "scenes": [
+  {
+   "texte": "Fourteen runners have been arrested after a sponsor posted a video of them near ancient desert artwork, reports Cleveland.com.",
+   "media": {
+    "video": "desert canyon runners",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/15340966/15340966-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Vasilis Karkalas"
+    }
+   },
+   "gros": "14"
+  },
+  {
+   "texte": "The artwork in question is likely one of the giant figures, called geoglyphs, that Native peoples made on desert ground centuries ago.",
+   "media": {
+    "video": "desert landscape aerial",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/30221295/12957384_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Samir Smier"
+    }
+   }
+  },
+  {
+   "texte": "These sites are protected by federal law, and walking or running on them can damage designs that have survived for hundreds of years.",
+   "media": {
+    "video": "desert ground ancient",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/30131661/12921404_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 70,
+     "credit": "Pexels — Samir Smier"
+    }
+   }
+  },
+  {
+   "texte": "The video, posted online by the sponsor, helped investigators identify the group, and now the runners face legal consequences.",
+   "media": {
+    "video": "smartphone video social media",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7234088/7234088-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Blue Bird"
+    }
+   }
+  },
+  {
+   "texte": "Park officials remind visitors to stay on marked trails, and to leave sensitive cultural sites untouched.",
+   "media": {
+    "video": "national park ranger sign",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8552243/8552243-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  },
+  {
+   "texte": "Would you have known that it was illegal, or would you have run there too?",
+   "media": {
+    "video": "desert canyon runners#1",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/37526555/15900202_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Alex Moliski"
+    }
+   }
+  }
+ ]
+}

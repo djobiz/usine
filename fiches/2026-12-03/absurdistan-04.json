@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-03-absurdistan-04",
+ "compte": "absurdistan",
+ "titre": "2 degrés de plus en novembre",
+ "format": "actu du jour",
+ "angle": "actu du jour",
+ "mise": "plein",
+ "voix": "remy",
+ "etiquette": "L'actu",
+ "legende": "Le monde s'est réchauffé de plus de 2 degrés en novembre 2026, une première. Qu'est-ce que ça change pour vous ? #actu #climat #rechauffement",
+ "sources": [
+  "https://www.franceinfo.fr/"
+ ],
+ "scenes": [
+  {
+   "texte": "Le monde s'est réchauffé de plus de 2 degrés en novembre 2026, par rapport à l'ère préindustrielle, une première, annonce franceinfo.",
+   "media": {
+    "video": "earth climate thermometer",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7601040/7601040-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Marina Leonova"
+    }
+   },
+   "gros": "+2 °C"
+  },
+  {
+   "texte": "Attention : il s'agit d'un seul mois, pas d'une moyenne annuelle, et l'accord de Paris, lui, parle de la température moyenne sur plusieurs années.",
+   "media": {
+    "video": "thermometer sun hot",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/28053465/12292091_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — Gökhan Ünlü"
+    }
+   }
+  },
+  {
+   "texte": "Pourtant, ce seuil symbolique montre que la planète continue de se réchauffer, avec des conséquences sur les canicules, les sécheresses et les tempêtes.",
+   "media": {
+    "video": "drought dry cracked earth",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/17282486/17282486-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Denney.fpv"
+    }
+   }
+  },
+  {
+   "texte": "Chaque dixième de degré compte, car il augmente le risque d'événements extrêmes, comme des incendies ou des inondations.",
+   "media": {
+    "video": "flood street water",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/28730771/12462131_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Israyosoy S."
+    }
+   }
+  },
+  {
+   "texte": "Les scientifiques rappellent que réduire les émissions de gaz à effet de serre reste le moyen de limiter la hausse.",
+   "media": {
+    "video": "wind turbines sunset",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/19203084/19203084-hd_1080_1920_50fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Ahmet Kurt"
+    }
+   }
+  },
+  {
+   "texte": "Vous avez remarqué le changement du climat près de chez vous, ces dernières années ?",
+   "media": {
+    "video": "earth climate thermometer#1",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6650581/6650581-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Anna Shvets"
+    }
+   }
+  }
+ ]
+}

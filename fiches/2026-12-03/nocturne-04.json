@@ -1,0 +1,88 @@
+{
+ "id": "2026-12-03-nocturne-04",
+ "compte": "nocturne",
+ "titre": "Le tardigrade, l'animal qui survit dans l'espace",
+ "format": "fait étonnant",
+ "angle": "fait étonnant",
+ "mise": "plein",
+ "voix": "remy",
+ "etiquette": "Le saviez-vous",
+ "legende": "Un animal de 1 mm qui survit au vide spatial. Vous avez déjà entendu parler de lui ? #tardigrade #espace #animaux",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Tardigrada"
+ ],
+ "scenes": [
+  {
+   "texte": "En 2007, une capsule de l'Agence spatiale européenne a emporté des tardigrades dans l'espace, exposés directement au vide et aux rayons du Soleil.",
+   "media": {
+    "video": "space orbit earth",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39428970/16790477_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — Nicola Narracci"
+    }
+   },
+   "gros": "2007"
+  },
+  {
+   "texte": "Un tardigrade mesure à peine un millimètre, et on l'appelle aussi ours d'eau, parce qu'il avance lentement sur huit petites pattes.",
+   "media": {
+    "photo": "tardigrade microscope",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/36816507/pexels-photo-36816507.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — sparkle light"
+    }
+   }
+  },
+  {
+   "texte": "Quand il fait trop sec, il se déshydrate presque complètement et se met en veille, dans un état qu'on appelle la cryptobiose.",
+   "media": {
+    "video": "microscope cells closeup",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35460855/15023551_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Nicola Narracci"
+    }
+   }
+  },
+  {
+   "texte": "Au retour sur Terre, plusieurs d'entre eux ont survécu, et certains ont même pondu des œufs qui ont éclos normalement.",
+   "media": {
+    "video": "laboratory microscope",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8771135/8771135-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — Gustavo Fring"
+    }
+   }
+  },
+  {
+   "texte": "Il supporte le froid extrême, une forte radioactivité, et des pressions plusieurs fois supérieures à celles du fond des océans.",
+   "media": {
+    "video": "deep ocean dark",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/12523779/12523779-hd_720_1280_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Neslihan Ercan"
+    }
+   }
+  },
+  {
+   "texte": "Vous pensez que la vie pourrait survivre dans l'espace grâce à des créatures comme lui ?",
+   "media": {
+    "video": "space orbit earth#1",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36991057/15670109_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Nicola Narracci"
+    }
+   }
+  }
+ ]
+}

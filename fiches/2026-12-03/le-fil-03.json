@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-03-le-fil-03",
+ "compte": "le-fil",
+ "titre": "Congress clears another Epstein files bill",
+ "format": "US news explained",
+ "angle": "US news explained",
+ "mise": "plein",
+ "voix": "andrew",
+ "etiquette": "Today in the US",
+ "legende": "Congress just cleared another bill to force the release of the Epstein files. Will we ever see everything? #epstein #congress #news",
+ "sources": [
+  "https://www.nytimes.com/"
+ ],
+ "scenes": [
+  {
+   "texte": "Congress has cleared another bill to force the release of the Epstein files, after the Senate passed it by unanimous vote, reports The New York Times.",
+   "media": {
+    "video": "us capitol building dome",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34783185/14746693_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Airam Dato-on"
+    }
+   },
+   "gros": "Epstein"
+  },
+  {
+   "texte": "Jeffrey Epstein, a wealthy financier, was arrested in 2019 on sex trafficking charges and died in jail the same year.",
+   "media": {
+    "video": "prison corridor dark",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/10475369/10475369-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Ron Lach"
+    }
+   }
+  },
+  {
+   "texte": "Since then, the public has demanded to know who was connected to him, and which records the government still holds.",
+   "media": {
+    "video": "documents files folder",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6538598/6538598-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 23,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "A unanimous Senate vote is rare in Washington, which shows how much pressure there is from both parties on this issue.",
+   "media": {
+    "video": "senate chamber",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38554905/16376417_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Efrem  Efre"
+    }
+   }
+  },
+  {
+   "texte": "The bill goes to the president's desk, and it is not yet clear exactly which documents would be made public, or when.",
+   "media": {
+    "video": "white house exterior",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39968234/17054309_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 22,
+     "credit": "Pexels — Altaf Shah"
+    }
+   }
+  },
+  {
+   "texte": "Do you think the full truth will come out, or will most of it stay hidden?",
+   "media": {
+    "video": "us capitol building dome#1",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/32258634/13757580_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 30,
+     "credit": "Pexels — KELLY LEONARD"
+    }
+   }
+  }
+ ]
+}

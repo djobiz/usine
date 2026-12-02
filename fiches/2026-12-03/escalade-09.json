@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-03-escalade-09",
+ "compte": "escalade",
+ "titre": "Le réveillon du Nouvel An à 15",
+ "format": "fête",
+ "angle": "fête",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "CasaGiga",
+ "legende": "Un réveillon du Nouvel An entre amis, dans une maison avec piscine, à partir de 54 euros par personne. Vous en êtes ? #casagiga #nouvelan #reveillon",
+ "sources": [
+  "https://casagiga.com"
+ ],
+ "scenes": [
+  {
+   "texte": "Le réveillon du Nouvel An, c'est cher en ville, bruyant en boîte, et souvent décevant : pourquoi pas le fêter dans une grande maison ?",
+   "media": {
+    "casagiga": 730,
+    "i": 6,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/224/photo-07.webp",
+     "type": "image",
+     "credit": "CasaGiga 730"
+    }
+   },
+   "gros": "31 déc."
+  },
+  {
+   "texte": "Cette maison de Haute-Garonne accueille quinze personnes, à partir de 54 euros par personne et par nuit, selon l'annonce.",
+   "media": {
+    "casagiga": 730,
+    "i": 7,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/224/photo-08.webp",
+     "type": "image",
+     "credit": "CasaGiga 730"
+    }
+   }
+  },
+  {
+   "texte": "Vous décidez du menu, de la musique et de l'heure du coucher, et vous ne dépendez ni d'un restaurant ni d'un taxi.",
+   "media": {
+    "casagiga": 730,
+    "i": 8,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/224/photo-09.webp",
+     "type": "image",
+     "credit": "CasaGiga 730"
+    }
+   }
+  },
+  {
+   "texte": "Pour quinze personnes, la nuit revient à environ 810 euros, partagés, soit beaucoup moins qu'un réveillon dans un restaurant.",
+   "media": {
+    "casagiga": 730,
+    "i": 9,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/224/photo-10.webp",
+     "type": "image",
+     "credit": "CasaGiga 730"
+    }
+   }
+  },
+  {
+   "texte": "À minuit, on trinque tous ensemble, on se serre dans les bras, et personne n'est seul ou perdu dans la foule.",
+   "media": {
+    "casagiga": 730,
+    "i": 10,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/224/photo-11.webp",
+     "type": "image",
+     "credit": "CasaGiga 730"
+    }
+   }
+  },
+  {
+   "texte": "Où passerez-vous le prochain réveillon, et avec qui ?",
+   "media": {
+    "casagiga": 730,
+    "i": 11,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/224/photo-12.webp",
+     "type": "image",
+     "credit": "CasaGiga 730"
+    }
+   }
+  }
+ ]
+}

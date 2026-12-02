@@ -1,0 +1,56 @@
+{
+ "id": "2026-12-03-tazilo-04",
+ "compte": "tazilo",
+ "titre": "The Rosetta Stone",
+ "format": "history story",
+ "angle": "history story",
+ "mise": "journal",
+ "voix": "andrew",
+ "etiquette": "True History",
+ "legende": "A single stone unlocked ancient Egypt. Which ancient language would you love to decode? #history #egypt #rosettastone",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Rosetta_Stone"
+ ],
+ "scenes": [
+  {
+   "texte": "In July 1799, French soldiers digging near the town of Rashid, in Egypt, found a black stone covered in three kinds of writing.",
+   "media": {
+    "wiki": "Rosetta Stone",
+    "repli": "rosetta stone museum"
+   },
+   "gros": "1799"
+  },
+  {
+   "texte": "The stone carried the same decree in Greek, in demotic, and in hieroglyphs, the sacred script of the pharaohs that no one could read for 1,400 years.",
+   "media": {
+    "video": "egyptian hieroglyphs wall"
+   }
+  },
+  {
+   "texte": "The British took the stone after defeating the French in 1801, and it has been in the British Museum in London ever since.",
+   "media": {
+    "wiki": "British Museum",
+    "repli": "british museum london"
+   }
+  },
+  {
+   "texte": "Scholars competed for years to decode it, and a young Frenchman named Jean-François Champollion finally cracked the code in 1822.",
+   "media": {
+    "wiki": "Jean-François Champollion",
+    "repli": "old scholar writing"
+   }
+  },
+  {
+   "texte": "His breakthrough opened a window onto 3,000 years of Egyptian history, from temples and tombs to letters and jokes.",
+   "media": {
+    "video": "egyptian temple columns"
+   }
+  },
+  {
+   "texte": "Egypt has asked for the stone to be returned: who do you think it belongs to?",
+   "media": {
+    "video": "museum artifact display"
+   }
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-03-3-secondes-03",
+ "compte": "3-secondes",
+ "titre": "Le point le plus profond de la Terre",
+ "format": "record",
+ "angle": "record",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "Record",
+ "legende": "Presque 11 000 mètres sous la surface : vous descendriez ? #record #ocean #fosse",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Challenger_Deep"
+ ],
+ "scenes": [
+  {
+   "texte": "Le point le plus profond des océans, le Challenger Deep, dans la fosse des Mariannes, se trouve à près de 11 000 mètres sous la surface.",
+   "media": {
+    "video": "deep ocean dark",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/20349819/20349819-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Ahmed ؜"
+    }
+   },
+   "gros": "11 000 m"
+  },
+  {
+   "texte": "C'est plus profond que l'Everest n'est haut : si on y posait la montagne, il resterait plus de deux kilomètres d'eau au-dessus.",
+   "media": {
+    "photo": "mount everest peak",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/35273198/pexels-photo-35273198.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Simon Bharati"
+    }
+   }
+  },
+  {
+   "texte": "À cette profondeur, la pression est plus de mille fois celle de la surface, comme avoir cinquante avions sur son corps.",
+   "media": {
+    "video": "submarine deep sea",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/40483403/17299644_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — JUN HO LEE"
+    }
+   }
+  },
+  {
+   "texte": "En 1960, deux hommes, Jacques Piccard et Don Walsh, sont descendus pour la première fois au fond à bord du bathyscaphe Trieste.",
+   "media": {
+    "wiki": "Trieste (bathyscaphe)",
+    "repli": "old submarine bathyscaphe",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39288305/16717371_1080_1920_120fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Kubilay  Öztürk"
+    }
+   }
+  },
+  {
+   "texte": "Et pourtant, on y a trouvé de la vie : des crevettes minuscules, des poissons, et même du plastique.",
+   "media": {
+    "video": "deep sea creatures",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/12860646/12860646-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Atlantic Ambience"
+    }
+   }
+  },
+  {
+   "texte": "Vous seriez prêt à descendre là-dedans, dans un petit sous-marin ?",
+   "media": {
+    "video": "deep ocean dark#1",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/15049445/15049445-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 22,
+     "credit": "Pexels — Connor Scott McManus"
+    }
+   }
+  }
+ ]
+}

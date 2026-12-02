@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-03-nocturne-13",
+ "compte": "nocturne",
+ "titre": "L'éclair frappe sans arrêt",
+ "format": "fait étonnant",
+ "angle": "fait étonnant",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "Le saviez-vous",
+ "legende": "Des dizaines d'éclairs frappent la Terre chaque seconde. Vous avez peur de l'orage ? #orage #eclair #science",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Foudre"
+ ],
+ "scenes": [
+  {
+   "texte": "Sur Terre, ce sont des dizaines d'éclairs qui frappent chaque seconde, ce qui représente plus d'un milliard de décharges chaque année.",
+   "media": {
+    "video": "lightning storm night",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/37398776/15839361_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Earth Photart"
+    }
+   },
+   "gros": "1 milliard"
+  },
+  {
+   "texte": "Un éclair chauffe l'air autour de lui à près de 30 000 degrés, soit cinq fois plus que la surface du Soleil.",
+   "media": {
+    "video": "lightning closeup",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39130215/16651653_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Martin Alargent"
+    }
+   }
+  },
+  {
+   "texte": "Ce brusque réchauffement fait vibrer l'air, et c'est ce qui produit le tonnerre que l'on entend quelques secondes plus tard.",
+   "media": {
+    "video": "storm clouds timelapse",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6175187/6175187-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Tozia Mutambo"
+    }
+   }
+  },
+  {
+   "texte": "Pour savoir à quelle distance tombe un éclair, comptez les secondes entre la lumière et le bruit, puis divisez par trois : vous aurez des kilomètres.",
+   "media": {
+    "video": "storm clouds countryside",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/19119410/19119410-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Lala Dzh"
+    }
+   }
+  },
+  {
+   "texte": "Les éclairs fabriquent aussi des composés azotés qui fertilisent les sols, un petit bienfait de l'orage pour la nature.",
+   "media": {
+    "video": "green field rain",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36094561/15307444_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — azra melek"
+    }
+   }
+  },
+  {
+   "texte": "Vous avez déjà vu un éclair frapper tout près de chez vous ?",
+   "media": {
+    "video": "lightning storm night#1",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/31983370/13629036_1080_1920_59fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Aryan"
+    }
+   }
+  }
+ ]
+}

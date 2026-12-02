@@ -1,0 +1,94 @@
+{
+ "id": "2026-12-03-heritier-10",
+ "compte": "heritier",
+ "titre": "Édith Piaf, la voix du dernier jour",
+ "format": "grand destin",
+ "angle": "grand destin",
+ "mise": "journal",
+ "voix": "vivienne",
+ "etiquette": "Grand destin",
+ "legende": "Elle chantait la vie jusque dans la douleur. Quelle chanson de Piaf vous donne des frissons ? #piaf #chanson #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Édith_Piaf"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 10 octobre 1963, Édith Piaf meurt à 47 ans dans sa villa de Grasse, dans le sud de la France, d'un cancer du foie.",
+   "media": {
+    "wiki": "Édith Piaf",
+    "repli": "vintage microphone stage",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8042698/8042698-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — ANTONI SHKRABA production"
+    }
+   },
+   "gros": "1963"
+  },
+  {
+   "texte": "Elle était née dans la misère, avait chanté dans les rues de Paris, et avait été repérée par un patron de cabaret, Louis Leplée.",
+   "media": {
+    "wiki": "Édith Piaf",
+    "repli": "old paris street singer",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/29460052/12681294_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Karography"
+    }
+   }
+  },
+  {
+   "texte": "Son corps usé par la maladie et les accidents, elle montait pourtant sur scène en 1960 pour chanter Non, je ne regrette rien.",
+   "media": {
+    "wiki": "Non, je ne regrette rien",
+    "repli": "olympia theatre paris",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/27722307/12210745_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Hajni"
+    }
+   }
+  },
+  {
+   "texte": "Le même jour, à Paris, mourait le poète Jean Cocteau, un ami : en apprenant la nouvelle de la mort de Piaf, il aurait dit que son tour était venu.",
+   "media": {
+    "wiki": "Jean Cocteau",
+    "repli": "old paris poet",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/6037656/6037656-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Quand son cortège a traversé Paris, cent mille personnes l'ont accompagnée jusqu'au Père-Lachaise, et la circulation s'est arrêtée.",
+   "media": {
+    "wiki": "Cimetière du Père-Lachaise",
+    "repli": "pere lachaise grave",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/10499737/10499737-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 60,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Aujourd'hui, ses chansons passent encore partout : vous connaissez les paroles de La Vie en rose ?",
+   "media": {
+    "video": "vintage record player",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/16453329/16453329-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 60,
+     "credit": "Pexels — Jonathan Cooper"
+    }
+   }
+  }
+ ]
+}

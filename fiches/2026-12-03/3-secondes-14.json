@@ -1,0 +1,101 @@
+{
+ "id": "2026-12-03-3-secondes-14",
+ "compte": "3-secondes",
+ "titre": "Quiz : la planète au jour interminable",
+ "format": "jeu interactif",
+ "angle": "jeu interactif",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "Record",
+ "legende": "Réponse en 5 secondes : quelle planète a un jour plus long que son année ? Dites-le en commentaire ! #quiz #espace #jeu",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Vénus_(planète)"
+ ],
+ "scenes": [
+  {
+   "texte": "Voici un petit jeu : sur quelle planète une journée dure plus longtemps qu'une année entière ? Réfléchissez bien.",
+   "media": {
+    "video": "planets space solar system",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39431915/16792076_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — Nicola Narracci"
+    }
+   },
+   "gros": "Quiz"
+  },
+  {
+   "texte": "La réponse arrive dans cinq secondes, et pour vous aider, c'est une planète voisine de la Terre, très brillante dans le ciel.",
+   "media": {
+    "video": "stopwatch clock",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8322052/8322052-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   }
+  },
+  {
+   "texte": "C'est Vénus, dont le jour dure environ 243 jours terrestres, alors que son année n'en compte que 225.",
+   "media": {
+    "video": "venus planet space",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36964618/15660333_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — Nicola Narracci"
+    }
+   },
+   "gros": "243 j"
+  },
+  {
+   "texte": "Mercure tourne aussi très lentement, mais son jour dure environ 176 jours, plus long que son année de 88 jours.",
+   "media": {
+    "video": "mercury planet space",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/20436933/20436933-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Iceberg San"
+    }
+   }
+  },
+  {
+   "texte": "Les deux planètes, Vénus et Mercure, sont donc des cas particuliers, mais Vénus est la plus lente à tourner.",
+   "media": {
+    "video": "planets space solar system#1",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/14618955/14618955-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Zelch Csaba"
+    }
+   }
+  },
+  {
+   "texte": "Vous aviez trouvé la bonne réponse, ou vous avez hésité entre les deux ?",
+   "media": {
+    "video": "venus planet space#1",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/20349276/20349276-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 4,
+     "credit": "Pexels — Iceberg San"
+    }
+   }
+  }
+ ],
+ "quiz": {
+  "question": "Sur quelle planète le jour dure-t-il plus longtemps que l'année ?",
+  "choix": [
+   "Mercure",
+   "Vénus",
+   "Mars"
+  ],
+  "bonne": 1,
+  "chrono": 5,
+  "chrono_apres": 1
+ }
+}

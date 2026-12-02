@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-03-escalade-02",
+ "compte": "escalade",
+ "titre": "31 personnes dans les Côtes-d'Armor",
+ "format": "concept",
+ "angle": "concept",
+ "mise": "plein",
+ "voix": "remy",
+ "etiquette": "CasaGiga",
+ "legende": "Une maison pour 31 personnes, à partir de 52 euros chacun. Vous organiseriez quoi là-dedans ? #casagiga #fete #bretagne",
+ "sources": [
+  "https://casagiga.com"
+ ],
+ "scenes": [
+  {
+   "texte": "Imaginez trente et une personnes, dans une seule maison, en Bretagne, sans que personne ne dorme sur le canapé.",
+   "media": {
+    "casagiga": 251,
+    "i": 0,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/1428/photo-01.webp",
+     "type": "image",
+     "credit": "CasaGiga 251"
+    }
+   },
+   "gros": "31"
+  },
+  {
+   "texte": "Cette maison avec piscine des Côtes-d'Armor propose des places pour trente et une personnes, à partir de 52 euros par personne et par nuit.",
+   "media": {
+    "casagiga": 251,
+    "i": 1,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/1428/photo-02.webp",
+     "type": "image",
+     "credit": "CasaGiga 251"
+    }
+   }
+  },
+  {
+   "texte": "Pour un mariage, un anniversaire de famille ou des retrouvailles entre copains, c'est exactement le genre de maison qu'on cherche.",
+   "media": {
+    "casagiga": 251,
+    "i": 2,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/1428/photo-03.webp",
+     "type": "image",
+     "credit": "CasaGiga 251"
+    }
+   }
+  },
+  {
+   "texte": "En divisant le tarif entre tout le monde, la nuit revient à environ 1 600 euros pour trente et un invités, soit 52 euros chacun.",
+   "media": {
+    "casagiga": 251,
+    "i": 3,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/1428/photo-04.webp",
+     "type": "image",
+     "credit": "CasaGiga 251"
+    }
+   }
+  },
+  {
+   "texte": "Aucun hôtel ne peut accueillir un groupe aussi grand, dans un seul lieu, avec autant de place pour se retrouver.",
+   "media": {
+    "casagiga": 251,
+    "i": 4,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/1428/photo-05.webp",
+     "type": "image",
+     "credit": "CasaGiga 251"
+    }
+   }
+  },
+  {
+   "texte": "Quelle fête aimeriez-vous organiser dans une maison aussi grande ?",
+   "media": {
+    "casagiga": 251,
+    "i": 5,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/1428/photo-06.webp",
+     "type": "image",
+     "credit": "CasaGiga 251"
+    }
+   }
+  }
+ ]
+}

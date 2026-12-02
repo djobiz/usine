@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-03-escalade-04",
+ "compte": "escalade",
+ "titre": "Une maison à 109 euros pour 21 dans l'Oise",
+ "format": "concept",
+ "angle": "concept",
+ "mise": "cadre",
+ "voix": "remy",
+ "etiquette": "CasaGiga",
+ "legende": "Une maison avec piscine pour 21, dans l'Oise, à partir de 109 euros par personne. Pour un anniversaire, vous diriez quoi ? #casagiga #oise #anniversaire",
+ "sources": [
+  "https://casagiga.com"
+ ],
+ "scenes": [
+  {
+   "texte": "Pour les quarante ans de votre meilleur ami, vous voulez quelque chose de grand, de beau, et qui reste à moins de deux heures de Paris.",
+   "media": {
+    "casagiga": 9,
+    "i": 0,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p9_d83f239e6edf40c2.jpg",
+     "type": "image",
+     "credit": "CasaGiga 9"
+    }
+   },
+   "gros": "21"
+  },
+  {
+   "texte": "Cette maison avec piscine, dans l'Oise, accueille vingt et une personnes, à partir de 109 euros par personne et par nuit.",
+   "media": {
+    "casagiga": 9,
+    "i": 1,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p9_a7e97cfd37623ce8.jpg",
+     "type": "image",
+     "credit": "CasaGiga 9"
+    }
+   }
+  },
+  {
+   "texte": "L'annonce montre plus de cent photos, ce qui permet de se promener dans la maison avant même d'y entrer.",
+   "media": {
+    "casagiga": 9,
+    "i": 2,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p9_86cfd05f4da411f8.jpg",
+     "type": "image",
+     "credit": "CasaGiga 9"
+    }
+   }
+  },
+  {
+   "texte": "Pour vingt et un invités, cela fait environ 2 290 euros la nuit, répartis entre tous, soit 109 euros chacun.",
+   "media": {
+    "casagiga": 9,
+    "i": 3,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p9_12c0d99173f81847.jpg",
+     "type": "image",
+     "credit": "CasaGiga 9"
+    }
+   }
+  },
+  {
+   "texte": "C'est plus cher que d'autres, mais on est dans un lieu pensé pour les grands groupes, avec de l'espace dehors et dedans.",
+   "media": {
+    "casagiga": 9,
+    "i": 4,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p9_2de6136b6cc9e9e8.jpg",
+     "type": "image",
+     "credit": "CasaGiga 9"
+    }
+   }
+  },
+  {
+   "texte": "Quel est l'anniversaire que vous rêveriez de fêter dans une maison comme celle-là ?",
+   "media": {
+    "casagiga": 9,
+    "i": 5,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p9_6d306be9570fc886.jpg",
+     "type": "image",
+     "credit": "CasaGiga 9"
+    }
+   }
+  }
+ ]
+}

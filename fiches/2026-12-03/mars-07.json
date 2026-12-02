@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-03-mars-07",
+ "compte": "mars",
+ "titre": "Vendre la tour Eiffel, deux fois",
+ "format": "arnaque légendaire",
+ "angle": "arnaque légendaire",
+ "mise": "journal",
+ "voix": "remy",
+ "etiquette": "Affaire vraie",
+ "legende": "Un escroc a vendu la tour Eiffel, et il a recommencé quelques semaines plus tard. Vous auriez été dupe ? #arnaque #toureiffel #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Victor_Lustig"
+ ],
+ "scenes": [
+  {
+   "texte": "En 1925, un homme élégant invite cinq ferrailleurs parisiens dans un grand hôtel, et leur annonce que la tour Eiffel doit être démolie.",
+   "media": {
+    "wiki": "Hôtel de Crillon",
+    "repli": "paris luxury hotel",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/41352481/17729557_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Cá Bảo"
+    }
+   },
+   "gros": "1925"
+  },
+  {
+   "texte": "Il se présente comme un haut fonctionnaire, avec de faux papiers à en-tête du gouvernement, et leur explique que la ferraille de la tour sera vendue au plus offrant.",
+   "media": {
+    "wiki": "Victor Lustig",
+    "repli": "vintage man suit hat",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/19142186/19142186-hd_1080_1920_50fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Orhan Pergel"
+    }
+   }
+  },
+  {
+   "texte": "En réalité, il s'appelle Victor Lustig, c'est un escroc austro-hongrois, et la tour Eiffel n'a jamais été à vendre.",
+   "media": {
+    "wiki": "Tour Eiffel",
+    "repli": "eiffel tower old",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/19093288/19093288-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — K"
+    }
+   }
+  },
+  {
+   "texte": "L'un des ferrailleurs, André Poisson, verse une grosse somme, et Lustig repart aussitôt en train vers Vienne avec l'argent.",
+   "media": {
+    "video": "vintage train station",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36641182/15533966_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — Ben Prater"
+    }
+   }
+  },
+  {
+   "texte": "Poisson, trop honteux, n'a pas porté plainte, et Lustig est revenu à Paris quelques semaines plus tard pour recommencer avec un autre groupe.",
+   "media": {
+    "wiki": "Victor Lustig",
+    "repli": "eiffel tower old#1",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/14408764/14408764-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Rüveyda"
+    }
+   }
+  },
+  {
+   "texte": "Quel détail vous aurait mis la puce à l'oreille dans une pareille situation ?",
+   "media": {
+    "video": "paris street cafe old",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34955371/14807126_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Mar Posadas"
+    }
+   }
+  }
+ ]
+}
