@@ -76,7 +76,8 @@ jobs:
           pip install -q edge-tts
           npx remotion browser ensure
       - name: Rendu
-        run: python3 usine/fabriquer.py fiches/${{ needs.plan.outputs.jour }} --compte ${{ matrix.compte }}
+        # Dépôt privé : 2 000 minutes par mois pour tous les robots de Julien → 5 vidéos par compte au plus ; public : illimité.
+        run: python3 usine/fabriquer.py fiches/${{ needs.plan.outputs.jour }} --compte ${{ matrix.compte }} ${{ github.event.repository.private && '--max 5' || '' }}
       - name: Vidéos dans la release du jour (l'envoi les y reprend)
         if: always()
         env:

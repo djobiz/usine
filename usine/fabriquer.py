@@ -283,6 +283,8 @@ def main():
     compte = a[a.index("--compte") + 1] if "--compte" in a else None
     fiches = [cible] if cible.is_file() else sorted(cible.glob("*.json"))
     if compte: fiches = [f for f in fiches if json.loads(f.read_text())["compte"] == compte]
+    if "--max" in a:   # dépôt encore privé : les minutes GitHub sont comptées (workflow usine.yml)
+        fiches = fiches[:int(a[a.index("--max") + 1])]
     OUT.mkdir(exist_ok=True)
     bilan = OUT / f"fabrique-{compte or 'tout'}.jsonl"
     ok = 0
