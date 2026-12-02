@@ -1,2 +1,4 @@
 {"id": "jeu-essai", "etat": "échec", "erreur": "aucune image pour la première scène", "secondes": 3}
 {"id": "mars-essai", "etat": "échec", "erreur": "aucune image pour la première scène", "secondes": 11}
+{"id": "essai-jeu-01", "compte": "3-secondes", "video": "out/essai-jeu-01.mp4", "duree": 25.722, "voix": "vivienne", "mise": "quiz", "credits": ["Pexels — Magda Ehlers", "Pexels — Marina Leonova", "Pexels — Taryn Elliott"], "etat": "rendu", "secondes": 188}
+{"id": "essai-mars-01", "compte": "mars", "video": "out/essai-mars-01.mp4", "duree": 39.178, "voix": "remy", "mise": "plein", "credits": ["Pexels — Ahmet Bolu", "Pexels — Atahan Demir", "Pexels — Buket Ülkü", "Pexels — Sourav S", "Wikimedia Commons — Public domain"], "etat": "rendu", "secondes": 294}
