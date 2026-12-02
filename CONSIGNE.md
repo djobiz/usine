@@ -10,12 +10,19 @@
 1. `cd /home/user/usine && git pull -q`.
 2. **Le jour visé** : `python3 -c "from datetime import datetime,timedelta;from zoneinfo import ZoneInfo as Z;n=datetime.now(Z('Europe/Paris'));print((n+timedelta(days=1 if n.hour>=7 else 0)).date())"`.
    Si `fiches/<jour>/` a déjà 40 fiches ou plus : **ne rien faire**, c'est fini.
-3. `python3 usine/contexte.py 8` : le bilan des vues, les sujets déjà faits, l'actu du jour, 8 annonces CasaGiga.
+3. `python3 usine/bilan.py > /dev/null; python3 usine/contexte.py 8` : le bilan des vues (relevé à l'instant), les sujets
+   déjà faits, l'actu du jour, 8 annonces CasaGiga.
 4. Lire `usine/comptes.json` (thème, langue, nombre par jour de chaque compte) et le bilan : **ajuster** (voir « Garder ce
    qui marche »), puis écrire les fiches dans `fiches/<jour>/<compte>-<NN>.json`, **50 au total**.
-5. `python3 usine/verifier.py fiches/<jour>` jusqu'à zéro erreur.
-6. Une ligne par jour dans `JOURNAL.md` (ce qui a été gardé, changé, essayé, et pourquoi), puis
-   `git add -A && git commit -m "Fiches du <jour>" && git push` (réessayer 4 fois si le réseau coupe). C'est tout.
+5. `python3 usine/medias.py fiches/<jour>` (les images et vidéos Pexels et CasaGiga trouvées d'avance), puis
+   `python3 usine/verifier.py fiches/<jour>` jusqu'à zéro erreur.
+6. Une ligne dans `JOURNAL.md` (ce qui a été gardé, changé, essayé, et pourquoi), puis
+   `git add -A && git commit -m "Fiches du <jour>" && git push` (réessayer 4 fois si le réseau coupe). Le push lance le
+   rendu sur GitHub (un travail par compte).
+7. **En arrière-plan** (Bash `run_in_background`, délai 9 000 000 ms) : `python3 usine/envoyer_lot.py fiches/<jour>` ; il
+   attend le rendu, programme tout sur Upload-Post, verse le journal et pousse. À sa fin, lire sa dernière ligne
+   (`BILAN : n/50`) ; si ce n'est pas 50/50, regarder les lignes `échec` et les noter au `JOURNAL.md` (un abonnement
+   Upload-Post échu se dit en une ligne, sans rien créer d'autre). Puis terminer.
 
 ## Le calibrage de Julien (n° 1, 02/12/2026) — il prime sur tout
 

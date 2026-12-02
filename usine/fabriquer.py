@@ -159,12 +159,14 @@ def trouver(media, langue):
     """media : {"video": "q"} | {"photo": "q"} | {"wiki": "q"} | {"casagiga": n, "i": k} | {"url": "..."} ;
     chaque recherche retombe sur la suivante (vidéo → photo ; archives → photo)."""
     essais = []
+    if media.get("resolu"): essais.append(lambda: media["resolu"])   # trouvé d'avance par usine/medias.py
     if "casagiga" in media: essais.append(lambda: casagiga(int(media["casagiga"]), int(media.get("i", 0))))
     if "url" in media: essais.append(lambda: {"url": media["url"], "type": "video" if media["url"].endswith(".mp4") else "image", "credit": media.get("credit", "")})
     if "wiki" in media: essais.append(lambda: wiki(media["wiki"]))
     if "video" in media: essais.append(lambda: pexels_video(media["video"]))
     q = media.get("photo") or media.get("video")   # jamais la requête d'archives sur Pexels (une Vierge pour « Mary Celeste »)
     if q: essais.append(lambda: pexels_photo(q))
+    if media.get("repli_resolu"): essais.append(lambda: media["repli_resolu"])
     if media.get("repli"):
         essais.append(lambda: pexels_video(media["repli"]))
         essais.append(lambda: pexels_photo(media["repli"]))

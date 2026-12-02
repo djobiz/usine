@@ -60,16 +60,24 @@ def main():
     jour_dir = Path(a[0]); compte = a[a.index("--compte") + 1]; essai = "--essai" in a
     c = COMPTES[compte]; tz = ZoneInfo(c["fuseau"])
     jour = jour_dir.name if jour_dir.name[:2] == "20" else datetime.now(tz).date().isoformat()
+    fiches = {json.loads(f.read_text())["id"]: json.loads(f.read_text()) for f in jour_dir.glob("*.json")}
     fab = RACINE / "out" / f"fabrique-{compte}.jsonl"
+    if not fab.exists(): fab = RACINE / "journal" / "fabrique.jsonl"   # envoi depuis la tâche de nuit, après le rendu GitHub
     rendues = [json.loads(l) for l in fab.read_text().splitlines() if l.strip()] if fab.exists() else []
-    rendues = [r for r in rendues if r.get("etat") == "rendu"]
+    rendues = [r for r in rendues if r.get("etat") == "rendu" and r.get("compte") == compte and r["id"] in fiches]
+    for r in rendues:   # la vidéo n'est pas là : la reprendre dans la release du jour
+        v = RACINE / r["video"]
+        if not v.exists() and not essai:
+            v.parent.mkdir(parents=True, exist_ok=True)
+            subprocess.run(["gh", "release", "download", f"lot-{jour_dir.name}", "-R", "djobiz/usine", "-p", v.name,
+                            "-D", str(v.parent), "--clobber"], capture_output=True)
+    rendues = [r for r in rendues if essai or (RACINE / r["video"]).exists()]
     faits = deja_envoyes()
     rendues = [r for r in rendues if r["id"] not in faits][:PLAFOND]
     if not rendues: print("rien à envoyer"); return
     profils = {p.get("username"): (p.get("social_accounts") or {}) for p in api(API + "/uploadposts/users").get("profiles", [])}
     sa = profils.get(compte) or {}
     if not sa.get("tiktok") and not essai: sys.exit(f"REFUSÉ : la place {compte} n'est pas reliée à TikTok")
-    fiches = {json.loads(f.read_text())["id"]: json.loads(f.read_text()) for f in jour_dir.glob("*.json")}
     slots = creneaux(len(rendues), jour, tz, [fiches.get(r["id"], {}).get("heure") for r in rendues])
     sortie = RACINE / "out" / f"envois-{compte}.jsonl"
     for r, t in zip(rendues, slots):

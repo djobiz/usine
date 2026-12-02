@@ -34,12 +34,15 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - id: p
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           JOUR="${{ github.event.inputs.jour }}"
           [ -z "$JOUR" ] && JOUR=$(ls -d fiches/20*/ | sort | tail -1 | xargs basename)
           [ -d "fiches/$JOUR" ] || { echo "pas de fiches/$JOUR"; echo "comptes=[]" >> $GITHUB_OUTPUT; exit 0; }
           COMPTE="${{ github.event.inputs.compte }}"
           COMPTES=$(python3 -c "import json,glob,sys; c=sorted({json.load(open(f))['compte'] for f in glob.glob('fiches/$JOUR/*.json')}); w=sys.argv[1]; print(json.dumps([x for x in c if not w or x==w]))" "$COMPTE")
+          gh release view "lot-$JOUR" >/dev/null 2>&1 || gh release create "lot-$JOUR" --title "Lot du $JOUR" --notes "Vidéos rendues par l'usine" >/dev/null || true
           echo "jour=$JOUR" >> $GITHUB_OUTPUT
           echo "comptes=$COMPTES" >> $GITHUB_OUTPUT
           echo "Jour $JOUR, comptes $COMPTES"
@@ -74,8 +77,13 @@ jobs:
           npx remotion browser ensure
       - name: Rendu
         run: python3 usine/fabriquer.py fiches/${{ needs.plan.outputs.jour }} --compte ${{ matrix.compte }}
-      - name: Programmation sur Upload-Post
+      - name: Vidéos dans la release du jour (l'envoi les y reprend)
         if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: ls out/*.mp4 >/dev/null 2>&1 && gh release upload "lot-${{ needs.plan.outputs.jour }}" out/*.mp4 --clobber || true
+      - name: Programmation sur Upload-Post (seulement si la clé est dans les secrets du dépôt)
+        if: always() && env.UPLOAD_POST_API_KEY != ''
         run: python3 usine/envoyer.py fiches/${{ needs.plan.outputs.jour }} --compte ${{ matrix.compte }} ${{ github.event.inputs.essai == 'oui' && '--essai' || '' }}
       - name: Planche de contrôle
         if: always()
