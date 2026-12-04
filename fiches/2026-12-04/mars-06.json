@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-04-mars-06",
+ "compte": "mars",
+ "titre": "L'évasion d'Alcatraz",
+ "format": "affaire racontée",
+ "angle": "affaire racontée",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "Mystère vrai",
+ "legende": "Trois hommes ont quitté l'île la plus surveillée d'Amérique. Ont-ils survécu ? #alcatraz #evasion #histoirevraie",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Alcatraz#%C3%89vasions"
+ ],
+ "scenes": [
+  {
+   "texte": "Le matin du 12 juin 1962, un gardien d'Alcatraz s'aperçoit que trois détenus dorment dans leur lit, et ces trois lits ne sont occupés que par des têtes en plâtre.",
+   "media": {
+    "wiki": "Alcatraz Federal Penitentiary",
+    "repli": "alcatraz island prison",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/10472895/10472895-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Ron Lach"
+    }
+   },
+   "gros": "1962"
+  },
+  {
+   "texte": "Frank Morris et les frères Clarence et John Anglin avaient creusé le mur de leur cellule pendant des mois, avec des cuillères et un foret bricolé.",
+   "media": {
+    "video": "prison cell wall",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6125108/6125108-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  },
+  {
+   "texte": "Ils avaient fabriqué les têtes avec du plâtre, du savon et de vrais cheveux récupérés chez le coiffeur de la prison.",
+   "media": {
+    "video": "prison cell bed",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6125114/6125114-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  },
+  {
+   "texte": "Pour traverser la baie de San Francisco, ils avaient assemblé un radeau avec des imperméables volés, et il a été retrouvé flottant plus tard.",
+   "media": {
+    "video": "san francisco bay water",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34368189/14559543_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Alex Romo"
+    }
+   }
+  },
+  {
+   "texte": "Le FBI a clos l'enquête en 1979, sans preuve de leur mort. Selon vous, ils sont arrivés de l'autre côté ?",
+   "media": {
+    "video": "night sea boat fog",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35547562/15060042_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Olga Köseoğlu"
+    }
+   }
+  }
+ ]
+}

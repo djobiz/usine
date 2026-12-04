@@ -1,0 +1,79 @@
+{
+ "id": "2026-12-04-tazilo-12",
+ "compte": "tazilo",
+ "titre": "Gutenberg's printing press",
+ "format": "history story",
+ "angle": "history story",
+ "mise": "journal",
+ "voix": "ava",
+ "etiquette": "History",
+ "legende": "One invention in 1450 changed how the world shares ideas. Which would you pick? #history #gutenberg #books",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Johannes_Gutenberg"
+ ],
+ "scenes": [
+  {
+   "texte": "Around 1450, in the German city of Mainz, a goldsmith named Johannes Gutenberg built a machine that could print books quickly.",
+   "media": {
+    "wiki": "Johannes Gutenberg",
+    "repli": "printing press medieval",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39134700/16653254_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Edwin Lopez"
+    }
+   },
+   "gros": "1450"
+  },
+  {
+   "texte": "Before that, every book was copied by hand, which took months, so only the church and the very rich could own one.",
+   "media": {
+    "video": "monk copying manuscript",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5975317/5975317-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "His famous Bible, printed in about 1455, had around 180 copies, and each one needed over a thousand pages of careful work.",
+   "media": {
+    "wiki": "Gutenberg Bible",
+    "repli": "old bible pages",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39341008/16743442_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Mariano Quintero"
+    }
+   }
+  },
+  {
+   "texte": "Within fifty years, millions of books existed in Europe, and ideas about religion, science, and politics spread faster than ever.",
+   "media": {
+    "video": "old library books",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/9115655/9115655-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Büşra  Yaman"
+    }
+   }
+  },
+  {
+   "texte": "Is the internet today as big a change as printing was?",
+   "media": {
+    "video": "printing press letters",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/9568961/9568961-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 22,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-04-snack-06",
+ "compte": "snack",
+ "titre": "Aristote et le juste milieu",
+ "format": "idée de philo",
+ "angle": "idée de philo",
+ "mise": "journal",
+ "voix": "remy",
+ "etiquette": "Philosophie",
+ "legende": "Ni trop, ni trop peu : la recette d'Aristote pour une vie réussie. Vous êtes plutôt fonceur ou prudent ? #aristote #philosophie #sagesse",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/%C3%89thique_%C3%A0_Nicomaque"
+ ],
+ "scenes": [
+  {
+   "texte": "Dans l'Éthique à Nicomaque, Aristote explique que chaque qualité se trouve entre deux défauts, un excès et un manque.",
+   "media": {
+    "wiki": "Aristotle",
+    "repli": "ancient greek statue",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/38087140/16170711_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — K"
+    }
+   },
+   "gros": "IVe s. av. J.-C."
+  },
+  {
+   "texte": "Prenons le courage : s'il y en a trop, on devient téméraire et on se met en danger, et s'il n'y en a pas assez, on devient lâche.",
+   "media": {
+    "video": "man climbing rock",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8726751/8726751-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Katya Wolf"
+    }
+   }
+  },
+  {
+   "texte": "Il appelle cela le juste milieu, une vertu qui consiste à bien doser, selon la situation, et pas selon une règle toute faite.",
+   "media": {
+    "video": "balance stones",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39686778/16921647_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Yash Bhardwaj"
+    }
+   }
+  },
+  {
+   "texte": "Dans la vie, c'est choisir de dire la vérité à un ami avec tact, ni brutalement, ni en se taisant par peur de le froisser.",
+   "media": {
+    "video": "friends talking honest",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/4439224/4439224-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Edmond Dantès"
+    }
+   }
+  },
+  {
+   "texte": "Dans quel domaine avez-vous du mal à trouver le juste milieu ?",
+   "media": {
+    "video": "scales balance",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6100013/6100013-hd_720_1366_30fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — KATRIN  BOLOVTSOVA"
+    }
+   }
+  }
+ ]
+}

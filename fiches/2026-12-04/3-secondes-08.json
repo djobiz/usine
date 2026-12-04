@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-04-3-secondes-08",
+ "compte": "3-secondes",
+ "titre": "Le plus grand navire de croisière",
+ "format": "record",
+ "angle": "record",
+ "mise": "cadre",
+ "voix": "vivienne",
+ "etiquette": "Record",
+ "legende": "Une ville flottante de 7 600 passagers. Vous monteriez à bord ? #record #bateau #croisiere",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Icon_of_the_Seas"
+ ],
+ "scenes": [
+  {
+   "texte": "L'Icon of the Seas, lancé en 2024, mesure environ 365 mètres de long et peut accueillir plus de 7 000 passagers, ce qui en fait le plus grand navire de croisière.",
+   "media": {
+    "wiki": "Icon of the Seas",
+    "repli": "cruise ship giant",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/41296868/17699369_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Ipek Kurnaz"
+    }
+   },
+   "gros": "365 m"
+  },
+  {
+   "texte": "Il compte une vingtaine de ponts, plusieurs piscines, un parc aquatique, des restaurants et même une patinoire à bord.",
+   "media": {
+    "video": "cruise ship pool deck",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/12913827/12913827-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Roman  Advincula"
+    }
+   }
+  },
+  {
+   "texte": "Il est plus long que la tour Eiffel couchée, qui mesure autour de 330 mètres, et plus grand que la plupart des porte-avions.",
+   "media": {
+    "video": "eiffel tower paris",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36154964/15332717_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 26,
+     "credit": "Pexels — Melike"
+    }
+   }
+  },
+  {
+   "texte": "Ce type de navire est vivement critiqué pour sa pollution, même si le bateau fonctionne en partie au gaz naturel liquéfié.",
+   "media": {
+    "video": "ship smoke ocean",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/30809621/13177522_1080_1920_23fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Şeyhmus Kino"
+    }
+   }
+  },
+  {
+   "texte": "Seriez-vous tenté par une semaine à bord ?",
+   "media": {
+    "video": "cruise ship sunset",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/10388246/10388246-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 21,
+     "credit": "Pexels — Hedefneydii"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-04-joba-08",
+ "compte": "joba",
+ "titre": "Fort Knox, l'or de l'Amérique",
+ "format": "histoire d'argent",
+ "angle": "histoire d'argent",
+ "mise": "journal",
+ "voix": "vivienne",
+ "etiquette": "Argent",
+ "legende": "Plus de 4 500 tonnes d'or sous clé. Vous voudriez voir à l'intérieur ? #or #fortknox #argent",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Fort_Knox"
+ ],
+ "scenes": [
+  {
+   "texte": "Dans le Kentucky, à Fort Knox, le gouvernement américain garde environ 4 580 tonnes d'or dans un bâtiment en granit et en béton.",
+   "media": {
+    "wiki": "United States Bullion Depository",
+    "repli": "fort knox vault",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/20068211/20068211-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — ZEYNEP ARSLAN"
+    }
+   },
+   "gros": "4 580 t"
+  },
+  {
+   "texte": "Le bâtiment a été construit en 1936, avec une porte de plus de vingt tonnes, et sa combinaison est connue par plusieurs personnes à la fois.",
+   "media": {
+    "video": "vault door heavy steel",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/30409129/13032228_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Cemrecan Yurtman"
+    }
+   }
+  },
+  {
+   "texte": "Personne n'entre à l'intérieur sans autorisation : les visiteurs sont tenus à l'écart.",
+   "media": {
+    "video": "gold bars stack",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/33212388/14153622_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 32,
+     "credit": "Pexels — Tim Friedrich Weber"
+    }
+   }
+  },
+  {
+   "texte": "Pendant des années, des rumeurs ont affirmé que l'or n'existait plus, mais des contrôles officiels disent qu'il est toujours là.",
+   "media": {
+    "video": "guard military base",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35074179/14864340_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 21,
+     "credit": "Pexels — khezez  | خزاز"
+    }
+   }
+  },
+  {
+   "texte": "Vous croyez qu'il y en a vraiment autant ?",
+   "media": {
+    "video": "gold bullion closeup",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7361127/7361127-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Angela Roma"
+    }
+   }
+  }
+ ]
+}

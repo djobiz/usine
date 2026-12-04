@@ -1,0 +1,75 @@
+{
+ "id": "2026-12-04-escalade-06",
+ "compte": "escalade",
+ "titre": "La Toscane à dix, près de Grosseto",
+ "format": "annonce CasaGiga",
+ "angle": "annonce CasaGiga",
+ "mise": "journal",
+ "voix": "remy",
+ "etiquette": "CasaGiga",
+ "legende": "Dix amis en Toscane, dès 81 euros par personne. Vous dites oui ? #casagiga #toscane #italie",
+ "sources": [],
+ "scenes": [
+  {
+   "texte": "En Italie, près de Grosseto, en Toscane, un gîte pour dix personnes s'affiche à partir de 81 euros par personne et par nuit sur CasaGiga.",
+   "media": {
+    "casagiga": 3920,
+    "i": 0,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3920_94df8fde7881b801.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3920"
+    }
+   },
+   "gros": "Toscane"
+  },
+  {
+   "texte": "La Maremme, c'est la Toscane plus sauvage : des collines, des chevaux, des plages, et des villages où l'on mange très bien pour pas cher.",
+   "media": {
+    "casagiga": 3920,
+    "i": 3,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3920_b1f9625f5513f5d0.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3920"
+    }
+   }
+  },
+  {
+   "texte": "Un séjour à dix, c'est cinq chambres, une grande table dehors, et personne qui doit courir pour trouver un parking en ville.",
+   "media": {
+    "casagiga": 3920,
+    "i": 6,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3920_b62e21780f1e3027.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3920"
+    }
+   }
+  },
+  {
+   "texte": "Le soir, on partage les courses du marché, on cuisine des pâtes, et on boit le vin du coin en regardant le coucher de soleil.",
+   "media": {
+    "casagiga": 3920,
+    "i": 9,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3920_ca8a17c9619198c0.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3920"
+    }
+   }
+  },
+  {
+   "texte": "Qui sera le chef cuisinier de votre groupe ?",
+   "media": {
+    "casagiga": 3920,
+    "i": 11,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3920_2fd004f6456e20d3.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3920"
+    }
+   }
+  }
+ ]
+}

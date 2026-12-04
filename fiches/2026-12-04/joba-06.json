@@ -1,0 +1,79 @@
+{
+ "id": "2026-12-04-joba-06",
+ "compte": "joba",
+ "titre": "La bulle Internet de l'an 2000",
+ "format": "histoire d'argent",
+ "angle": "histoire d'argent",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "Argent",
+ "legende": "Pets.com a levé des millions, puis tout s'est effondré en 268 jours. Vous vous en souvenez ? #bourse #internet #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Bulle_Internet"
+ ],
+ "scenes": [
+  {
+   "texte": "En 2000, une jeune entreprise qui vend de la nourriture pour animaux sur Internet, Pets.com, s'introduit en Bourse et lève 82 millions de dollars.",
+   "media": {
+    "wiki": "Pets.com",
+    "repli": "dot com sock puppet",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/13613459/13613459-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — K"
+    }
+   },
+   "gros": "2000"
+  },
+  {
+   "texte": "Neuf mois plus tard, la société ferme, après avoir dépensé des millions en publicité, dont une pub pendant le Super Bowl, sans jamais gagner d'argent.",
+   "media": {
+    "video": "super bowl commercial",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/41325684/17713191_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Tafsin Naeem"
+    }
+   }
+  },
+  {
+   "texte": "Elle n'était pas seule : des milliers de sociétés Internet valaient des milliards en Bourse, sans avoir de bénéfices ni parfois même de produit.",
+   "media": {
+    "video": "dot com office 2000 computers",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7559724/7559724-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — SHVETS production"
+    }
+   }
+  },
+  {
+   "texte": "L'indice Nasdaq a perdu près de 80 % de sa valeur entre 2000 et 2002, et des millions d'investisseurs ont tout perdu.",
+   "media": {
+    "wiki": "Nasdaq",
+    "repli": "nasdaq board stock",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8348727/8348727-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Kampus Production"
+    }
+   }
+  },
+  {
+   "texte": "Selon vous, on vit une nouvelle bulle aujourd'hui ?",
+   "media": {
+    "video": "stock market ticker screen",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8480284/8480284-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 30,
+     "credit": "Pexels — ArtHouse Studio"
+    }
+   }
+  }
+ ]
+}

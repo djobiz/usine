@@ -1,0 +1,79 @@
+{
+ "id": "2026-12-04-3-secondes-14",
+ "compte": "3-secondes",
+ "titre": "Le désert chaud le plus grand du monde",
+ "format": "record",
+ "angle": "record",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "Record",
+ "legende": "Aussi grand que les États-Unis. Vous saviez que le Sahara a déjà été vert ? #record #sahara #desert",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Sahara"
+ ],
+ "scenes": [
+  {
+   "texte": "Le Sahara est le plus grand désert chaud du monde, avec environ 9 millions de kilomètres carrés, soit à peu près la taille des États-Unis.",
+   "media": {
+    "wiki": "Sahara",
+    "repli": "sahara dunes aerial",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/12902301/12902301-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Mike Derkach"
+    }
+   },
+   "gros": "9 M km²"
+  },
+  {
+   "texte": "Il traverse onze pays, de la Mauritanie à l'Égypte, et il compte des dunes de plus de 150 mètres de haut.",
+   "media": {
+    "video": "sahara dunes sunset camel",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/30783918/13167315_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Kristen Haennel"
+    }
+   }
+  },
+  {
+   "texte": "Il y a environ 6 000 ans, la région était verte, avec des lacs, des rivières, et des troupeaux d'animaux, comme le montrent des peintures rupestres.",
+   "media": {
+    "wiki": "Tassili n'Ajjer",
+    "repli": "rock art cave painting",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39626904/16891932_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 44,
+     "credit": "Pexels — Onur Polat"
+    }
+   }
+  },
+  {
+   "texte": "Le Sahara n'est pas fait que de sable : il compte aussi des montagnes, des plateaux de pierre, et des oasis.",
+   "media": {
+    "video": "oasis palm trees desert",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/27998475/12284726_1440_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Viajaldesierto"
+    }
+   }
+  },
+  {
+   "texte": "Vous y feriez une traversée à dos de chameau ?",
+   "media": {
+    "video": "desert night stars",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39848125/16998537_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Youhana Nassif"
+    }
+   }
+  }
+ ]
+}

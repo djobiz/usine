@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-04-mars-09",
+ "compte": "mars",
+ "titre": "Charles Ponzi et ses coupons",
+ "format": "affaire racontée",
+ "angle": "affaire racontée",
+ "mise": "plein",
+ "voix": "remy",
+ "etiquette": "Arnaque",
+ "legende": "Une promesse de 50 % en 45 jours, et tout Boston a signé. Vous auriez signé ? #arnaque #histoirevraie #argent",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Charles_Ponzi"
+ ],
+ "scenes": [
+  {
+   "texte": "En 1920, à Boston, un petit homme élégant promet à ses clients de leur rendre 50 % d'intérêt en seulement 45 jours.",
+   "media": {
+    "wiki": "Charles Ponzi",
+    "repli": "boston 1920s street",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/31176726/13318361_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Teju"
+    }
+   },
+   "gros": "1920"
+  },
+  {
+   "texte": "Son secret affirmé, c'est d'acheter des coupons-réponse internationaux à bas prix dans un pays, et de les revendre plus cher dans un autre.",
+   "media": {
+    "video": "old postal stamps letters",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6335714/6335714-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Liza Summer"
+    }
+   }
+  },
+  {
+   "texte": "En quelques mois, des milliers de Bostoniens lui confient leurs économies, et il encaisse près d'un million de dollars par semaine.",
+   "media": {
+    "video": "crowd line bank 1920s",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7299552/7299552-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 37,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Mais il n'achetait presque aucun coupon : il payait les premiers clients avec l'argent des suivants, et le système s'est effondré en août 1920.",
+   "media": {
+    "video": "money falling bills",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/4836691/4836691-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Peggy Anke"
+    }
+   }
+  },
+  {
+   "texte": "Son nom est devenu un mot du dictionnaire : une pyramide de Ponzi. Vous en connaissez d'autres, de nos jours ?",
+   "media": {
+    "video": "newspaper headlines old",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8558752/8558752-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  }
+ ]
+}

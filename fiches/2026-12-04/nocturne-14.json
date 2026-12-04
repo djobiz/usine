@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-04-nocturne-14",
+ "compte": "nocturne",
+ "titre": "James-Webb et les petits points rouges",
+ "format": "actu science",
+ "angle": "actu science",
+ "mise": "cadre",
+ "voix": "remy",
+ "etiquette": "Science",
+ "legende": "Le télescope Webb aurait peut-être trouvé le maillon manquant d'une énigme cosmique. Vous suivez ? #webb #espace #science",
+ "sources": [
+  "https://www.futura-sciences.com/"
+ ],
+ "scenes": [
+  {
+   "texte": "D'après Futura, le télescope spatial James-Webb aurait peut-être découvert le maillon manquant dans l'énigme des petits points rouges.",
+   "media": {
+    "wiki": "James Webb Space Telescope",
+    "repli": "webb telescope space",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/14618955/14618955-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Zelch Csaba"
+    }
+   },
+   "gros": "Webb"
+  },
+  {
+   "texte": "Ces petits points rouges sont des objets très lointains, observés tôt dans l'histoire de l'univers, et qui ont surpris les astronomes par leur éclat.",
+   "media": {
+    "video": "deep space red galaxies",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39608091/16882138_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Nicola Narracci"
+    }
+   }
+  },
+  {
+   "texte": "L'idée avancée serait celle d'une galaxie minuscule abritant un trou noir démesuré, bien plus massif que ce que l'on attendait pour sa taille.",
+   "media": {
+    "video": "black hole galaxy animation",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39859850/17002282_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Nicola Narracci"
+    }
+   }
+  },
+  {
+   "texte": "Il faut rester prudent, car il s'agit d'une hypothèse, et d'autres observations seront nécessaires pour la confirmer.",
+   "media": {
+    "video": "astronomer telescope data",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/37723924/15999003_1080_1920_29fps.mp4",
+     "type": "video",
+     "vdur": 23,
+     "credit": "Pexels — Earth Photart"
+    }
+   }
+  },
+  {
+   "texte": "Un univers plein de surprises, non ? Et vous, que voudriez-vous qu'on découvre ?",
+   "media": {
+    "video": "universe stars nebula",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/30450505/13049989_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Nicola Narracci"
+    }
+   }
+  }
+ ]
+}

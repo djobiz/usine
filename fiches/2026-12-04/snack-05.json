@@ -1,0 +1,79 @@
+{
+ "id": "2026-12-04-snack-05",
+ "compte": "snack",
+ "titre": "Hobbes et la guerre de tous contre tous",
+ "format": "idée de philo",
+ "angle": "idée de philo",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "Philosophie",
+ "legende": "L'homme est un loup pour l'homme, vraiment ? Un philosophe anglais en était sûr. Et vous ? #hobbes #philosophie #societe",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/L%C3%A9viathan_(Hobbes)"
+ ],
+ "scenes": [
+  {
+   "texte": "En 1651, en pleine guerre civile en Angleterre, le philosophe Thomas Hobbes écrit que l'homme est un loup pour l'homme.",
+   "media": {
+    "wiki": "Thomas Hobbes",
+    "repli": "wolf snow forest",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/19563250/19563250-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 4,
+     "credit": "Pexels — iddea photo"
+    }
+   },
+   "gros": "1651"
+  },
+  {
+   "texte": "Selon lui, sans autorité ni loi, chacun craint son voisin, chacun se défend, et on arrive à une guerre de tous contre tous.",
+   "media": {
+    "video": "crowd chaos old",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34573797/14650347_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 34,
+     "credit": "Pexels — RAJU THAPA"
+    }
+   }
+  },
+  {
+   "texte": "C'est pour éviter cela que les gens acceptent de confier le pouvoir à un souverain, qu'il appelle le Léviathan, un monstre fait de tous les citoyens.",
+   "media": {
+    "wiki": "Leviathan (Hobbes book)",
+    "repli": "leviathan engraving old",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/31171269/13316506_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Sergei Shilenko"
+    }
+   }
+  },
+  {
+   "texte": "On le voit dans la vie de tous les jours : quand les feux sont en panne, on se méfie tous un peu plus, et on avance prudemment.",
+   "media": {
+    "video": "traffic jam intersection",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/15171829/15171829-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Gabriel Nogueira"
+    }
+   }
+  },
+  {
+   "texte": "Vous pensez que l'homme est plutôt bon, ou plutôt méfiant ?",
+   "media": {
+    "video": "wolf forest",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/17164104/17164104-hd_1080_1920_50fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — iddea photo"
+    }
+   }
+  }
+ ]
+}

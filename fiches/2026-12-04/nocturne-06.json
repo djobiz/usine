@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-04-nocturne-06",
+ "compte": "nocturne",
+ "titre": "La première photo du trou noir de notre galaxie",
+ "format": "fait étonnant",
+ "angle": "fait étonnant",
+ "mise": "cadre",
+ "voix": "remy",
+ "etiquette": "Le saviez-vous ?",
+ "legende": "Au centre de la Voie lactée, un monstre de 4 millions de soleils. Vous l'avez vu ? #espace #trounoir #science",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Sagittarius_A*"
+ ],
+ "scenes": [
+  {
+   "texte": "En mai 2022, des astronomes ont publié la première image de Sagittarius A étoile, le trou noir qui se cache au centre de notre galaxie.",
+   "media": {
+    "wiki": "Sagittarius A*",
+    "repli": "black hole space glowing ring",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39105222/16638005_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Nicola Narracci"
+    }
+   },
+   "gros": "2022"
+  },
+  {
+   "texte": "Il se trouve à environ 26 000 années-lumière de la Terre, et sa masse est celle de 4 millions de soleils réunis.",
+   "media": {
+    "video": "milky way galaxy night sky",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/33475549/14241100_1080_1622_30fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — Ahmet Gürün"
+    }
+   }
+  },
+  {
+   "texte": "Un trou noir ne se voit pas, puisqu'il avale la lumière, mais on peut photographier l'anneau de gaz brûlant qui tourne autour de lui.",
+   "media": {
+    "video": "space nebula stars",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39266727/16707351_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Nicola Narracci"
+    }
+   }
+  },
+  {
+   "texte": "Pour y arriver, huit radiotélescopes répartis sur la planète ont travaillé ensemble, comme s'ils formaient un seul télescope grand comme la Terre.",
+   "media": {
+    "video": "radio telescope dish night",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7376348/7376348-hd_1080_1622_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Anderson Duarte"
+    }
+   }
+  },
+  {
+   "texte": "Vous croyez que l'on explorera un jour un trou noir de près ?",
+   "media": {
+    "video": "galaxy stars timelapse",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/30056318/12892193_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Lentes  Bella"
+    }
+   }
+  }
+ ]
+}

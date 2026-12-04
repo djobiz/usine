@@ -1,0 +1,79 @@
+{
+ "id": "2026-12-04-absurdistan-04",
+ "compte": "absurdistan",
+ "titre": "Présidentielle : Lisnard monte, Philippe recule",
+ "format": "actu du jour",
+ "angle": "actu du jour",
+ "mise": "cadre",
+ "voix": "remy",
+ "etiquette": "Actu",
+ "legende": "Un nouveau sondage bouge les lignes à droite pour la présidentielle. On vous explique. #presidentielle #sondage #actu",
+ "sources": [
+  "https://news.google.com/"
+ ],
+ "scenes": [
+  {
+   "texte": "Jeudi 3 décembre, un nouveau sondage publié par le JDD donne David Lisnard en nette progression pour la présidentielle, tandis qu'Édouard Philippe recule encore.",
+   "media": {
+    "video": "french election poll voting",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/1585622/1585622-hd_720_1280_30fps.mp4",
+     "type": "video",
+     "vdur": 21,
+     "credit": "Pexels — Salomé Renard"
+    }
+   },
+   "gros": "3 déc."
+  },
+  {
+   "texte": "David Lisnard est le maire de Cannes et le président de l'Association des maires de France, et il se présente comme une alternative à droite.",
+   "media": {
+    "wiki": "David Lisnard",
+    "repli": "cannes city hall",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/36200540/15351624_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Sail trip Mallorca"
+    }
+   }
+  },
+  {
+   "texte": "Édouard Philippe, ancien Premier ministre, est le maire du Havre, et il reste l'un des noms les plus cités pour 2027.",
+   "media": {
+    "wiki": "Édouard Philippe",
+    "repli": "le havre city",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/11202590/11202590-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — Samar Layek"
+    }
+   }
+  },
+  {
+   "texte": "Un sondage n'est jamais une prédiction : c'est une photographie à un instant précis, avec une marge d'erreur de quelques points.",
+   "media": {
+    "video": "poll results graph",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7812414/7812414-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Pavel Danilyuk"
+    }
+   }
+  },
+  {
+   "texte": "Pour vous, les sondages comptent-ils vraiment dans votre choix ?",
+   "media": {
+    "video": "ballot box vote",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5925192/5925192-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Sora Shimazaki"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-04-tazilo-11",
+ "compte": "tazilo",
+ "titre": "Shackleton's impossible voyage",
+ "format": "history story",
+ "angle": "history story",
+ "mise": "plein",
+ "voix": "andrew",
+ "etiquette": "History",
+ "legende": "Twenty-eight men, a crushed ship, and a boat across the Southern Ocean. All survived. How? #history #shackleton #antarctica",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Imperial_Trans-Antarctic_Expedition"
+ ],
+ "scenes": [
+  {
+   "texte": "In October 1915, in the ice of Antarctica, explorer Ernest Shackleton watched as his ship, Endurance, was slowly crushed and sank.",
+   "media": {
+    "wiki": "Ernest Shackleton",
+    "repli": "antarctic ship trapped ice",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/35532580/15053507_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Ebahir"
+    }
+   },
+   "gros": "1915"
+  },
+  {
+   "texte": "His 28 men camped on the drifting ice for months, and then they sailed three small boats to the barren Elephant Island.",
+   "media": {
+    "video": "antarctica ice floes",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/32344064/13798641_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Artem Yellow"
+    }
+   }
+  },
+  {
+   "texte": "Shackleton and five others then crossed 800 miles of the roughest ocean on Earth in a small lifeboat, the James Caird.",
+   "media": {
+    "video": "rough sea small boat",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36463102/15461617_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Sururi Ballıdağ Director"
+    }
+   }
+  },
+  {
+   "texte": "After a crossing of mountains on foot, he organized a rescue, and in August 1916, he returned for his men, and not one had died.",
+   "media": {
+    "video": "snow mountains hiking",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35242036/14930342_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Çiğdem Bilgin"
+    }
+   }
+  },
+  {
+   "texte": "What do you think was the secret to their survival?",
+   "media": {
+    "video": "polar explorer sunset",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35059420/14851423_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 29,
+     "credit": "Pexels — Travel with  Lenses"
+    }
+   }
+  }
+ ]
+}

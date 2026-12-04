@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-04-tazilo-02",
+ "compte": "tazilo",
+ "titre": "The Great Molasses Flood",
+ "format": "history story",
+ "angle": "history story",
+ "mise": "plein",
+ "voix": "ava",
+ "etiquette": "History",
+ "legende": "A wave of molasses killed 21 people in Boston in 1919. Hard to believe, right? #history #boston #weirdhistory",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Great_Molasses_Flood"
+ ],
+ "scenes": [
+  {
+   "texte": "On January 15, 1919, in Boston's North End, a giant tank burst and a wave of molasses rushed through the streets.",
+   "media": {
+    "wiki": "Great Molasses Flood",
+    "repli": "boston north end 1919 street",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/35923574/15240414_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Teju"
+    }
+   },
+   "gros": "1919"
+  },
+  {
+   "texte": "The wave was about 25 feet high, it moved at around 35 miles an hour, and it crushed buildings and knocked down trains.",
+   "media": {
+    "video": "thick syrup flowing",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6268992/6268992-hd_720_1366_50fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Masha Glazova"
+    }
+   }
+  },
+  {
+   "texte": "Twenty-one people died and about 150 were hurt, because the sticky mass trapped men, horses, and children in its path.",
+   "media": {
+    "video": "old photograph boston",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/25852763/11914185_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Teju"
+    }
+   }
+  },
+  {
+   "texte": "The cleanup took weeks, and the harbor stayed brown, and locals said that on warm days the neighborhood still smelled of molasses for decades.",
+   "media": {
+    "video": "harbor brown water",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/31128173/13300484_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Suhas Hanjar"
+    }
+   }
+  },
+  {
+   "texte": "Do you know any strange disaster that sounds like fiction?",
+   "media": {
+    "video": "old city street winter",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35592618/15083462_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Aleksandr Jak"
+    }
+   }
+  }
+ ]
+}

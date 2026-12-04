@@ -1,0 +1,75 @@
+{
+ "id": "2026-12-04-escalade-11",
+ "compte": "escalade",
+ "titre": "Votre hôtel facture, la maison partage",
+ "format": "humour CasaGiga",
+ "angle": "comparatif ; cold open sur la note d'hôtel",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "CasaGiga",
+ "legende": "L'hôtel vous fait payer le petit déjeuner, le parking, la taxe de séjour. Ça vous énerve aussi ? #casagiga #hotel #astuce",
+ "sources": [],
+ "scenes": [
+  {
+   "texte": "Vous avez déjà compté ce que vous coûte vraiment un week-end d'hôtel à plusieurs : la chambre, le petit déjeuner, le parking, la taxe de séjour ?",
+   "media": {
+    "video": "hotel receipt reception",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/41340581/17722353_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Misbaa eri"
+    }
+   },
+   "gros": "La note"
+  },
+  {
+   "texte": "Pour un groupe, chaque chambre se facture à part, et le petit déjeuner à quinze euros par personne devient vite une vraie ligne sur la note.",
+   "media": {
+    "video": "hotel breakfast buffet",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6466345/6466345-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Dans une maison louée en groupe, la cuisine est là, le parking est devant la porte, et le salon ne ferme pas à vingt-deux heures.",
+   "media": {
+    "casagiga": 3176,
+    "i": 2,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/2617/photo-03.webp",
+     "type": "image",
+     "credit": "CasaGiga 3176"
+    }
+   }
+  },
+  {
+   "texte": "Résultat : vous dépensez moins pour manger, et vous passez surtout du temps ensemble, au lieu de vous croiser dans un couloir.",
+   "media": {
+    "casagiga": 3176,
+    "i": 9,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3176_64f0853e88ad7e12.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3176"
+    }
+   }
+  },
+  {
+   "texte": "Vous voyez un avantage que j'ai oublié ?",
+   "media": {
+    "video": "friends cooking kitchen",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/12691876/12691876-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Anna Shvets"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-04-tazilo-03",
+ "compte": "tazilo",
+ "titre": "The Tunguska Event",
+ "format": "history story",
+ "angle": "history story",
+ "mise": "cadre",
+ "voix": "andrew",
+ "etiquette": "History",
+ "legende": "In 1908, something exploded over Siberia and flattened 80 million trees. What was it? #history #tunguska #space",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Tunguska_event"
+ ],
+ "scenes": [
+  {
+   "texte": "On the morning of June 30, 1908, a blinding fireball exploded over a remote part of Siberia, near the Tunguska River.",
+   "media": {
+    "wiki": "Tunguska event",
+    "repli": "siberia forest flattened trees",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/33416875/14224073_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 59,
+     "credit": "Pexels — Lauri Poldre"
+    }
+   },
+   "gros": "1908"
+  },
+  {
+   "texte": "The blast flattened about 80 million trees across an area of roughly 800 square miles, and it knocked people down dozens of miles away.",
+   "media": {
+    "video": "forest fallen trees",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/14575649/14575649-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — I Am Sorin"
+    }
+   }
+  },
+  {
+   "texte": "There was no crater, which puzzled scientists for years, and some explanations were wildly strange.",
+   "media": {
+    "video": "siberia forest aerial",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/27721364/12210281_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Darya Grey_Owl"
+    }
+   }
+  },
+  {
+   "texte": "Today most experts believe a small asteroid or comet blew up in the air before it hit the ground.",
+   "media": {
+    "video": "asteroid space",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/37029441/15688080_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Nicola Narracci"
+    }
+   }
+  },
+  {
+   "texte": "If it had exploded over a city instead, the damage would have been terrifying. What do you think?",
+   "media": {
+    "video": "night sky meteor",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35461866/15024051_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — FURKAN GÜNEŞ"
+    }
+   }
+  }
+ ]
+}

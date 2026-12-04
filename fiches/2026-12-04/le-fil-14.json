@@ -1,0 +1,77 @@
+{
+ "id": "2026-12-04-le-fil-14",
+ "compte": "le-fil",
+ "titre": "The strongest El Niño ever recorded",
+ "format": "US news explained",
+ "angle": "US news explained",
+ "mise": "cadre",
+ "voix": "ava",
+ "etiquette": "Science",
+ "legende": "This El Niño is the strongest on record, and it lasts until May. What does it mean? #elnino #climate #weather",
+ "sources": [
+  "https://news.google.com/"
+ ],
+ "scenes": [
+  {
+   "texte": "The El Niño now underway is the strongest ever observed, and it is expected to last through about May, according to RFI.",
+   "media": {
+    "video": "pacific ocean aerial",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/28903364/12510912_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Alex Moliski"
+    }
+   },
+   "gros": "El Niño"
+  },
+  {
+   "texte": "El Niño happens when warm water in the Pacific spreads east, which changes winds and rain from South America to Asia.",
+   "media": {
+    "video": "ocean water temperature map",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8829554/8829554-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Lara Jameson"
+    }
+   }
+  },
+  {
+   "texte": "The effects can include floods in some places, drought in others, and global temperatures that climb to new highs.",
+   "media": {
+    "video": "drought dry field",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/17282486/17282486-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Denney.fpv"
+    }
+   }
+  },
+  {
+   "texte": "Scientists say it can't be linked to a single storm, but it can raise the odds of unusual weather.",
+   "media": {
+    "video": "weather forecast screen",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38901929/16542392_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 23,
+     "credit": "Pexels — Jakub Zerdzicki"
+    }
+   }
+  },
+  {
+   "texte": "What's the strangest weather you've seen lately?",
+   "media": {
+    "video": "storm clouds sunset",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/13689747/13689747-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Atahan Demir"
+    }
+   }
+  }
+ ]
+}

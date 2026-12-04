@@ -1,0 +1,80 @@
+{
+ "id": "2026-12-04-heritier-02",
+ "compte": "heritier",
+ "titre": "Oscar Wilde, le duel avec le papier peint",
+ "format": "dernier jour",
+ "angle": "dernier jour",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "Les derniers instants",
+ "legende": "Il est mort à Paris, dans une chambre d'hôtel qu'il détestait. Vous avez entendu cette phrase ? #oscarwilde #paris #litterature",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Oscar_Wilde"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 30 novembre 1900, à Paris, Oscar Wilde meurt dans une petite chambre de l'hôtel d'Alsace, rue des Beaux-Arts, sans un sou.",
+   "media": {
+    "wiki": "Oscar Wilde",
+    "repli": "paris old hotel room",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/18284447/18284447-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Thao Huynh Vo"
+    }
+   },
+   "gros": "1900"
+  },
+  {
+   "texte": "Il aurait dit, en regardant le papier peint : ce papier et moi, nous nous battons en duel à mort, et l'un de nous deux doit partir.",
+   "media": {
+    "video": "old wallpaper room",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8861608/8861608-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 63,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Trois ans plus tôt, il sortait de deux ans de prison en Angleterre, et la société qui l'adorait lui avait tourné le dos.",
+   "media": {
+    "wiki": "Reading Gaol",
+    "repli": "prison gate",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/10475255/10475255-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Ron Lach"
+    }
+   }
+  },
+  {
+   "texte": "Il avait 46 ans, et il repose aujourd'hui au Père-Lachaise, sous une sculpture que les visiteurs couvrent de baisers au rouge à lèvres.",
+   "media": {
+    "wiki": "Oscar Wilde tomb",
+    "repli": "pere lachaise cemetery",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/10499737/10499737-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 60,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Quelle est votre citation préférée de lui ?",
+   "media": {
+    "video": "old books quill",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7977563/7977563-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "id": "2026-12-04-3-secondes-01",
+ "compte": "3-secondes",
+ "titre": "Le plus grand pays du monde",
+ "format": "jeu interactif",
+ "angle": "jeu interactif",
+ "mise": "plein",
+ "voix": "remy",
+ "etiquette": "Quiz",
+ "legende": "Réponse en 5 secondes : quel est le plus grand pays du monde ? Dites-le en commentaire ! #quiz #geographie #jeu",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Russie"
+ ],
+ "scenes": [
+  {
+   "texte": "Voici un jeu pour vous : quel est le pays le plus grand du monde, en superficie, du nord au sud et d'est en ouest ?",
+   "media": {
+    "video": "world map globe",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7602132/7602132-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Marina Leonova"
+    }
+   },
+   "gros": "Quiz"
+  },
+  {
+   "texte": "C'est la Russie, avec environ 17 millions de kilomètres carrés, soit presque deux fois la taille du Canada, qui arrive deuxième.",
+   "media": {
+    "wiki": "Russia",
+    "repli": "russia landscape aerial",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/28698204/12454497_1080_1920_50fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Evgeniy Bogdan"
+    }
+   },
+   "gros": "17 M km²"
+  },
+  {
+   "texte": "Elle s'étend sur onze fuseaux horaires, et il peut déjà faire nuit à l'est du pays alors que le jour se lève à l'ouest.",
+   "media": {
+    "video": "russia train siberia",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36320055/15402682_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — Kirill  Moiseev"
+    }
+   }
+  },
+  {
+   "texte": "Le Canada est deuxième, la Chine et les États-Unis se disputent la troisième place, et la France, avec ses territoires, est bien plus petite.",
+   "media": {
+    "video": "canada landscape lake",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36174238/15340584_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Guriqbal Billing"
+    }
+   }
+  },
+  {
+   "texte": "Vous aviez trouvé du premier coup ?",
+   "media": {
+    "video": "globe rotating",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8829619/8829619-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Lara Jameson"
+    }
+   }
+  }
+ ],
+ "quiz": {
+  "question": "Quel est le plus grand pays du monde ?",
+  "choix": [
+   "La Russie",
+   "Le Canada",
+   "La Chine"
+  ],
+  "bonne": 0,
+  "chrono": 5,
+  "chrono_apres": 0
+ }
+}

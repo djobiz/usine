@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-04-le-fil-03",
+ "compte": "le-fil",
+ "titre": "Jared Kushner sues a book publisher",
+ "format": "US news explained",
+ "angle": "US news explained",
+ "mise": "plein",
+ "voix": "andrew",
+ "etiquette": "US News",
+ "legende": "Jared Kushner takes a publisher to court over claims about billions from the Gulf. Where do you stand? #news #kushner #law",
+ "sources": [
+  "https://news.google.com/"
+ ],
+ "scenes": [
+  {
+   "texte": "Jared Kushner has filed a lawsuit against a book publisher, according to the Financial Times, over claims about billions of dollars in Gulf payments.",
+   "media": {
+    "video": "courthouse lawsuit papers",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6101342/6101342-hd_720_1366_30fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — KATRIN  BOLOVTSOVA"
+    }
+   },
+   "gros": "lawsuit"
+  },
+  {
+   "texte": "Kushner is a businessman and former White House adviser, and he is the son-in-law of President Donald Trump.",
+   "media": {
+    "wiki": "Jared Kushner",
+    "repli": "washington white house",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/40228220/17181733_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — nguyen"
+    }
+   }
+  },
+  {
+   "texte": "In a case like this, the question is whether the book's claims are true, and whether the publisher can prove them.",
+   "media": {
+    "video": "judge gavel desk",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34536748/14633437_1080_1920_50fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — khezez  | خزاز"
+    }
+   }
+  },
+  {
+   "texte": "Defamation cases in the U.S. are hard to win for public figures, who must show that false statements were made with real malice.",
+   "media": {
+    "video": "law books library",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6101353/6101353-hd_720_1366_30fps.mp4",
+     "type": "video",
+     "vdur": 30,
+     "credit": "Pexels — KATRIN  BOLOVTSOVA"
+    }
+   }
+  },
+  {
+   "texte": "Do you think public figures should win these cases more easily?",
+   "media": {
+    "video": "newspaper press printing",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39134699/16653248_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Edwin Lopez"
+    }
+   }
+  }
+ ]
+}

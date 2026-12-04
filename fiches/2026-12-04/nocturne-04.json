@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-04-nocturne-04",
+ "compte": "nocturne",
+ "titre": "Le chant des baleines à bosse",
+ "format": "fait étonnant",
+ "angle": "fait étonnant",
+ "mise": "journal",
+ "voix": "remy",
+ "etiquette": "Le saviez-vous ?",
+ "legende": "Leurs chansons voyagent d'un océan à l'autre, comme des tubes. Vous l'avez déjà entendu ? #baleine #ocean #science",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Baleine_%C3%A0_bosse"
+ ],
+ "scenes": [
+  {
+   "texte": "Sous la surface de l'océan, les baleines à bosse mâles chantent des chansons complexes qui peuvent durer plus de vingt minutes sans interruption.",
+   "media": {
+    "wiki": "Humpback whale",
+    "repli": "humpback whale underwater",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/26202778/11938847_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 22,
+     "credit": "Pexels — Anastasia Shmeleva"
+    }
+   },
+   "gros": "20 min"
+  },
+  {
+   "texte": "Ces chants sont composés de motifs répétés, un peu comme les couplets et les refrains d'une chanson, que tous les mâles d'un groupe finissent par partager.",
+   "media": {
+    "video": "whale singing ocean",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/14146693/14146693-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 25,
+     "credit": "Pexels — Ivan Stecko"
+    }
+   }
+  },
+  {
+   "texte": "Plus étonnant encore, une nouvelle chanson peut se répandre d'une population à l'autre, sur des milliers de kilomètres, en quelques années.",
+   "media": {
+    "video": "ocean world map migration",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/29810318/12806098_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — 8Percent Media"
+    }
+   }
+  },
+  {
+   "texte": "Les chercheurs pensent que ces chants servent à séduire les femelles, mais ils n'ont pas encore compris toutes leurs significations.",
+   "media": {
+    "video": "whale breach",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/30987950/13247823_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 30,
+     "credit": "Pexels — silvia lusetti"
+    }
+   }
+  },
+  {
+   "texte": "Si vous pouviez comprendre une langue animale, ce serait laquelle ?",
+   "media": {
+    "video": "ocean deep blue",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/40483403/17299644_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — JUN HO LEE"
+    }
+   }
+  }
+ ]
+}

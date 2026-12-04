@@ -1,0 +1,75 @@
+{
+ "id": "2026-12-04-escalade-02",
+ "compte": "escalade",
+ "titre": "Un chalet pour 20 dans les Vosges",
+ "format": "annonce CasaGiga",
+ "angle": "annonce CasaGiga",
+ "mise": "cadre",
+ "voix": "remy",
+ "etiquette": "CasaGiga",
+ "legende": "Une grande maison dans les Vosges pour vingt, dès 52 euros par personne. Vous venez ? #casagiga #vosges #weekend",
+ "sources": [],
+ "scenes": [
+  {
+   "texte": "Dans les Vosges, il existe un gîte pour vingt personnes qui coûte à partir de 52 euros par personne et par nuit, et il est sur CasaGiga.",
+   "media": {
+    "casagiga": 3176,
+    "i": 0,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/2617/photo-01.webp",
+     "type": "image",
+     "credit": "CasaGiga 3176"
+    }
+   },
+   "gros": "20 pers."
+  },
+  {
+   "texte": "Imaginez : vingt amis, un week-end de randonnée dans les montagnes, puis tout le monde qui se retrouve autour d'une grande table, le soir.",
+   "media": {
+    "casagiga": 3176,
+    "i": 4,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/2617/photo-05.webp",
+     "type": "image",
+     "credit": "CasaGiga 3176"
+    }
+   }
+  },
+  {
+   "texte": "Plus de files d'attente au restaurant, plus de chambres séparées par trois étages, juste une grande maison où chacun peut se poser quand il veut.",
+   "media": {
+    "casagiga": 3176,
+    "i": 7,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3176_808b94fa4671bc6c.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3176"
+    }
+   }
+  },
+  {
+   "texte": "Chacun cuisine un plat, on partage la facture, et on rentre avec des souvenirs plutôt qu'avec une note d'hôtel qui pique.",
+   "media": {
+    "casagiga": 3176,
+    "i": 10,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3176_0301a8264a4f2284.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3176"
+    }
+   }
+  },
+  {
+   "texte": "Quelle est la première personne que vous invitez ?",
+   "media": {
+    "casagiga": 3176,
+    "i": 12,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3176_cc91a3ce97277aa7.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3176"
+    }
+   }
+  }
+ ]
+}

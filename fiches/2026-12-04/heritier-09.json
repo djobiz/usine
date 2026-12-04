@@ -1,0 +1,79 @@
+{
+ "id": "2026-12-04-heritier-09",
+ "compte": "heritier",
+ "titre": "Alexandre le Grand, mort à 32 ans",
+ "format": "dernier jour",
+ "angle": "dernier jour",
+ "mise": "plein",
+ "voix": "remy",
+ "etiquette": "Les derniers instants",
+ "legende": "Il a conquis la moitié du monde, et un mystère l'a emporté à 32 ans. Que s'est-il passé ? #alexandre #antiquite #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Alexandre_le_Grand"
+ ],
+ "scenes": [
+  {
+   "texte": "En juin 323 avant notre ère, à Babylone, Alexandre le Grand tombe malade après un banquet, et sa fièvre ne le quitte plus.",
+   "media": {
+    "wiki": "Alexander the Great",
+    "repli": "babylon ruins",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/37617054/15943819_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — HÜSEYİN AVCI"
+    }
+   },
+   "gros": "323 av. J.-C."
+  },
+  {
+   "texte": "Il avait conquis l'Égypte, la Perse et une partie de l'Inde, et il n'avait jamais perdu une seule grande bataille.",
+   "media": {
+    "video": "ancient army desert",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/11336190/11336190-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Kashif Shah"
+    }
+   }
+  },
+  {
+   "texte": "Quand ses soldats comprennent que leur roi va mourir, ils exigent de le voir, et ils défilent un par un devant son lit.",
+   "media": {
+    "video": "soldiers marching ancient",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/9466137/9466137-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 21,
+     "credit": "Pexels — Mikhail Nilov"
+    }
+   }
+  },
+  {
+   "texte": "Il meurt à 32 ans, sans avoir désigné d'héritier clair, et son empire se déchire en quelques années.",
+   "media": {
+    "wiki": "Alexander's empire",
+    "repli": "ancient map empire",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/31238100/13341759_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — sayari bechir"
+    }
+   }
+  },
+  {
+   "texte": "Maladie, poison, alcool : quelle piste vous paraît la plus crédible ?",
+   "media": {
+    "video": "ancient greek ruins sunset",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/30404006/13030304_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Rose TheGuide"
+    }
+   }
+  }
+ ]
+}

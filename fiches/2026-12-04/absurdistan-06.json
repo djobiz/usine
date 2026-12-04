@@ -1,0 +1,77 @@
+{
+ "id": "2026-12-04-absurdistan-06",
+ "compte": "absurdistan",
+ "titre": "Violences dans les lycées : l'alerte de Grenoble",
+ "format": "actu du jour",
+ "angle": "actu du jour",
+ "mise": "cadre",
+ "voix": "remy",
+ "etiquette": "Actu",
+ "legende": "Le procureur de Grenoble parle d'une dérive préoccupante. Qu'en pensez-vous ? #lycee #education #actu",
+ "sources": [
+  "https://news.google.com/"
+ ],
+ "scenes": [
+  {
+   "texte": "Jeudi 3 décembre, le procureur de Grenoble alerte sur une dérive particulièrement préoccupante des violences dans les lycées de sa région, d'après Le Figaro.",
+   "media": {
+    "video": "high school building france",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/30786218/13168104_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Samar Layek"
+    }
+   },
+   "gros": "3 déc."
+  },
+  {
+   "texte": "Un procureur a une vue directe sur ces affaires, car ce sont les faits qui arrivent devant la justice, au-delà des signalements des établissements.",
+   "media": {
+    "video": "courthouse columns",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5965068/5965068-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Charlotte May"
+    }
+   }
+  },
+  {
+   "texte": "Les violences scolaires se sont déjà invitées dans le débat public ces dernières années, et chaque nouvelle alerte relance la question de la sécurité.",
+   "media": {
+    "video": "school hallway empty",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/15365449/15365449-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — Matthias Groeneveld"
+    }
+   }
+  },
+  {
+   "texte": "Les enseignants et les familles demandent plus de moyens, plus de prévention, et plus de présence d'adultes dans les établissements.",
+   "media": {
+    "video": "teacher classroom",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5897643/5897643-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Katerina Holmes"
+    }
+   }
+  },
+  {
+   "texte": "À votre avis, que faudrait-il changer en priorité dans les lycées ?",
+   "media": {
+    "video": "students school courtyard",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/37408488/15843454_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 25,
+     "credit": "Pexels — Tanha Tamanna  Syed"
+    }
+   }
+  }
+ ]
+}

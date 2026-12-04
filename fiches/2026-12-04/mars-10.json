@@ -1,0 +1,81 @@
+{
+ "id": "2026-12-04-mars-10",
+ "compte": "mars",
+ "titre": "L'affaire du collier de la reine",
+ "format": "affaire racontée",
+ "angle": "affaire racontée",
+ "mise": "journal",
+ "voix": "vivienne",
+ "etiquette": "Affaire vraie",
+ "legende": "Une arnaque à plus d'un million de livres, et la réputation de Marie-Antoinette en miettes. Vous la connaissiez ? #histoire #arnaque #versailles",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Affaire_du_collier_de_la_reine"
+ ],
+ "scenes": [
+  {
+   "texte": "En 1785, à Versailles, le cardinal de Rohan croit acheter un collier de diamants pour la reine Marie-Antoinette, qui n'a jamais rien demandé.",
+   "media": {
+    "wiki": "Affair of the Diamond Necklace",
+    "repli": "versailles palace hall",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34602661/14664716_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Fernanda Aguirre"
+    }
+   },
+   "gros": "1785"
+  },
+  {
+   "texte": "Une aventurière, Jeanne de La Motte, lui a fait croire que la reine le désirait en secret, avec de fausses lettres et une fausse rencontre dans les jardins.",
+   "media": {
+    "wiki": "Jeanne de Valois-Saint-Rémy",
+    "repli": "garden night versailles",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/28721183/12460441_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — BAE  JUN"
+    }
+   }
+  },
+  {
+   "texte": "Le collier comptait plus de 600 diamants, et il valait 1 600 000 livres, une fortune qu'aucun marchand n'avait pu vendre.",
+   "media": {
+    "wiki": "Diamond necklace",
+    "repli": "diamond necklace jewelry",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/6474959/6474959-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 23,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Quand le piège se referme, le cardinal est arrêté en plein Versailles, et les diamants sont démontés puis vendus à Londres.",
+   "media": {
+    "video": "royal palace corridor",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/30351603/13009831_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — Dani  Mota"
+    }
+   }
+  },
+  {
+   "texte": "La reine n'y était pour rien, mais l'opinion l'a accusée, et la Révolution s'en souviendra. Vous trouvez ça injuste ?",
+   "media": {
+    "wiki": "Marie Antoinette",
+    "repli": "queen portrait painting",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/7102431/7102431-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  }
+ ]
+}

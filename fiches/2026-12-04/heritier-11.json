@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-04-heritier-11",
+ "compte": "heritier",
+ "titre": "Tolstoï, la fuite de la dernière nuit",
+ "format": "dernier jour",
+ "angle": "dernier jour",
+ "mise": "plein",
+ "voix": "remy",
+ "etiquette": "Les derniers instants",
+ "legende": "À 82 ans, un des plus grands écrivains a fui sa maison en pleine nuit. Pourquoi ? #tolstoi #litterature #russie",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/L%C3%A9on_Tolsto%C3%AF"
+ ],
+ "scenes": [
+  {
+   "texte": "Dans la nuit du 28 octobre 1910, Léon Tolstoï, 82 ans, quitte discrètement sa maison de Iasnaïa Poliana, en Russie, avec son médecin.",
+   "media": {
+    "wiki": "Leo Tolstoy",
+    "repli": "russian country house winter",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/36109123/15313750_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Efrem  Efre"
+    }
+   },
+   "gros": "1910"
+  },
+  {
+   "texte": "Il voulait vivre simplement, loin de la richesse de sa famille, et il avait des désaccords sans fin avec sa femme, Sophie, sur l'héritage de ses livres.",
+   "media": {
+    "video": "russian countryside snow",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39399518/16774967_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Adit Syahfiar"
+    }
+   }
+  },
+  {
+   "texte": "Dans le train, il attrape une pneumonie, et on le descend à la petite gare d'Astapovo, où le chef de gare lui offre sa maison.",
+   "media": {
+    "video": "old train station russia",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/9910339/9910339-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Evgenij Mikhailov"
+    }
+   }
+  },
+  {
+   "texte": "Il meurt le 20 novembre, entouré de journalistes du monde entier venus camper devant la gare, et sa femme n'obtient de le voir qu'au dernier moment.",
+   "media": {
+    "video": "old railway station snow",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35865686/15210613_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Chew HanYang"
+    }
+   }
+  },
+  {
+   "texte": "Auriez-vous eu le courage de tout quitter à 82 ans ?",
+   "media": {
+    "video": "old books candlelight",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/13096728/13096728-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — beytlik"
+    }
+   }
+  }
+ ]
+}

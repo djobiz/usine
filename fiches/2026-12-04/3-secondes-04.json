@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-04-3-secondes-04",
+ "compte": "3-secondes",
+ "titre": "Le plus long tunnel ferroviaire du monde",
+ "format": "record",
+ "angle": "record",
+ "mise": "cadre",
+ "voix": "vivienne",
+ "etiquette": "Record",
+ "legende": "57 kilomètres sous les Alpes. Vous le prendriez ? #record #tunnel #suisse",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Tunnel_de_base_du_Saint-Gothard"
+ ],
+ "scenes": [
+  {
+   "texte": "Le tunnel de base du Saint-Gothard, en Suisse, mesure environ 57 kilomètres, ce qui en fait le plus long tunnel ferroviaire du monde.",
+   "media": {
+    "wiki": "Gotthard Base Tunnel",
+    "repli": "train tunnel alps",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/33853666/14366474_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Stephan Leuzinger"
+    }
+   },
+   "gros": "57 km"
+  },
+  {
+   "texte": "Il a été ouvert en 2016, après 17 ans de travaux, et il passe sous les Alpes à plus de 2 000 mètres sous le sommet.",
+   "media": {
+    "video": "alps mountains snow",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/18161177/18161177-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 28,
+     "credit": "Pexels — Vinicius Lobo"
+    }
+   }
+  },
+  {
+   "texte": "Les trains y roulent jusqu'à 200 kilomètres par heure, et le trajet entre le nord et le sud de la Suisse se fait en environ 20 minutes.",
+   "media": {
+    "video": "high speed train tunnel",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/26580113/11964242_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 108,
+     "credit": "Pexels — Daniel Shepherd"
+    }
+   }
+  },
+  {
+   "texte": "Pour le construire, il a fallu creuser avec de gigantesques tunneliers, qui avançaient de plusieurs mètres par jour, sous la montagne.",
+   "media": {
+    "video": "tunnel boring machine",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36618579/15525388_1080_1920_50fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Altaf Shah"
+    }
+   }
+  },
+  {
+   "texte": "Vous seriez à l'aise dans un tunnel aussi long ?",
+   "media": {
+    "video": "train window mountains",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/33021249/14072414_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 30,
+     "credit": "Pexels — Okan Demiray"
+    }
+   }
+  }
+ ]
+}

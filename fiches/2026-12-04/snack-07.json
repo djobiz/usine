@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-04-snack-07",
+ "compte": "snack",
+ "titre": "Voltaire et son jardin",
+ "format": "livre en une bouchée",
+ "angle": "livre en une bouchée",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "Littérature",
+ "legende": "Après des malheurs sans fin, la conclusion de Candide tient en cinq mots. Vous les connaissez ? #voltaire #candide #litterature",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Candide"
+ ],
+ "scenes": [
+  {
+   "texte": "À la fin de Candide, après avoir traversé guerres, tremblements de terre et trahisons, le héros conclut simplement : il faut cultiver notre jardin.",
+   "media": {
+    "wiki": "Voltaire",
+    "repli": "garden vegetables hands",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39724576/16937949_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — المتوسمون"
+    }
+   },
+   "gros": "1759"
+  },
+  {
+   "texte": "Le livre de Voltaire se moque de l'idée que tout va pour le mieux dans le meilleur des mondes possibles, comme le répète le maître de Candide.",
+   "media": {
+    "video": "old book satire",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/11384843/11384843-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Sahil Sharma"
+    }
+   }
+  },
+  {
+   "texte": "La conclusion est modeste : au lieu de discuter sans fin de grandes questions, on peut s'occuper de ce qui est à notre portée.",
+   "media": {
+    "video": "person gardening",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7714879/7714879-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Greta Hoffman"
+    }
+   }
+  },
+  {
+   "texte": "C'est aussi un message très actuel : on ne peut pas régler tous les problèmes du monde, mais on peut déjà soigner ce qu'on a sous la main.",
+   "media": {
+    "video": "community garden people",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39933512/17040237_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Diego Castro Calderon"
+    }
+   }
+  },
+  {
+   "texte": "Et vous, c'est quoi votre jardin ?",
+   "media": {
+    "video": "garden sunset",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/29153847/12592341_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Arun kachhwaha"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "id": "2026-12-04-absurdistan-03",
+ "compte": "absurdistan",
+ "titre": "2026, l'année la plus chaude en France",
+ "format": "actu du jour",
+ "angle": "actu du jour",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "Actu",
+ "legende": "Météo-France le confirme : 2026 bat tous les records en France. Vous l'avez ressenti ? #climat #meteo #actu",
+ "sources": [
+  "https://news.google.com/"
+ ],
+ "scenes": [
+  {
+   "texte": "D'après Météo-France, 2026 est l'année la plus chaude jamais enregistrée en France, un record dans l'histoire des mesures.",
+   "media": {
+    "video": "summer heat france field",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38857410/16517563_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Volkan Yılmaz"
+    }
+   },
+   "gros": "2026"
+  },
+  {
+   "texte": "Cette année, les épisodes de chaleur se sont enchaînés, et les températures moyennes sont restées bien au-dessus des normales.",
+   "media": {
+    "video": "thermometer hot sun",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/32944694/14040950_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — photography"
+    }
+   }
+  },
+  {
+   "texte": "Cela se voit dans les champs, avec des récoltes plus précoces, dans les rivières, avec moins d'eau, et dans les villes, avec des nuits plus étouffantes.",
+   "media": {
+    "video": "dry river drought",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/26596811/11968947_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Gaurav Budhiraja"
+    }
+   }
+  },
+  {
+   "texte": "Les scientifiques préviennent que ce genre d'année pourrait devenir plus fréquente, si le climat continue de se réchauffer au même rythme.",
+   "media": {
+    "video": "earth climate globe",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7767410/7767410-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — MART  PRODUCTION"
+    }
+   }
+  },
+  {
+   "texte": "Quel moment de chaleur de cette année vous a le plus marqué ?",
+   "media": {
+    "video": "sunset heatwave city",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39575381/16867512_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — Manish Ratna Buddhacharya"
+    }
+   }
+  }
+ ]
+}

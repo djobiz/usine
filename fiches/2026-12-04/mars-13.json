@@ -1,0 +1,66 @@
+{
+ "id": "2026-12-04-mars-13",
+ "compte": "mars",
+ "titre": "Le casse Lufthansa de 1978",
+ "format": "affaire racontée",
+ "angle": "affaire racontée",
+ "mise": "plein",
+ "voix": "remy",
+ "etiquette": "Affaire vraie",
+ "legende": "5 millions de dollars en billets, une nuit de décembre, et presque personne n'a été arrêté. Vous connaissez ? #casse #newyork #histoirevraie",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Cambriolage_de_la_Lufthansa"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 11 décembre 1978, à l'aéroport JFK de New York, des hommes armés entrent dans un entrepôt de la compagnie Lufthansa.",
+   "media": {
+    "wiki": "John F. Kennedy International Airport",
+    "repli": "airport cargo warehouse night",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/33680608/14307819_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Altaf Shah"
+    }
+   },
+   "gros": "1978"
+  },
+  {
+   "texte": "Ils ligotent les employés, et ils repartent avec 5 millions de dollars en billets, ce qui en fait alors le plus gros vol de liquide aux États-Unis.",
+   "media": {
+    "video": "cash dollars bills pile",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6590509/6590509-hd_720_1366_50fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Sergei Starostin"
+    }
+   }
+  },
+  {
+   "texte": "Les voleurs étaient liés à la mafia, et plusieurs complices seront retrouvés morts dans les mois qui suivent, pour ne pas parler.",
+   "media": {
+    "video": "dark alley new york 1970s",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35092778/14866831_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — Engin Bolat"
+    }
+   }
+  },
+  {
+   "texte": "Un seul homme sera condamné pour ce casse, et la plus grande partie de l'argent n'a jamais été retrouvée. Que feriez-vous avec 5 millions, à l'époque ?",
+   "media": {
+    "video": "airport tarmac plane",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/13830214/13830214-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 26,
+     "credit": "Pexels — K"
+    }
+   }
+  }
+ ]
+}

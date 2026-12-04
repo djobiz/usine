@@ -1,0 +1,77 @@
+{
+ "id": "2026-12-04-absurdistan-01",
+ "compte": "absurdistan",
+ "titre": "Marion Wagon : les fouilles s'arrêtent",
+ "format": "actu du jour",
+ "angle": "actu du jour",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "Actu",
+ "legende": "Les enquêteurs quittent la propriété et les fouilles ne reprennent pas : on fait le point sur l'affaire. Vous suivez ? #actu #faitdivers #france",
+ "sources": [
+  "https://news.google.com/"
+ ],
+ "scenes": [
+  {
+   "texte": "Jeudi 3 décembre, les enquêteurs ont quitté la propriété d'un arboriculteur, et les fouilles menées dans l'affaire de la disparition de Marion Wagon ne reprendront pas.",
+   "media": {
+    "video": "forest police search",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/10363848/10363848-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Ron Lach"
+    }
+   },
+   "gros": "3 déc."
+  },
+  {
+   "texte": "Selon la presse régionale, ces recherches n'ont pas permis, pour l'instant, de retrouver la jeune femme, dont la famille attend toujours des réponses.",
+   "media": {
+    "video": "police tape rural",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/10466489/10466489-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 23,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "L'enquête se poursuit, et il faut rappeler qu'aucune conclusion n'est établie : toute personne citée dans ce dossier reste présumée innocente.",
+   "media": {
+    "video": "courthouse france",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/18699645/18699645-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Ahmed ؜"
+    }
+   }
+  },
+  {
+   "texte": "Cette affaire a pris une grande ampleur dans l'actualité, avec des pistes très diverses évoquées ces dernières semaines, parfois de façon étonnante.",
+   "media": {
+    "video": "newspaper headlines",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38071228/16162328_1080_1920_59fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Tawseef Ahmad"
+    }
+   }
+  },
+  {
+   "texte": "Selon vous, qu'est-ce qui manque pour que l'enquête avance ?",
+   "media": {
+    "video": "investigation board",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8369880/8369880-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 50,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "id": "2026-12-04-joba-01",
+ "compte": "joba",
+ "titre": "Rockefeller, le premier milliardaire",
+ "format": "grand destin d'argent",
+ "angle": "grand destin d'argent",
+ "mise": "journal",
+ "voix": "remy",
+ "etiquette": "Fortune",
+ "legende": "En 1916, un homme devient le premier milliardaire de l'histoire américaine. Vous savez comment ? #rockefeller #argent #fortune",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/John_Davison_Rockefeller"
+ ],
+ "scenes": [
+  {
+   "texte": "En 1916, John D. Rockefeller devient le premier milliardaire de l'histoire américaine, avec une fortune estimée à plus d'un milliard de dollars.",
+   "media": {
+    "wiki": "John D. Rockefeller",
+    "repli": "oil refinery 1900s",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/7878911/7878911-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — Cheng"
+    }
+   },
+   "gros": "1916"
+  },
+  {
+   "texte": "Il avait commencé comme petit comptable à Cleveland, à seize ans, et il notait chaque dépense dans un petit carnet qu'il a gardé toute sa vie.",
+   "media": {
+    "video": "old accounting ledger",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8926978/8926978-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Nataliya Vaitkevich"
+    }
+   }
+  },
+  {
+   "texte": "En 1870, il fonde la Standard Oil, et il rachète peu à peu ses concurrents, jusqu'à contrôler près de 90 % du raffinage du pétrole américain.",
+   "media": {
+    "wiki": "Standard Oil",
+    "repli": "oil refinery industrial",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/17951654/17951654-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Cheng"
+    }
+   }
+  },
+  {
+   "texte": "En 1911, la Cour suprême la fait éclater en 34 entreprises, mais les actions de Rockefeller prennent encore plus de valeur.",
+   "media": {
+    "video": "supreme court building",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36032725/15280784_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — Official  Youth"
+    }
+   }
+  },
+  {
+   "texte": "Il a donné une grande partie de sa fortune à des universités et à la médecine, et il est mort à 97 ans. Vous, vous garderiez ou vous donneriez ?",
+   "media": {
+    "video": "old man golf coins",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/41044355/17564471_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Ninety Seven Years"
+    }
+   }
+  }
+ ]
+}

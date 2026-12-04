@@ -1,0 +1,77 @@
+{
+ "id": "2026-12-04-absurdistan-02",
+ "compte": "absurdistan",
+ "titre": "Budget 2027 : où trouver les milliards ?",
+ "format": "actu du jour",
+ "angle": "actu du jour",
+ "mise": "cadre",
+ "voix": "remy",
+ "etiquette": "Actu",
+ "legende": "Le gouvernement cherche des milliards pour 2027. Où les prendre, selon vous ? #budget #actu #economie",
+ "sources": [
+  "https://news.google.com/"
+ ],
+ "scenes": [
+  {
+   "texte": "Jeudi 3 décembre, le gouvernement dévoile ses pistes pour trouver les milliards qui manquent dans le budget de 2027, d'après le journal Les Echos.",
+   "media": {
+    "video": "paris national assembly",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/19368466/19368466-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Aniestla✨ ‎"
+    }
+   },
+   "gros": "2027"
+  },
+  {
+   "texte": "Le budget de l'État, c'est la liste de tout ce que la France dépense et de tout ce qu'elle encaisse en impôts pendant une année.",
+   "media": {
+    "video": "calculator paper bills",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7710747/7710747-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 26,
+     "credit": "Pexels — kaboompics"
+    }
+   }
+  },
+  {
+   "texte": "Quand les dépenses dépassent les recettes, le pays emprunte, et il paie des intérêts, ce qui pèse chaque année un peu plus lourd.",
+   "media": {
+    "video": "money euro coins pile",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/3943972/3943972-hd_720_1366_50fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Chaque piste évoquée, qu'il s'agisse d'économies ou de nouvelles recettes, finit par toucher les ménages d'une façon ou d'une autre.",
+   "media": {
+    "video": "family kitchen table bills",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7226914/7226914-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — Thirdman"
+    }
+   }
+  },
+  {
+   "texte": "À votre avis, mieux vaut réduire les dépenses ou augmenter les impôts ?",
+   "media": {
+    "video": "french parliament",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34649623/14685973_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Jovana De Obaldia"
+    }
+   }
+  }
+ ]
+}

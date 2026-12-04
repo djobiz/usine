@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-04-absurdistan-07",
+ "compte": "absurdistan",
+ "titre": "Nvidia et les puces passées en contrebande",
+ "format": "actu du jour",
+ "angle": "actu du jour",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "Actu",
+ "legende": "Le patron de Nvidia face aux sénateurs : un aveu qui fait du bruit. Vous en pensez quoi ? #nvidia #ia #actu",
+ "sources": [
+  "https://news.google.com/"
+ ],
+ "scenes": [
+  {
+   "texte": "Jeudi 3 décembre, devant des sénateurs américains, le patron de Nvidia, Jensen Huang, reconnaît que des puces ont bien été passées en contrebande.",
+   "media": {
+    "wiki": "Jensen Huang",
+    "repli": "us senate hearing room",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/6101362/6101362-hd_720_1366_30fps.mp4",
+     "type": "video",
+     "vdur": 24,
+     "credit": "Pexels — KATRIN  BOLOVTSOVA"
+    }
+   },
+   "gros": "3 déc."
+  },
+  {
+   "texte": "Nvidia fabrique les puces qui servent à entraîner les intelligences artificielles, et les États-Unis en limitent la vente vers certains pays.",
+   "media": {
+    "video": "computer chip closeup",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6755168/6755168-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 24,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   }
+  },
+  {
+   "texte": "Un sénateur lui a lancé : vous croyez qu'Elvis est vivant ?, pour se moquer de l'idée que l'entreprise ne savait rien de ces trafics.",
+   "media": {
+    "video": "senate hearing microphone",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6951460/6951460-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Werner Pfennig"
+    }
+   }
+  },
+  {
+   "texte": "Pour les États-Unis, l'enjeu est d'empêcher que ces puces ne profitent à des armées ou à des pays rivaux dans la course à l'IA.",
+   "media": {
+    "video": "data center servers",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/28709421/12457750_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 21,
+     "credit": "Pexels — Kuiyibo Campos"
+    }
+   }
+  },
+  {
+   "texte": "Selon vous, peut-on vraiment empêcher ce genre de trafic ?",
+   "media": {
+    "video": "world map technology",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39636074/16896579_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Nicola Narracci"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "id": "2026-12-04-heritier-10",
+ "compte": "heritier",
+ "titre": "Jules César, les ides de mars",
+ "format": "dernier jour",
+ "angle": "dernier jour",
+ "mise": "journal",
+ "voix": "vivienne",
+ "etiquette": "Les derniers instants",
+ "legende": "Vingt-trois coups, une trentaine de conjurés : le dernier jour d'un dictateur. Que feriez-vous à leur place ? #cesar #rome #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Assassinat_de_Jules_C%C3%A9sar"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 15 mars de l'an 44 avant notre ère, Jules César entre au Sénat de Rome, et il sait que quelqu'un l'a mis en garde contre ce jour.",
+   "media": {
+    "wiki": "Julius Caesar",
+    "repli": "roman senate ancient rome",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/32175565/13721046_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Alberto Escalona"
+    }
+   },
+   "gros": "44 av. J.-C."
+  },
+  {
+   "texte": "Une soixantaine de sénateurs complotent contre lui, car ils craignent qu'il se fasse nommer roi, et parmi eux se trouve Marcus Brutus.",
+   "media": {
+    "wiki": "Marcus Junius Brutus",
+    "repli": "roman senators toga",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34465038/14604103_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Orthosved"
+    }
+   }
+  },
+  {
+   "texte": "Ils l'entourent, et chacun lui porte un coup de poignard, jusqu'à ce qu'il tombe, au pied de la statue de son vieux rival Pompée.",
+   "media": {
+    "video": "ancient roman statue",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/30905963/13213834_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Yetkin Ağaç"
+    }
+   }
+  },
+  {
+   "texte": "Il aurait compté 23 blessures, mais un seul des coups aurait été vraiment mortel, selon le médecin qui examine son corps.",
+   "media": {
+    "video": "roman forum ruins",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36087282/15304356_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Nicoló Monterotondo"
+    }
+   }
+  },
+  {
+   "texte": "Brutus avait-il raison de le tuer ?",
+   "media": {
+    "video": "roman empire ruins sunset",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35853125/15204105_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Valentina Bešker"
+    }
+   }
+  }
+ ]
+}

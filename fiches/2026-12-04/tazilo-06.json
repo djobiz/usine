@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-04-tazilo-06",
+ "compte": "tazilo",
+ "titre": "The Dancing Plague of 1518",
+ "format": "history story",
+ "angle": "history story",
+ "mise": "cadre",
+ "voix": "ava",
+ "etiquette": "History",
+ "legende": "In Strasbourg in 1518, people danced for days and could not stop. Why? #history #strange #mystery",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Dancing_plague_of_1518"
+ ],
+ "scenes": [
+  {
+   "texte": "In July 1518, in Strasbourg, a woman stepped into the street and began to dance, and she kept dancing for days.",
+   "media": {
+    "wiki": "Dancing plague of 1518",
+    "repli": "strasbourg old town street",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/32470743/13847767_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Nelemson G"
+    }
+   },
+   "gros": "1518"
+  },
+  {
+   "texte": "Within a week, dozens of people had joined her, and within a month, the crowd may have grown to around 400, according to records.",
+   "media": {
+    "video": "crowd dancing old town",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36258280/15375836_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — PresetsPix™ |  15% off with code PEXELS15"
+    }
+   }
+  },
+  {
+   "texte": "City leaders thought dancing would cure them, so they hired musicians and built a stage, which may have made things worse.",
+   "media": {
+    "video": "medieval musicians",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39756724/16954668_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Tihomir Likov"
+    }
+   }
+  },
+  {
+   "texte": "Today, historians suspect mass stress, hunger, and fear in a hard time, and some think it was a rare kind of group hysteria.",
+   "media": {
+    "video": "medieval village",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36622252/15526826_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Alyona Nagel"
+    }
+   }
+  },
+  {
+   "texte": "What do you think really happened?",
+   "media": {
+    "video": "old european street",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38167876/16204243_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Alyona Nagel"
+    }
+   }
+  }
+ ]
+}

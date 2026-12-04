@@ -1,0 +1,80 @@
+{
+ "id": "2026-12-04-mars-05",
+ "compte": "mars",
+ "titre": "Le Cri volé pendant les Jeux olympiques",
+ "format": "affaire racontée",
+ "angle": "affaire racontée",
+ "mise": "journal",
+ "voix": "remy",
+ "etiquette": "Affaire vraie",
+ "legende": "Deux voleurs, une échelle, et un tableau célèbre embarqué en cinquante secondes. Incroyable, non ? #art #vol #histoirevraie",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Le_Cri#Vols"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 12 février 1994, le jour de l'ouverture des Jeux olympiques d'hiver de Lillehammer, deux hommes montent à une échelle contre le musée d'Oslo.",
+   "media": {
+    "wiki": "The Scream",
+    "repli": "oslo museum night",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/5824034/5824034-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Charlotte May"
+    }
+   },
+   "gros": "1994"
+  },
+  {
+   "texte": "Ils cassent une fenêtre, coupent le fil qui retient le tableau, et repartent avec Le Cri d'Edvard Munch en moins d'une minute.",
+   "media": {
+    "wiki": "Edvard Munch",
+    "repli": "ladder window night",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/4546863/4546863-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "À la place du chef-d'œuvre, ils laissent un petit mot : merci pour la mauvaise sécurité.",
+   "media": {
+    "video": "museum empty wall",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/32236967/13748365_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Richard L"
+    }
+   }
+  },
+  {
+   "texte": "Toute la police norvégienne est mobilisée, mais les yeux du monde sont tournés vers les épreuves de ski, et les voleurs en profitent.",
+   "media": {
+    "video": "ski olympic stadium",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/18999864/18999864-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Eddson Lens"
+    }
+   }
+  },
+  {
+   "texte": "Le tableau sera retrouvé trois mois plus tard, après une opération secrète. Combien auriez-vous payé pour le revoir ?",
+   "media": {
+    "wiki": "The Scream painting",
+    "repli": "art gallery",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8495571/8495571-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Anastasia  Shuraeva"
+    }
+   }
+  }
+ ]
+}

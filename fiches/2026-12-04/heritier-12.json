@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-04-heritier-12",
+ "compte": "heritier",
+ "titre": "Rimbaud, le poète qui s'est tu",
+ "format": "dernier jour",
+ "angle": "dernier jour",
+ "mise": "journal",
+ "voix": "vivienne",
+ "etiquette": "Destin",
+ "legende": "Il a arrêté d'écrire à 20 ans, et il est mort à 37 ans, loin de tout. Pourquoi ? #rimbaud #poesie #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Arthur_Rimbaud"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 10 novembre 1891, à Marseille, Arthur Rimbaud meurt à l'hôpital de la Conception, à 37 ans, après l'amputation de sa jambe droite.",
+   "media": {
+    "wiki": "Arthur Rimbaud",
+    "repli": "marseille hospital 19th century",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/35072873/14857046_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Samar Layek"
+    }
+   },
+   "gros": "1891"
+  },
+  {
+   "texte": "Seize ans plus tôt, il avait cessé d'écrire des poèmes, alors qu'il en avait déjà écrit les plus beaux avant ses vingt ans.",
+   "media": {
+    "video": "old poetry manuscript",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/27613481/12185879_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Şeyma  Gül"
+    }
+   }
+  },
+  {
+   "texte": "Il était devenu commerçant en Éthiopie, où il vendait du café, des peaux et, selon certains, des armes, au bord de la mer Rouge.",
+   "media": {
+    "video": "ethiopia highlands market",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/33534355/14259740_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Carmen Soler"
+    }
+   }
+  },
+  {
+   "texte": "Sa sœur Isabelle l'accompagne jusqu'à la fin, et elle racontera plus tard qu'il s'était converti sur son lit de mort.",
+   "media": {
+    "video": "old hospital ward",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5971052/5971052-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 22,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Pour vous, qu'est-ce qu'il a eu de plus fort : les poèmes, ou le silence ?",
+   "media": {
+    "video": "poetry book vintage",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/27379076/12129505_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Furkan Elveren"
+    }
+   }
+  }
+ ]
+}

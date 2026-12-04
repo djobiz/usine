@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-04-snack-11",
+ "compte": "snack",
+ "titre": "Flaubert : Madame Bovary, c'est moi",
+ "format": "livre en une bouchée",
+ "angle": "livre en une bouchée",
+ "mise": "cadre",
+ "voix": "vivienne",
+ "etiquette": "Littérature",
+ "legende": "Un procès pour avoir écrit un roman : c'est arrivé en 1857. Vous saviez ? #flaubert #madamebovary #litterature",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Madame_Bovary"
+ ],
+ "scenes": [
+  {
+   "texte": "En 1857, Gustave Flaubert est jugé pour outrage à la morale publique, à cause de son roman Madame Bovary, que l'on trouve scandaleux.",
+   "media": {
+    "wiki": "Gustave Flaubert",
+    "repli": "courtroom 19th century",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/35072873/14857046_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Samar Layek"
+    }
+   },
+   "gros": "1857"
+  },
+  {
+   "texte": "Emma Bovary est une femme de province qui s'ennuie dans son mariage et qui rêve d'une vie romanesque, comme celle des livres qu'elle lit.",
+   "media": {
+    "video": "woman reading window",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5756136/5756136-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 22,
+     "credit": "Pexels — Anna Shvets"
+    }
+   }
+  },
+  {
+   "texte": "Elle accumule les dettes et les aventures pour échapper à la banalité, et cela se termine très mal, au grand effroi des lecteurs de l'époque.",
+   "media": {
+    "video": "old french village",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39820251/16984559_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Andrey Denin"
+    }
+   }
+  },
+  {
+   "texte": "Flaubert est acquitté, et le roman devient un classique, que l'on étudie encore dans les écoles du monde entier.",
+   "media": {
+    "video": "school students books",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8499736/8499736-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  },
+  {
+   "texte": "On lui prête la phrase : Madame Bovary, c'est moi. Et vous, quel personnage de roman vous ressemble le plus ?",
+   "media": {
+    "video": "book library cozy",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/33997135/14422149_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Burak Bahadır  Büyükkılınç"
+    }
+   }
+  }
+ ]
+}

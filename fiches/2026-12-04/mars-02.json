@@ -1,0 +1,79 @@
+{
+ "id": "2026-12-04-mars-02",
+ "compte": "mars",
+ "titre": "Le casse de la Société Générale à Nice",
+ "format": "affaire racontée",
+ "angle": "casse du siècle ; cold open sur le trou dans le mur",
+ "mise": "journal",
+ "voix": "vivienne",
+ "etiquette": "Affaire vraie",
+ "legende": "Un tunnel, des égouts et un message sur le mur : le casse du siècle. Vous auriez osé ? #casse #histoirevraie #nice",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Cambriolage_de_la_Soci%C3%A9t%C3%A9_g%C3%A9n%C3%A9rale_de_Nice"
+ ],
+ "scenes": [
+  {
+   "texte": "Un lundi de juillet 1976, les employés d'une banque de Nice ouvrent la salle des coffres et découvrent un trou immense dans le mur.",
+   "media": {
+    "wiki": "Nice 1976",
+    "repli": "bank vault door",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/13964902/13964902-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Julio Lopez"
+    }
+   },
+   "gros": "1976"
+  },
+  {
+   "texte": "Pendant tout un week-end, une bande a creusé un tunnel depuis les égouts de la ville, pour atteindre la chambre forte sans déclencher aucune alarme.",
+   "media": {
+    "video": "sewer tunnel underground",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/28056976/12292753_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Alejandro De Roa"
+    }
+   }
+  },
+  {
+   "texte": "Les voleurs ont ouvert plus de 400 coffres, et ils sont repartis avec un butin évalué à plusieurs dizaines de millions de francs.",
+   "media": {
+    "video": "safe deposit boxes bank",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6266434/6266434-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   }
+  },
+  {
+   "texte": "Sur un mur, ils ont écrit : sans armes, ni haine, ni violence. Leur chef, Albert Spaggiari, s'évadera ensuite en sautant par la fenêtre du bureau du juge.",
+   "media": {
+    "wiki": "Albert Spaggiari",
+    "repli": "window escape",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/10453894/10453894-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — Glenn Langhorst"
+    }
+   }
+  },
+  {
+   "texte": "Il ne sera jamais rattrapé, et l'essentiel de l'argent n'a jamais été retrouvé. Selon vous, on peut admirer un voleur aussi malin ?",
+   "media": {
+    "video": "vintage car riviera",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/41402480/17752806_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Александр Руднев"
+    }
+   }
+  }
+ ]
+}

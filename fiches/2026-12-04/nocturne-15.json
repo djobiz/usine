@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-04-nocturne-15",
+ "compte": "nocturne",
+ "titre": "Des tombes royales mayas au Guatemala",
+ "format": "actu science",
+ "angle": "actu science",
+ "mise": "journal",
+ "voix": "vivienne",
+ "etiquette": "Science",
+ "legende": "Des tombes parmi les plus anciennes jamais trouvées chez les Mayas. Vous voudriez les voir ? #maya #archeologie #histoire",
+ "sources": [
+  "https://www.lefigaro.fr/"
+ ],
+ "scenes": [
+  {
+   "texte": "D'après Le Figaro, des tombes royales, parmi les plus anciennes de l'archéologie maya, ont été découvertes au Guatemala.",
+   "media": {
+    "wiki": "Maya civilization",
+    "repli": "maya pyramid jungle",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/30514510/13073506_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Jesus  Alfonso"
+    }
+   },
+   "gros": "Maya"
+  },
+  {
+   "texte": "Les Mayas ont construit de grandes cités de pierre dans la forêt tropicale, avec des pyramides, des observatoires et des palais, bien avant l'arrivée des Espagnols.",
+   "media": {
+    "video": "maya temple jungle aerial",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/30514512/13073458_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Jesus  Alfonso"
+    }
+   }
+  },
+  {
+   "texte": "Les tombes de rois nous renseignent sur leur vie : les objets déposés, la richesse des offrandes et les inscriptions racontent qui ils étaient.",
+   "media": {
+    "video": "archaeologists excavation",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/30402665/13029594_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 32,
+     "credit": "Pexels — Samir Smier"
+    }
+   }
+  },
+  {
+   "texte": "Les archéologues continuent d'en découvrir grâce à des cartes laser qui révèlent des villes cachées sous la végétation.",
+   "media": {
+    "video": "jungle aerial green",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39387422/16768392_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Juan Camilo Trujillo  Botero 🇨🇴📸"
+    }
+   }
+  },
+  {
+   "texte": "Si vous pouviez visiter un site antique, ce serait lequel ?",
+   "media": {
+    "video": "ancient ruins sunrise",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/32549906/13880974_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Kenan Turguç"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "id": "2026-12-04-le-fil-05",
+ "compte": "le-fil",
+ "titre": "Energy permitting: a rare deal in Congress",
+ "format": "US news explained",
+ "angle": "US news explained",
+ "mise": "plein",
+ "voix": "andrew",
+ "etiquette": "US News",
+ "legende": "After years of failed attempts, there may be a deal on energy permits. Does it matter to you? #energy #congress #news",
+ "sources": [
+  "https://news.google.com/"
+ ],
+ "scenes": [
+  {
+   "texte": "Energy developers and lawmakers say they have found common ground on permitting changes, after many years of failed efforts, according to AP News.",
+   "media": {
+    "video": "wind turbines solar farm",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/33039042/14081631_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — Jakub Zerdzicki"
+    }
+   },
+   "gros": "permits"
+  },
+  {
+   "texte": "Permitting is the long process of getting approvals to build things like power lines, pipelines, wind farms and solar plants.",
+   "media": {
+    "video": "power lines landscape",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/32555566/13882847_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — iPhone Snaps 🇨🇦"
+    }
+   }
+  },
+  {
+   "texte": "Many projects wait years for approval, and both parties have complained about delays, for different reasons, depending on the type of energy.",
+   "media": {
+    "video": "construction site paperwork",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7817150/7817150-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 33,
+     "credit": "Pexels — Pavel Danilyuk"
+    }
+   }
+  },
+  {
+   "texte": "A deal could help new projects get built faster, which matters as electricity demand grows, partly because of AI data centers.",
+   "media": {
+    "video": "data center night",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5452677/5452677-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   }
+  },
+  {
+   "texte": "Do you think we're building energy fast enough?",
+   "media": {
+    "video": "sunset power plant",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/30528481/13077301_720_1282_30fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — Selim Karadayı"
+    }
+   }
+  }
+ ]
+}

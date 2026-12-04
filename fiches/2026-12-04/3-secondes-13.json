@@ -1,0 +1,79 @@
+{
+ "id": "2026-12-04-3-secondes-13",
+ "compte": "3-secondes",
+ "titre": "Le musée le plus visité du monde",
+ "format": "record",
+ "angle": "record",
+ "mise": "journal",
+ "voix": "remy",
+ "etiquette": "Record",
+ "legende": "Plus de 8 millions de visiteurs par an, et la Joconde en vedette. Vous y êtes allé ? #record #louvre #paris",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Mus%C3%A9e_du_Louvre"
+ ],
+ "scenes": [
+  {
+   "texte": "Le musée du Louvre, à Paris, est le musée le plus visité du monde, avec plus de 8 millions de visiteurs chaque année.",
+   "media": {
+    "wiki": "Louvre",
+    "repli": "louvre pyramid paris",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/26761204/12001720_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Samar Layek"
+    }
+   },
+   "gros": "8 M"
+  },
+  {
+   "texte": "Il était à l'origine une forteresse construite vers 1190, avant de devenir un palais royal, puis un musée ouvert au public en 1793.",
+   "media": {
+    "video": "louvre palace architecture",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/31638272/13479020_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Earth Photart"
+    }
+   }
+  },
+  {
+   "texte": "Il abrite environ 35 000 œuvres exposées, et il faudrait plusieurs semaines pour toutes les voir, en passant quelques secondes devant chacune.",
+   "media": {
+    "video": "museum gallery paintings",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/37273773/15790522_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Ludovic Delot"
+    }
+   }
+  },
+  {
+   "texte": "La Joconde est l'œuvre la plus recherchée, et des milliers de personnes se pressent chaque jour devant ce tableau de 77 centimètres sur 53.",
+   "media": {
+    "wiki": "Mona Lisa",
+    "repli": "mona lisa louvre crowd",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/3960178/3960178-hd_720_1366_50fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Quelle œuvre iriez-vous voir en premier ?",
+   "media": {
+    "video": "museum visitors paris",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35756883/15158213_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Barış İpekçi"
+    }
+   }
+  }
+ ]
+}

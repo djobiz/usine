@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-04-tazilo-13",
+ "compte": "tazilo",
+ "titre": "Zheng He's treasure fleet",
+ "format": "history story",
+ "angle": "history story",
+ "mise": "plein",
+ "voix": "andrew",
+ "etiquette": "History",
+ "legende": "Seventy years before Columbus, China sent a giant fleet across the seas. Did you know? #history #china #zhenghe",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Zheng_He"
+ ],
+ "scenes": [
+  {
+   "texte": "In 1405, a Chinese admiral named Zheng He set sail with more than 300 ships and some 27,000 men, one of the biggest fleets ever assembled.",
+   "media": {
+    "wiki": "Zheng He",
+    "repli": "chinese junk ship sailing ocean",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/30337020/13004081_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Nelemson G"
+    }
+   },
+   "gros": "1405"
+  },
+  {
+   "texte": "His largest treasure ships were enormous, and some historians believe they were over 300 feet long, far bigger than any European ship at the time.",
+   "media": {
+    "video": "ancient chinese ship",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35325518/14966904_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — 정규송 Nui MALAMA"
+    }
+   }
+  },
+  {
+   "texte": "Over 28 years, he led seven voyages to Southeast Asia, India, Arabia, and East Africa, bringing silk and porcelain and returning with exotic animals, like giraffes.",
+   "media": {
+    "video": "giraffe",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36149064/15330232_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 61,
+     "credit": "Pexels — Joolsmagools  ®️"
+    }
+   }
+  },
+  {
+   "texte": "Then the emperor changed course, ordered the voyages to stop, and China turned away from the sea for centuries.",
+   "media": {
+    "video": "imperial palace china",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38446814/16326126_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Cheng Shi Song"
+    }
+   }
+  },
+  {
+   "texte": "What do you think would have happened if China had kept exploring?",
+   "media": {
+    "video": "old sea map",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7431753/7431753-hd_720_1366_30fps.mp4",
+     "type": "video",
+     "vdur": 27,
+     "credit": "Pexels — Monstera Production"
+    }
+   }
+  }
+ ]
+}

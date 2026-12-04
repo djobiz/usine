@@ -1,0 +1,75 @@
+{
+ "id": "2026-12-04-escalade-13",
+ "compte": "escalade",
+ "titre": "Un enterrement de vie de jeune fille",
+ "format": "idée CasaGiga",
+ "angle": "idée CasaGiga",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "CasaGiga",
+ "legende": "Un week-end pour fêter la future mariée, dans une maison à vous toutes. Vous en pensez quoi ? #casagiga #evjf #fete",
+ "sources": [],
+ "scenes": [
+  {
+   "texte": "Le futur mariage de votre meilleure amie arrive, et vous cherchez un endroit pour son enterrement de vie de jeune fille, sans vous ruiner.",
+   "media": {
+    "video": "bachelorette party friends",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7509435/7509435-hd_1066_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Antoni Shkraba"
+    }
+   },
+   "gros": "EVJF"
+  },
+  {
+   "texte": "Avec une maison louée sur CasaGiga, on peut être douze, quinze ou vingt, avec une grande cuisine pour les repas et un salon pour les jeux.",
+   "media": {
+    "casagiga": 4076,
+    "i": 8,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p4076_b3f20dc2aacbdf39.jpg",
+     "type": "image",
+     "credit": "CasaGiga 4076"
+    }
+   }
+  },
+  {
+   "texte": "On évite l'hôtel avec ses voisins qui se plaignent du bruit, et on est chez soi pour danser, rire et mettre la musique un peu fort.",
+   "media": {
+    "video": "friends dancing living room",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7804491/7804491-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Pavel Danilyuk"
+    }
+   }
+  },
+  {
+   "texte": "Le prix partagé entre toutes les invitées reste très raisonnable, et la future mariée n'a rien à payer, pour une fois.",
+   "media": {
+    "video": "party decorations balloons",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6574022/6574022-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Andres  Ayrton"
+    }
+   }
+  },
+  {
+   "texte": "Quelle activité vous mettriez en premier, pour cette fête ?",
+   "media": {
+    "video": "friends champagne toast",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39323987/16733554_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Alef Morais"
+    }
+   }
+  }
+ ]
+}

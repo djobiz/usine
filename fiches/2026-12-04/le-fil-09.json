@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-04-le-fil-09",
+ "compte": "le-fil",
+ "titre": "Trump denies a plan to replace Hegseth",
+ "format": "US news explained",
+ "angle": "US news explained",
+ "mise": "plein",
+ "voix": "andrew",
+ "etiquette": "US News",
+ "legende": "The president calls a report false, but the rumor is out there. Believe it? #hegseth #pentagon #news",
+ "sources": [
+  "https://news.google.com/"
+ ],
+ "scenes": [
+  {
+   "texte": "President Trump says it is false that he wants to replace Defense Secretary Pete Hegseth, according to The Guardian.",
+   "media": {
+    "wiki": "Pete Hegseth",
+    "repli": "pentagon building",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/27696712/12207777_1080_1920_50fps.mp4",
+     "type": "video",
+     "vdur": 34,
+     "credit": "Pexels — selcuk  sarikoz"
+    }
+   },
+   "gros": "denied"
+  },
+  {
+   "texte": "Reports about turnover at the top of the Pentagon spread quickly, because the job is one of the most important in the government.",
+   "media": {
+    "video": "pentagon aerial",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39514691/16834216_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 22,
+     "credit": "Pexels — Altaf Shah"
+    }
+   }
+  },
+  {
+   "texte": "The Defense Secretary leads the U.S. military, which has more than a million active-duty members and a budget near one trillion dollars.",
+   "media": {
+    "video": "soldiers formation",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/19090632/19090632-hd_1080_1920_50fps.mp4",
+     "type": "video",
+     "vdur": 4,
+     "credit": "Pexels — Khadijah Karaca"
+    }
+   }
+  },
+  {
+   "texte": "A denial doesn't settle the matter, because administrations often change their minds, but it does cool the story for now.",
+   "media": {
+    "video": "press conference microphones",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34793915/14751800_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 21,
+     "credit": "Pexels — ash  iraq"
+    }
+   }
+  },
+  {
+   "texte": "Do you take a denial like that at face value?",
+   "media": {
+    "video": "newspaper headlines",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5905281/5905281-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Dziana Hasanbekava"
+    }
+   }
+  }
+ ]
+}

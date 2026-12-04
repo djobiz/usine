@@ -1,0 +1,79 @@
+{
+ "id": "2026-12-04-heritier-08",
+ "compte": "heritier",
+ "titre": "Marie-Antoinette, le dernier matin",
+ "format": "dernier jour",
+ "angle": "dernier jour",
+ "mise": "journal",
+ "voix": "vivienne",
+ "etiquette": "Les derniers instants",
+ "legende": "Un pardon, un pied écrasé, et la reine devenue veuve Capet. Qu'en pensez-vous ? #marieantoinette #histoire #revolution",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Marie-Antoinette_d%27Autriche"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 16 octobre 1793, au matin, Marie-Antoinette quitte la Conciergerie, à Paris, les mains liées dans le dos, dans une charrette découverte.",
+   "media": {
+    "wiki": "Marie Antoinette",
+    "repli": "conciergerie paris",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/32786342/13975440_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Tatiana Tzviatkova"
+    }
+   },
+   "gros": "1793"
+  },
+  {
+   "texte": "Elle a 37 ans, ses cheveux sont devenus presque blancs en quelques mois, et elle porte une simple robe blanche, la couleur du deuil des reines.",
+   "media": {
+    "video": "white dress old paris",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34435188/14590441_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Helin Gezer"
+    }
+   }
+  },
+  {
+   "texte": "La charrette traverse Paris sous les cris de la foule, et la reine reste droite, sans un mot, jusqu'à la place de la Révolution.",
+   "media": {
+    "video": "crowd 18th century street",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/37199914/15758559_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Steven Duque"
+    }
+   }
+  },
+  {
+   "texte": "Sur l'échafaud, elle marche sur le pied du bourreau, et ses derniers mots sont : pardon, monsieur, je ne l'ai pas fait exprès.",
+   "media": {
+    "video": "guillotine silhouette",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/12601961/12601961-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 38,
+     "credit": "Pexels — Nothing Ahead"
+    }
+   }
+  },
+  {
+   "texte": "Selon vous, elle a été jugée justement ?",
+   "media": {
+    "wiki": "Place de la Concorde",
+    "repli": "place de la concorde paris",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/37274659/15790799_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Ch  Jawad"
+    }
+   }
+  }
+ ]
+}

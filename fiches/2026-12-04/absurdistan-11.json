@@ -1,0 +1,77 @@
+{
+ "id": "2026-12-04-absurdistan-11",
+ "compte": "absurdistan",
+ "titre": "Air France-KLM devient Aravel Group",
+ "format": "actu du jour",
+ "angle": "actu du jour",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "Actu",
+ "legende": "Un nouveau nom parmi 2 000 propositions : Aravel. Vous le trouvez bien ? #airfrance #klm #actu",
+ "sources": [
+  "https://news.google.com/"
+ ],
+ "scenes": [
+  {
+   "texte": "D'après BFM, la maison mère d'Air France et de KLM change de nom, et elle a choisi Aravel Group parmi une liste de 2 000 noms.",
+   "media": {
+    "video": "airplane tail airline",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36800161/15594040_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Ramazan Ataş"
+    }
+   },
+   "gros": "Aravel"
+  },
+  {
+   "texte": "Ce nom concerne le groupe qui possède les compagnies, pas les avions : Air France et KLM resteront les marques que les voyageurs connaissent.",
+   "media": {
+    "video": "airport terminal planes",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/11992932/11992932-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Altaf Shah"
+    }
+   }
+  },
+  {
+   "texte": "Le groupe est né en 2004 de la fusion entre les deux compagnies, et il en garde jusqu'à aujourd'hui le nom en deux parties.",
+   "media": {
+    "video": "paris airport sunrise",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/30641139/13114552_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Chapialinskaya Hanna"
+    }
+   }
+  },
+  {
+   "texte": "Changer de nom coûte cher, car il faut modifier les logos, les documents, les sites, et il faut aussi convaincre les actionnaires.",
+   "media": {
+    "video": "logo design office",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/9903168/9903168-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 22,
+     "credit": "Pexels — Ron Lach"
+    }
+   }
+  },
+  {
+   "texte": "Alors, Aravel, ça vous parle ou ça vous laisse froid ?",
+   "media": {
+    "video": "airplane takeoff sky",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/40080357/17110291_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Lola Merkeeva"
+    }
+   }
+  }
+ ]
+}

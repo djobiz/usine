@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-04-tazilo-04",
+ "compte": "tazilo",
+ "titre": "The Run from Marathon",
+ "format": "history story",
+ "angle": "history story",
+ "mise": "journal",
+ "voix": "ava",
+ "etiquette": "History",
+ "legende": "The story of the first marathon is more legend than history. Did you know? #history #greece #marathon",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Battle_of_Marathon"
+ ],
+ "scenes": [
+  {
+   "texte": "In 490 BC, an Athenian army defeated a much larger Persian force on the plain of Marathon, in one of the most famous battles of history.",
+   "media": {
+    "wiki": "Battle of Marathon",
+    "repli": "ancient greek soldiers battle",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/9465812/9465812-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 28,
+     "credit": "Pexels — Mikhail Nilov"
+    }
+   },
+   "gros": "490 BC"
+  },
+  {
+   "texte": "A legend says a runner named Pheidippides raced about 25 miles to Athens to announce the victory, and then collapsed and died.",
+   "media": {
+    "video": "runner ancient greece",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39723392/16937570_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Melisa Özdemir"
+    }
+   }
+  },
+  {
+   "texte": "The ancient historian Herodotus tells a different story, in which a runner was sent to Sparta, around 150 miles away, to ask for help.",
+   "media": {
+    "video": "old greek manuscript",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39310474/16726853_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Mahmut Yılmaz"
+    }
+   }
+  },
+  {
+   "texte": "When the modern Olympics began in 1896, organizers created the marathon race to honor that legend.",
+   "media": {
+    "video": "marathon runners crowd",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/37737708/16006471_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Semih Başaran"
+    }
+   }
+  },
+  {
+   "texte": "Do you prefer the myth or the true history?",
+   "media": {
+    "video": "athens acropolis sunset",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/27374638/12127475_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Aaron Hairston"
+    }
+   }
+  }
+ ]
+}

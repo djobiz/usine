@@ -1,0 +1,75 @@
+{
+ "id": "2026-12-04-escalade-04",
+ "compte": "escalade",
+ "titre": "Dix amis dans l'Aude",
+ "format": "annonce CasaGiga",
+ "angle": "annonce CasaGiga",
+ "mise": "cadre",
+ "voix": "remy",
+ "etiquette": "CasaGiga",
+ "legende": "Un gîte pour dix dans l'Aude à 53 euros par personne. Qui répond présent ? #casagiga #aude #amis",
+ "sources": [],
+ "scenes": [
+  {
+   "texte": "Dix personnes dans l'Aude, dans un gîte à partir de 53 euros par personne et par nuit : l'annonce est en ligne sur CasaGiga.",
+   "media": {
+    "casagiga": 3763,
+    "i": 0,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3763_84de8a67e1d9e8ec.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3763"
+    }
+   },
+   "gros": "10 pers."
+  },
+  {
+   "texte": "L'Aude, c'est le soleil, les vignes, les châteaux cathares, et des villages où l'on peut passer des heures à se promener sans voiture.",
+   "media": {
+    "casagiga": 3763,
+    "i": 3,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3763_933a605900e23d7f.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3763"
+    }
+   }
+  },
+  {
+   "texte": "Dix amis, ça veut dire cinq chambres d'hôtel, et cinq fois le petit déjeuner payant, alors qu'ici, on le prépare tous ensemble.",
+   "media": {
+    "casagiga": 3763,
+    "i": 6,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3763_a0d1eec0110f881c.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3763"
+    }
+   }
+  },
+  {
+   "texte": "Le soir, on mange à la table commune, et personne n'a besoin d'être à l'heure pour réserver un restaurant.",
+   "media": {
+    "casagiga": 3763,
+    "i": 9,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3763_5b4962fb65324ebb.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3763"
+    }
+   }
+  },
+  {
+   "texte": "Qui, dans votre groupe, serait le premier à oublier les clés ?",
+   "media": {
+    "casagiga": 3763,
+    "i": 11,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3763_2849d6bde92fee44.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3763"
+    }
+   }
+  }
+ ]
+}

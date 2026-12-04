@@ -1,0 +1,77 @@
+{
+ "id": "2026-12-04-joba-10",
+ "compte": "joba",
+ "titre": "Des data centers dans l'espace ?",
+ "format": "actu argent",
+ "angle": "actu argent",
+ "mise": "cadre",
+ "voix": "vivienne",
+ "etiquette": "Actu",
+ "legende": "750 lancements de fusée pour refroidir un seul centre de données dans l'espace. Une idée folle, non ? #ia #espace #tech",
+ "sources": [
+  "https://news.google.com/"
+ ],
+ "scenes": [
+  {
+   "texte": "D'après Futura, il faudrait environ 750 lancements de fusée rien que pour refroidir un seul centre de données placé dans l'espace.",
+   "media": {
+    "video": "rocket launch",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7106862/7106862-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 23,
+     "credit": "Pexels — Kindel Media"
+    }
+   },
+   "gros": "750"
+  },
+  {
+   "texte": "L'idée de mettre des centres de données en orbite vient du besoin d'énergie de l'intelligence artificielle, qui consomme beaucoup d'électricité.",
+   "media": {
+    "video": "data center servers",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8348315/8348315-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Kampus Production"
+    }
+   }
+  },
+  {
+   "texte": "Dans l'espace, il y a du soleil en continu, mais pas d'air : la chaleur s'évacue difficilement, et c'est là que les calculs se compliquent.",
+   "media": {
+    "video": "space station earth",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35962028/15246413_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Raj  Bala"
+    }
+   }
+  },
+  {
+   "texte": "Le coût de chaque lancement est énorme, et la question est de savoir si l'opération serait un jour rentable face aux centres sur Terre.",
+   "media": {
+    "video": "money rocket cost",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6282378/6282378-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Monstera Production"
+    }
+   }
+  },
+  {
+   "texte": "Vous investiriez dans une idée comme celle-là ?",
+   "media": {
+    "video": "satellite orbit earth",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39428970/16790477_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — Nicola Narracci"
+    }
+   }
+  }
+ ]
+}

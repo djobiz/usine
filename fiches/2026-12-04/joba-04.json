@@ -1,0 +1,79 @@
+{
+ "id": "2026-12-04-joba-04",
+ "compte": "joba",
+ "titre": "Soros contre la livre sterling",
+ "format": "grand destin d'argent",
+ "angle": "grand destin d'argent",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "Fortune",
+ "legende": "Un seul homme a fait trembler la banque d'Angleterre en 1992. Un milliard de dollars en un jour. Comment ? #soros #bourse #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/George_Soros"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 16 septembre 1992, un investisseur américain, George Soros, parie contre la livre sterling, et il gagne environ un milliard de dollars en quelques jours.",
+   "media": {
+    "wiki": "George Soros",
+    "repli": "london stock exchange 1990s",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/13801277/13801277-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Mizuno K"
+    }
+   },
+   "gros": "1992"
+  },
+  {
+   "texte": "À l'époque, le Royaume-Uni a promis de maintenir sa monnaie à un niveau précis par rapport au mark allemand, un engagement difficile à tenir.",
+   "media": {
+    "video": "currency exchange rates screen",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7579943/7579943-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   }
+  },
+  {
+   "texte": "Soros pense que ce niveau est trop élevé, alors il vend des milliards de livres, et il parie qu'elles vont perdre de la valeur.",
+   "media": {
+    "video": "money pounds banknotes",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/4836695/4836695-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Peggy Anke"
+    }
+   }
+  },
+  {
+   "texte": "La banque d'Angleterre dépense des milliards pour défendre sa monnaie, mais elle doit renoncer, et la livre quitte le système européen ce soir-là.",
+   "media": {
+    "wiki": "Bank of England",
+    "repli": "bank of england london",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/15808771/15808771-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Efe Kuyu"
+    }
+   }
+  },
+  {
+   "texte": "On a appelé ça le mercredi noir. Pour vous, spéculer, c'est du génie ou du jeu dangereux ?",
+   "media": {
+    "video": "stock market chart red",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/32536829/13875323_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Jakub Zerdzicki"
+    }
+   }
+  }
+ ]
+}

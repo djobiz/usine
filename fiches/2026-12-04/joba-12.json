@@ -1,0 +1,77 @@
+{
+ "id": "2026-12-04-joba-12",
+ "compte": "joba",
+ "titre": "Le loto change-t-il vraiment la vie ?",
+ "format": "histoire d'argent",
+ "angle": "histoire d'argent",
+ "mise": "journal",
+ "voix": "vivienne",
+ "etiquette": "Argent",
+ "legende": "On dit que les gagnants du loto finissent ruinés. Est-ce vrai ? #loto #argent #mythe",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Loterie"
+ ],
+ "scenes": [
+  {
+   "texte": "On entend souvent que 70 % des gagnants du loto perdent tout en quelques années, et que gagner serait presque une malédiction.",
+   "media": {
+    "video": "lottery ticket numbers",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7252267/7252267-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — MART  PRODUCTION"
+    }
+   },
+   "gros": "70 %"
+  },
+  {
+   "texte": "Pourtant, ce chiffre n'a jamais été prouvé par une vraie étude : il vient surtout d'histoires reprises de journal en journal.",
+   "media": {
+    "video": "newspaper stack",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/41343979/17724553_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 40,
+     "credit": "Pexels — Tomy R.  Putra"
+    }
+   }
+  },
+  {
+   "texte": "Des études, notamment en Suède, montrent que les gagnants gardent en général une meilleure situation financière qu'avant, même si leur bonheur varie.",
+   "media": {
+    "video": "happy couple money",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6962837/6962837-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 21,
+     "credit": "Pexels — Mikhail Nilov"
+    }
+   }
+  },
+  {
+   "texte": "Les vraies difficultés viennent plutôt des proches qui demandent de l'aide, et de l'absence de plan pour gérer une somme aussi grande.",
+   "media": {
+    "video": "family talking table",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6406090/6406090-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 29,
+     "credit": "Pexels — Pavel Danilyuk"
+    }
+   }
+  },
+  {
+   "texte": "Si vous gagniez, qui seraient les premiers au courant ?",
+   "media": {
+    "video": "lottery balls",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6253658/6253658-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-04-absurdistan-10",
+ "compte": "absurdistan",
+ "titre": "Fort Hood : une exécution par fusillade",
+ "format": "actu du jour",
+ "angle": "actu du jour",
+ "mise": "cadre",
+ "voix": "remy",
+ "etiquette": "Actu",
+ "legende": "Une première depuis 1945 aux États-Unis. Qu'en pensez-vous ? #usa #actu #justice",
+ "sources": [
+  "https://news.google.com/"
+ ],
+ "scenes": [
+  {
+   "texte": "D'après Sud Ouest, l'auteur de la tuerie de la base militaire de Fort Hood doit être fusillé samedi, ce qui ne s'est pas vu depuis 1945.",
+   "media": {
+    "wiki": "Fort Hood",
+    "repli": "military base texas gate",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/37827042/16045177_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — Rohid Hossain"
+    }
+   },
+   "gros": "samedi"
+  },
+  {
+   "texte": "En 2009, un militaire avait ouvert le feu dans la base texane de Fort Hood, et l'attaque avait fait 13 morts et plus de 30 blessés.",
+   "media": {
+    "video": "military base flag half mast",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36073614/15298543_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 56,
+     "credit": "Pexels — T W"
+    }
+   }
+  },
+  {
+   "texte": "Condamné à mort par un tribunal militaire, il a fait appel jusqu'à la Cour suprême, qu'il a de nouveau saisie pour demander de suspendre l'exécution.",
+   "media": {
+    "video": "supreme court building",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/13342361/13342361-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Nnesha Savenko"
+    }
+   }
+  },
+  {
+   "texte": "Si l'exécution a bien lieu, ce sera la première fois depuis 1945 qu'un militaire américain sera fusillé, et le dossier relance le débat sur la peine de mort.",
+   "media": {
+    "video": "courthouse gavel",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6101365/6101365-hd_720_1366_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — KATRIN  BOLOVTSOVA"
+    }
+   }
+  },
+  {
+   "texte": "Selon vous, la peine de mort a-t-elle sa place aujourd'hui ?",
+   "media": {
+    "video": "scales of justice",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6101152/6101152-hd_720_1366_30fps.mp4",
+     "type": "video",
+     "vdur": 29,
+     "credit": "Pexels — KATRIN  BOLOVTSOVA"
+    }
+   }
+  }
+ ]
+}

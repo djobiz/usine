@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-04-snack-10",
+ "compte": "snack",
+ "titre": "La Fontaine : le corbeau et le renard",
+ "format": "livre en une bouchée",
+ "angle": "livre en une bouchée",
+ "mise": "plein",
+ "voix": "remy",
+ "etiquette": "Littérature",
+ "legende": "Une fable de 1668 qui vous parle encore, surtout sur les réseaux. Vous vous reconnaissez ? #lafontaine #fable #litterature",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Le_Corbeau_et_le_Renard"
+ ],
+ "scenes": [
+  {
+   "texte": "Un renard flatte un corbeau qui tient un fromage dans son bec, en lui disant que son chant est le plus beau de la forêt.",
+   "media": {
+    "wiki": "Jean de La Fontaine",
+    "repli": "fox crow tree",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/28152276/12310956_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — AP Vibes"
+    }
+   },
+   "gros": "1668"
+  },
+  {
+   "texte": "Le corbeau, tout fier, ouvre le bec pour montrer sa voix, et le fromage tombe, que le renard s'empresse d'avaler.",
+   "media": {
+    "video": "fox forest",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/19473159/19473159-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 4,
+     "credit": "Pexels — Atahan Demir"
+    }
+   }
+  },
+  {
+   "texte": "La morale de Jean de La Fontaine tient en une phrase : tout flatteur vit aux dépens de celui qui l'écoute.",
+   "media": {
+    "video": "old book fable",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36597637/15516656_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Santiago Peña Bossano"
+    }
+   }
+  },
+  {
+   "texte": "Aujourd'hui, cela ressemble à ces messages pleins de compliments qui cachent une demande, comme un faux gain ou une arnaque en ligne.",
+   "media": {
+    "video": "phone scam message",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7362704/7362704-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  },
+  {
+   "texte": "Vous avez déjà été piégé par un compliment un peu trop beau ?",
+   "media": {
+    "video": "crow branch",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36023787/15276495_1080_1920_50fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Memet Öz"
+    }
+   }
+  }
+ ]
+}

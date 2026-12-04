@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-04-mars-14",
+ "compte": "mars",
+ "titre": "Hatton Garden, les papys braqueurs",
+ "format": "affaire racontée",
+ "angle": "affaire racontée",
+ "mise": "journal",
+ "voix": "vivienne",
+ "etiquette": "Affaire vraie",
+ "legende": "Des grands-pères ont vidé une chambre forte à Londres. La plus grande affaire de cambriolage de l'histoire du pays ? #casse #londres #histoirevraie",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Cambriolage_de_Hatton_Garden"
+ ],
+ "scenes": [
+  {
+   "texte": "Pendant le week-end de Pâques 2015, à Londres, une équipe perce un mur de 50 centimètres dans la chambre forte de Hatton Garden, le quartier des diamantaires.",
+   "media": {
+    "wiki": "Hatton Garden",
+    "repli": "london jewellery district night",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34902568/14786513_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Steven Duque"
+    }
+   },
+   "gros": "2015"
+  },
+  {
+   "texte": "Les cambrioleurs ont entre 48 et 76 ans, et on les surnommera les papys braqueurs, car ils sont presque tous à la retraite.",
+   "media": {
+    "video": "old men group street",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8126716/8126716-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  },
+  {
+   "texte": "Ils ont forcé plus de 70 coffres, et ils sont partis avec des bijoux et de l'argent évalués à environ 14 millions de livres.",
+   "media": {
+    "video": "jewelry diamonds box",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6657898/6657898-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  },
+  {
+   "texte": "Les caméras, la police et leurs propres bavardages dans un pub les ont trahis, et la plupart ont fini en prison.",
+   "media": {
+    "video": "pub london inside",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7083635/7083635-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Laura Tancredi"
+    }
+   }
+  },
+  {
+   "texte": "Vous trouvez qu'ils méritaient une peine lourde, ou plutôt de l'admiration ?",
+   "media": {
+    "video": "london police car night",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/10476419/10476419-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  }
+ ]
+}

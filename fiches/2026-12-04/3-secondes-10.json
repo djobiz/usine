@@ -1,0 +1,79 @@
+{
+ "id": "2026-12-04-3-secondes-10",
+ "compte": "3-secondes",
+ "titre": "La plus grande île du monde",
+ "format": "record",
+ "angle": "record",
+ "mise": "journal",
+ "voix": "vivienne",
+ "etiquette": "Record",
+ "legende": "Plus de deux millions de kilomètres carrés, mais très peu d'habitants. Vous iriez ? #record #ile #groenland",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Groenland"
+ ],
+ "scenes": [
+  {
+   "texte": "Le Groenland est la plus grande île du monde, avec environ 2,2 millions de kilomètres carrés, soit à peu près quatre fois la superficie de la France.",
+   "media": {
+    "wiki": "Greenland",
+    "repli": "greenland ice coast aerial",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/35574063/15074465_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 94,
+     "credit": "Pexels — Bahri Gün"
+    }
+   },
+   "gros": "2,2 M km²"
+  },
+  {
+   "texte": "Environ 80 % de son territoire est recouvert d'une calotte glaciaire, qui atteint plus de trois kilomètres d'épaisseur par endroits.",
+   "media": {
+    "video": "greenland glacier ice",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/4434289/4434289-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Yaroslav Shuraev"
+    }
+   }
+  },
+  {
+   "texte": "Il y vit seulement environ 56 000 habitants, surtout sur les côtes, et la capitale, Nuuk, compte à peine plus de 19 000 personnes.",
+   "media": {
+    "wiki": "Nuuk",
+    "repli": "nuuk colorful houses",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/20205189/20205189-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — Bogdan Krupin"
+    }
+   }
+  },
+  {
+   "texte": "Si toute cette glace fondait, le niveau des océans monterait d'environ sept mètres, ce qui inquiète beaucoup les scientifiques.",
+   "media": {
+    "video": "iceberg melting sea",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/10239476/10239476-hd_1440_1452_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — dabatepatvideos"
+    }
+   }
+  },
+  {
+   "texte": "Vous aimeriez y passer un hiver ?",
+   "media": {
+    "video": "northern lights greenland",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35206733/14915389_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Alari Tammsalu"
+    }
+   }
+  }
+ ]
+}

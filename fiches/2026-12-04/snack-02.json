@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-04-snack-02",
+ "compte": "snack",
+ "titre": "Pascal et le roseau pensant",
+ "format": "idée de philo",
+ "angle": "idée de philo",
+ "mise": "plein",
+ "voix": "remy",
+ "etiquette": "Philosophie",
+ "legende": "Le plus faible des êtres, mais celui qui pense. Vous vous reconnaissez ? #pascal #philosophie #citation",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Blaise_Pascal"
+ ],
+ "scenes": [
+  {
+   "texte": "L'homme n'est qu'un roseau, le plus faible de la nature, mais c'est un roseau pensant : voilà ce que Blaise Pascal écrit au XVIIe siècle.",
+   "media": {
+    "wiki": "Blaise Pascal",
+    "repli": "reed wind field",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/10921268/10921268-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 34,
+     "credit": "Pexels — Dmitry Marchenkov"
+    }
+   },
+   "gros": "roseau"
+  },
+  {
+   "texte": "Il veut dire qu'il suffit de pas grand-chose pour nous détruire, une goutte d'eau ou un virus, alors que l'univers n'a pas besoin de nous.",
+   "media": {
+    "video": "storm field reed bend",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/29271442/12626285_1440_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Ersin İzan"
+    }
+   }
+  },
+  {
+   "texte": "Mais nous avons une force que le reste du monde n'a pas : nous savons que nous sommes fragiles, et nous pouvons y réfléchir.",
+   "media": {
+    "video": "person thinking window",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6382073/6382073-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Liza Summer"
+    }
+   }
+  },
+  {
+   "texte": "Pascal le savait mieux que quiconque, car il a passé presque toute sa vie malade, et il est mort à 39 ans.",
+   "media": {
+    "video": "old manuscript candle",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/13096728/13096728-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — beytlik"
+    }
+   }
+  },
+  {
+   "texte": "Quand vous vous sentez tout petit, est-ce que ça vous aide de penser à ça ?",
+   "media": {
+    "video": "night sky stars person",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/16998437/16998437-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Mohammed Abubakr"
+    }
+   }
+  }
+ ]
+}

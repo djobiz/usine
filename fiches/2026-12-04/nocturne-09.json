@@ -1,0 +1,77 @@
+{
+ "id": "2026-12-04-nocturne-09",
+ "compte": "nocturne",
+ "titre": "Pourquoi une mouche vous échappe",
+ "format": "fait étonnant",
+ "angle": "fait étonnant",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "Le saviez-vous ?",
+ "legende": "Pour elle, vous bougez au ralenti. Vous l'aviez déjà imaginé ? #mouche #animaux #science",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Mouche"
+ ],
+ "scenes": [
+  {
+   "texte": "Quand vous essayez d'écraser une mouche, elle s'envole à chaque fois, parce que son cerveau voit le monde beaucoup plus vite que le vôtre.",
+   "media": {
+    "video": "fly macro closeup",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34516347/14624305_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — 정규송 Nui MALAMA"
+    }
+   },
+   "gros": "×4"
+  },
+  {
+   "texte": "L'œil humain distingue environ 60 images par seconde, alors que celui d'une mouche en perçoit plus de 200, ce qui lui fait voir votre main comme au ralenti.",
+   "media": {
+    "video": "slow motion hand",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/9060687/9060687-hd_720_1204_30fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — Alina Vilchenko"
+    }
+   }
+  },
+  {
+   "texte": "Ses yeux sont faits de milliers de petites lentilles, qui détectent le moindre mouvement dans presque toutes les directions à la fois.",
+   "media": {
+    "video": "insect eye macro",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/18513241/18513241-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Tuhin Afridi"
+    }
+   }
+  },
+  {
+   "texte": "Elle décolle en une fraction de seconde, en poussant sur ses pattes, bien avant que votre main n'ait fini son geste.",
+   "media": {
+    "video": "fly takeoff slow motion",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/13024020/13024020-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 87,
+     "credit": "Pexels — World Traveler Blog"
+    }
+   }
+  },
+  {
+   "texte": "Comment vous débarrassez-vous des mouches, vous ?",
+   "media": {
+    "video": "summer kitchen window",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5453401/5453401-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Leeloo The First"
+    }
+   }
+  }
+ ]
+}

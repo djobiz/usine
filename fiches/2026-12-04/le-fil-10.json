@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-04-le-fil-10",
+ "compte": "le-fil",
+ "titre": "Rubio: Russia isn't serious about peace",
+ "format": "US news explained",
+ "angle": "US news explained",
+ "mise": "cadre",
+ "voix": "ava",
+ "etiquette": "US News",
+ "legende": "Secretary of State Marco Rubio reportedly told NATO officials Russia isn't serious. Will it change anything? #rubio #nato #ukraine",
+ "sources": [
+  "https://news.google.com/"
+ ],
+ "scenes": [
+  {
+   "texte": "According to The Wall Street Journal, Secretary of State Marco Rubio told NATO officials that Russia isn't serious about peace in Ukraine.",
+   "media": {
+    "wiki": "Marco Rubio",
+    "repli": "nato headquarters flags",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/26150326/11933905_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 32,
+     "credit": "Pexels — Boyan Minchev"
+    }
+   },
+   "gros": "WSJ"
+  },
+  {
+   "texte": "The report is described as an exclusive, so it rests on the newspaper's sources, and the State Department's own account may differ.",
+   "media": {
+    "video": "diplomats meeting table",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8731242/8731242-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Mikhail Nilov"
+    }
+   }
+  },
+  {
+   "texte": "Russia's war in Ukraine has gone on for years, and attacks on cities continued this week, with a day of mourning in Kyiv.",
+   "media": {
+    "video": "kyiv city street",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36945128/15651480_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Evgenij Mikhailov"
+    }
+   }
+  },
+  {
+   "texte": "If Washington truly believes talks are stalled, that could shift how allies think about sanctions and military aid.",
+   "media": {
+    "video": "ukraine flag",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/26885607/12025668_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Rustem Muratov"
+    }
+   }
+  },
+  {
+   "texte": "Do you think peace talks can still work?",
+   "media": {
+    "video": "world map europe",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7602005/7602005-hd_1080_1920_29fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Marina Leonova"
+    }
+   }
+  }
+ ]
+}

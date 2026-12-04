@@ -1,0 +1,79 @@
+{
+ "id": "2026-12-04-tazilo-15",
+ "compte": "tazilo",
+ "titre": "The Library of Alexandria",
+ "format": "history story",
+ "angle": "history story",
+ "mise": "journal",
+ "voix": "andrew",
+ "etiquette": "History",
+ "legende": "It was the greatest library of the ancient world, so why did it vanish? #history #alexandria #library",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Library_of_Alexandria"
+ ],
+ "scenes": [
+  {
+   "texte": "In the 3rd century BC, in Alexandria, Egypt, rulers built a library that dreamed of collecting all the knowledge in the world.",
+   "media": {
+    "wiki": "Library of Alexandria",
+    "repli": "ancient library alexandria",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39214699/16686647_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — syd.trgt"
+    }
+   },
+   "gros": "3rd century BC"
+  },
+  {
+   "texte": "Ships entering the port were searched for books, and the library copied the ones it found, then kept the originals.",
+   "media": {
+    "video": "ancient ship harbor",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/26125815/11933114_1080_1920_50fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Faruk Tokluoğlu"
+    }
+   }
+  },
+  {
+   "texte": "Scholars like Eratosthenes worked there, and he calculated the size of the Earth with surprising accuracy using only shadows and geometry.",
+   "media": {
+    "wiki": "Eratosthenes",
+    "repli": "ancient scholar shadow",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/5416353/5416353-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 21,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "The library did not vanish in one fire, as many people believe, and it probably declined over centuries of war, budget cuts, and neglect.",
+   "media": {
+    "video": "ruined library ancient",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/37508232/15891139_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Adem Albayrak"
+    }
+   }
+  },
+  {
+   "texte": "What knowledge would you most want to recover from it?",
+   "media": {
+    "video": "alexandria egypt sunset",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/27433325/12142570_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 33,
+     "credit": "Pexels — Peggy Anke"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "id": "2026-12-04-escalade-03",
+ "compte": "escalade",
+ "titre": "Une maison avec 38 photos, pour 15",
+ "format": "annonce CasaGiga",
+ "angle": "annonce CasaGiga",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "CasaGiga",
+ "legende": "Une maison pour quinze dans la région Auvergne-Rhône-Alpes. Regardez les photos, vous en pensez quoi ? #casagiga #maisonagroupe #amis",
+ "sources": [],
+ "scenes": [
+  {
+   "texte": "Dans la région Auvergne-Rhône-Alpes, une grande maison peut accueillir quinze personnes, dès 48 euros par personne et par nuit, sur CasaGiga.",
+   "media": {
+    "casagiga": 4076,
+    "i": 0,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p4076_6ac008665a1ec815.jpg",
+     "type": "image",
+     "credit": "CasaGiga 4076"
+    }
+   },
+   "gros": "48 €"
+  },
+  {
+   "texte": "Il y a trente-huit photos pour l'annonce, et c'est ce que j'aime avec ce site : on voit la maison telle qu'elle est, sans mauvaise surprise.",
+   "media": {
+    "casagiga": 4076,
+    "i": 5,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p4076_e03c937bacc7552f.jpg",
+     "type": "image",
+     "credit": "CasaGiga 4076"
+    }
+   }
+  },
+  {
+   "texte": "Vous voyez les chambres, la cuisine, le salon et le jardin, et vous pouvez vous projeter pour savoir qui dort où.",
+   "media": {
+    "casagiga": 4076,
+    "i": 12,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p4076_e5e3ba04a2b7805a.jpg",
+     "type": "image",
+     "credit": "CasaGiga 4076"
+    }
+   }
+  },
+  {
+   "texte": "Pour un groupe de quinze, c'est souvent moins cher et bien plus convivial que de se répartir dans huit chambres d'hôtel.",
+   "media": {
+    "casagiga": 4076,
+    "i": 20,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p4076_e8b25b42b65652c2.jpg",
+     "type": "image",
+     "credit": "CasaGiga 4076"
+    }
+   }
+  },
+  {
+   "texte": "Vous préférez la grande maison à la montagne, ou à la campagne ?",
+   "media": {
+    "casagiga": 4076,
+    "i": 30,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p4076_4891c033d9f53a72.jpg",
+     "type": "image",
+     "credit": "CasaGiga 4076"
+    }
+   }
+  }
+ ]
+}

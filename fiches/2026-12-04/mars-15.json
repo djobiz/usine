@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-04-mars-15",
+ "compte": "mars",
+ "titre": "Faïd s'évade en hélicoptère",
+ "format": "affaire racontée",
+ "angle": "évasion ; cold open sur l'hélicoptère dans la cour",
+ "mise": "plein",
+ "voix": "remy",
+ "etiquette": "Affaire vraie",
+ "legende": "Un hélicoptère détourné dans la cour d'une prison, en plein jour. Comment c'est possible ? #evasion #faitdivers #histoirevraie",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Redoine_Fa%C3%AFd"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 1er juillet 2018, à la prison de Réau, en Seine-et-Marne, un hélicoptère se pose dans la cour de promenade en plein jour.",
+   "media": {
+    "wiki": "Redoine Faïd",
+    "repli": "helicopter landing prison courtyard",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/27759110/12219372_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — Sutha Hasan"
+    }
+   },
+   "gros": "2018"
+  },
+  {
+   "texte": "Trois hommes cagoulés en descendent, ils neutralisent les surveillants, et ils font monter dans l'appareil le détenu Redoine Faïd.",
+   "media": {
+    "video": "helicopter landing",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6580785/6580785-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 26,
+     "credit": "Pexels — Athena Sandrini"
+    }
+   }
+  },
+  {
+   "texte": "L'hélicoptère avait été détourné quelques heures plus tôt, avec son pilote pris en otage, et il sera retrouvé abandonné plus loin.",
+   "media": {
+    "video": "helicopter flying sky",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39872733/17004035_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 31,
+     "credit": "Pexels — Michal Petráš"
+    }
+   }
+  },
+  {
+   "texte": "Faïd s'était déjà évadé en 2013, avec des explosifs, et il a été arrêté de nouveau trois mois plus tard, à Creil.",
+   "media": {
+    "video": "police arrest night france",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/10476429/10476429-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Les prisons françaises peuvent-elles vraiment empêcher une chose pareille ? Qu'en pensez-vous ?",
+   "media": {
+    "video": "prison walls barbed wire",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6904064/6904064-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Anna Shvets"
+    }
+   }
+  }
+ ]
+}

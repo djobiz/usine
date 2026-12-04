@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-04-snack-01",
+ "compte": "snack",
+ "titre": "Socrate : je sais que je ne sais rien",
+ "format": "idée de philo",
+ "angle": "idée de philo",
+ "mise": "journal",
+ "voix": "vivienne",
+ "etiquette": "Philosophie",
+ "legende": "La phrase la plus célèbre de la philosophie, et pourtant il ne l'a jamais dite comme ça. Vous la connaissiez ? #philosophie #socrate #culture",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Socrate"
+ ],
+ "scenes": [
+  {
+   "texte": "Un jour, l'oracle de Delphes affirme qu'il n'y a personne de plus sage que Socrate, et Socrate refuse d'y croire.",
+   "media": {
+    "wiki": "Socrates",
+    "repli": "ancient greece temple delphi",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/30404007/13030298_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Rose TheGuide"
+    }
+   },
+   "gros": "399 av. J.-C."
+  },
+  {
+   "texte": "Alors il va interroger les politiciens, les poètes et les artisans, et il se rend compte qu'aucun ne sait vraiment ce qu'il croit savoir.",
+   "media": {
+    "video": "ancient greek agora",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35355884/14979579_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Şilan Erkan"
+    }
+   }
+  },
+  {
+   "texte": "Voilà l'origine de la formule qu'on lui prête : je sais que je ne sais rien, c'est-à-dire que lui, au moins, reconnaît son ignorance.",
+   "media": {
+    "video": "man thinking statue",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35694590/15128009_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — benedicto 13"
+    }
+   }
+  },
+  {
+   "texte": "Cela nous arrive tous les jours : on est sûr d'avoir raison dans une dispute, puis on découvre qu'on s'est trompé sur un détail.",
+   "media": {
+    "video": "friends arguing table",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7821803/7821803-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 35,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  },
+  {
+   "texte": "En 399 avant notre ère, la ville d'Athènes l'a condamné à boire la cigüe. Vous, vous reconnaîtriez vos erreurs aussi facilement ?",
+   "media": {
+    "video": "ancient greece ruins sunset",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/30404006/13030304_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Rose TheGuide"
+    }
+   }
+  }
+ ]
+}

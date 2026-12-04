@@ -1,0 +1,79 @@
+{
+ "id": "2026-12-04-heritier-13",
+ "compte": "heritier",
+ "titre": "Mandela, le jour de sa liberté",
+ "format": "jour de gloire",
+ "angle": "jour de gloire",
+ "mise": "plein",
+ "voix": "remy",
+ "etiquette": "Les grands jours",
+ "legende": "Il est sorti de prison après 27 ans, et le monde entier a retenu son souffle. Vous vous en souvenez ? #mandela #histoire #liberte",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Nelson_Mandela"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 11 février 1990, à 71 ans, Nelson Mandela sort de la prison Victor Verster, en Afrique du Sud, la main dans celle de sa femme, Winnie.",
+   "media": {
+    "wiki": "Nelson Mandela",
+    "repli": "south africa prison gate crowd",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/10475367/10475367-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 39,
+     "credit": "Pexels — Ron Lach"
+    }
+   },
+   "gros": "1990"
+  },
+  {
+   "texte": "Il avait passé 27 ans en prison, dont dix-huit sur l'île de Robben Island, pour avoir lutté contre l'apartheid.",
+   "media": {
+    "wiki": "Robben Island",
+    "repli": "robben island prison",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34484681/14612547_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Ros NL"
+    }
+   }
+  },
+  {
+   "texte": "Des centaines de millions de personnes suivent sa libération à la télévision, et personne n'avait vu son visage depuis plus d'un quart de siècle.",
+   "media": {
+    "video": "crowd cheering south africa",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/32469741/13847468_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Magda Ehlers"
+    }
+   }
+  },
+  {
+   "texte": "Quatre ans plus tard, il devient le premier président noir du pays, en choisissant le pardon plutôt que la vengeance.",
+   "media": {
+    "video": "south africa flag",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34134379/14473421_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Franco Garcia"
+    }
+   }
+  },
+  {
+   "texte": "Auriez-vous pu pardonner comme lui ?",
+   "media": {
+    "video": "cape town table mountain",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/27759108/12219350_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — Sutha Hasan"
+    }
+   }
+  }
+ ]
+}

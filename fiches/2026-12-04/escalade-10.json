@@ -1,0 +1,75 @@
+{
+ "id": "2026-12-04-escalade-10",
+ "compte": "escalade",
+ "titre": "Comment partager les frais à quinze",
+ "format": "conseil CasaGiga",
+ "angle": "conseil CasaGiga",
+ "mise": "journal",
+ "voix": "remy",
+ "etiquette": "CasaGiga",
+ "legende": "Le plus grand danger d'un séjour entre amis, ce n'est pas la maison : c'est l'argent. Vous faites comment ? #casagiga #astuce #amis",
+ "sources": [],
+ "scenes": [
+  {
+   "texte": "Le vrai sujet d'un week-end à quinze, ce n'est pas le choix de la maison, c'est de savoir qui paie quoi, et à quel moment.",
+   "media": {
+    "video": "friends bill restaurant table",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5704582/5704582-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 36,
+     "credit": "Pexels — cottonbro studio"
+    }
+   },
+   "gros": "15"
+  },
+  {
+   "texte": "Avec CasaGiga, le prix par personne est affiché dès le départ, ce qui permet de savoir tout de suite ce que chacun doit sortir.",
+   "media": {
+    "casagiga": 4076,
+    "i": 2,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p4076_ccb17d486e19340d.jpg",
+     "type": "image",
+     "credit": "CasaGiga 4076"
+    }
+   }
+  },
+  {
+   "texte": "Notre conseil : un seul organisateur réserve, tout le monde lui envoie sa part avant le séjour, et on fait une cagnotte commune pour les courses.",
+   "media": {
+    "video": "phone payment app",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6898096/6898096-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Mikhail Nilov"
+    }
+   }
+  },
+  {
+   "texte": "Les courses, on les divise à la fin, avec une feuille de comptes simple, plutôt que de tout noter au centime pendant le week-end.",
+   "media": {
+    "video": "grocery shopping cart",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8799885/8799885-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 31,
+     "credit": "Pexels — Gayan Prakash"
+    }
+   }
+  },
+  {
+   "texte": "Et vous, vous êtes plutôt l'organisateur ou celui qui paie en retard ?",
+   "media": {
+    "video": "friends dinner laugh",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6961521/6961521-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 25,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  }
+ ]
+}

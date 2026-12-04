@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-04-3-secondes-15",
+ "compte": "3-secondes",
+ "titre": "L'hôtel le plus luxueux du monde",
+ "format": "record",
+ "angle": "record",
+ "mise": "cadre",
+ "voix": "remy",
+ "etiquette": "Record",
+ "legende": "Une suite à plusieurs dizaines de milliers d'euros la nuit. Vous seriez tenté ? #record #luxe #hotel",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Burj_Al_Arab"
+ ],
+ "scenes": [
+  {
+   "texte": "À Dubaï, le Burj Al Arab, un hôtel en forme de voile, propose des suites à plusieurs milliers d'euros la nuit, et c'est l'un des plus chers du monde.",
+   "media": {
+    "wiki": "Burj Al Arab",
+    "repli": "dubai hotel sail building",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/27443524/12150643_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Rasul Yarichev"
+    }
+   },
+   "gros": "Burj Al Arab"
+  },
+  {
+   "texte": "Il a été construit sur une île artificielle, à 280 mètres de la plage, et on y accède seulement par un pont ou par un hélicoptère.",
+   "media": {
+    "video": "dubai coast aerial",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/32154545/13709771_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 23,
+     "credit": "Pexels — Nelemson G"
+    }
+   }
+  },
+  {
+   "texte": "L'intérieur est recouvert de feuilles d'or, et il compte un atrium de 180 mètres de haut, l'un des plus hauts du monde.",
+   "media": {
+    "video": "luxury hotel lobby gold",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34867892/14776834_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 27,
+     "credit": "Pexels — Airam Dato-on"
+    }
+   }
+  },
+  {
+   "texte": "Certains clients arrivent en Rolls-Royce avec chauffeur, et ils disposent d'un majordome personnel, disponible jour et nuit.",
+   "media": {
+    "video": "luxury car hotel entrance",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8345038/8345038-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 37,
+     "credit": "Pexels — Pavel Danilyuk"
+    }
+   }
+  },
+  {
+   "texte": "Pour une nuit, vous paieriez combien, vous ?",
+   "media": {
+    "video": "luxury hotel suite",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38604837/16396052_1080_1920_50fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Lan Thanh"
+    }
+   }
+  }
+ ]
+}

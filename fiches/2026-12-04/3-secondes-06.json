@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-04-3-secondes-06",
+ "compte": "3-secondes",
+ "titre": "L'animal le plus vieux du monde, sur terre",
+ "format": "record",
+ "angle": "record",
+ "mise": "journal",
+ "voix": "vivienne",
+ "etiquette": "Record",
+ "legende": "Une tortue née avant la photographie en France. Vous le saviez ? #record #tortue #animaux",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Jonathan_(tortue)"
+ ],
+ "scenes": [
+  {
+   "texte": "Sur l'île de Sainte-Hélène, une tortue géante du nom de Jonathan est née vers 1832, ce qui en fait l'animal terrestre le plus vieux connu.",
+   "media": {
+    "wiki": "Jonathan (tortoise)",
+    "repli": "giant tortoise garden",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/38053029/16152979_720_1280_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Joolsmagools  ®️"
+    }
+   },
+   "gros": "190 ans"
+  },
+  {
+   "texte": "Elle a connu deux guerres mondiales, et elle était déjà adulte quand Napoléon III a pris le pouvoir, en 1852.",
+   "media": {
+    "video": "old photograph vintage",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/41044296/17564322_1080_1920_38fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Ninety Seven Years"
+    }
+   }
+  },
+  {
+   "texte": "Elle vit dans le jardin du gouverneur de l'île, et elle est soignée chaque semaine par un vétérinaire, avec des légumes frais.",
+   "media": {
+    "video": "tortoise eating vegetables",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/18448362/18448362-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — ‪yossrytop abdo‬‏"
+    }
+   }
+  },
+  {
+   "texte": "Les tortues géantes peuvent vivre très longtemps parce que leur métabolisme est lent, et que leur carapace les protège bien.",
+   "media": {
+    "video": "tortoise slow walking",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/27085171/12067416_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Serazat"
+    }
+   }
+  },
+  {
+   "texte": "Si vous aviez cet âge, ce que vous voudriez raconter ?",
+   "media": {
+    "video": "island st helena ocean",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/31071158/13278121_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Atlantic Ambience"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-04-snack-15",
+ "compte": "snack",
+ "titre": "Kant : ose savoir",
+ "format": "idée de philo",
+ "angle": "idée de philo",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "Philosophie",
+ "legende": "Trois mots latins qui résument toute une époque. Vous les connaissiez ? #kant #lumieres #philosophie",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Qu%27est-ce_que_les_Lumi%C3%A8res_%3F"
+ ],
+ "scenes": [
+  {
+   "texte": "En 1784, le philosophe allemand Emmanuel Kant résume l'esprit des Lumières avec une devise latine : Sapere aude, ose savoir, ose penser par toi-même.",
+   "media": {
+    "wiki": "Immanuel Kant",
+    "repli": "old library candle 18th century",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/37552093/15911941_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Tripatpal Singh"
+    }
+   },
+   "gros": "1784"
+  },
+  {
+   "texte": "Selon lui, beaucoup de gens restent dans la paresse et la peur : ils laissent un livre, un médecin ou un chef penser à leur place.",
+   "media": {
+    "video": "crowd following",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8996518/8996518-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Kindel Media"
+    }
+   }
+  },
+  {
+   "texte": "Devenir adulte, au sens de Kant, c'est utiliser sa propre intelligence, sans attendre la permission de quelqu'un d'autre.",
+   "media": {
+    "video": "person reading alone",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7026650/7026650-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — George Milton"
+    }
+   }
+  },
+  {
+   "texte": "Aujourd'hui, avec des informations partout, c'est encore plus vrai : il faut vérifier, comparer, et douter avant de partager.",
+   "media": {
+    "video": "smartphone news scrolling",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/17512949/17512949-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Nathan J Hilton"
+    }
+   }
+  },
+  {
+   "texte": "Quand avez-vous osé penser autrement que votre entourage ?",
+   "media": {
+    "video": "mountain summit sunrise",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/41437585/17766644_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Alejandro De Roa"
+    }
+   }
+  }
+ ]
+}

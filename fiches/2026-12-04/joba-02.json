@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-04-joba-02",
+ "compte": "joba",
+ "titre": "Carnegie, l'homme qui a donné sa fortune",
+ "format": "grand destin d'argent",
+ "angle": "grand destin d'argent",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "Fortune",
+ "legende": "Il était l'un des hommes les plus riches du monde, et il a décidé de tout donner. Vous le feriez ? #carnegie #argent #generosite",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Andrew_Carnegie"
+ ],
+ "scenes": [
+  {
+   "texte": "En 1901, Andrew Carnegie vend son entreprise d'acier au banquier John Pierpont Morgan pour 480 millions de dollars, et il devient l'homme le plus riche du monde.",
+   "media": {
+    "wiki": "Andrew Carnegie",
+    "repli": "steel mill 1900s",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/19587105/19587105-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Eric Skaggs"
+    }
+   },
+   "gros": "480 M$"
+  },
+  {
+   "texte": "Il était arrivé d'Écosse à douze ans, il avait travaillé dans une usine de bobines de fil pour environ un dollar et vingt cents par semaine.",
+   "media": {
+    "video": "old factory workers",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/41111554/17599837_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Adem Albayrak"
+    }
+   }
+  },
+  {
+   "texte": "Il écrit alors un texte célèbre, L'Évangile de la richesse, où il affirme qu'un homme qui meurt riche meurt dans la honte.",
+   "media": {
+    "video": "old book pages writing",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36862846/15616757_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Canan İldeniz"
+    }
+   }
+  },
+  {
+   "texte": "Il va donner l'équivalent de plus de 350 millions de dollars, en construisant plus de 2 500 bibliothèques dans le monde entier.",
+   "media": {
+    "video": "grand library reading room",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/16044551/16044551-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — hello aesthe"
+    }
+   }
+  },
+  {
+   "texte": "Pour vous, c'est un exemple à suivre, ou une façon de se faire pardonner ?",
+   "media": {
+    "video": "library books stack",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/37695141/15983292_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Earth Photart"
+    }
+   }
+  }
+ ]
+}

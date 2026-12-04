@@ -1,0 +1,79 @@
+{
+ "id": "2026-12-04-tazilo-01",
+ "compte": "tazilo",
+ "titre": "The Boston Tea Party",
+ "format": "history story",
+ "angle": "history story",
+ "mise": "journal",
+ "voix": "andrew",
+ "etiquette": "History",
+ "legende": "On a December night in 1773, 342 chests of tea went into the sea. Would you have joined them? #history #bostonteaparty #america",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Boston_Tea_Party"
+ ],
+ "scenes": [
+  {
+   "texte": "On the night of December 16, 1773, a crowd of men dressed as Mohawk warriors climbed aboard three ships in Boston Harbor.",
+   "media": {
+    "wiki": "Boston Tea Party",
+    "repli": "boston harbor ships night",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39701611/16926260_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — Teju"
+    }
+   },
+   "gros": "1773"
+  },
+  {
+   "texte": "They split open 342 chests of tea, about 92,000 pounds of it, and they dumped every leaf into the cold water.",
+   "media": {
+    "video": "tea chests ocean",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/41269874/17682043_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Adit Syahfiar"
+    }
+   }
+  },
+  {
+   "texte": "They were furious about British taxes imposed without any American representation in Parliament, the famous cry of no taxation without representation.",
+   "media": {
+    "video": "old parliament london",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35434850/15012741_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Tatianaa Co"
+    }
+   }
+  },
+  {
+   "texte": "Britain answered with harsh laws that closed the port of Boston, and those laws pushed the colonies toward revolution.",
+   "media": {
+    "wiki": "Intolerable Acts",
+    "repli": "british soldiers boston",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/9466137/9466137-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 21,
+     "credit": "Pexels — Mikhail Nilov"
+    }
+   }
+  },
+  {
+   "texte": "Would you have thrown the tea overboard, or stayed on the dock?",
+   "media": {
+    "video": "harbor night lanterns",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38029447/16141485_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 40,
+     "credit": "Pexels — Dale  Olivier"
+    }
+   }
+  }
+ ]
+}

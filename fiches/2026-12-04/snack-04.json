@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-04-snack-04",
+ "compte": "snack",
+ "titre": "Rousseau : l'homme est né libre",
+ "format": "idée de philo",
+ "angle": "idée de philo",
+ "mise": "cadre",
+ "voix": "remy",
+ "etiquette": "Philosophie",
+ "legende": "Une phrase qui a inspiré la Révolution française. Vous la connaissiez ? #rousseau #liberte #philosophie",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Du_contrat_social"
+ ],
+ "scenes": [
+  {
+   "texte": "En 1762, Jean-Jacques Rousseau ouvre son livre Du contrat social par une phrase restée célèbre : l'homme est né libre, et partout il est dans les fers.",
+   "media": {
+    "wiki": "Jean-Jacques Rousseau",
+    "repli": "old book 18th century",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/6981281/6981281-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 24,
+     "credit": "Pexels — KoolShooters"
+    }
+   },
+   "gros": "1762"
+  },
+  {
+   "texte": "Pour lui, les êtres humains naissent libres, mais la société leur impose des règles, des hiérarchies et des dépendances qui les enchaînent.",
+   "media": {
+    "video": "chains breaking",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/4836223/4836223-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Anna Shvets"
+    }
+   }
+  },
+  {
+   "texte": "Il propose donc un contrat : chacun renonce à sa liberté sauvage pour obtenir, en échange, la liberté de suivre des lois que tout le monde a décidées ensemble.",
+   "media": {
+    "video": "citizens voting assembly",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/1585622/1585622-hd_720_1280_30fps.mp4",
+     "type": "video",
+     "vdur": 21,
+     "credit": "Pexels — Salomé Renard"
+    }
+   }
+  },
+  {
+   "texte": "C'est la même idée quand vous acceptez de respecter le code de la route : vous perdez un peu de liberté, mais tout le monde roule en sécurité.",
+   "media": {
+    "video": "traffic lights road",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38860693/16519118_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — El Jundi"
+    }
+   }
+  },
+  {
+   "texte": "Selon vous, on est plus libre avec des règles, ou sans ?",
+   "media": {
+    "video": "open road car",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35077995/14859456_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Videas"
+    }
+   }
+  }
+ ]
+}

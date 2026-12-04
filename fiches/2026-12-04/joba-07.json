@@ -1,0 +1,77 @@
+{
+ "id": "2026-12-04-joba-07",
+ "compte": "joba",
+ "titre": "La règle des 72",
+ "format": "astuce d'argent",
+ "angle": "astuce d'argent",
+ "mise": "cadre",
+ "voix": "remy",
+ "etiquette": "Astuce",
+ "legende": "Une astuce pour savoir en combien d'années votre argent double. Vous la connaissiez ? #epargne #interets #astuce",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/R%C3%A8gle_de_72"
+ ],
+ "scenes": [
+  {
+   "texte": "Il existe une astuce toute simple pour savoir en combien de temps votre argent double : on divise 72 par le taux d'intérêt annuel.",
+   "media": {
+    "video": "calculator coins",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6863131/6863131-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Nataliya Vaitkevich"
+    }
+   },
+   "gros": "72"
+  },
+  {
+   "texte": "À 2 % par an, par exemple, il faut environ 36 ans pour que votre épargne double, car 72 divisé par 2, ça fait 36.",
+   "media": {
+    "video": "savings jar coins",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6282147/6282147-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 26,
+     "credit": "Pexels — Monstera Production"
+    }
+   }
+  },
+  {
+   "texte": "À 6 %, il suffit de douze ans, et à 9 %, huit ans, et vous voyez à quelle vitesse la différence se creuse.",
+   "media": {
+    "video": "plant growing coins",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/9063285/9063285-hd_720_1366_30fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — KATRIN  BOLOVTSOVA"
+    }
+   }
+  },
+  {
+   "texte": "Cette règle marche aussi dans l'autre sens : avec 3 % d'inflation, il faut environ 24 ans pour que votre argent perde la moitié de son pouvoir d'achat.",
+   "media": {
+    "video": "price tags inflation",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36024521/15276943_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Airam Dato-on"
+    }
+   }
+  },
+  {
+   "texte": "Vous connaissez le taux de votre épargne actuelle ?",
+   "media": {
+    "video": "bank app phone",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6214214/6214214-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Nataliya Vaitkevich"
+    }
+   }
+  }
+ ]
+}

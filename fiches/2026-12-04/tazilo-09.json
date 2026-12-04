@@ -1,0 +1,79 @@
+{
+ "id": "2026-12-04-tazilo-09",
+ "compte": "tazilo",
+ "titre": "The Pony Express",
+ "format": "history story",
+ "angle": "history story",
+ "mise": "plein",
+ "voix": "andrew",
+ "etiquette": "History",
+ "legende": "Eighteen months, 1,900 miles, and young riders on fast horses. Would you have ridden? #history #wildwest #ponyexpress",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Pony_Express"
+ ],
+ "scenes": [
+  {
+   "texte": "In April 1860, a young rider galloped out of St. Joseph, Missouri, carrying mail that would reach California in about ten days.",
+   "media": {
+    "wiki": "Pony Express",
+    "repli": "pony express rider horse",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/7423819/7423819-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Gustavo Fring"
+    }
+   },
+   "gros": "1860"
+  },
+  {
+   "texte": "Before that, letters took weeks by ship or months by wagon, so the idea of ten days seemed almost like magic.",
+   "media": {
+    "video": "horse galloping prairie",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36863366/15616938_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — BRADOST NATORE"
+    }
+   }
+  },
+  {
+   "texte": "Riders changed horses every ten to fifteen miles, and they handed over the mailbag at stations spread across 1,900 miles of wild country.",
+   "media": {
+    "video": "old west station",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/30342419/13006101_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Michael James Beach"
+    }
+   }
+  },
+  {
+   "texte": "The service lasted only about eighteen months, because in October 1861 the telegraph reached California and messages went instantly.",
+   "media": {
+    "wiki": "Telegraph",
+    "repli": "telegraph wires old",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/26691103/11987827_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Manoo Media"
+    }
+   }
+  },
+  {
+   "texte": "Would you have taken the job, even though it was dangerous?",
+   "media": {
+    "video": "desert sunset horse",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/33928012/14398125_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — FIRAT Arabacı"
+    }
+   }
+  }
+ ]
+}

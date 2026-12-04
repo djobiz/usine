@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-04-joba-11",
+ "compte": "joba",
+ "titre": "Les livrets d'épargne : un grand ménage ?",
+ "format": "actu argent",
+ "angle": "actu argent",
+ "mise": "plein",
+ "voix": "remy",
+ "etiquette": "Actu",
+ "legende": "La Cour des comptes veut faire le tri parmi les livrets. Vous en avez combien ? #epargne #livret #argent",
+ "sources": [
+  "https://news.google.com/"
+ ],
+ "scenes": [
+  {
+   "texte": "D'après Les Echos, la Cour des comptes appelle à un grand ménage dans les livrets de développement durable et solidaire, le LDDS.",
+   "media": {
+    "video": "savings book bank",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6282146/6282146-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Monstera Production"
+    }
+   },
+   "gros": "LDDS"
+  },
+  {
+   "texte": "Le LDDS est un livret d'épargne défiscalisé, comme le Livret A, mais son plafond est de 12 000 euros, et son taux est souvent le même.",
+   "media": {
+    "video": "french euro coins",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6282164/6282164-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 30,
+     "credit": "Pexels — Monstera Production"
+    }
+   }
+  },
+  {
+   "texte": "Il a été créé pour financer des projets utiles à la société, comme le logement social ou la transition écologique.",
+   "media": {
+    "video": "social housing building",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/18688698/18688698-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Samar Layek"
+    }
+   }
+  },
+  {
+   "texte": "La Cour des comptes juge qu'il existe trop de livrets réglementés, et que leur gestion est coûteuse pour l'État et pour les banques.",
+   "media": {
+    "wiki": "Cour des comptes",
+    "repli": "paris courthouse",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/30728519/13145271_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Samar Layek"
+    }
+   }
+  },
+  {
+   "texte": "Vous préférez avoir un seul livret simple, ou plusieurs ?",
+   "media": {
+    "video": "piggy bank money",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8369957/8369957-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  }
+ ]
+}

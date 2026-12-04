@@ -1,0 +1,75 @@
+{
+ "id": "2026-12-04-escalade-08",
+ "compte": "escalade",
+ "titre": "Six amis dans l'Aude, à 67 euros",
+ "format": "annonce CasaGiga",
+ "angle": "annonce CasaGiga",
+ "mise": "cadre",
+ "voix": "remy",
+ "etiquette": "CasaGiga",
+ "legende": "Un petit gîte pour six dans l'Aude, dès 67 euros par personne. Vous venez ? #casagiga #aude #amis",
+ "sources": [],
+ "scenes": [
+  {
+   "texte": "Pour un petit groupe de six, il y a aussi un gîte dans l'Aude, dès 67 euros par personne et par nuit, sur CasaGiga.",
+   "media": {
+    "casagiga": 3766,
+    "i": 0,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3766_13ca83cef709d264.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3766"
+    }
+   },
+   "gros": "6 pers."
+  },
+  {
+   "texte": "Pas besoin d'être vingt pour louer une maison : à trois couples, vous avez souvent plus de place, plus de calme et plus de liberté qu'à l'hôtel.",
+   "media": {
+    "casagiga": 3766,
+    "i": 3,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3766_2682027ad16d79fb.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3766"
+    }
+   }
+  },
+  {
+   "texte": "Vous mangez quand vous voulez, vous vous couchez tard sans déranger personne, et vous gardez les enfants dans le jardin plutôt qu'au couloir.",
+   "media": {
+    "casagiga": 3766,
+    "i": 5,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3766_82ace5e41f5dab08.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3766"
+    }
+   }
+  },
+  {
+   "texte": "C'est aussi une façon de partager les frais très simplement, avec une seule réservation pour tout le monde.",
+   "media": {
+    "casagiga": 3766,
+    "i": 8,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3766_5cddb435dac81abd.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3766"
+    }
+   }
+  },
+  {
+   "texte": "Vous partiriez avec quel couple d'amis ?",
+   "media": {
+    "casagiga": 3766,
+    "i": 9,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3766_5f7a5888786e72b1.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3766"
+    }
+   }
+  }
+ ]
+}

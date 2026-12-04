@@ -1,0 +1,79 @@
+{
+ "id": "2026-12-04-heritier-15",
+ "compte": "heritier",
+ "titre": "Armstrong, le premier pas",
+ "format": "jour de gloire",
+ "angle": "jour de gloire",
+ "mise": "plein",
+ "voix": "remy",
+ "etiquette": "Les grands jours",
+ "legende": "Six cents millions de personnes ont retenu leur souffle. Vous vous en souvenez ? #lune #apollo11 #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Neil_Armstrong"
+ ],
+ "scenes": [
+  {
+   "texte": "Dans la nuit du 20 au 21 juillet 1969, Neil Armstrong descend l'échelle du module lunaire Eagle, et il pose le pied sur la Lune.",
+   "media": {
+    "wiki": "Neil Armstrong",
+    "repli": "moon surface astronaut",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/37003414/15676593_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Nicola Narracci"
+    }
+   },
+   "gros": "1969"
+  },
+  {
+   "texte": "Il prononce la phrase que l'on retient : c'est un petit pas pour l'homme, mais un bond de géant pour l'humanité.",
+   "media": {
+    "video": "astronaut moon walk",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7169782/7169782-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Environ 600 millions de personnes, soit près d'un cinquième de la planète, regardent l'événement en direct à la télévision.",
+   "media": {
+    "video": "old tv broadcast moon",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6976215/6976215-uhd_1440_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — KoolShooters"
+    }
+   }
+  },
+  {
+   "texte": "Buzz Aldrin le rejoint dix-neuf minutes plus tard, et ils restent un peu plus de deux heures dehors, pendant que Michael Collins attend en orbite.",
+   "media": {
+    "wiki": "Buzz Aldrin",
+    "repli": "astronaut flag moon",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8475052/8475052-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  },
+  {
+   "texte": "Où étiez-vous, ou vos parents, ce jour-là ?",
+   "media": {
+    "video": "full moon night sky",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/18202294/18202294-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Enes Salih Gökçek"
+    }
+   }
+  }
+ ]
+}

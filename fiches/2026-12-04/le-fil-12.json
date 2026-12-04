@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-04-le-fil-12",
+ "compte": "le-fil",
+ "titre": "A Vatican panel on abuse victims",
+ "format": "US news explained",
+ "angle": "US news explained",
+ "mise": "cadre",
+ "voix": "ava",
+ "etiquette": "World News",
+ "legende": "A Vatican panel says the Church 'gaslighted' abuse victims. What should change? #vatican #church #news",
+ "sources": [
+  "https://news.google.com/"
+ ],
+ "scenes": [
+  {
+   "texte": "A Vatican panel has faulted the Catholic Church for gaslighting abuse victims, according to Reuters.",
+   "media": {
+    "wiki": "Vatican City",
+    "repli": "st peters basilica vatican",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/38405556/16307825_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Ch  Jawad"
+    }
+   },
+   "gros": "Vatican"
+  },
+  {
+   "texte": "Gaslighting means making someone doubt what they experienced, and the panel's phrase points to how victims were sometimes treated.",
+   "media": {
+    "video": "person sitting alone window",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7279743/7279743-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 23,
+     "credit": "Pexels — MART  PRODUCTION"
+    }
+   }
+  },
+  {
+   "texte": "The report was commissioned by the Vatican itself, which makes it an internal reckoning with how the Church has handled abuse.",
+   "media": {
+    "video": "vatican city archive",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36490318/15473141_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Hanna M"
+    }
+   }
+  },
+  {
+   "texte": "It comes on top of years of scandals around the world, and the key question is whether the Church will change its rules and follow through.",
+   "media": {
+    "video": "church interior candles",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/32173343/13720179_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Liana Tagvareliya"
+    }
+   }
+  },
+  {
+   "texte": "What would rebuild trust, in your view?",
+   "media": {
+    "video": "st peters square dusk",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39152396/16660353_1080_1920_59fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — C1 Superstar"
+    }
+   }
+  }
+ ]
+}

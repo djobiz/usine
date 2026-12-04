@@ -1,0 +1,79 @@
+{
+ "id": "2026-12-04-mars-07",
+ "compte": "mars",
+ "titre": "Le docteur Crippen et le télégraphe",
+ "format": "affaire racontée",
+ "angle": "affaire racontée",
+ "mise": "cadre",
+ "voix": "remy",
+ "etiquette": "Affaire vraie",
+ "legende": "Pour la première fois, un assassin a été arrêté grâce à la radio. Vous connaissiez ? #crime #histoirevraie #londres",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Hawley_Harvey_Crippen"
+ ],
+ "scenes": [
+  {
+   "texte": "En juillet 1910, à Londres, la police trouve dans la cave d'une maison les restes de Cora Crippen, la femme du docteur, disparue depuis des mois.",
+   "media": {
+    "wiki": "Hawley Harvey Crippen",
+    "repli": "victorian london street",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/35818190/15186900_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 44,
+     "credit": "Pexels — Yousaf Abbasi"
+    }
+   },
+   "gros": "1910"
+  },
+  {
+   "texte": "Le docteur Crippen a déjà fui avec sa maîtresse, Ethel Le Neve, habillée en garçon, à bord d'un paquebot qui traverse l'Atlantique.",
+   "media": {
+    "video": "old steamship ocean",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35929307/15243208_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 99,
+     "credit": "Pexels — Aziz Er"
+    }
+   }
+  },
+  {
+   "texte": "Le capitaine du navire les reconnaît, et il envoie un message par télégraphe sans fil, une technologie toute neuve à l'époque.",
+   "media": {
+    "wiki": "SS Montrose",
+    "repli": "radio telegraph morse",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39661128/16907271_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Atai Anarbek"
+    }
+   }
+  },
+  {
+   "texte": "L'inspecteur Dew embarque sur un bateau plus rapide, arrive avant eux au Canada, et il arrête le couple à leur descente du paquebot.",
+   "media": {
+    "video": "harbor arrival ship",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/10746367/10746367-hd_720_1280_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Ayca Turan"
+    }
+   }
+  },
+  {
+   "texte": "Crippen sera pendu en novembre 1910. Aujourd'hui, la radio a changé beaucoup de choses, mais l'idée de départ vous semblait évidente ?",
+   "media": {
+    "video": "telegraph old machine",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34432068/14587625_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Ebahir"
+    }
+   }
+  }
+ ]
+}

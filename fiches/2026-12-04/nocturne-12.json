@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-04-nocturne-12",
+ "compte": "nocturne",
+ "titre": "Des milliards de neutrinos à travers vous",
+ "format": "fait étonnant",
+ "angle": "fait étonnant",
+ "mise": "cadre",
+ "voix": "remy",
+ "etiquette": "Le saviez-vous ?",
+ "legende": "À chaque seconde, des centaines de milliers de milliards de particules vous traversent. Vous les sentez ? #neutrino #physique #science",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Neutrino"
+ ],
+ "scenes": [
+  {
+   "texte": "À chaque seconde, des centaines de milliers de milliards de neutrinos venus du Soleil traversent votre corps, de jour comme de nuit.",
+   "media": {
+    "video": "sun solar flare space",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/40247704/17190445_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Nicola Narracci"
+    }
+   },
+   "gros": "100 000 Md"
+  },
+  {
+   "texte": "Les neutrinos sont des particules minuscules, presque sans masse, qui n'ont presque aucune interaction avec la matière, et qui passent à travers à peu près tout.",
+   "media": {
+    "video": "particle physics glowing",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35062463/14852572_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Nicola Narracci"
+    }
+   }
+  },
+  {
+   "texte": "Ils peuvent traverser la Terre entière sans être arrêtés, et c'est pour cela qu'ils sont si difficiles à observer.",
+   "media": {
+    "video": "earth planet space",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39431915/16792076_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — Nicola Narracci"
+    }
+   }
+  },
+  {
+   "texte": "Pour les repérer, les scientifiques construisent d'immenses détecteurs enfouis très profond, remplis d'eau ou de glace, comme celui d'IceCube, en Antarctique.",
+   "media": {
+    "wiki": "IceCube Neutrino Observatory",
+    "repli": "antarctica ice station",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/35809255/15181830_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Aibek Skakov"
+    }
+   }
+  },
+  {
+   "texte": "Savoir qu'on est traversé sans rien sentir, ça vous fait quoi ?",
+   "media": {
+    "video": "stars night sky",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39054455/16618523_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Andres Perez"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "id": "2026-12-04-heritier-01",
+ "compte": "heritier",
+ "titre": "Beethoven, la nuit de l'orage",
+ "format": "dernière nuit",
+ "angle": "dernière nuit",
+ "mise": "journal",
+ "voix": "remy",
+ "etiquette": "Les derniers instants",
+ "legende": "Un éclair, un poing levé, et le plus grand musicien sourd s'en va. Vous connaissiez ? #beethoven #histoire #musique",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Ludwig_van_Beethoven"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 26 mars 1827, à Vienne, un orage éclate soudain, et un éclair illumine la chambre de Ludwig van Beethoven, qui agonise depuis des mois.",
+   "media": {
+    "wiki": "Ludwig van Beethoven",
+    "repli": "vienna old room storm",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34141276/14475579_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Airam Dato-on"
+    }
+   },
+   "gros": "1827"
+  },
+  {
+   "texte": "Selon un témoin, il lève le poing en l'air, comme pour défier le ciel, puis il retombe, et il ne se relèvera plus.",
+   "media": {
+    "video": "storm lightning night",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/37398776/15839361_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Earth Photart"
+    }
+   }
+  },
+  {
+   "texte": "Il avait 56 ans, et il était sourd depuis plus de vingt ans, au point d'avoir composé sa Neuvième Symphonie sans l'entendre.",
+   "media": {
+    "wiki": "Symphony No. 9 (Beethoven)",
+    "repli": "orchestra conductor",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/29660629/12760003_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Nemika F"
+    }
+   }
+  },
+  {
+   "texte": "Trois jours plus tard, une foule immense accompagne son cercueil dans les rues de Vienne, car la ville sait qu'elle vient de perdre un géant.",
+   "media": {
+    "video": "funeral procession old",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/10485456/10485456-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 4,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Quelle œuvre de lui vous a le plus marqué ?",
+   "media": {
+    "video": "piano keys closeup",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/10222348/10222348-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-04-tazilo-10",
+ "compte": "tazilo",
+ "titre": "The Hindenburg",
+ "format": "history story",
+ "angle": "history story",
+ "mise": "cadre",
+ "voix": "ava",
+ "etiquette": "History",
+ "legende": "In under a minute, the largest aircraft ever built was gone. What happened? #history #hindenburg #aviation",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Hindenburg_disaster"
+ ],
+ "scenes": [
+  {
+   "texte": "On May 6, 1937, the German airship Hindenburg, the largest aircraft ever flown, caught fire as it prepared to land in New Jersey.",
+   "media": {
+    "wiki": "Hindenburg disaster",
+    "repli": "zeppelin airship hindenburg",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/36484417/15470528_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — CIMA Photo & Film"
+    }
+   },
+   "gros": "1937"
+  },
+  {
+   "texte": "The whole ship was burning in about thirty seconds, and a radio reporter on the ground cried out, oh, the humanity.",
+   "media": {
+    "video": "airship burning old",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34387688/14567471_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Ankit Rainloure"
+    }
+   }
+  },
+  {
+   "texte": "Thirty-six people died, but sixty-two survived, which surprised many who watched the flames.",
+   "media": {
+    "video": "old newsreel film",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8085500/8085500-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Annushka  Ahuja"
+    }
+   }
+  },
+  {
+   "texte": "The cause is still debated, but most experts blame a spark that lit the hydrogen gas that kept the ship in the air.",
+   "media": {
+    "video": "hydrogen balloon sky",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39496248/16824733_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Michal Petráš"
+    }
+   }
+  },
+  {
+   "texte": "Would you have bought a ticket on a giant airship?",
+   "media": {
+    "video": "vintage airship sky",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/27590161/12177160_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Sena N. Altay"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-04-absurdistan-14",
+ "compte": "absurdistan",
+ "titre": "Rémy Martin : une carafe remplie pendant 100 ans",
+ "format": "actu du jour",
+ "angle": "actu du jour",
+ "mise": "cadre",
+ "voix": "remy",
+ "etiquette": "Actu",
+ "legende": "500 000 euros pour un cognac à vie, et même pour vos arrière-petits-enfants. Vous achetez ? #cognac #luxe #remymartin",
+ "sources": [
+  "https://news.google.com/"
+ ],
+ "scenes": [
+  {
+   "texte": "Pour 500 000 euros, Rémy Martin propose de remplir votre carafe de cognac pendant cent ans, d'après Charente Libre.",
+   "media": {
+    "wiki": "Rémy Martin",
+    "repli": "cognac decanter crystal",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/7283413/7283413-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Polina ⠀"
+    }
+   },
+   "gros": "500 000 €"
+  },
+  {
+   "texte": "Le cognac est une eau-de-vie qui se vieillit pendant des années dans des fûts de chêne, dans la région de Cognac, en Charente.",
+   "media": {
+    "video": "cognac barrels cellar",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/37149968/15737677_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Alexandre Henry Alves"
+    }
+   }
+  },
+  {
+   "texte": "Cent ans, cela veut dire plusieurs générations : l'offre ne sert pas qu'à boire, elle vise aussi à transmettre un objet de collection à ses descendants.",
+   "media": {
+    "video": "crystal decanter luxury",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8765136/8765136-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — Pavel Danilyuk"
+    }
+   }
+  },
+  {
+   "texte": "Pour la marque, c'est une façon de vendre une promesse de durée, et de montrer un luxe qui se compte en siècles plutôt qu'en saisons.",
+   "media": {
+    "video": "luxury brand shop",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/10596199/10596199-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — BLACK BIRD"
+    }
+   }
+  },
+  {
+   "texte": "Alors, à ce prix-là, vous seriez tenté ou vous préférez une bonne bouteille ?",
+   "media": {
+    "video": "glass cognac tasting",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7255135/7255135-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — Eva Bronzini"
+    }
+   }
+  }
+ ]
+}

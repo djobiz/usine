@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-04-nocturne-13",
+ "compte": "nocturne",
+ "titre": "Le calmar géant et ses yeux énormes",
+ "format": "fait étonnant",
+ "angle": "fait étonnant",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "Le saviez-vous ?",
+ "legende": "Il a les plus grands yeux du monde animal, et on l'a filmé vivant seulement en 2012. Vous le saviez ? #calmar #ocean #science",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Calmar_g%C3%A9ant"
+ ],
+ "scenes": [
+  {
+   "texte": "Le calmar géant possède les plus grands yeux du règne animal, qui peuvent atteindre environ 27 centimètres, soit la taille d'un ballon de football.",
+   "media": {
+    "video": "giant squid deep sea",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39056884/16620055_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Tommy Shih"
+    }
+   },
+   "gros": "27 cm"
+  },
+  {
+   "texte": "Ces yeux gigantesques lui servent à repérer, dans le noir, la faible lueur d'un cachalot qui approche, car les cachalots sont ses prédateurs.",
+   "media": {
+    "video": "sperm whale deep sea",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36717426/15561861_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 32,
+     "credit": "Pexels — Chen EdisoN"
+    }
+   }
+  },
+  {
+   "texte": "Pendant des siècles, ce calmar n'a été vu que mort, échoué sur des plages ou remonté dans des filets, et on le croyait légendaire.",
+   "media": {
+    "wiki": "Giant squid",
+    "repli": "squid tentacles ocean",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/17836505/17836505-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Entdecker Fuchs"
+    }
+   }
+  },
+  {
+   "texte": "Ce n'est qu'en 2012, au large du Japon, que des chercheurs l'ont filmé vivant dans son milieu naturel, à plus de 600 mètres de profondeur.",
+   "media": {
+    "video": "submersible deep ocean dark",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/37665785/15967183_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — JUN HO LEE"
+    }
+   }
+  },
+  {
+   "texte": "Quel animal marin vous fait le plus peur ?",
+   "media": {
+    "video": "ocean deep dark blue",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/20349819/20349819-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Ahmed ؜"
+    }
+   }
+  }
+ ]
+}

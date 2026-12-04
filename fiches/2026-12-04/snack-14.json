@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-04-snack-14",
+ "compte": "snack",
+ "titre": "Épicure et le bonheur simple",
+ "format": "idée de philo",
+ "angle": "idée de philo",
+ "mise": "cadre",
+ "voix": "remy",
+ "etiquette": "Philosophie",
+ "legende": "Un philosophe qui disait que le bonheur tient à peu de choses. Vous êtes d'accord ? #epicure #bonheur #philosophie",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/%C3%89picure"
+ ],
+ "scenes": [
+  {
+   "texte": "Vers 306 avant notre ère, à Athènes, le philosophe Épicure fonde une école dans un jardin, où l'on vit simplement entre amis.",
+   "media": {
+    "wiki": "Epicurus",
+    "repli": "garden ancient athens",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/36173160/15340373_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — Levent Yucelman"
+    }
+   },
+   "gros": "306 av. J.-C."
+  },
+  {
+   "texte": "Pour lui, le bonheur ne demande pas de richesses : il vient d'un repas simple, de bons amis, et d'une vie sans angoisse.",
+   "media": {
+    "video": "friends meal simple table",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7669840/7669840-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Ivan S"
+    }
+   }
+  },
+  {
+   "texte": "Il distingue les désirs naturels et nécessaires, comme manger ou dormir, des désirs vains, comme la gloire ou le luxe, qui rendent insatisfait.",
+   "media": {
+    "video": "bread cheese table",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6664406/6664406-hd_1080_1872_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — ROMAN ODINTSOV"
+    }
+   }
+  },
+  {
+   "texte": "Aujourd'hui, le mot épicurien a pris un autre sens, celui de bon vivant, alors qu'Épicure prônait surtout la modération.",
+   "media": {
+    "video": "wine glass cheese",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8472663/8472663-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Cup of  Couple"
+    }
+   }
+  },
+  {
+   "texte": "Un plaisir simple qui vous rend heureux, c'est lequel ?",
+   "media": {
+    "video": "coffee morning window",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35585215/15079140_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — khezez  | خزاز"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "id": "2026-12-04-nocturne-11",
+ "compte": "nocturne",
+ "titre": "L'axolotl, le champion de la régénération",
+ "format": "fait étonnant",
+ "angle": "fait étonnant",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "Le saviez-vous ?",
+ "legende": "Un petit animal mexicain qui repousse ses pattes, et même une partie de son cœur. Vous le connaissiez ? #axolotl #animaux #science",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Axolotl"
+ ],
+ "scenes": [
+  {
+   "texte": "Au Mexique, un petit animal aquatique, l'axolotl, peut faire repousser une patte entière en quelques semaines, avec les os, les muscles et les nerfs.",
+   "media": {
+    "video": "axolotl underwater",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8838030/8838030-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Los Muertos Crew"
+    }
+   },
+   "gros": "patte"
+  },
+  {
+   "texte": "Il peut aussi régénérer une partie de son cœur, de sa moelle épinière et même de son cerveau, sans laisser de cicatrice visible.",
+   "media": {
+    "wiki": "Axolotl",
+    "repli": "axolotl pink closeup",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/40470286/17294320_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Olga Kobylko"
+    }
+   }
+  },
+  {
+   "texte": "Les scientifiques l'étudient pour comprendre comment il y parvient, dans l'espoir de soigner un jour des blessures humaines.",
+   "media": {
+    "video": "scientist laboratory aquarium",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8852749/8852749-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Mikhail Nilov"
+    }
+   }
+  },
+  {
+   "texte": "Dans la nature, il n'en reste presque plus, car il ne vit que dans les canaux de Xochimilco, près de Mexico, où son habitat est menacé.",
+   "media": {
+    "wiki": "Lake Xochimilco",
+    "repli": "xochimilco canals mexico",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34475182/14608365_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — Andres Perez"
+    }
+   }
+  },
+  {
+   "texte": "Quelle partie du corps aimeriez-vous pouvoir régénérer ?",
+   "media": {
+    "video": "aquarium fish glowing",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/17352382/17352382-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Aleks Magnusson"
+    }
+   }
+  }
+ ]
+}

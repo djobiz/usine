@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-04-absurdistan-08",
+ "compte": "absurdistan",
+ "titre": "La Pologne et les drones russes",
+ "format": "actu du jour",
+ "angle": "actu du jour",
+ "mise": "cadre",
+ "voix": "remy",
+ "etiquette": "Actu",
+ "legende": "La Pologne menace d'intervenir dans le ciel ukrainien. Jusqu'où irait-elle ? #pologne #ukraine #otan",
+ "sources": [
+  "https://news.google.com/"
+ ],
+ "scenes": [
+  {
+   "texte": "D'après France 24, la Pologne menace d'intervenir dans le ciel ukrainien pour chasser les drones et les missiles russes qui s'approchent de sa frontière.",
+   "media": {
+    "video": "military jets sky",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/32298282/13773948_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Ali"
+    }
+   },
+   "gros": "3 déc."
+  },
+  {
+   "texte": "La Pologne est membre de l'Otan, et un tir ou une intervention de sa part dans l'espace aérien voisin soulèverait une vraie question diplomatique.",
+   "media": {
+    "wiki": "NATO",
+    "repli": "nato flag headquarters",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/38818423/16500297_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — mustafa alsyajel"
+    }
+   }
+  },
+  {
+   "texte": "Depuis le début de la guerre, des drones russes ont déjà franchi plusieurs fois les frontières de pays voisins de l'Ukraine, ce qui inquiète ces capitales.",
+   "media": {
+    "video": "drone night sky",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/12720128/12720128-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Jaxon Matthew Willis"
+    }
+   }
+  },
+  {
+   "texte": "Pour l'instant, il s'agit d'une menace, pas d'une décision, et tout dépendra de ce que Varsovie et ses alliés décideront.",
+   "media": {
+    "video": "warsaw old town",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/40038586/17086907_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Nelia Lupa"
+    }
+   }
+  },
+  {
+   "texte": "Selon vous, l'Otan doit-elle durcir sa réponse ?",
+   "media": {
+    "video": "border fence forest",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/17698230/17698230-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Furkan DEMİRBAŞ"
+    }
+   }
+  }
+ ]
+}

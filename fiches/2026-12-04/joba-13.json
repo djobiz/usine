@@ -1,0 +1,79 @@
+{
+ "id": "2026-12-04-joba-13",
+ "compte": "joba",
+ "titre": "Steve Jobs et son salaire de 1 dollar",
+ "format": "grand destin d'argent",
+ "angle": "grand destin d'argent",
+ "mise": "cadre",
+ "voix": "remy",
+ "etiquette": "Fortune",
+ "legende": "Un des patrons les plus célèbres a été payé un dollar par an. Où était l'astuce ? #stevejobs #apple #argent",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Steve_Jobs"
+ ],
+ "scenes": [
+  {
+   "texte": "Quand Steve Jobs revient chez Apple en 1997, il accepte d'être payé un seul dollar par an, ce qui étonne tout le monde.",
+   "media": {
+    "wiki": "Steve Jobs",
+    "repli": "apple store cupertino",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/28450795/12386873_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Grigoriy Bunkov"
+    }
+   },
+   "gros": "1 $"
+  },
+  {
+   "texte": "À l'époque, Apple est à quelques mois de la faillite, et Jobs veut montrer qu'il croit dans le projet autant que ses salariés.",
+   "media": {
+    "video": "apple computer vintage",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6612149/6612149-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   }
+  },
+  {
+   "texte": "Mais son salaire n'était pas tout : il a reçu des actions, qui ont fini par valoir des milliards quand Apple a connu le succès.",
+   "media": {
+    "video": "stock certificate",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6120116/6120116-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Nataliya Vaitkevich"
+    }
+   }
+  },
+  {
+   "texte": "L'iMac en 1998, l'iPod en 2001 puis l'iPhone en 2007 ont fait d'Apple l'une des entreprises les plus puissantes du monde.",
+   "media": {
+    "wiki": "IPhone",
+    "repli": "iphone hands closeup",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/6278834/6278834-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Artem Podrez"
+    }
+   }
+  },
+  {
+   "texte": "Entre un salaire fixe et des actions, vous choisiriez quoi ?",
+   "media": {
+    "video": "startup office team",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6914681/6914681-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 22,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   }
+  }
+ ]
+}

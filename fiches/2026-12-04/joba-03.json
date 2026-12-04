@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-04-joba-03",
+ "compte": "joba",
+ "titre": "Bill Gates, milliardaire à 31 ans",
+ "format": "grand destin d'argent",
+ "angle": "grand destin d'argent",
+ "mise": "cadre",
+ "voix": "remy",
+ "etiquette": "Fortune",
+ "legende": "Un jeune qui avait abandonné ses études s'est retrouvé milliardaire. Vous connaissiez ? #billgates #microsoft #argent",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Bill_Gates"
+ ],
+ "scenes": [
+  {
+   "texte": "En 1987, à seulement 31 ans, Bill Gates entre pour la première fois dans le classement des milliardaires du magazine Forbes.",
+   "media": {
+    "wiki": "Bill Gates",
+    "repli": "young bill gates computer 1980s",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/6266915/6266915-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   },
+   "gros": "1987"
+  },
+  {
+   "texte": "Dix ans plus tôt, il avait abandonné l'université Harvard pour fonder Microsoft avec son ami Paul Allen, dans une petite ville du Nouveau-Mexique.",
+   "media": {
+    "video": "old computer 1980s",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/12271136/12271136-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Sasha Poberailo"
+    }
+   }
+  },
+  {
+   "texte": "Son idée de génie, c'est de ne pas vendre les ordinateurs, mais d'être celui qui fournit le système qui les fait fonctionner, le fameux MS-DOS.",
+   "media": {
+    "video": "computer code screen vintage",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/33315117/14188163_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Jakub Zerdzicki"
+    }
+   }
+  },
+  {
+   "texte": "En 1986, Microsoft est entrée en Bourse, et les actions de Gates ont fait de lui un homme riche presque du jour au lendemain.",
+   "media": {
+    "video": "stock exchange trading floor",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38431825/16320066_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Zulfugar Karimov"
+    }
+   }
+  },
+  {
+   "texte": "Vous auriez quitté vos études pour tenter votre chance ?",
+   "media": {
+    "video": "startup garage laptop",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6962510/6962510-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Eva Bronzini"
+    }
+   }
+  }
+ ]
+}

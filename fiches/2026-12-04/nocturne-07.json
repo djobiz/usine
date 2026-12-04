@@ -1,0 +1,77 @@
+{
+ "id": "2026-12-04-nocturne-07",
+ "compte": "nocturne",
+ "titre": "Les fourmis, un poids insoupçonné",
+ "format": "fait étonnant",
+ "angle": "fait étonnant",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "Le saviez-vous ?",
+ "legende": "On compte vingt millions de milliards de fourmis sur Terre. Vous le saviez ? #fourmis #nature #science",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Formicidae"
+ ],
+ "scenes": [
+  {
+   "texte": "Selon une étude de 2022, il y aurait environ vingt millions de milliards de fourmis sur Terre, soit environ 2,5 millions pour chaque humain.",
+   "media": {
+    "video": "ants colony closeup",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/11876031/11876031-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Albin Biju"
+    }
+   },
+   "gros": "20 millions de milliards"
+  },
+  {
+   "texte": "Leur poids total est plus grand que celui de tous les oiseaux et mammifères sauvages réunis, mais plus petit que celui de l'humanité.",
+   "media": {
+    "video": "ants carrying leaf",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/11832740/11832740-hd_720_1280_30fps.mp4",
+     "type": "video",
+     "vdur": 22,
+     "credit": "Pexels — Justin  James"
+    }
+   }
+  },
+  {
+   "texte": "Elles vivent dans presque tous les milieux, de la forêt tropicale aux déserts, et elles sont organisées en colonies avec une reine, des ouvrières et des soldats.",
+   "media": {
+    "video": "ants nest forest floor",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/10758624/10758624-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 22,
+     "credit": "Pexels — Micaela Alejandro"
+    }
+   }
+  },
+  {
+   "texte": "Certaines construisent des ponts avec leurs propres corps, d'autres cultivent des champignons, et d'autres encore élèvent des pucerons comme du bétail.",
+   "media": {
+    "video": "ants bridge macro",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/37546818/15909679_720_1558_30fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Zarrina Khojimuratova"
+    }
+   }
+  },
+  {
+   "texte": "Quelle est la bête la plus étonnante que vous ayez observée dans votre jardin ?",
+   "media": {
+    "video": "garden insects macro",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/33858165/14367532_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 48,
+     "credit": "Pexels — Hao Le"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-04-nocturne-02",
+ "compte": "nocturne",
+ "titre": "Le cerveau, un gros gourmand",
+ "format": "fait étonnant",
+ "angle": "fait étonnant",
+ "mise": "cadre",
+ "voix": "remy",
+ "etiquette": "Le saviez-vous ?",
+ "legende": "Il pèse 2 % du corps, et il consomme un cinquième de l'énergie. Vous le saviez ? #cerveau #science #corps",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Cerveau_humain"
+ ],
+ "scenes": [
+  {
+   "texte": "Votre cerveau ne pèse qu'environ 1,4 kilo, soit à peu près 2 % du poids de votre corps, mais il consomme près d'un cinquième de votre énergie.",
+   "media": {
+    "wiki": "Human brain",
+    "repli": "brain scan glowing",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/6010950/6010950-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   },
+   "gros": "20 %"
+  },
+  {
+   "texte": "Il fonctionne avec une puissance d'environ 20 watts, c'est-à-dire moins qu'une ampoule classique, alors qu'il gère tout ce que vous pensez et ressentez.",
+   "media": {
+    "video": "light bulb glowing",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5614408/5614408-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 22,
+     "credit": "Pexels — Yaroslav Shuraev"
+    }
+   }
+  },
+  {
+   "texte": "Ce carburant, c'est surtout le sucre du sang, le glucose, qu'il lui faut sans arrêt, et qu'il ne sait pas vraiment stocker.",
+   "media": {
+    "video": "blood cells flowing",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34914562/14789841_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Nicola Narracci"
+    }
+   }
+  },
+  {
+   "texte": "Cette énergie sert surtout à faire passer des signaux entre environ 86 milliards de neurones, qui se parlent par de minuscules décharges électriques.",
+   "media": {
+    "video": "neurons network glowing",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35003022/14828954_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Nicola Narracci"
+    }
+   }
+  },
+  {
+   "texte": "Quand vous vous sentez épuisé après une journée où vous n'avez presque pas bougé, vous savez maintenant pourquoi. Ça vous est déjà arrivé ?",
+   "media": {
+    "video": "person tired desk",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6614775/6614775-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 25,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   }
+  }
+ ]
+}

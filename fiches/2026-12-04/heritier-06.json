@@ -1,0 +1,79 @@
+{
+ "id": "2026-12-04-heritier-06",
+ "compte": "heritier",
+ "titre": "Chopin, le cœur rapporté à Varsovie",
+ "format": "dernier jour",
+ "angle": "dernier jour",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "Les derniers instants",
+ "legende": "Son corps est à Paris, mais son cœur est à Varsovie. Vous connaissiez cette histoire ? #chopin #musique #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Chopin"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 17 octobre 1849, à Paris, Frédéric Chopin s'éteint à 39 ans, dans son appartement de la place Vendôme.",
+   "media": {
+    "wiki": "Frédéric Chopin",
+    "repli": "paris vendome apartment piano",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/6853399/6853399-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 43,
+     "credit": "Pexels — cottonbro studio"
+    }
+   },
+   "gros": "1849"
+  },
+  {
+   "texte": "Avant de mourir, il a demandé deux choses : que l'on joue le Requiem de Mozart à ses funérailles, et que l'on ramène son cœur en Pologne.",
+   "media": {
+    "video": "church organ candles",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6266117/6266117-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Sa sœur Ludwika a caché le cœur dans un bocal rempli d'alcool, et elle l'a transporté jusqu'à Varsovie, à travers des frontières militaires.",
+   "media": {
+    "video": "glass jar vintage",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/20111178/20111178-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Maximus Mazar"
+    }
+   }
+  },
+  {
+   "texte": "Aujourd'hui, le cœur de Chopin repose dans un pilier de l'église Sainte-Croix de Varsovie, et des milliers de gens viennent s'y recueillir chaque année.",
+   "media": {
+    "wiki": "Holy Cross Church, Warsaw",
+    "repli": "warsaw church interior",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/9828478/9828478-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — S M"
+    }
+   }
+  },
+  {
+   "texte": "Une œuvre de lui qui vous touche particulièrement ?",
+   "media": {
+    "video": "pianist playing grand piano",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8128531/8128531-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — Ivan S"
+    }
+   }
+  }
+ ]
+}

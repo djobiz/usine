@@ -1,0 +1,79 @@
+{
+ "id": "2026-12-04-mars-08",
+ "compte": "mars",
+ "titre": "L'enlèvement du bébé Lindbergh",
+ "format": "affaire racontée",
+ "angle": "affaire racontée",
+ "mise": "journal",
+ "voix": "vivienne",
+ "etiquette": "Affaire vraie",
+ "legende": "L'affaire qui a bouleversé l'Amérique de 1932. Qu'en pensez-vous ? #faitdivers #histoirevraie #usa",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Affaire_Lindbergh"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 1er mars 1932, au soir, une nourrice entre dans la chambre du petit Charles Lindbergh, 20 mois, et le berceau est vide.",
+   "media": {
+    "wiki": "Charles Lindbergh",
+    "repli": "1930s nursery empty crib",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/7508454/7508454-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 22,
+     "credit": "Pexels — MART  PRODUCTION"
+    }
+   },
+   "gros": "1932"
+  },
+  {
+   "texte": "Son père est l'aviateur le plus célèbre du monde, celui qui a traversé l'Atlantique en solitaire en 1927, et toute l'Amérique suit l'affaire.",
+   "media": {
+    "wiki": "Charles Lindbergh aviator",
+    "repli": "vintage airplane",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/29386241/12657940_1080_1920_32fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — JA"
+    }
+   }
+  },
+  {
+   "texte": "Une demande de rançon de 50 000 dollars est trouvée sur le rebord de la fenêtre, et l'argent est versé, mais l'enfant n'est pas rendu.",
+   "media": {
+    "video": "old letter envelope",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39597264/16878742_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — Tolga deniz Aran"
+    }
+   }
+  },
+  {
+   "texte": "Le corps du bébé sera découvert en mai, non loin de la maison, et le charpentier Bruno Hauptmann sera arrêté en 1934, puis exécuté en 1936.",
+   "media": {
+    "video": "forest path autumn",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35458018/15022333_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 57,
+     "credit": "Pexels — Matthias Groeneveld"
+    }
+   }
+  },
+  {
+   "texte": "Aujourd'hui, certains doutent encore de sa culpabilité. Et vous, vous êtes convaincu par le procès ?",
+   "media": {
+    "video": "courtroom old gavel",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6101348/6101348-hd_720_1366_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — KATRIN  BOLOVTSOVA"
+    }
+   }
+  }
+ ]
+}

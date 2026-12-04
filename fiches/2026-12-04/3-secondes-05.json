@@ -1,0 +1,79 @@
+{
+ "id": "2026-12-04-3-secondes-05",
+ "compte": "3-secondes",
+ "titre": "Le plus grand stade du monde",
+ "format": "record",
+ "angle": "record",
+ "mise": "plein",
+ "voix": "remy",
+ "etiquette": "Record",
+ "legende": "132 000 places dans un seul stade. Vous y seriez allé ? #record #stade #sport",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Narendra_Modi_Stadium"
+ ],
+ "scenes": [
+  {
+   "texte": "En Inde, à Ahmedabad, le stade Narendra Modi peut accueillir environ 132 000 spectateurs, ce qui en fait le plus grand stade du monde.",
+   "media": {
+    "wiki": "Narendra Modi Stadium",
+    "repli": "cricket stadium india crowd",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/36088036/15304852_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Shulabh Singh  Chauhan"
+    }
+   },
+   "gros": "132 000"
+  },
+  {
+   "texte": "C'est un stade de cricket, un sport très populaire en Inde, que des centaines de millions de personnes suivent à la télévision.",
+   "media": {
+    "video": "cricket match india",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36088031/15304812_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Shulabh Singh  Chauhan"
+    }
+   }
+  },
+  {
+   "texte": "Il a été reconstruit et rouvert en 2020, et il compte une cinquantaine de salons privés, des piscines, et une grande salle de sport.",
+   "media": {
+    "video": "stadium aerial night",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/40867851/17467938_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 37,
+     "credit": "Pexels — Suarez Media"
+    }
+   }
+  },
+  {
+   "texte": "À titre de comparaison, le Stade de France ne peut accueillir qu'environ 80 000 spectateurs, soit bien moins.",
+   "media": {
+    "wiki": "Stade de France",
+    "repli": "stade de france paris",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39596717/16878466_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Smitha Nittur"
+    }
+   }
+  },
+  {
+   "texte": "Vous préférez le stade rempli ou une ambiance plus intime ?",
+   "media": {
+    "video": "stadium crowd cheering",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34466882/14604748_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Earth Photart"
+    }
+   }
+  }
+ ]
+}

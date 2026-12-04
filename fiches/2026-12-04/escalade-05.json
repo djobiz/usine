@@ -1,0 +1,76 @@
+{
+ "id": "2026-12-04-escalade-05",
+ "compte": "escalade",
+ "titre": "Une maison à Ávila pour 12",
+ "format": "annonce CasaGiga",
+ "angle": "annonce CasaGiga",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "CasaGiga",
+ "legende": "Un week-end en Espagne pour douze, à Ávila, dès 81 euros par personne. Ça vous tente ? #casagiga #espagne #avila",
+ "sources": [],
+ "scenes": [
+  {
+   "texte": "En Espagne, près d'Ávila, une maison accueille douze personnes dès 81 euros par personne et par nuit, avec vingt-trois photos sur CasaGiga.",
+   "media": {
+    "casagiga": 91,
+    "i": 0,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p91_10f4177edc07cf5e.jpg",
+     "type": "image",
+     "credit": "CasaGiga 91"
+    }
+   },
+   "gros": "Ávila"
+  },
+  {
+   "texte": "Ávila est une ville entourée d'une muraille du Moyen Âge, qui fait plus de deux kilomètres, et qui est l'une des mieux conservées d'Europe.",
+   "media": {
+    "wiki": "Ávila Spain",
+    "repli": "avila walls spain",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39611180/16883410_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Ludovic Delot"
+    }
+   }
+  },
+  {
+   "texte": "Avec douze personnes, vous pouvez louer toute la maison, partager les repas, et visiter la ville en journée sans vous perdre les uns les autres.",
+   "media": {
+    "casagiga": 91,
+    "i": 8,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p91_f2d32e8b647c7b38.jpg",
+     "type": "image",
+     "credit": "CasaGiga 91"
+    }
+   }
+  },
+  {
+   "texte": "Le prix par personne est celui d'un bon hôtel, mais vous avez un salon, une cuisine et des chambres pour tout le monde.",
+   "media": {
+    "casagiga": 91,
+    "i": 15,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p91_2c67b11b788f71f3.jpg",
+     "type": "image",
+     "credit": "CasaGiga 91"
+    }
+   }
+  },
+  {
+   "texte": "Vous partiriez en Espagne en groupe, ou plutôt en couple ?",
+   "media": {
+    "casagiga": 91,
+    "i": 20,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p91_2407f251b7436fdf.jpg",
+     "type": "image",
+     "credit": "CasaGiga 91"
+    }
+   }
+  }
+ ]
+}

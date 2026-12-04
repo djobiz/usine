@@ -1,0 +1,77 @@
+{
+ "id": "2026-12-04-absurdistan-13",
+ "compte": "absurdistan",
+ "titre": "Livret A : un taux à 2,5 % au 1er février ?",
+ "format": "actu du jour",
+ "angle": "actu du jour",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "Actu",
+ "legende": "Le taux du Livret A pourrait encore bouger. Vous avez combien dessus ? #livreta #epargne #argent",
+ "sources": [
+  "https://news.google.com/"
+ ],
+ "scenes": [
+  {
+   "texte": "D'après Ouest-France, le Livret A pourrait passer à un taux de 2,5 % au 1er février 2027, avec un plafond proche de 30 000 euros.",
+   "media": {
+    "video": "piggy bank savings coins",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8369976/8369976-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   },
+   "gros": "2,5 %"
+  },
+  {
+   "texte": "Le Livret A est le produit d'épargne préféré des Français, parce qu'il est garanti, qu'il est sans impôt et qu'on peut retirer son argent à tout moment.",
+   "media": {
+    "video": "french bank card savings",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6650781/6650781-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Anna Shvets"
+    }
+   }
+  },
+  {
+   "texte": "Son taux est fixé deux fois par an, en février et en août, à partir de l'inflation et des taux d'intérêt du moment.",
+   "media": {
+    "video": "calendar february",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/13511897/13511897-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — thiago japyassu"
+    }
+   }
+  },
+  {
+   "texte": "Un taux de 2,5 % veut dire 25 euros d'intérêts pour 1 000 euros placés, en un an, quand l'inflation reste faible.",
+   "media": {
+    "video": "money growth plant coins",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8103766/8103766-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — MART  PRODUCTION"
+    }
+   }
+  },
+  {
+   "texte": "Et vous, vous avez combien sur votre Livret A ?",
+   "media": {
+    "video": "wallet euros cash",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/4836578/4836578-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Peggy Anke"
+    }
+   }
+  }
+ ]
+}

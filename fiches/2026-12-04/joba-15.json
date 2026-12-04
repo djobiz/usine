@@ -1,0 +1,77 @@
+{
+ "id": "2026-12-04-joba-15",
+ "compte": "joba",
+ "titre": "Un pour cent de frais, un quart de moins",
+ "format": "astuce d'argent",
+ "angle": "astuce d'argent",
+ "mise": "journal",
+ "voix": "remy",
+ "etiquette": "Astuce",
+ "legende": "Des petits frais qui mangent votre épargne sur trente ans. Vous regardez les vôtres ? #epargne #frais #investir",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Frais_de_gestion"
+ ],
+ "scenes": [
+  {
+   "texte": "Un pour cent de frais par an, cela paraît dérisoire, mais sur trente ans, cela peut vous coûter environ un quart de votre capital final.",
+   "media": {
+    "video": "bank fees calculator",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7247861/7247861-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Leeloo The First"
+    }
+   },
+   "gros": "1 %"
+  },
+  {
+   "texte": "Prenons 200 euros par mois placés pendant trente ans avec un rendement de 6 % par an : le capital grimpe à environ 200 000 euros.",
+   "media": {
+    "video": "savings growth chart",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6282322/6282322-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — Monstera Production"
+    }
+   }
+  },
+  {
+   "texte": "Avec un pour cent de frais en plus chaque année, le rendement tombe à 5 %, et le capital final descend à environ 165 000 euros.",
+   "media": {
+    "video": "calculator numbers desk",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6781912/6781912-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Artem Podrez"
+    }
+   }
+  },
+  {
+   "texte": "Les fonds indiciels, qu'on appelle aussi les ETF, ont généralement des frais bien plus faibles que les fonds gérés activement.",
+   "media": {
+    "video": "stock index screen",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39006630/16598106_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Jakub Zerdzicki"
+    }
+   }
+  },
+  {
+   "texte": "Vous connaissez les frais de votre assurance-vie ?",
+   "media": {
+    "video": "bank advisor meeting",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8814513/8814513-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Kampus Production"
+    }
+   }
+  }
+ ]
+}

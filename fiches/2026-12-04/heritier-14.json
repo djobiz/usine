@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-04-heritier-14",
+ "compte": "heritier",
+ "titre": "Gandhi, la dernière prière",
+ "format": "dernier jour",
+ "angle": "dernier jour",
+ "mise": "journal",
+ "voix": "vivienne",
+ "etiquette": "Les derniers instants",
+ "legende": "Il s'est fait tirer dessus en allant prier. Un destin étonnant. Qu'en retenez-vous ? #gandhi #inde #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Mahatma_Gandhi"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 30 janvier 1948, à New Delhi, Gandhi marche vers son jardin pour sa prière du soir, soutenu par deux jeunes femmes.",
+   "media": {
+    "wiki": "Mahatma Gandhi",
+    "repli": "new delhi garden evening",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/35379594/14990057_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — md Jahangir alam"
+    }
+   },
+   "gros": "1948"
+  },
+  {
+   "texte": "Il a 78 ans, et il avait mené l'Inde vers l'indépendance sans violence, en marchant et en jeûnant, au lieu de prendre les armes.",
+   "media": {
+    "video": "salt march india",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36397444/15434888_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Ranjit Patel"
+    }
+   }
+  },
+  {
+   "texte": "Un homme s'incline devant lui, comme pour le saluer, puis il sort un pistolet et tire trois fois à bout portant.",
+   "media": {
+    "video": "india crowd 1940s",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/16070107/16070107-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 40,
+     "credit": "Pexels — Ankit"
+    }
+   }
+  },
+  {
+   "texte": "L'assassin, Nathuram Godse, ne s'enfuit pas, et il sera condamné à mort, tandis que des millions d'Indiens suivent le cortège de Gandhi.",
+   "media": {
+    "video": "river ashes india ceremony",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39594629/16877823_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Shantanu Goyal"
+    }
+   }
+  },
+  {
+   "texte": "Pensez-vous que la non-violence peut encore changer le monde ?",
+   "media": {
+    "video": "india sunset river",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/40908938/17488758_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 23,
+     "credit": "Pexels — Ahmad Abu Bakar"
+    }
+   }
+  }
+ ]
+}

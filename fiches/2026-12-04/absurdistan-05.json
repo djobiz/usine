@@ -1,0 +1,77 @@
+{
+ "id": "2026-12-04-absurdistan-05",
+ "compte": "absurdistan",
+ "titre": "La pauvreté augmente en France",
+ "format": "actu du jour",
+ "angle": "actu du jour",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "Actu",
+ "legende": "À partir de quel revenu fait-on partie des plus modestes ? La réponse surprend. Vous vous situez où ? #pauvrete #france #argent",
+ "sources": [
+  "https://news.google.com/"
+ ],
+ "scenes": [
+  {
+   "texte": "D'après La Dépêche, la pauvreté augmente en France, et de plus en plus de ménages se retrouvent dans les revenus les plus modestes.",
+   "media": {
+    "video": "woman counting coins",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/13736697/13736697-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Mizuno K"
+    }
+   },
+   "gros": "pauvreté"
+  },
+  {
+   "texte": "En France, on parle de pauvreté monétaire quand un foyer vit avec moins de 60 % du revenu médian du pays.",
+   "media": {
+    "video": "calculator budget bills",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6964001/6964001-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Mikhail Nilov"
+    }
+   }
+  },
+  {
+   "texte": "Le salaire, l'âge et la composition de la famille jouent beaucoup : une famille monoparentale est bien plus exposée qu'un couple sans enfant.",
+   "media": {
+    "video": "single mother child kitchen",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7491436/7491436-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — MART  PRODUCTION"
+    }
+   }
+  },
+  {
+   "texte": "Les prix de l'énergie, du logement et de la nourriture ont pesé ces dernières années sur le budget des ménages les plus fragiles.",
+   "media": {
+    "video": "supermarket prices shopping",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/29369224/12652933_1080_1918_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — frank minjarez"
+    }
+   }
+  },
+  {
+   "texte": "Selon vous, comment aider davantage ceux qui sont déjà à la limite ?",
+   "media": {
+    "video": "city street rain winter",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/20301177/20301177-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Ozge Alpaslan"
+    }
+   }
+  }
+ ]
+}

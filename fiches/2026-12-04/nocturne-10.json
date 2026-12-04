@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-04-nocturne-10",
+ "compte": "nocturne",
+ "titre": "Votre peau se renouvelle presque tous les mois",
+ "format": "fait étonnant",
+ "angle": "fait étonnant",
+ "mise": "journal",
+ "voix": "remy",
+ "etiquette": "Le saviez-vous ?",
+ "legende": "En un mois, l'extérieur de votre corps change complètement. Surprenant, non ? #peau #corps #science",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/%C3%89piderme"
+ ],
+ "scenes": [
+  {
+   "texte": "La couche extérieure de votre peau, l'épiderme, se renouvelle en à peu près un mois, ce qui veut dire que votre surface n'est jamais tout à fait la même.",
+   "media": {
+    "wiki": "Epidermis",
+    "repli": "skin macro closeup",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/7477535/7477535-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Angela Roma"
+    }
+   },
+   "gros": "1 mois"
+  },
+  {
+   "texte": "De nouvelles cellules naissent tout en bas, puis elles montent peu à peu vers la surface, où elles meurent, s'aplatissent, et finissent par tomber.",
+   "media": {
+    "video": "skin cells microscope",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34913285/14789490_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Nicola Narracci"
+    }
+   }
+  },
+  {
+   "texte": "Chaque jour, vous perdez ainsi des milliers de cellules mortes, qui deviennent une grande part de la poussière que l'on voit dans les maisons.",
+   "media": {
+    "video": "dust sunlight room",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/40476051/17296702_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Adem Albayrak"
+    }
+   }
+  },
+  {
+   "texte": "Cette rapidité de renouvellement explique pourquoi les petites blessures guérissent vite, mais pas les tatouages, car l'encre se trouve dans une couche plus profonde.",
+   "media": {
+    "video": "tattoo artist",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7030935/7030935-hd_1066_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Antoni Shkraba"
+    }
+   }
+  },
+  {
+   "texte": "Vous avez une cicatrice qui vous raconte une histoire ?",
+   "media": {
+    "video": "hands skin close",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7477551/7477551-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Angela Roma"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-04-nocturne-05",
+ "compte": "nocturne",
+ "titre": "Deux mètres d'ADN dans chaque cellule",
+ "format": "fait étonnant",
+ "angle": "fait étonnant",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "Le saviez-vous ?",
+ "legende": "Tout votre ADN mis bout à bout irait jusqu'au Soleil, et même beaucoup plus loin. Vous le saviez ? #adn #science #corps",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Acide_d%C3%A9soxyribonucl%C3%A9ique"
+ ],
+ "scenes": [
+  {
+   "texte": "Dans presque chaque cellule de votre corps, l'ADN déroulé mesurerait environ deux mètres, alors que le noyau qui le contient est des milliers de fois plus petit.",
+   "media": {
+    "wiki": "DNA",
+    "repli": "dna helix closeup",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34862899/14774644_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Nicola Narracci"
+    }
+   },
+   "gros": "2 m"
+  },
+  {
+   "texte": "Pour tenir dans un si petit espace, il s'enroule autour de petites protéines, puis se replie encore et encore, comme un fil de pêche bien rangé.",
+   "media": {
+    "video": "thread spool",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/4622432/4622432-hd_720_1366_50fps.mp4",
+     "type": "video",
+     "vdur": 23,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Votre corps compte environ 37 000 milliards de cellules, et si on mettait tout cet ADN bout à bout, on couvrirait plusieurs centaines de fois la distance Terre-Soleil.",
+   "media": {
+    "video": "sun earth space",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/40537499/17320277_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Kashif Shah"
+    }
+   }
+  },
+  {
+   "texte": "Pourtant, cet ADN est copié à chaque division de cellule, avec une toute petite erreur de temps en temps.",
+   "media": {
+    "video": "cell division microscope",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34913285/14789490_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Nicola Narracci"
+    }
+   }
+  },
+  {
+   "texte": "Ça vous donne le vertige, ou ça vous fascine ?",
+   "media": {
+    "video": "microscope laboratory",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6130312/6130312-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  }
+ ]
+}

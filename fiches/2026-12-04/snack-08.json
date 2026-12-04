@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-04-snack-08",
+ "compte": "snack",
+ "titre": "Camus : maman est morte",
+ "format": "livre en une bouchée",
+ "angle": "livre en une bouchée",
+ "mise": "cadre",
+ "voix": "remy",
+ "etiquette": "Littérature",
+ "legende": "La première phrase la plus célèbre de la littérature française. Vous la connaissez ? #camus #letranger #litterature",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/L%27%C3%89tranger_(roman)"
+ ],
+ "scenes": [
+  {
+   "texte": "Aujourd'hui, maman est morte. Ou peut-être hier, je ne sais pas : c'est ainsi que commence L'Étranger d'Albert Camus, en 1942.",
+   "media": {
+    "wiki": "Albert Camus",
+    "repli": "algiers seaside old",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/40059043/17099183_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — licht sam1"
+    }
+   },
+   "gros": "1942"
+  },
+  {
+   "texte": "Le héros, Meursault, ne pleure pas à l'enterrement de sa mère, il boit un café et il fume, et c'est ce qu'on lui reprochera plus tard.",
+   "media": {
+    "video": "funeral cemetery quiet",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/10499658/10499658-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 21,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Quelque temps après, il commet un meurtre sur une plage d'Alger, presque sans raison, à cause du soleil, dit-il, et la justice le juge autant sur ses réactions que sur son acte.",
+   "media": {
+    "video": "beach sun heat",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/28377659/12370589_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Rahime Gül"
+    }
+   }
+  },
+  {
+   "texte": "Camus appelle cela l'absurde : le décalage entre notre besoin de sens et un monde qui ne nous répond pas.",
+   "media": {
+    "video": "man alone beach",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34081704/14455275_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 44,
+     "credit": "Pexels — Hữu Thịnh 79"
+    }
+   }
+  },
+  {
+   "texte": "Un homme qui ne joue pas la comédie des émotions, vous le jugeriez comment ?",
+   "media": {
+    "video": "waves sea sunset",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/32024289/13649968_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Pew Nguyen"
+    }
+   }
+  }
+ ]
+}

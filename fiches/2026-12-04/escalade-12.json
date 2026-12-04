@@ -1,0 +1,75 @@
+{
+ "id": "2026-12-04-escalade-12",
+ "compte": "escalade",
+ "titre": "Les trois générations dans une même maison",
+ "format": "conseil CasaGiga",
+ "angle": "conseil CasaGiga",
+ "mise": "cadre",
+ "voix": "remy",
+ "etiquette": "CasaGiga",
+ "legende": "Grands-parents, parents, enfants : un seul toit, un seul repas. Vous l'avez déjà fait ? #casagiga #famille #vacances",
+ "sources": [],
+ "scenes": [
+  {
+   "texte": "Réunir les grands-parents, les parents, les enfants et les cousins pour une semaine, voilà le genre de vacances que beaucoup de familles rêvent de refaire.",
+   "media": {
+    "video": "family dinner table grandparents",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/3198248/3198248-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — cottonbro studio"
+    }
+   },
+   "gros": "3 générations"
+  },
+  {
+   "texte": "À l'hôtel, c'est compliqué, car il faut des chambres communicantes, des horaires de repas différents et un budget qui explose très vite.",
+   "media": {
+    "video": "hotel family room",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34674637/14697329_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Ex Route Adventures"
+    }
+   }
+  },
+  {
+   "texte": "Dans une grande maison, chacun a son espace, les petits jouent au jardin, et les plus âgés ne montent pas trois étages pour dormir.",
+   "media": {
+    "casagiga": 2647,
+    "i": 15,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p2647_ef763f8a5dcc199a.jpg",
+     "type": "image",
+     "credit": "CasaGiga 2647"
+    }
+   }
+  },
+  {
+   "texte": "Le soir, tout le monde mange à la même table, et ce sont des souvenirs que les enfants garderont longtemps.",
+   "media": {
+    "video": "family dinner outdoor",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5962131/5962131-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 38,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Quel est votre meilleur souvenir de vacances en famille ?",
+   "media": {
+    "video": "grandparents kids garden",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8297837/8297837-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  }
+ ]
+}

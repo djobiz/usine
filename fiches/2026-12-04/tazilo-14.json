@@ -1,0 +1,79 @@
+{
+ "id": "2026-12-04-tazilo-14",
+ "compte": "tazilo",
+ "titre": "The Great Stink of London",
+ "format": "history story",
+ "angle": "history story",
+ "mise": "cadre",
+ "voix": "ava",
+ "etiquette": "History",
+ "legende": "In 1858, London smelled so bad that Parliament nearly moved. Hard to imagine, right? #history #london #sewers",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Great_Stink"
+ ],
+ "scenes": [
+  {
+   "texte": "In the hot summer of 1858, the river Thames in London filled with so much sewage that the smell became almost unbearable.",
+   "media": {
+    "wiki": "Great Stink",
+    "repli": "thames london victorian river",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/10251066/10251066-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Yelena from Pexels"
+    }
+   },
+   "gros": "1858"
+  },
+  {
+   "texte": "Parliament sits right on the river, and lawmakers hung curtains soaked in chemicals over the windows, and some even considered leaving the city.",
+   "media": {
+    "video": "parliament london westminster",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/29300154/12635504_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Stephan Leuzinger"
+    }
+   }
+  },
+  {
+   "texte": "The stink was more than a nuisance, because people drank water from the same river, and diseases like cholera had killed thousands.",
+   "media": {
+    "video": "old london street",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35818190/15186900_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 44,
+     "credit": "Pexels — Yousaf Abbasi"
+    }
+   }
+  },
+  {
+   "texte": "Finally, engineer Joseph Bazalgette built hundreds of miles of new sewers, and the system still serves London today.",
+   "media": {
+    "wiki": "Joseph Bazalgette",
+    "repli": "sewer tunnel victorian",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/11349772/11349772-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 21,
+     "credit": "Pexels — Åke Wall"
+    }
+   }
+  },
+  {
+   "texte": "Which invention do you think saved the most lives?",
+   "media": {
+    "video": "london thames sunset",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35240153/14929319_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Steven Duque"
+    }
+   }
+  }
+ ]
+}

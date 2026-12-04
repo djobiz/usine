@@ -1,0 +1,79 @@
+{
+ "id": "2026-12-04-heritier-07",
+ "compte": "heritier",
+ "titre": "Frida Kahlo, Viva la vida",
+ "format": "dernier jour",
+ "angle": "dernier jour",
+ "mise": "journal",
+ "voix": "remy",
+ "etiquette": "Les derniers instants",
+ "legende": "Sa dernière toile porte trois mots d'espoir. Vous les connaissiez ? #fridakahlo #art #mexique",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Frida_Kahlo"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 13 juillet 1954, à Mexico, Frida Kahlo meurt dans sa Maison bleue, à seulement 47 ans, après une vie de douleur.",
+   "media": {
+    "wiki": "Frida Kahlo",
+    "repli": "casa azul mexico city",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/35528982/15051936_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 30,
+     "credit": "Pexels — Aero Drone"
+    }
+   },
+   "gros": "1954"
+  },
+  {
+   "texte": "Quelques jours plus tôt, elle avait peint une nature morte de pastèques, et elle y avait écrit en grosses lettres : viva la vida, vive la vie.",
+   "media": {
+    "wiki": "Viva la Vida, Tajada de Sandía",
+    "repli": "watermelon painting",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/36504177/15478987_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 37,
+     "credit": "Pexels — ARGA"
+    }
+   }
+  },
+  {
+   "texte": "Depuis un accident de bus à 18 ans, elle souffrait en permanence, et elle a subi plus de trente opérations.",
+   "media": {
+    "video": "hospital bed painting woman",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6130225/6130225-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  },
+  {
+   "texte": "Onze jours avant sa mort, elle participe en fauteuil roulant à une manifestation politique, et elle y reste fidèle à ses idées.",
+   "media": {
+    "video": "mexico city street colorful",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/20601999/20601999-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 107,
+     "credit": "Pexels — Israyosoy S."
+    }
+   }
+  },
+  {
+   "texte": "Quel autoportrait de Frida préférez-vous ?",
+   "media": {
+    "video": "frida kahlo portrait flowers",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/10284344/10284344-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 46,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  }
+ ]
+}

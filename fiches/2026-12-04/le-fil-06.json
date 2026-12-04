@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-04-le-fil-06",
+ "compte": "le-fil",
+ "titre": "A funding deadline looms this weekend",
+ "format": "US news explained",
+ "angle": "US news explained",
+ "mise": "cadre",
+ "voix": "ava",
+ "etiquette": "US News",
+ "legende": "Senate leader John Thune says a funding deal needs to be finished this weekend. What's at stake? #congress #shutdown #news",
+ "sources": [
+  "https://news.google.com/"
+ ],
+ "scenes": [
+  {
+   "texte": "Senate Majority Leader John Thune says a government funding deal has to be finalized this weekend, according to Politico.",
+   "media": {
+    "wiki": "John Thune",
+    "repli": "us capitol building",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/29549360/12719952_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Nika Navi"
+    }
+   },
+   "gros": "weekend"
+  },
+  {
+   "texte": "When Congress doesn't pass funding in time, parts of the federal government can shut down, and many workers go without pay.",
+   "media": {
+    "video": "capitol building night",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35288165/14950008_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 26,
+     "credit": "Pexels — Stephen Leonardi"
+    }
+   }
+  },
+  {
+   "texte": "A shutdown can affect national parks, passport offices, and food assistance programs, depending on how long it lasts.",
+   "media": {
+    "video": "national park closed sign",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8552235/8552235-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  },
+  {
+   "texte": "Negotiators are trying to line up enough votes in both chambers before the clock runs out.",
+   "media": {
+    "video": "senators walking hallway",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6998323/6998323-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 24,
+     "credit": "Pexels — Pavel Danilyuk"
+    }
+   }
+  },
+  {
+   "texte": "Have you ever been affected by a government shutdown?",
+   "media": {
+    "video": "american flag capitol",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/26288374/11944859_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Teju"
+    }
+   }
+  }
+ ]
+}

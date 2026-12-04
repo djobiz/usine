@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-04-3-secondes-12",
+ "compte": "3-secondes",
+ "titre": "La muraille la plus longue du monde",
+ "format": "record",
+ "angle": "record",
+ "mise": "cadre",
+ "voix": "vivienne",
+ "etiquette": "Record",
+ "legende": "Plus de 21 000 kilomètres de pierre. Vous l'avez parcourue ? #record #chine #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Grande_Muraille_de_Chine"
+ ],
+ "scenes": [
+  {
+   "texte": "La Grande Muraille de Chine s'étend sur plus de 21 000 kilomètres, en comptant tous ses tronçons, ce qui en fait la plus longue construction humaine.",
+   "media": {
+    "wiki": "Great Wall of China",
+    "repli": "great wall china aerial",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/37420073/15848221_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — 정규송 Nui MALAMA"
+    }
+   },
+   "gros": "21 000 km"
+  },
+  {
+   "texte": "Elle n'a pas été construite d'un seul coup, mais en plusieurs étapes, pendant plus de 2 000 ans, sous différentes dynasties.",
+   "media": {
+    "video": "great wall mist mountains",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39312225/16727697_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — Aline D"
+    }
+   }
+  },
+  {
+   "texte": "La partie la plus célèbre date surtout de la dynastie Ming, entre le XIVe et le XVIIe siècle, et elle est faite de brique et de pierre.",
+   "media": {
+    "video": "stone wall mountain ridge",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35320406/14964080_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Asya Birinci"
+    }
+   }
+  },
+  {
+   "texte": "Contrairement à une idée reçue, on ne la voit pas à l'œil nu depuis l'espace, ce que les astronautes ont confirmé à plusieurs reprises.",
+   "media": {
+    "video": "earth from space",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/20349219/20349219-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Iceberg San"
+    }
+   }
+  },
+  {
+   "texte": "Vous l'avez déjà visitée, ou elle est sur votre liste ?",
+   "media": {
+    "video": "tourists great wall",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7823340/7823340-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — George Pak"
+    }
+   }
+  }
+ ]
+}

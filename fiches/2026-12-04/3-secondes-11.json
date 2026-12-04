@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-04-3-secondes-11",
+ "compte": "3-secondes",
+ "titre": "Le plus gros animal terrestre",
+ "format": "record",
+ "angle": "record",
+ "mise": "plein",
+ "voix": "remy",
+ "etiquette": "Record",
+ "legende": "Dix tonnes, une trompe et une mémoire d'éléphant. Vous l'avez déjà vu ? #record #elephant #animaux",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/%C3%89l%C3%A9phant_de_savane_d%27Afrique"
+ ],
+ "scenes": [
+  {
+   "texte": "L'éléphant de savane d'Afrique est le plus gros animal terrestre, et les mâles adultes pèsent en général entre cinq et six tonnes.",
+   "media": {
+    "wiki": "African bush elephant",
+    "repli": "elephant savanna",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/11760786/11760786-hd_720_1366_30fps.mp4",
+     "type": "video",
+     "vdur": 21,
+     "credit": "Pexels — ROMAN ODINTSOV"
+    }
+   },
+   "gros": "6 t"
+  },
+  {
+   "texte": "Le plus gros jamais mesuré a été abattu en Angola en 1955, et il aurait pesé plus de dix tonnes, avec plus de quatre mètres au garrot.",
+   "media": {
+    "video": "big elephant walking",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34785949/14748158_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Joolsmagools  ®️"
+    }
+   }
+  },
+  {
+   "texte": "Sa trompe compte environ 40 000 muscles, et elle sert à respirer, boire, attraper, sentir, et même à saluer ses proches.",
+   "media": {
+    "video": "elephant trunk closeup",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7008040/7008040-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Anna Tarazevich"
+    }
+   }
+  },
+  {
+   "texte": "Un éléphant mange jusqu'à 150 kilos de végétaux par jour, et il boit parfois 100 litres d'eau en une seule fois.",
+   "media": {
+    "video": "elephant herd water",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34349082/14552576_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 24,
+     "credit": "Pexels — Andrea Gambirasio"
+    }
+   }
+  },
+  {
+   "texte": "Quel animal sauvage rêvez-vous d'observer un jour ?",
+   "media": {
+    "video": "safari sunset",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/30518366/13075903_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Gabriela Tsvetanova"
+    }
+   }
+  }
+ ]
+}

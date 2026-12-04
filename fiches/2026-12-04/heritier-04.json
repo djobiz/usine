@@ -1,0 +1,80 @@
+{
+ "id": "2026-12-04-heritier-04",
+ "compte": "heritier",
+ "titre": "Léonard de Vinci, le dernier voyage",
+ "format": "dernier jour",
+ "angle": "dernier jour",
+ "mise": "journal",
+ "voix": "vivienne",
+ "etiquette": "Les derniers instants",
+ "legende": "Il a traversé les Alpes à dos de mule avec la Joconde dans ses bagages. Vous le saviez ? #leonard #joconde #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/L%C3%A9onard_de_Vinci"
+ ],
+ "scenes": [
+  {
+   "texte": "En 1516, à 64 ans, Léonard de Vinci quitte l'Italie à dos de mule, en emportant dans ses bagages trois tableaux, dont la Joconde.",
+   "media": {
+    "wiki": "Leonardo da Vinci",
+    "repli": "alps mountains mule travel",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39317267/16729813_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Vikas Sagar 🇮🇳"
+    }
+   },
+   "gros": "1516"
+  },
+  {
+   "texte": "Le jeune roi François Ier l'accueille au Clos Lucé, à Amboise, et il lui verse une pension généreuse pour qu'il pense et qu'il dessine.",
+   "media": {
+    "wiki": "Château du Clos Lucé",
+    "repli": "chateau loire valley",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34389390/14568347_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Guiche Jean-Gael"
+    }
+   }
+  },
+  {
+   "texte": "Léonard y passe ses dernières années à dessiner des machines, des canaux et des fêtes, même si sa main droite est paralysée.",
+   "media": {
+    "video": "old drawings sketches",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6594016/6594016-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Pavel Danilyuk"
+    }
+   }
+  },
+  {
+   "texte": "Il meurt le 2 mai 1519, à 67 ans, et selon la légende, le roi serait venu le tenir dans ses bras jusqu'à la fin.",
+   "media": {
+    "wiki": "Mona Lisa",
+    "repli": "louvre museum",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39354182/16750824_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Lena Netkach"
+    }
+   }
+  },
+  {
+   "texte": "La Joconde est restée en France, et elle est aujourd'hui au Louvre. Vous l'avez déjà vue en vrai ?",
+   "media": {
+    "video": "louvre museum crowd",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/33621601/14289849_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — Yahyi Zein Alddin"
+    }
+   }
+  }
+ ]
+}

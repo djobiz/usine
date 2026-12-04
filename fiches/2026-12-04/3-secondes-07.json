@@ -1,0 +1,90 @@
+{
+ "id": "2026-12-04-3-secondes-07",
+ "compte": "3-secondes",
+ "titre": "La plus haute cascade du monde",
+ "format": "jeu interactif",
+ "angle": "jeu interactif",
+ "mise": "plein",
+ "voix": "remy",
+ "etiquette": "Quiz",
+ "legende": "Réponse en 5 secondes : quelle est la plus haute cascade ? Dites-le en commentaire ! #quiz #cascade #voyage",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Salto_%C3%81ngel"
+ ],
+ "scenes": [
+  {
+   "texte": "Voici un jeu pour vous : quelle est la plus haute cascade du monde, celle dont l'eau tombe de plus de neuf cents mètres ?",
+   "media": {
+    "video": "waterfall aerial jungle",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/16754843/16754843-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — LEONARDO DOURADO"
+    }
+   },
+   "gros": "Quiz"
+  },
+  {
+   "texte": "C'est le Salto Ángel, au Venezuela, qui tombe de 979 mètres de haut, soit plus de trois fois la hauteur de la tour Eiffel.",
+   "media": {
+    "wiki": "Angel Falls",
+    "repli": "angel falls venezuela",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/27902991/12257845_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Jose Luis Araya Picado"
+    }
+   },
+   "gros": "979 m"
+  },
+  {
+   "texte": "L'eau tombe de si haut qu'elle se transforme en brume avant d'atteindre le sol, au cœur d'une forêt tropicale difficile d'accès.",
+   "media": {
+    "video": "waterfall mist rainforest",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/27777165/12221992_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Ahmet Mert"
+    }
+   }
+  },
+  {
+   "texte": "Les chutes du Niagara, bien plus célèbres, ne font qu'une cinquantaine de mètres de haut, mais elles sont beaucoup plus larges.",
+   "media": {
+    "video": "niagara falls",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/32160564/13713277_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Claudia  Solano"
+    }
+   }
+  },
+  {
+   "texte": "Vous aviez trouvé du premier coup ?",
+   "media": {
+    "video": "waterfall closeup nature",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36274649/15382569_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 95,
+     "credit": "Pexels — Yunus Terk"
+    }
+   }
+  }
+ ],
+ "quiz": {
+  "question": "Quelle est la plus haute cascade du monde ?",
+  "choix": [
+   "Le Salto Ángel",
+   "Les chutes du Niagara",
+   "Les chutes Victoria"
+  ],
+  "bonne": 0,
+  "chrono": 5,
+  "chrono_apres": 0
+ }
+}

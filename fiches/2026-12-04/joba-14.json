@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-04-joba-14",
+ "compte": "joba",
+ "titre": "De Beers et le diamant éternel",
+ "format": "histoire d'argent",
+ "angle": "histoire d'argent",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "Argent",
+ "legende": "Une phrase publicitaire a fait de la bague de fiançailles une tradition. Vous le saviez ? #diamant #pub #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/De_Beers"
+ ],
+ "scenes": [
+  {
+   "texte": "En 1947, une publicité pour le diamant affiche une phrase que tout le monde connaît encore : un diamant est éternel.",
+   "media": {
+    "wiki": "De Beers",
+    "repli": "diamond ring advertisement vintage",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/31757666/13529791_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Quang Viet Nguyen"
+    }
+   },
+   "gros": "1947"
+  },
+  {
+   "texte": "Elle a été écrite par une jeune rédactrice, Frances Gerety, pour l'entreprise De Beers, qui contrôlait alors l'essentiel du marché mondial.",
+   "media": {
+    "video": "vintage advertising desk",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/28315382/12358404_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Kuiyibo Campos"
+    }
+   }
+  },
+  {
+   "texte": "Avant cette campagne, la bague de fiançailles en diamant n'était pas du tout la norme, surtout après la crise économique des années 1930.",
+   "media": {
+    "video": "wedding ring closeup",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6657942/6657942-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  },
+  {
+   "texte": "Quelques décennies plus tard, la grande majorité des fiancés américains offraient un diamant, et la tradition s'est exportée dans le monde entier.",
+   "media": {
+    "video": "diamond sparkling closeup",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8516679/8516679-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Hanna Pad"
+    }
+   }
+  },
+  {
+   "texte": "Pour vous, un diamant, ça compte vraiment ?",
+   "media": {
+    "video": "engagement proposal",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/26761234/12001834_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — RingTheBell.com Task Manager"
+    }
+   }
+  }
+ ]
+}

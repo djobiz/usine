@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-04-mars-01",
+ "compte": "mars",
+ "titre": "Les trois gardiens du phare de Flannan",
+ "format": "affaire racontée",
+ "angle": "mystère jamais résolu ; cold open sur le quai vide",
+ "mise": "plein",
+ "voix": "remy",
+ "etiquette": "Mystère vrai",
+ "legende": "Trois hommes envolés d'un phare, et la table était mise. Toi, tu crois à quoi ? #mystere #histoirevraie #phare",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Phare_des_%C3%AEles_Flannan"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 26 décembre 1900, un bateau arrive au phare des îles Flannan, en Écosse, et personne ne vient l'accueillir sur le quai.",
+   "media": {
+    "video": "lighthouse storm sea",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/32962928/14048620_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Efrem  Efre"
+    }
+   },
+   "gros": "1900"
+  },
+  {
+   "texte": "Les marins montent jusqu'au phare et trouvent les lieux vides : les trois gardiens, Thomas Marshall, James Ducat et Donald MacArthur, ont disparu.",
+   "media": {
+    "wiki": "Flannan Isles Lighthouse",
+    "repli": "lighthouse island scotland",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/30176745/12939661_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Clément Proust"
+    }
+   }
+  },
+  {
+   "texte": "Le lit n'est pas fait, le repas semble avoir été interrompu, et un seul des deux cirés manque à l'appel.",
+   "media": {
+    "video": "empty room old kitchen",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34835401/14765990_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — PresetsPix™ |  15% off with code PEXELS15"
+    }
+   }
+  },
+  {
+   "texte": "Le journal de bord parle d'une grande tempête, mais ce jour-là le ciel était calme, d'après les bateaux qui passaient au large.",
+   "media": {
+    "video": "stormy waves rocks",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35257539/14936869_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — 정규송 Nui MALAMA"
+    }
+   }
+  },
+  {
+   "texte": "Aujourd'hui encore, personne ne sait si une vague les a emportés tous les trois en même temps. Et vous, quelle explication vous paraît la plus crédible ?",
+   "media": {
+    "video": "lighthouse night fog",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/40806739/17435810_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 24,
+     "credit": "Pexels — 정규송 Nui MALAMA"
+    }
+   }
+  }
+ ]
+}

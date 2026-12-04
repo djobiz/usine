@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-04-le-fil-01",
+ "compte": "le-fil",
+ "titre": "A firing squad for the Fort Hood shooter",
+ "format": "US news explained",
+ "angle": "US news explained",
+ "mise": "plein",
+ "voix": "andrew",
+ "etiquette": "US News",
+ "legende": "Saturday could bring the first military firing squad execution since 1945. What do you think? #news #usa #fortHood",
+ "sources": [
+  "https://news.google.com/"
+ ],
+ "scenes": [
+  {
+   "texte": "The man behind the 2009 Fort Hood shooting is set to be executed by firing squad this Saturday, according to reports on Thursday.",
+   "media": {
+    "wiki": "Fort Hood",
+    "repli": "military base texas gate",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/37491915/15882809_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 21,
+     "credit": "Pexels — HÜSEYİN AVCI"
+    }
+   },
+   "gros": "Saturday"
+  },
+  {
+   "texte": "That attack at the Texas Army base killed 13 people and wounded more than 30, and it remains one of the deadliest on a U.S. military post.",
+   "media": {
+    "video": "military base flag half mast",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/17936174/17936174-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Keith Lobo"
+    }
+   }
+  },
+  {
+   "texte": "This week he asked the Supreme Court to halt the execution, so the court could still step in before the weekend.",
+   "media": {
+    "video": "supreme court building",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7065897/7065897-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Laura Tancredi"
+    }
+   }
+  },
+  {
+   "texte": "If it goes ahead, it would be the first time since 1945 that a U.S. service member is executed this way.",
+   "media": {
+    "video": "soldier salute flag",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39119335/16644953_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — RIVALDI JOVANKA"
+    }
+   }
+  },
+  {
+   "texte": "Should the death penalty still exist in the military? Tell us below.",
+   "media": {
+    "video": "scales justice",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6101310/6101310-hd_720_1366_30fps.mp4",
+     "type": "video",
+     "vdur": 22,
+     "credit": "Pexels — KATRIN  BOLOVTSOVA"
+    }
+   }
+  }
+ ]
+}

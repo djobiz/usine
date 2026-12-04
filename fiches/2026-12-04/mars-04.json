@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-04-mars-04",
+ "compte": "mars",
+ "titre": "Madoff, l'escroc à 65 milliards",
+ "format": "affaire racontée",
+ "angle": "affaire racontée",
+ "mise": "cadre",
+ "voix": "vivienne",
+ "etiquette": "Arnaque",
+ "legende": "Un homme respecté par tout Wall Street a ruiné des milliers de familles. Vous l'auriez cru ? #arnaque #madoff #bourse",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Bernard_Madoff"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 11 décembre 2008, Bernard Madoff est arrêté chez lui à New York, après avoir avoué à ses fils que tout n'était qu'un mensonge.",
+   "media": {
+    "wiki": "Bernard Madoff",
+    "repli": "new york wall street",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/5995617/5995617-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Ono  Kosuki"
+    }
+   },
+   "gros": "2008"
+  },
+  {
+   "texte": "Pendant des décennies, il a promis des rendements réguliers à ses clients, qui étaient des particuliers, des fondations et même des banques.",
+   "media": {
+    "video": "wall street trader screens",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34453413/14599279_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Jakub Zerdzicki"
+    }
+   }
+  },
+  {
+   "texte": "En réalité, il ne plaçait presque rien : il payait les anciens clients avec l'argent des nouveaux, selon le schéma que l'on appelle une pyramide de Ponzi.",
+   "media": {
+    "video": "money cash counting",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6326861/6326861-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — kaboompics"
+    }
+   }
+  },
+  {
+   "texte": "La somme des pertes sur le papier atteignait 65 milliards de dollars, et des milliers de familles ont tout perdu.",
+   "media": {
+    "video": "worried elderly couple",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8057896/8057896-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Pavel Danilyuk"
+    }
+   }
+  },
+  {
+   "texte": "Il a été condamné à 150 ans de prison et il est mort en détention en 2021. Pourquoi tant de gens lui ont fait confiance, à votre avis ?",
+   "media": {
+    "video": "prison bars shadow",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/10475372/10475372-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Ron Lach"
+    }
+   }
+  }
+ ]
+}

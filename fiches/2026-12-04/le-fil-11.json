@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-04-le-fil-11",
+ "compte": "le-fil",
+ "titre": "An Israeli political snag for Eisenkot",
+ "format": "US news explained",
+ "angle": "US news explained",
+ "mise": "plein",
+ "voix": "andrew",
+ "etiquette": "World News",
+ "legende": "A political deal in Israel nearly collapsed, then recovered. Why does it matter? #israel #politics #news",
+ "sources": [
+  "https://news.google.com/"
+ ],
+ "scenes": [
+  {
+   "texte": "In Israel, former army chief Gadi Eisenkot overcame a political snag in his effort to oust Prime Minister Benjamin Netanyahu, according to The New York Times.",
+   "media": {
+    "wiki": "Gadi Eisenkot",
+    "repli": "knesset israel parliament",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34922153/14792920_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Karyna Batyrov"
+    }
+   },
+   "gros": "Israel"
+  },
+  {
+   "texte": "Earlier, former prime minister Naftali Bennett had threatened to withdraw support, but lawmakers in his group did not follow him, reports say.",
+   "media": {
+    "video": "parliament vote hands",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8847372/8847372-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Mikhail Nilov"
+    }
+   }
+  },
+  {
+   "texte": "In Israel's system, a government survives only if it holds a majority in the Knesset, so small shifts can decide everything.",
+   "media": {
+    "video": "israel jerusalem skyline",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38361447/16290040_1080_1920_50fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Fatih Mutaf"
+    }
+   }
+  },
+  {
+   "texte": "It's still a process, with many steps to go, and nothing is certain until the votes are actually counted.",
+   "media": {
+    "video": "ballot counting",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8847370/8847370-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 23,
+     "credit": "Pexels — Mikhail Nilov"
+    }
+   }
+  },
+  {
+   "texte": "Which political system do you find easiest to understand?",
+   "media": {
+    "video": "flags map middle east",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8829563/8829563-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Lara Jameson"
+    }
+   }
+  }
+ ]
+}

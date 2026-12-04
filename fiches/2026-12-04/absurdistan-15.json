@@ -1,0 +1,77 @@
+{
+ "id": "2026-12-04-absurdistan-15",
+ "compte": "absurdistan",
+ "titre": "Fos-sur-Mer : la grève qui bloque le port",
+ "format": "actu du jour",
+ "angle": "actu du jour",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "Actu",
+ "legende": "Une grève illimitée au port de Fos-sur-Mer : ce que ça change pour vous. Vous suivez ? #fos #greve #actu",
+ "sources": [
+  "https://news.google.com/"
+ ],
+ "scenes": [
+  {
+   "texte": "D'après La Provence, la grève illimitée se poursuit au port de Fos-sur-Mer, près de Marseille, avec le slogan : on lâche rien.",
+   "media": {
+    "video": "port cranes containers",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/11801945/11801945-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 4,
+     "credit": "Pexels — Mike Hongkong 2"
+    }
+   },
+   "gros": "grève"
+  },
+  {
+   "texte": "Le port de Fos est l'un des plus importants de France, et c'est par là que passent des conteneurs, des produits pétroliers et du gaz.",
+   "media": {
+    "video": "container ship port",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34508126/14620744_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — David Saurik"
+    }
+   }
+  },
+  {
+   "texte": "Un dépôt pétrolier a été débloqué, mais les salariés restent mobilisés, et les marins doivent reprendre leur poste ce vendredi.",
+   "media": {
+    "video": "oil depot trucks night",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35911114/15233116_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 30,
+     "credit": "Pexels — Aero Drone"
+    }
+   }
+  },
+  {
+   "texte": "Quand un grand port s'arrête, c'est toute la chaîne qui ralentit, des usines jusqu'aux magasins, et parfois jusqu'aux stations-service.",
+   "media": {
+    "video": "trucks highway logistics",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/37950065/16102559_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — md Jahangir alam"
+    }
+   }
+  },
+  {
+   "texte": "Selon vous, ces grèves sont-elles justifiées ?",
+   "media": {
+    "video": "harbor sunrise crane",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/17609767/17609767-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Haitham Sardi"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "id": "2026-12-04-le-fil-13",
+ "compte": "le-fil",
+ "titre": "Russia summons the UK and French ambassadors",
+ "format": "US news explained",
+ "angle": "US news explained",
+ "mise": "plein",
+ "voix": "andrew",
+ "etiquette": "World News",
+ "legende": "Moscow says it has a transcript of a plot, and London and Paris doubt it. Who's right? #russia #uk #france",
+ "sources": [
+  "https://news.google.com/"
+ ],
+ "scenes": [
+  {
+   "texte": "Russia has summoned the British and French ambassadors over what The Guardian calls a dubious transcript of an alleged plot to aid Ukraine.",
+   "media": {
+    "video": "moscow kremlin red square",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/20406993/20406993-hd_614_1366_30fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — Galiya Tenisheva"
+    }
+   },
+   "gros": "Moscow"
+  },
+  {
+   "texte": "A transcript is a written record of a conversation, and in this case it's not clear who recorded it, or whether it is authentic.",
+   "media": {
+    "video": "audio recording transcript",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8382685/8382685-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 33,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Summoning an ambassador is a formal diplomatic protest, a way to show anger without taking any bigger step.",
+   "media": {
+    "video": "diplomat suit handshake",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6100414/6100414-hd_720_1366_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — KATRIN  BOLOVTSOVA"
+    }
+   }
+  },
+  {
+   "texte": "London and Paris are among Ukraine's main backers in Europe, so any claim like this can quickly raise tensions.",
+   "media": {
+    "video": "eu flags brussels",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/15439515/15439515-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Noor Khalafy"
+    }
+   }
+  },
+  {
+   "texte": "How much do you trust leaked documents in a war?",
+   "media": {
+    "video": "newspaper papers desk",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/10449873/10449873-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Deepa Godiawala"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "id": "2026-12-04-3-secondes-09",
+ "compte": "3-secondes",
+ "titre": "Le lac le plus profond du monde",
+ "format": "record",
+ "angle": "record",
+ "mise": "plein",
+ "voix": "remy",
+ "etiquette": "Record",
+ "legende": "Il contient un cinquième de l'eau douce de la planète. Vous le saviez ? #record #lac #geographie",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Ba%C3%AFkal"
+ ],
+ "scenes": [
+  {
+   "texte": "Le lac Baïkal, en Sibérie, atteint 1 642 mètres de profondeur, ce qui en fait le lac le plus profond de la planète.",
+   "media": {
+    "wiki": "Lake Baikal",
+    "repli": "baikal lake siberia ice",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/7127949/7127949-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Nadezhda Moryak"
+    }
+   },
+   "gros": "1 642 m"
+  },
+  {
+   "texte": "Il contient environ 20 % de toute l'eau douce liquide à la surface de la Terre, soit plus que tous les Grands Lacs américains réunis.",
+   "media": {
+    "video": "baikal frozen ice aerial",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6790484/6790484-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 26,
+     "credit": "Pexels — Nadezhda Moryak"
+    }
+   }
+  },
+  {
+   "texte": "Il est aussi le plus vieux lac, avec plus de 25 millions d'années, et il abrite des espèces qui n'existent nulle part ailleurs, comme le phoque du Baïkal.",
+   "media": {
+    "wiki": "Baikal seal",
+    "repli": "seal ice lake",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/10995717/10995717-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 34,
+     "credit": "Pexels — Nadezhda Moryak"
+    }
+   }
+  },
+  {
+   "texte": "En hiver, sa surface gèle sur plus d'un mètre d'épaisseur, et les gens y roulent en voiture, comme sur une route.",
+   "media": {
+    "video": "car driving frozen lake",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/20523623/20523623-hd_1080_1920_50fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Ufuk  Avcuoğlu"
+    }
+   }
+  },
+  {
+   "texte": "Vous aimeriez patiner sur un lac aussi grand ?",
+   "media": {
+    "video": "frozen lake winter",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/11048593/11048593-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 28,
+     "credit": "Pexels — Daniel Ponomarev"
+    }
+   }
+  }
+ ]
+}

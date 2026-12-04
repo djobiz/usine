@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-04-heritier-03",
+ "compte": "heritier",
+ "titre": "Einstein refuse l'opération",
+ "format": "dernier jour",
+ "angle": "dernier jour",
+ "mise": "cadre",
+ "voix": "remy",
+ "etiquette": "Les derniers instants",
+ "legende": "Il a choisi de partir à sa façon, et ses derniers mots n'ont jamais été compris. Vous auriez fait pareil ? #einstein #science #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Albert_Einstein"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 18 avril 1955, à Princeton, aux États-Unis, Albert Einstein refuse une opération qui pourrait lui sauver la vie.",
+   "media": {
+    "wiki": "Albert Einstein",
+    "repli": "princeton hospital 1950s",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/35672207/15116546_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Denisse Villar"
+    }
+   },
+   "gros": "1955"
+  },
+  {
+   "texte": "Il souffre d'une rupture de l'aorte, et il dit à ses médecins qu'il veut partir quand il le décide, car prolonger la vie artificiellement est de mauvais goût.",
+   "media": {
+    "video": "hospital room window",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6297714/6297714-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Klaus Nielsen"
+    }
+   }
+  },
+  {
+   "texte": "Dans ses derniers instants, il a murmuré quelques mots en allemand, mais l'infirmière de garde ne parlait pas cette langue.",
+   "media": {
+    "video": "nurse hospital night",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6130561/6130561-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  },
+  {
+   "texte": "Il avait 76 ans, et il avait demandé à ne pas avoir de tombe, alors ses cendres ont été dispersées dans un lieu tenu secret.",
+   "media": {
+    "video": "ashes river scattered",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39831615/16988698_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Oksana Kyzyma"
+    }
+   }
+  },
+  {
+   "texte": "Et vous, vous demanderiez quoi, à Einstein, si vous pouviez lui parler une heure ?",
+   "media": {
+    "video": "blackboard equations chalk",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6272048/6272048-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — kaboompics"
+    }
+   }
+  }
+ ]
+}

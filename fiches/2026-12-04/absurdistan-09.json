@@ -1,0 +1,77 @@
+{
+ "id": "2026-12-04-absurdistan-09",
+ "compte": "absurdistan",
+ "titre": "El Niño, le plus puissant jamais observé",
+ "format": "actu du jour",
+ "angle": "actu du jour",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "Actu",
+ "legende": "Un phénomène climatique record va durer jusqu'en mai. Voici ce que ça change. Vous le sentez déjà ? #elnino #climat #meteo",
+ "sources": [
+  "https://news.google.com/"
+ ],
+ "scenes": [
+  {
+   "texte": "D'après RFI, le phénomène El Niño en cours est le plus puissant jamais observé, et il devrait durer jusqu'en mai.",
+   "media": {
+    "video": "pacific ocean waves",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36133287/15323142_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Nguyễn Trung  Phúc"
+    }
+   },
+   "gros": "El Niño"
+  },
+  {
+   "texte": "El Niño est un réchauffement inhabituel de l'eau de l'océan Pacifique, qui déplace les pluies et les vents autour de la planète.",
+   "media": {
+    "video": "ocean water warm map",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39321129/16731373_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Ahmed ؜"
+    }
+   }
+  },
+  {
+   "texte": "Il provoque des pluies violentes dans certaines régions, comme en ce moment en Californie, et des sécheresses dans d'autres.",
+   "media": {
+    "video": "california storm rain",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/18039360/18039360-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Teju"
+    }
+   }
+  },
+  {
+   "texte": "Il fait aussi grimper les températures mondiales, ce qui augmente encore la chance que les records de chaleur soient battus.",
+   "media": {
+    "video": "thermometer climate",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/12458041/12458041-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 22,
+     "credit": "Pexels — Shan Ali"
+    }
+   }
+  },
+  {
+   "texte": "Avez-vous remarqué des changements de météo chez vous ?",
+   "media": {
+    "video": "storm clouds coast",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/31705190/13508538_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 60,
+     "credit": "Pexels — Leone 🇺🇸"
+    }
+   }
+  }
+ ]
+}

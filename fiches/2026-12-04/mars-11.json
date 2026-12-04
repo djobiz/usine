@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-04-mars-11",
+ "compte": "mars",
+ "titre": "Lord Lucan, l'homme qui s'est volatilisé",
+ "format": "affaire racontée",
+ "angle": "affaire racontée",
+ "mise": "plein",
+ "voix": "remy",
+ "etiquette": "Mystère vrai",
+ "legende": "Un lord a disparu la nuit d'un meurtre, en 1974. Qu'est-il devenu ? #mystere #histoirevraie #angleterre",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Lord_Lucan"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 7 novembre 1974, à Londres, une nounou est retrouvée morte dans une grande maison de Belgravia, et son employeur, Lord Lucan, a disparu.",
+   "media": {
+    "wiki": "Lord Lucan",
+    "repli": "london belgravia house night",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39010511/16599957_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — Altaf Shah"
+    }
+   },
+   "gros": "1974"
+  },
+  {
+   "texte": "Sa femme, blessée, accuse son mari, et elle raconte avoir été attaquée dans le noir par un homme dont elle a reconnu la voix.",
+   "media": {
+    "video": "london street night rain",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38137678/16192422_1080_1920_50fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Altaf Shah"
+    }
+   }
+  },
+  {
+   "texte": "Quelques heures plus tard, Lucan téléphone à sa mère, puis il disparaît, et sa voiture est retrouvée abandonnée près du port de Newhaven.",
+   "media": {
+    "video": "abandoned car harbor",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39445388/16798897_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Mahmut Yılmaz"
+    }
+   }
+  },
+  {
+   "texte": "Il n'a jamais été jugé, et la justice britannique l'a déclaré mort en 1999, sans que l'on ait de preuve de sa fin.",
+   "media": {
+    "video": "old police files",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7230788/7230788-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 25,
+     "credit": "Pexels — MART  PRODUCTION"
+    }
+   }
+  },
+  {
+   "texte": "Fuite à l'étranger, suicide, ou autre chose ? Qu'en pensez-vous, vraiment ?",
+   "media": {
+    "video": "mysterious man silhouette fog",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/30845604/13191460_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 29,
+     "credit": "Pexels — Matthias Groeneveld"
+    }
+   }
+  }
+ ]
+}

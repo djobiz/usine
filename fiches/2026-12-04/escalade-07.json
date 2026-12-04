@@ -1,0 +1,75 @@
+{
+ "id": "2026-12-04-escalade-07",
+ "compte": "escalade",
+ "titre": "Une villa à Sienne pour 14",
+ "format": "annonce CasaGiga",
+ "angle": "annonce CasaGiga",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "CasaGiga",
+ "legende": "Une villa à Sienne pour quatorze, dès 123 euros par personne. Le prix du luxe, non ? #casagiga #siena #villa",
+ "sources": [],
+ "scenes": [
+  {
+   "texte": "Près de Sienne, en Italie, une villa peut accueillir quatorze personnes à partir de 123 euros par personne et par nuit, avec trente-cinq photos sur CasaGiga.",
+   "media": {
+    "casagiga": 2695,
+    "i": 0,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p2695_71992a8c9d170734.jpg",
+     "type": "image",
+     "credit": "CasaGiga 2695"
+    }
+   },
+   "gros": "123 €"
+  },
+  {
+   "texte": "Oui, c'est plus cher qu'un gîte de campagne, mais regardez ce que vous obtenez : une vraie villa, souvent avec piscine et grand jardin.",
+   "media": {
+    "casagiga": 2695,
+    "i": 10,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p2695_b7cdf01375249017.jpg",
+     "type": "image",
+     "credit": "CasaGiga 2695"
+    }
+   }
+  },
+  {
+   "texte": "Pour un anniversaire, un mariage ou des retrouvailles de famille, c'est l'endroit où tout le monde dort sur place et reste ensemble.",
+   "media": {
+    "casagiga": 2695,
+    "i": 18,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p2695_6cafc64b539b7682.jpg",
+     "type": "image",
+     "credit": "CasaGiga 2695"
+    }
+   }
+  },
+  {
+   "texte": "Divisé entre quatorze, le prix d'un grand hôtel de luxe, mais avec une cuisine, un salon et une terrasse que personne d'autre ne partage.",
+   "media": {
+    "casagiga": 2695,
+    "i": 25,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p2695_b48bd0baa64e72c0.jpg",
+     "type": "image",
+     "credit": "CasaGiga 2695"
+    }
+   }
+  },
+  {
+   "texte": "Pour quelle occasion vous la réserveriez ?",
+   "media": {
+    "casagiga": 2695,
+    "i": 32,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p2695_e3d873dffbc3529f.jpg",
+     "type": "image",
+     "credit": "CasaGiga 2695"
+    }
+   }
+  }
+ ]
+}

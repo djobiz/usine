@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-04-nocturne-08",
+ "compte": "nocturne",
+ "titre": "La tempête de Jupiter vieille de plusieurs siècles",
+ "format": "fait étonnant",
+ "angle": "fait étonnant",
+ "mise": "cadre",
+ "voix": "remy",
+ "etiquette": "Le saviez-vous ?",
+ "legende": "Une tempête plus grande que la Terre tourne depuis plus de 190 ans, au moins. Impressionnant, non ? #jupiter #espace #science",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Grande_Tache_rouge"
+ ],
+ "scenes": [
+  {
+   "texte": "Sur Jupiter, une tempête appelée la Grande Tache rouge tourne depuis au moins 1830, date des premières observations connues de manière continue.",
+   "media": {
+    "wiki": "Great Red Spot",
+    "repli": "jupiter planet storm",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/18226789/18226789-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — ren lavsad"
+    }
+   },
+   "gros": "1830"
+  },
+  {
+   "texte": "Elle est encore plus large que la Terre, et ses vents soufflent à environ 400 kilomètres par heure, bien plus vite que tout ouragan terrestre.",
+   "media": {
+    "video": "hurricane clouds earth",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35236416/14927905_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Raj  Bala"
+    }
+   }
+  },
+  {
+   "texte": "Au XIXe siècle, elle était si grande que trois planètes comme la nôtre y auraient tenu côte à côte, mais elle rétrécit peu à peu.",
+   "media": {
+    "video": "jupiter planet telescope",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/37723918/15998994_1080_1920_29fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Earth Photart"
+    }
+   }
+  },
+  {
+   "texte": "On ne sait pas encore exactement pourquoi elle dure si longtemps, mais Jupiter n'a pas de sol pour la ralentir, ce qui l'aide à durer.",
+   "media": {
+    "video": "planet space gas",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/20436933/20436933-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Iceberg San"
+    }
+   }
+  },
+  {
+   "texte": "Vous aimeriez voir Jupiter de près, un jour ?",
+   "media": {
+    "video": "night sky telescope stars",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/29644226/12754222_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Dubang chang"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-04-tazilo-05",
+ "compte": "tazilo",
+ "titre": "Ötzi the Iceman",
+ "format": "history story",
+ "angle": "history story",
+ "mise": "plein",
+ "voix": "andrew",
+ "etiquette": "History",
+ "legende": "A hiker found a body in the Alps, and it was 5,300 years old. What did scientists learn? #history #otzi #archaeology",
+ "sources": [
+  "https://en.wikipedia.org/wiki/%C3%96tzi"
+ ],
+ "scenes": [
+  {
+   "texte": "In September 1991, two German hikers in the Alps spotted a body sticking out of the melting ice, and they thought he was a modern climber.",
+   "media": {
+    "wiki": "Ötzi",
+    "repli": "alps glacier ice mountains",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/33853627/14366463_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Stephan Leuzinger"
+    }
+   },
+   "gros": "5,300 years"
+  },
+  {
+   "texte": "He was actually about 5,300 years old, and he is the oldest naturally preserved human body ever found in Europe.",
+   "media": {
+    "video": "glacier ice mountain",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/4434289/4434289-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Yaroslav Shuraev"
+    }
+   }
+  },
+  {
+   "texte": "Scientists found an arrow in his shoulder, a copper axe, and a cut on his hand, which suggest he died in a violent fight.",
+   "media": {
+    "video": "ancient copper axe",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/13450582/13450582-hd_1080_1906_60fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — UMUT DAĞLI"
+    }
+   }
+  },
+  {
+   "texte": "His stomach still held his last meals, ibex meat and grain, and even his tattoos, 61 of them, could be studied.",
+   "media": {
+    "video": "museum ancient tools",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36927625/15643528_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — HÜSEYİN AVCI"
+    }
+   }
+  },
+  {
+   "texte": "What would you want to ask him if you could talk for five minutes?",
+   "media": {
+    "video": "alps snow peak",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36915013/15638392_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 22,
+     "credit": "Pexels — Şeyhmus Kino"
+    }
+   }
+  }
+ ]
+}

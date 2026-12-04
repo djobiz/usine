@@ -1,0 +1,75 @@
+{
+ "id": "2026-12-04-escalade-15",
+ "compte": "escalade",
+ "titre": "Le réveillon dans une maison à vous",
+ "format": "idée CasaGiga",
+ "angle": "idée CasaGiga",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "CasaGiga",
+ "legende": "Le 31 décembre à plusieurs, sans réserver un restaurant à prix d'or. Vous faites quoi cette année ? #casagiga #reveillon #nouvelan",
+ "sources": [],
+ "scenes": [
+  {
+   "texte": "Chaque année, le 31 décembre, des restaurants font payer le même menu trois fois son prix, et il faut réserver des mois à l'avance.",
+   "media": {
+    "video": "restaurant new year dinner",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6289661/6289661-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 110,
+     "credit": "Pexels — cottonbro studio"
+    }
+   },
+   "gros": "31/12"
+  },
+  {
+   "texte": "Avec une maison louée en groupe sur CasaGiga, vous cuisinez vous-mêmes, vous choisissez la musique et vous passez minuit comme vous le voulez.",
+   "media": {
+    "casagiga": 3763,
+    "i": 2,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3763_a6ef8de5d6c4c885.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3763"
+    }
+   }
+  },
+  {
+   "texte": "Chacun apporte un plat, on joue aux cartes en attendant, et on trinque à minuit sans avoir à chercher un taxi à deux heures du matin.",
+   "media": {
+    "video": "friends champagne midnight",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6396119/6396119-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 30,
+     "credit": "Pexels — Pavel Danilyuk"
+    }
+   }
+  },
+  {
+   "texte": "Pour les familles, il y a de la place pour dormir sur place, et personne n'a à conduire en rentrant après quelques verres.",
+   "media": {
+    "video": "fireworks new year night",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/27036589/12053133_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 35,
+     "credit": "Pexels — Aneesh Prodduturu"
+    }
+   }
+  },
+  {
+   "texte": "Vous passez le réveillon où, cette année ?",
+   "media": {
+    "video": "new year party home",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6519485/6519485-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  }
+ ]
+}

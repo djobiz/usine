@@ -1,0 +1,77 @@
+{
+ "id": "2026-12-04-le-fil-02",
+ "compte": "le-fil",
+ "titre": "California braces for an El Niño winter",
+ "format": "US news explained",
+ "angle": "US news explained",
+ "mise": "cadre",
+ "voix": "ava",
+ "etiquette": "US News",
+ "legende": "The strongest El Niño on record is here. Are you ready? #weather #california #elnino",
+ "sources": [
+  "https://news.google.com/"
+ ],
+ "scenes": [
+  {
+   "texte": "Storms are already hitting California, and forecasters say they may be only the beginning of a very wet El Niño winter.",
+   "media": {
+    "video": "california storm rain waves",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34764935/14738843_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 99,
+     "credit": "Pexels — Logan Voss"
+    }
+   },
+   "gros": "El Niño"
+  },
+  {
+   "texte": "El Niño is a warming of the Pacific Ocean that shifts weather patterns, and this one is the strongest ever recorded, according to RFI.",
+   "media": {
+    "video": "pacific ocean waves",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6734777/6734777-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 30,
+     "credit": "Pexels — Ruvim M"
+    }
+   }
+  },
+  {
+   "texte": "It is expected to last until about May, which means months of heavy rain in some regions, and drought in others.",
+   "media": {
+    "video": "flood road rain",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/19072635/19072635-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 49,
+     "credit": "Pexels — sabir salam"
+    }
+   }
+  },
+  {
+   "texte": "For Californians, that can mean mudslides near burn scars, flooded roads, and a lot of stress for emergency crews.",
+   "media": {
+    "video": "mudslide hillside",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/40990804/17534069_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Rajesh rewired"
+    }
+   }
+  },
+  {
+   "texte": "Have you noticed unusual weather where you live?",
+   "media": {
+    "video": "storm clouds coast",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/19079582/19079582-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Eva Hinzburg"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "id": "2026-12-04-mars-03",
+ "compte": "mars",
+ "titre": "Le casse du diamant à Anvers",
+ "format": "affaire racontée",
+ "angle": "affaire racontée",
+ "mise": "plein",
+ "voix": "remy",
+ "etiquette": "Affaire vraie",
+ "legende": "Le coffre le plus sécurisé du monde a été vidé en une nuit. Comment c'est possible ? #casse #diamants #histoirevraie",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Cambriolage_du_Diamond_Centre_d%27Anvers"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 17 février 2003, à Anvers, le centre du diamant ouvre ses portes et trouve 123 coffres forts vidés pendant le week-end.",
+   "media": {
+    "wiki": "Antwerp diamond",
+    "repli": "diamond sparkle closeup",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8516639/8516639-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Hanna Pad"
+    }
+   },
+   "gros": "2003"
+  },
+  {
+   "texte": "La chambre forte était protégée par dix couches de sécurité : radars, capteurs de chaleur, aimants, et une serrure à 100 millions de combinaisons.",
+   "media": {
+    "video": "vault door locks",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7646797/7646797-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Alena Darmel"
+    }
+   }
+  },
+  {
+   "texte": "Les soupçons se portent sur Leonardo Notarbartolo, un marchand italien, qui louait un bureau dans l'immeuble depuis deux ans.",
+   "media": {
+    "video": "italian man diamond dealer",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6665130/6665130-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Anna Shvets"
+    }
+   }
+  },
+  {
+   "texte": "Les voleurs ont fui en laissant tomber un sac dans la forêt voisine, avec des restes de sandwich, et c'est l'ADN qui les a trahis.",
+   "media": {
+    "video": "forest road trash",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/40518162/17312696_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — Çağrı KANMAZ"
+    }
+   }
+  },
+  {
+   "texte": "Plus de 100 millions de dollars de pierres n'ont jamais été retrouvés. Où sont-elles, selon vous ?",
+   "media": {
+    "photo": "loose diamonds black background",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/8395022/pexels-photo-8395022.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Karen Laårk Boshoff"
+    }
+   }
+  }
+ ]
+}

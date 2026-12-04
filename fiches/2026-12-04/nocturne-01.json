@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-04-nocturne-01",
+ "compte": "nocturne",
+ "titre": "Le plus petit os du corps",
+ "format": "fait étonnant",
+ "angle": "fait étonnant",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "Le saviez-vous ?",
+ "legende": "Il tient sur un grain de riz, et sans lui vous n'entendriez rien. Vous le saviez ? #science #corps #saviezvous",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/%C3%89trier_(osselet)"
+ ],
+ "scenes": [
+  {
+   "texte": "Dans votre oreille se cache le plus petit os du corps humain : l'étrier, qui mesure à peine trois millimètres, soit la taille d'un grain de riz.",
+   "media": {
+    "wiki": "Stapes",
+    "repli": "ear anatomy closeup",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/7477554/7477554-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Angela Roma"
+    }
+   },
+   "gros": "3 mm"
+  },
+  {
+   "texte": "Il fait partie d'une chaîne de trois petits os, le marteau, l'enclume et l'étrier, qui transmettent les sons de votre tympan jusqu'à l'oreille interne.",
+   "media": {
+    "video": "ear hearing sound waves",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/9130466/9130466-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Dario Fernandez Ruz"
+    }
+   }
+  },
+  {
+   "texte": "Quand une onde sonore fait vibrer le tympan, les osselets amplifient cette vibration, un peu comme un levier, avant qu'elle n'arrive dans l'escargot rempli de liquide.",
+   "media": {
+    "video": "vibration water ripples",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/20608173/20608173-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 24,
+     "credit": "Pexels — Josué Rodríguez"
+    }
+   }
+  },
+  {
+   "texte": "Sans cette chaîne, vous entendriez très mal, car la plus grande partie du son rebondirait sur le liquide au lieu d'y entrer.",
+   "media": {
+    "video": "headphones music listening",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6686334/6686334-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Quel est le son que vous préférez entendre ?",
+   "media": {
+    "video": "sound waves audio",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/12330877/12330877-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — utopia 36"
+    }
+   }
+  }
+ ]
+}

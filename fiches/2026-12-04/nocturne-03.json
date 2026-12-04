@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-04-nocturne-03",
+ "compte": "nocturne",
+ "titre": "Les arbres se parlent-ils sous terre ?",
+ "format": "fait étonnant",
+ "angle": "fait étonnant",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "Le saviez-vous ?",
+ "legende": "Sous vos pieds, des champignons relient les arbres entre eux. Mythe ou réalité ? #nature #arbres #science",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Mycorhize"
+ ],
+ "scenes": [
+  {
+   "texte": "Dans une forêt, sous la terre, de minuscules fils de champignons relient les racines de nombreux arbres, un peu comme un réseau de câbles.",
+   "media": {
+    "video": "forest roots underground",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/28830547/12488810_1080_1920_50fps.mp4",
+     "type": "video",
+     "vdur": 4,
+     "credit": "Pexels — iddea photo"
+    }
+   },
+   "gros": "réseau"
+  },
+  {
+   "texte": "Ces champignons échangent avec les arbres : ils apportent de l'eau et des minéraux, et en retour, ils reçoivent du sucre fabriqué par les feuilles.",
+   "media": {
+    "video": "mushrooms forest moss",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35272249/14941837_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 26,
+     "credit": "Pexels — Vero Lova"
+    }
+   }
+  },
+  {
+   "texte": "Dans les années 1990, la chercheuse canadienne Suzanne Simard a montré que du carbone pouvait passer d'un arbre à un autre par ce réseau.",
+   "media": {
+    "wiki": "Suzanne Simard",
+    "repli": "forest researcher",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/6132796/6132796-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 25,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Depuis, des scientifiques débattent : certains disent que les vieux arbres nourrissent les jeunes, d'autres pensent qu'on l'exagère beaucoup.",
+   "media": {
+    "video": "tall trees sunlight forest",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36107556/15312971_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Airam Dato-on"
+    }
+   }
+  },
+  {
+   "texte": "Pour vous, la forêt est plutôt un groupe solidaire ou une compétition ?",
+   "media": {
+    "video": "forest path autumn",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/29182653/12600886_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 27,
+     "credit": "Pexels — Andrey     Altergott"
+    }
+   }
+  }
+ ]
+}

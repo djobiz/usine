@@ -1,0 +1,79 @@
+{
+ "id": "2026-12-04-tazilo-07",
+ "compte": "tazilo",
+ "titre": "Krakatoa, the loudest sound in history",
+ "format": "history story",
+ "angle": "history story",
+ "mise": "plein",
+ "voix": "andrew",
+ "etiquette": "History",
+ "legende": "In 1883, a volcano was heard from thousands of miles away. How loud was it? #history #krakatoa #volcano",
+ "sources": [
+  "https://en.wikipedia.org/wiki/1883_eruption_of_Krakatoa"
+ ],
+ "scenes": [
+  {
+   "texte": "On August 27, 1883, the volcano of Krakatoa, in Indonesia, exploded with a bang that was heard almost 3,000 miles away.",
+   "media": {
+    "wiki": "Krakatoa",
+    "repli": "volcano eruption ash cloud",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/29171249/12597258_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — LauraB"
+    }
+   },
+   "gros": "1883"
+  },
+  {
+   "texte": "The blast sent a tsunami across the sea that killed more than 36,000 people, and it destroyed hundreds of coastal villages.",
+   "media": {
+    "video": "tsunami wave coast",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35257530/14936767_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — 정규송 Nui MALAMA"
+    }
+   }
+  },
+  {
+   "texte": "Ash filled the sky, and the following year, global temperatures fell by about one degree Celsius, which led to vivid red sunsets around the world.",
+   "media": {
+    "video": "red sunset sky",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/26382121/11950083_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 43,
+     "credit": "Pexels — Barış  Karagöz"
+    }
+   }
+  },
+  {
+   "texte": "Many people believe the red sky in Edvard Munch's painting The Scream was inspired by those sunsets.",
+   "media": {
+    "wiki": "The Scream",
+    "repli": "painting red sky",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8347843/8347843-hd_720_1366_30fps.mp4",
+     "type": "video",
+     "vdur": 22,
+     "credit": "Pexels — ROMAN ODINTSOV"
+    }
+   }
+  },
+  {
+   "texte": "Which natural disaster scares you the most?",
+   "media": {
+    "video": "volcano night lava",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/40682184/17380878_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Alexis Ricardo Alaurin"
+    }
+   }
+  }
+ ]
+}

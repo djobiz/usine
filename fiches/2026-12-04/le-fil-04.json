@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-04-le-fil-04",
+ "compte": "le-fil",
+ "titre": "Chip smuggling probes that 'died inside Commerce'",
+ "format": "US news explained",
+ "angle": "US news explained",
+ "mise": "cadre",
+ "voix": "ava",
+ "etiquette": "US News",
+ "legende": "Insiders say investigations into Nvidia chip smuggling were blocked. What happens next? #nvidia #commerce #news",
+ "sources": [
+  "https://news.google.com/"
+ ],
+ "scenes": [
+  {
+   "texte": "CBS News reports that insiders at the Commerce Department say cases against Nvidia chip smuggling died inside the agency.",
+   "media": {
+    "video": "washington dc government building",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/16378750/16378750-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Milan Vaghasia"
+    }
+   },
+   "gros": "CBS News"
+  },
+  {
+   "texte": "The insiders say Secretary Howard Lutnick and his deputies impeded investigations, though the department's side of the story matters here too.",
+   "media": {
+    "wiki": "Howard Lutnick",
+    "repli": "government officials meeting",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8847913/8847913-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 23,
+     "credit": "Pexels — Mikhail Nilov"
+    }
+   }
+  },
+  {
+   "texte": "Advanced chips made by Nvidia are limited by U.S. export rules, because they power AI systems that could help rival militaries.",
+   "media": {
+    "video": "computer chip closeup",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/4708340/4708340-hd_720_1366_50fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "This follows the Nvidia CEO's testimony to senators this week, where he acknowledged that some chips were smuggled.",
+   "media": {
+    "video": "senate hearing microphone",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/12330883/12330883-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — utopia 36"
+    }
+   }
+  },
+  {
+   "texte": "Should the government be tougher on chip exports?",
+   "media": {
+    "video": "data center servers",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8347241/8347241-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Kampus Production"
+    }
+   }
+  }
+ ]
+}

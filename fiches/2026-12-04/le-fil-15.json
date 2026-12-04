@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-04-le-fil-15",
+ "compte": "le-fil",
+ "titre": "Bitcoin tumbles on AI hacking fears",
+ "format": "US news explained",
+ "angle": "US news explained",
+ "mise": "plein",
+ "voix": "andrew",
+ "etiquette": "Money",
+ "legende": "Bitcoin dropped as investors worried about AI-powered hacks. Would you sell? #bitcoin #ai #markets",
+ "sources": [
+  "https://news.google.com/"
+ ],
+ "scenes": [
+  {
+   "texte": "Bitcoin has plunged this week, weighed down by fears that AI could power new kinds of hacking attacks, according to Le Monde.",
+   "media": {
+    "video": "bitcoin chart falling red",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/33402723/14218742_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Jakub Zerdzicki"
+    }
+   },
+   "gros": "Bitcoin"
+  },
+  {
+   "texte": "Cybersecurity officials have also warned companies to assume that everything may be affected by AI-driven threats, Les Numériques reports.",
+   "media": {
+    "video": "cyber security hacker screen",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5377775/5377775-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   }
+  },
+  {
+   "texte": "Bitcoin depends on cryptography, so even the idea of a breakthrough that breaks it can shake confidence quickly.",
+   "media": {
+    "wiki": "Bitcoin",
+    "repli": "bitcoin gold coin",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8369956/8369956-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  },
+  {
+   "texte": "So far this is mostly a fear on the market, not a proven attack, but fear alone can move prices a lot.",
+   "media": {
+    "video": "trader worried screen",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7578620/7578620-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 35,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   }
+  },
+  {
+   "texte": "Do you think crypto is still safe?",
+   "media": {
+    "video": "crypto wallet phone",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7567650/7567650-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Ivan S"
+    }
+   }
+  }
+ ]
+}

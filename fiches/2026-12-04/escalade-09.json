@@ -1,0 +1,75 @@
+{
+ "id": "2026-12-04-escalade-09",
+ "compte": "escalade",
+ "titre": "Le ronfleur et la maison",
+ "format": "humour CasaGiga",
+ "angle": "humour ; cold open sur le pote qui ronfle",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "CasaGiga",
+ "legende": "Il ronfle, il laisse la lumière allumée, et en plus il a mangé votre yaourt. Une maison pour tout le monde, ça sauve les amitiés. #casagiga #humour #amis",
+ "sources": [],
+ "scenes": [
+  {
+   "texte": "Vous connaissez ce pote qui ronfle comme un tracteur, qui laisse ses chaussettes partout et qui mange vos yaourts sans demander ?",
+   "media": {
+    "video": "man snoring bed funny",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/3801360/3801360-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — RingTheBell.com Task Manager"
+    }
+   },
+   "gros": "Zzz"
+  },
+  {
+   "texte": "À l'hôtel, vous êtes obligés de le caser dans la chambre d'à côté, avec les cloisons de papier, et vous l'entendez quand même.",
+   "media": {
+    "video": "hotel corridor door",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6429455/6429455-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Polina Tankilevitch"
+    }
+   }
+  },
+  {
+   "texte": "Dans une grande maison louée sur CasaGiga, il y a assez de chambres pour l'envoyer à l'autre bout, avec la porte fermée, et vous dormez enfin.",
+   "media": {
+    "casagiga": 2647,
+    "i": 8,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p2647_c1f58ee21dbfed88.jpg",
+     "type": "image",
+     "credit": "CasaGiga 2647"
+    }
+   }
+  },
+  {
+   "texte": "Et pour le yaourt, on fait des étiquettes au nom de chacun sur le frigo, parce qu'une maison, ça s'organise.",
+   "media": {
+    "video": "fridge yogurt kitchen",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5418706/5418706-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Polina Tankilevitch"
+    }
+   }
+  },
+  {
+   "texte": "Qui est le ronfleur de votre bande ?",
+   "media": {
+    "video": "friends laughing sofa",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7337217/7337217-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 4,
+     "credit": "Pexels — Polina Tankilevitch"
+    }
+   }
+  }
+ ]
+}

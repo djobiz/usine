@@ -1,0 +1,77 @@
+{
+ "id": "2026-12-04-le-fil-07",
+ "compte": "le-fil",
+ "titre": "More than 60 pardons expected",
+ "format": "US news explained",
+ "angle": "US news explained",
+ "mise": "plein",
+ "voix": "andrew",
+ "etiquette": "US News",
+ "legende": "President Trump is expected to issue more than 60 pardons and commutations. What do you think? #pardons #trump #news",
+ "sources": [
+  "https://news.google.com/"
+ ],
+ "scenes": [
+  {
+   "texte": "President Trump is expected to issue more than 60 pardons and commutations, according to sources cited by CBS News.",
+   "media": {
+    "video": "white house exterior",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39968234/17054309_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 22,
+     "credit": "Pexels — Altaf Shah"
+    }
+   },
+   "gros": "60+"
+  },
+  {
+   "texte": "A pardon forgives a federal crime, and a commutation shortens a sentence, but it does not erase the conviction.",
+   "media": {
+    "video": "prison door opening",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6125276/6125276-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  },
+  {
+   "texte": "The president has broad power here under the Constitution, with very few limits, and past presidents have used it before leaving office.",
+   "media": {
+    "video": "us constitution document",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8847526/8847526-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 28,
+     "credit": "Pexels — Mikhail Nilov"
+    }
+   }
+  },
+  {
+   "texte": "The names have not been officially released, so the details will matter, including who is on the list and why.",
+   "media": {
+    "video": "document list pen",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38455504/16330495_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Jakub Zerdzicki"
+    }
+   }
+  },
+  {
+   "texte": "Should presidents have this much clemency power?",
+   "media": {
+    "video": "capitol dome sunrise",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35175552/14902156_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Teju"
+    }
+   }
+  }
+ ]
+}

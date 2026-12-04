@@ -1,0 +1,79 @@
+{
+ "id": "2026-12-04-mars-12",
+ "compte": "mars",
+ "titre": "Le faux Vermeer vendu à Göring",
+ "format": "affaire racontée",
+ "angle": "affaire racontée",
+ "mise": "cadre",
+ "voix": "vivienne",
+ "etiquette": "Arnaque",
+ "legende": "Un faussaire a dû peindre devant les juges pour prouver qu'il avait floué les nazis. Incroyable, non ? #art #faussaire #histoirevraie",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Han_van_Meegeren"
+ ],
+ "scenes": [
+  {
+   "texte": "En 1945, un peintre néerlandais, Han van Meegeren, est arrêté pour avoir vendu un tableau de Vermeer au nazi Hermann Göring, ce qui équivalait à de la trahison.",
+   "media": {
+    "wiki": "Han van Meegeren",
+    "repli": "dutch painter studio",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/6607408/6607408-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — olia danilevich"
+    }
+   },
+   "gros": "1945"
+  },
+  {
+   "texte": "Il risque la peine de mort, alors il avoue quelque chose d'incroyable : le Vermeer était un faux, peint de sa propre main.",
+   "media": {
+    "video": "painter hands painting",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/3796272/3796272-hd_720_1366_50fps.mp4",
+     "type": "video",
+     "vdur": 22,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Personne ne le croit, car les experts avaient reconnu l'œuvre pendant des années, alors il s'installe devant des témoins et peint un nouveau faux Vermeer.",
+   "media": {
+    "wiki": "Johannes Vermeer",
+    "repli": "vermeer painting style",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34818990/14762060_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Shuttercraftsman"
+    }
+   }
+  },
+  {
+   "texte": "La justice le condamne seulement à un an de prison pour faux, et il meurt en 1947, avant d'avoir purgé sa peine.",
+   "media": {
+    "video": "old prison corridor",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/30308829/12992572_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 4,
+     "credit": "Pexels — Ravi Kant"
+    }
+   }
+  },
+  {
+   "texte": "Il avait trompé les experts, les musées et les nazis. Alors, génie ou escroc ?",
+   "media": {
+    "video": "museum visitors painting",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7857475/7857475-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Greta Hoffman"
+    }
+   }
+  }
+ ]
+}

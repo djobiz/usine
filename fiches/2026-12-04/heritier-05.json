@@ -1,0 +1,79 @@
+{
+ "id": "2026-12-04-heritier-05",
+ "compte": "heritier",
+ "titre": "Balzac, la dernière ligne",
+ "format": "dernier jour",
+ "angle": "dernier jour",
+ "mise": "journal",
+ "voix": "remy",
+ "etiquette": "Les derniers instants",
+ "legende": "Il s'est marié en mars, il est mort en août : l'histoire d'un écrivain pressé. Vous le lisez ? #balzac #litterature #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Honor%C3%A9_de_Balzac"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 18 août 1850, à Paris, Honoré de Balzac meurt dans sa maison de la rue Fortunée, cinq mois à peine après son mariage.",
+   "media": {
+    "wiki": "Honoré de Balzac",
+    "repli": "paris 19th century house",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39107697/16638778_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Smitha Nittur"
+    }
+   },
+   "gros": "1850"
+  },
+  {
+   "texte": "Il avait attendu dix-sept ans pour épouser Madame Hanska, une comtesse polonaise avec qui il échangeait des lettres depuis 1832.",
+   "media": {
+    "video": "old love letters",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/27613480/12185878_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Şeyma  Gül"
+    }
+   }
+  },
+  {
+   "texte": "Il avait écrit plus de 90 romans en vingt ans, la célèbre Comédie humaine, en buvant jusqu'à cinquante tasses de café par jour.",
+   "media": {
+    "video": "coffee cups desk writing",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6343677/6343677-hd_720_1366_30fps.mp4",
+     "type": "video",
+     "vdur": 30,
+     "credit": "Pexels — KATRIN  BOLOVTSOVA"
+    }
+   }
+  },
+  {
+   "texte": "Victor Hugo viendra lui rendre visite, et il suivra son cercueil jusqu'au Père-Lachaise, en racontant la scène dans ses notes.",
+   "media": {
+    "wiki": "Victor Hugo",
+    "repli": "pere lachaise cemetery",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/10499741/10499741-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 32,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Quel est votre roman préféré de Balzac ?",
+   "media": {
+    "video": "old library books",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/9115655/9115655-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Büşra  Yaman"
+    }
+   }
+  }
+ ]
+}

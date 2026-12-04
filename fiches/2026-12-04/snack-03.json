@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-04-snack-03",
+ "compte": "snack",
+ "titre": "Montaigne et l'amitié",
+ "format": "idée de philo",
+ "angle": "idée de philo",
+ "mise": "journal",
+ "voix": "vivienne",
+ "etiquette": "Philosophie",
+ "legende": "Pourquoi son ami ? Parce que c'était lui, parce que c'était moi. Vous avez un ami comme ça ? #montaigne #amitie #litterature",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/%C3%89tienne_de_La_Bo%C3%A9tie"
+ ],
+ "scenes": [
+  {
+   "texte": "En 1563, le jeune Étienne de La Boétie meurt à 32 ans, et son ami Michel de Montaigne en restera marqué toute sa vie.",
+   "media": {
+    "wiki": "Michel de Montaigne",
+    "repli": "french chateau tower library",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/28858941/12497306_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Philippe WEICKMANN"
+    }
+   },
+   "gros": "1563"
+  },
+  {
+   "texte": "Plus tard, dans ses Essais, Montaigne essaie d'expliquer pourquoi il l'aimait, et il écrit : parce que c'était lui, parce que c'était moi.",
+   "media": {
+    "video": "old book writing",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/27375353/12127668_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Furkan Elveren"
+    }
+   }
+  },
+  {
+   "texte": "Il veut dire que l'amitié vraie ne se justifie pas par des raisons : on ne choisit pas un ami pour sa qualité, on le reconnaît, c'est tout.",
+   "media": {
+    "video": "two friends walking",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6565353/6565353-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Tim Douglas"
+    }
+   }
+  },
+  {
+   "texte": "Dans la vie de tous les jours, c'est cette personne à qui on peut tout dire, même une bêtise, sans jamais avoir peur d'être jugé.",
+   "media": {
+    "video": "friends coffee talking",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7263179/7263179-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Sarah  Chai"
+    }
+   }
+  },
+  {
+   "texte": "Qui est la personne à qui vous envoyez un message en premier ?",
+   "media": {
+    "video": "phone message friend",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/9898435/9898435-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 24,
+     "credit": "Pexels — Ron Lach"
+    }
+   }
+  }
+ ]
+}

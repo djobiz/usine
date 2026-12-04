@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-04-snack-13",
+ "compte": "snack",
+ "titre": "Monte-Cristo : attendre et espérer",
+ "format": "livre en une bouchée",
+ "angle": "livre en une bouchée",
+ "mise": "journal",
+ "voix": "vivienne",
+ "etiquette": "Littérature",
+ "legende": "Quatorze ans de prison à tort, puis la plus belle des vengeances. Vous avez lu ? #dumas #montecristo #litterature",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Le_Comte_de_Monte-Cristo"
+ ],
+ "scenes": [
+  {
+   "texte": "Le jour de son mariage, Edmond Dantès, un jeune marin de Marseille, est arrêté sur une fausse accusation, et il est enfermé au château d'If.",
+   "media": {
+    "wiki": "Château d'If",
+    "repli": "chateau d'if island marseille",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/33713805/14317224_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 24,
+     "credit": "Pexels — Ahmet Arıkaya"
+    }
+   },
+   "gros": "1815"
+  },
+  {
+   "texte": "Il y reste quatorze ans, jusqu'à ce qu'il s'évade, rencontre un trésor, et revienne sous le nom de comte de Monte-Cristo.",
+   "media": {
+    "video": "prison cell stone sea",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/10475372/10475372-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Ron Lach"
+    }
+   }
+  },
+  {
+   "texte": "Il prépare alors sa vengeance contre ceux qui l'ont trahi, avec patience, en détruisant leur réputation un à un.",
+   "media": {
+    "video": "man silhouette elegant night",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/24800301/11896819_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — Matthias Groeneveld"
+    }
+   }
+  },
+  {
+   "texte": "La dernière phrase du livre est un conseil célèbre : toute la sagesse humaine est dans ces deux mots, attendre et espérer.",
+   "media": {
+    "video": "old letter candle",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6752409/6752409-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 47,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Dans votre vie, il y a un projet pour lequel vous attendez encore ?",
+   "media": {
+    "video": "harbor sunset marseille",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34326429/14542401_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Stephan Leuzinger"
+    }
+   }
+  }
+ ]
+}

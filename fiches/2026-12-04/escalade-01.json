@@ -1,0 +1,75 @@
+{
+ "id": "2026-12-04-escalade-01",
+ "compte": "escalade",
+ "titre": "Une maison pour 24, à 39 euros",
+ "format": "annonce CasaGiga",
+ "angle": "annonce ; cold open sur le chiffre 24",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "CasaGiga",
+ "legende": "24 personnes, une seule maison, dès 39 euros par personne et par nuit. Vous embarquez qui ? #casagiga #maisonagroupe #vacances",
+ "sources": [],
+ "scenes": [
+  {
+   "texte": "Vingt-quatre personnes sous le même toit, en Haute-Loire, dès 39 euros par personne et par nuit : voilà ce qu'on trouve sur CasaGiga.",
+   "media": {
+    "casagiga": 2647,
+    "i": 0,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p2647_37d925ddcc76a892.jpg",
+     "type": "image",
+     "credit": "CasaGiga 2647"
+    }
+   },
+   "gros": "39 €"
+  },
+  {
+   "texte": "CasaGiga, c'est le site où l'on loue une grande maison entière, à plusieurs, pour une fête, une famille ou un groupe d'amis.",
+   "media": {
+    "casagiga": 2647,
+    "i": 3,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p2647_65de12e9327aaf09.jpg",
+     "type": "image",
+     "credit": "CasaGiga 2647"
+    }
+   }
+  },
+  {
+   "texte": "Au lieu de réserver douze chambres d'hôtel dans des couloirs différents, vous avez un grand salon, une grande table et une vraie cuisine pour tout le monde.",
+   "media": {
+    "casagiga": 2647,
+    "i": 6,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p2647_94120528a971469b.jpg",
+     "type": "image",
+     "credit": "CasaGiga 2647"
+    }
+   }
+  },
+  {
+   "texte": "Et quand on divise le prix de la maison entre vingt-quatre personnes, la note par tête reste très douce, même pour un long week-end.",
+   "media": {
+    "casagiga": 2647,
+    "i": 9,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p2647_2170e032c26578bf.jpg",
+     "type": "image",
+     "credit": "CasaGiga 2647"
+    }
+   }
+  },
+  {
+   "texte": "Vous la rempliriez avec quelle bande, cette maison ?",
+   "media": {
+    "casagiga": 2647,
+    "i": 12,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p2647_e3fd81df735fa945.jpg",
+     "type": "image",
+     "credit": "CasaGiga 2647"
+    }
+   }
+  }
+ ]
+}

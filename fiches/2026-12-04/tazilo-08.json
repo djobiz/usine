@@ -1,0 +1,80 @@
+{
+ "id": "2026-12-04-tazilo-08",
+ "compte": "tazilo",
+ "titre": "The Year Without a Summer",
+ "format": "history story",
+ "angle": "history story",
+ "mise": "journal",
+ "voix": "ava",
+ "etiquette": "History",
+ "legende": "In 1816, snow fell in June, and a famous monster was born. Know the story? #history #frankenstein #climate",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Year_Without_a_Summer"
+ ],
+ "scenes": [
+  {
+   "texte": "In 1816, snow fell in New England in June, crops froze in Europe, and people called it the year without a summer.",
+   "media": {
+    "wiki": "Year Without a Summer",
+    "repli": "snow farm june old",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/35770983/15165528_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Gizem Gökce"
+    }
+   },
+   "gros": "1816"
+  },
+  {
+   "texte": "The cause was a gigantic eruption of the volcano Mount Tambora, in Indonesia, the year before, which filled the sky with ash.",
+   "media": {
+    "wiki": "Mount Tambora",
+    "repli": "volcano ash cloud",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39904534/17025039_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Anastasiia Kasina"
+    }
+   }
+  },
+  {
+   "texte": "Failed harvests led to hunger and riots, and many families left Europe for new lives in the American West.",
+   "media": {
+    "video": "farmers old field",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/10041361/10041361-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Los Muertos Crew"
+    }
+   }
+  },
+  {
+   "texte": "That summer, a rainy holiday near Lake Geneva trapped Mary Shelley indoors, and she began writing a story called Frankenstein.",
+   "media": {
+    "wiki": "Mary Shelley",
+    "repli": "lake geneva stormy night",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/41077207/17584638_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — Евгения Крицкая"
+    }
+   }
+  },
+  {
+   "texte": "Funny how a volcano can shape literature, no?",
+   "media": {
+    "video": "old book candle storm",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/17542801/17542801-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Feyza Daştan"
+    }
+   }
+  }
+ ]
+}

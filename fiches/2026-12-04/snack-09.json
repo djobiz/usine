@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-04-snack-09",
+ "compte": "snack",
+ "titre": "Les Misérables : les chandeliers",
+ "format": "livre en une bouchée",
+ "angle": "livre en une bouchée",
+ "mise": "journal",
+ "voix": "vivienne",
+ "etiquette": "Littérature",
+ "legende": "Un évêque, deux chandeliers, et une deuxième chance. Vous connaissiez l'histoire ? #victorhugo #lesmiserables #litterature",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Les_Mis%C3%A9rables"
+ ],
+ "scenes": [
+  {
+   "texte": "Dans Les Misérables de Victor Hugo, un homme qui sort de dix-neuf ans de bagne vole l'argenterie d'un évêque qui l'a accueilli.",
+   "media": {
+    "wiki": "Les Misérables",
+    "repli": "candlesticks silver candle",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/6185415/6185415-hd_720_1366_24fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — Yaroslav Shuraev"
+    }
+   },
+   "gros": "1862"
+  },
+  {
+   "texte": "Les gendarmes le ramènent chez l'évêque, qui leur dit que l'argenterie est un cadeau, et il ajoute que Jean Valjean a oublié les chandeliers.",
+   "media": {
+    "video": "old church candles",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/15955866/15955866-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 52,
+     "credit": "Pexels — Eugenia Remark"
+    }
+   }
+  },
+  {
+   "texte": "Cet instant bouleverse Jean Valjean, qui décide de changer de vie, et qui devient un homme généreux, maire d'une ville et père adoptif.",
+   "media": {
+    "video": "man walking road 19th century",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38567781/16381523_1080_1920_50fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Gönüldenbirkare"
+    }
+   }
+  },
+  {
+   "texte": "Hugo veut dire qu'une deuxième chance donnée au bon moment peut transformer un destin entier, et la société en profite aussi.",
+   "media": {
+    "video": "hand helping hand",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/4630689/4630689-hd_720_1366_50fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Vous avez déjà reçu une seconde chance qui a tout changé ?",
+   "media": {
+    "video": "sunrise hope",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/33766131/14334204_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Burak Bahadır  Büyükkılınç"
+    }
+   }
+  }
+ ]
+}

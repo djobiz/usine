@@ -1,0 +1,79 @@
+{
+ "id": "2026-12-04-3-secondes-02",
+ "compte": "3-secondes",
+ "titre": "Le fleuve le plus long du monde",
+ "format": "record",
+ "angle": "record",
+ "mise": "journal",
+ "voix": "vivienne",
+ "etiquette": "Record",
+ "legende": "Nil ou Amazone ? La réponse dépend de la façon de mesurer. Vous votez pour qui ? #record #fleuve #geographie",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Nil"
+ ],
+ "scenes": [
+  {
+   "texte": "Le Nil mesure environ 6 650 kilomètres, ce qui en fait traditionnellement le plus long fleuve du monde, de la source jusqu'à la Méditerranée.",
+   "media": {
+    "wiki": "Nile",
+    "repli": "nile river egypt sunset",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/35879466/15216595_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Mahmoud Amer"
+    }
+   },
+   "gros": "6 650 km"
+  },
+  {
+   "texte": "Il traverse onze pays d'Afrique, et c'est sur ses rives qu'est née la civilisation de l'Égypte ancienne, il y a plus de 5 000 ans.",
+   "media": {
+    "video": "nile river felucca",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/27433325/12142570_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 33,
+     "credit": "Pexels — Peggy Anke"
+    }
+   }
+  },
+  {
+   "texte": "Mais certaines mesures placent l'Amazone un peu devant, car tout dépend de l'endroit que l'on choisit comme source.",
+   "media": {
+    "wiki": "Amazon River",
+    "repli": "amazon river aerial",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/35527402/15050728_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 23,
+     "credit": "Pexels — MELQUIZEDEQUE ALMEIDA"
+    }
+   }
+  },
+  {
+   "texte": "L'Amazone, de son côté, reste de loin le fleuve qui transporte le plus d'eau, avec environ un cinquième de toute l'eau douce qui se jette dans les océans.",
+   "media": {
+    "video": "amazon river rainforest",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34459936/14601582_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Alla Zelcer"
+    }
+   }
+  },
+  {
+   "texte": "Alors, pour vous, c'est le Nil ou l'Amazone ?",
+   "media": {
+    "video": "river delta aerial",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38885979/16534190_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Emrul Kausar Emon"
+    }
+   }
+  }
+ ]
+}

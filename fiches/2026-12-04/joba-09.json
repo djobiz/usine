@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-04-joba-09",
+ "compte": "joba",
+ "titre": "Le bitcoin plonge à cause de l'IA",
+ "format": "actu argent",
+ "angle": "actu argent",
+ "mise": "plein",
+ "voix": "remy",
+ "etiquette": "Actu",
+ "legende": "Le bitcoin recule fort, et la raison est inattendue. Vous gardez vos bitcoins ? #bitcoin #ia #crypto",
+ "sources": [
+  "https://news.google.com/"
+ ],
+ "scenes": [
+  {
+   "texte": "Jeudi 3 décembre, le bitcoin plonge, affaibli par la crainte de piratages alimentés par l'intelligence artificielle, d'après Le Monde.",
+   "media": {
+    "video": "bitcoin chart red crash",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38993333/16589281_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Jakub Zerdzicki"
+    }
+   },
+   "gros": "3 déc."
+  },
+  {
+   "texte": "Le bitcoin repose sur des clés cryptographiques : si quelqu'un parvenait à les casser, il pourrait vider des portefeuilles numériques.",
+   "media": {
+    "wiki": "Bitcoin",
+    "repli": "bitcoin gold coin",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8370543/8370543-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  },
+  {
+   "texte": "Pour l'instant, c'est surtout une peur des marchés, mais cette peur suffit à faire vendre, car beaucoup d'investisseurs préfèrent sortir par prudence.",
+   "media": {
+    "video": "trader worried screen",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5716223/5716223-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Artem Podrez"
+    }
+   }
+  },
+  {
+   "texte": "Les spécialistes rappellent que le bitcoin a déjà connu des chutes de plus de 50 % dans le passé, avant de remonter.",
+   "media": {
+    "video": "bitcoin price chart",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/37640612/15955048_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 22,
+     "credit": "Pexels — Jakub Zerdzicki"
+    }
+   }
+  },
+  {
+   "texte": "À votre avis, le bitcoin va rebondir ou continuer à baisser ?",
+   "media": {
+    "video": "crypto phone wallet",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7579563/7579563-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 26,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   }
+  }
+ ]
+}

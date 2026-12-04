@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-04-snack-12",
+ "compte": "snack",
+ "titre": "1984 et Big Brother",
+ "format": "livre en une bouchée",
+ "angle": "livre en une bouchée",
+ "mise": "plein",
+ "voix": "remy",
+ "etiquette": "Littérature",
+ "legende": "Un roman de 1949 qui décrit un monde où l'on vous surveille tout le temps. Ça vous rappelle quelque chose ? #orwell #1984 #litterature",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/1984_(roman)"
+ ],
+ "scenes": [
+  {
+   "texte": "En 1949, l'écrivain britannique George Orwell publie 1984, un roman où un visage géant vous regarde sur des affiches avec ces mots : Big Brother vous regarde.",
+   "media": {
+    "wiki": "George Orwell",
+    "repli": "big brother poster surveillance",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/3831742/3831742-hd_720_1366_50fps.mp4",
+     "type": "video",
+     "vdur": 26,
+     "credit": "Pexels — cottonbro studio"
+    }
+   },
+   "gros": "1949"
+  },
+  {
+   "texte": "Dans ce monde, des écrans surveillent chaque habitant, la pensée est contrôlée, et le passé est réécrit pour servir le pouvoir.",
+   "media": {
+    "video": "cctv cameras city",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/9795082/9795082-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — Ron Lach"
+    }
+   }
+  },
+  {
+   "texte": "Le pouvoir invente aussi une langue, la novlangue, qui réduit le nombre de mots, parce qu'avec moins de mots, on peut penser moins de choses.",
+   "media": {
+    "video": "dictionary words",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8705270/8705270-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Katya Wolf"
+    }
+   }
+  },
+  {
+   "texte": "Depuis, l'expression Big Brother est devenue courante pour parler de la surveillance, des caméras et des données personnelles.",
+   "media": {
+    "video": "smartphone tracking map",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/4546853/4546853-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 4,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Vous trouvez qu'on se rapproche de ce monde, ou pas du tout ?",
+   "media": {
+    "video": "city night surveillance",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/40728789/17397931_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Ranaphg"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-04-3-secondes-03",
+ "compte": "3-secondes",
+ "titre": "L'arbre le plus vieux du monde",
+ "format": "record",
+ "angle": "record",
+ "mise": "plein",
+ "voix": "remy",
+ "etiquette": "Record",
+ "legende": "Il pousse depuis avant les pyramides. Vous iriez le voir ? #record #arbre #nature",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Mathusalem_(arbre)"
+ ],
+ "scenes": [
+  {
+   "texte": "Dans les montagnes de Californie, un pin vit depuis environ 4 850 ans, ce qui en fait l'un des plus vieux arbres individuels du monde.",
+   "media": {
+    "wiki": "Methuselah (tree)",
+    "repli": "bristlecone pine california",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39936026/17042310_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Nicolas Postiglioni"
+    }
+   },
+   "gros": "4 850 ans"
+  },
+  {
+   "texte": "Il pousse donc depuis avant la construction des grandes pyramides d'Égypte, et il est encore en vie aujourd'hui.",
+   "media": {
+    "video": "ancient pine mountain",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/33544981/14263998_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Rameez Raja"
+    }
+   }
+  },
+  {
+   "texte": "Il s'appelle Mathusalem, et les autorités gardent sa position secrète, pour éviter que des visiteurs ne l'abîment.",
+   "media": {
+    "video": "white mountains forest",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/29986372/12867191_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Arvydas Laukutis"
+    }
+   }
+  },
+  {
+   "texte": "Ces pins vivent si longtemps parce qu'ils poussent très lentement, dans un climat sec, avec un bois si dense que les insectes et les champignons s'y attaquent peu.",
+   "media": {
+    "video": "old tree trunk closeup",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6609503/6609503-hd_720_1366_30fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — ROMAN ODINTSOV"
+    }
+   }
+  },
+  {
+   "texte": "Vous avez déjà vu un arbre très très ancien ?",
+   "media": {
+    "video": "oak tree sunrise",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/18232616/18232616-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Angel Smith"
+    }
+   }
+  }
+ ]
+}
