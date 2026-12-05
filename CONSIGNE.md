@@ -37,7 +37,20 @@
   plaquée (« Tu ne vas pas croire… », « Attends la fin » : interdit).
 - **Concret** : des noms, des dates, des lieux, des chiffres, des détails qu'on voit.
 - **Plus long si l'histoire le demande** : 30 à 60 s en général (≈ 90 à 170 mots), jusqu'à 90 s pour une vraie histoire.
-- Finir par une vraie question qui donne envie de commenter, ou une chute, jamais « abonne-toi ».
+- Finir sur l'**appel** de la fiche (voir « Le calibrage n° 2 ») : une vraie question qui donne envie de commenter, ou une
+  chute, ou l'un des autres leviers d'interaction ; **un seul** par vidéo.
+
+## Le calibrage n° 2 (Julien, 07/11/2026 et 05/12/2026) — les leviers d'interaction, un seul par vidéo
+
+- Les leviers d'interaction (s'abonner, commenter, suivre, taguer un ami, partager) : **un seul par vidéo**, jamais tous
+  dans la même ; **on les fait tourner et on mesure**. La fiche le dit dans `appel`, une valeur parmi :
+  `abonne-toi`, `commente ton chiffre` (ou toute invitation à commenter : une question, « ton chiffre en commentaire »),
+  `tague un ami`, `partage`, `aucun` (une chute, sans appel). Le texte (la dernière scène, ou la `bulle` en jouet) et la
+  légende disent ce seul appel-là. Sur un compte, pas plus de 6 fiches avec le même appel (hors `aucun`).
+- Chaque fiche porte **toujours** `voix`, `format`, `angle`, `mise`, `levier` (ce qui accroche : « prix choc », « jeu
+  devine le prix », « cold open fait divers », « classement », « humour potes »…) et `appel` : `verifier.py` bloque
+  sinon, et `bilan.py` donne, compte par compte, la moyenne des vues par mise, voix, format, levier et appel.
+  Chaque nuit, en lisant le bilan : refaire plus de ce qui gagne, moins de ce qui perd.
 
 ## Les comptes (point de départ : `usine/comptes.json`, Claude décide)
 
@@ -64,7 +77,9 @@ jacuzzi, piscine, barbecue, grande tablée, billard, soirée dansante (vidéos l
 « table tennis friends », « hot tub friends », « backyard football friends », « pool party », « barbecue friends »),
 mêlées aux vraies photos de l'annonce. On ne lâche pas ce compte : c'est celui qui marche. Le nom s'écrit
 « CasaGiga » dans le texte (la voix dit « Casa Jiga », le G de géant). Chaque nuit, noter au JOURNAL.md quel angle a fait
-le plus de vues sur Casa Giga, et en refaire le lendemain.
+le plus de vues sur Casa Giga, et en refaire le lendemain. **La 3D jouet (Julien, 05/12/2026)** : 2 ou 3 des 15 fiches
+de Casa Giga chaque jour en mise `jouet` (voir « La mise jouet ») : les jeux (devine le prix par personne, combien de
+couchages) et le concept expliqué par un bonhomme jouet devant les vraies images ; les 12 ou 13 autres comme avant.
 `le-fil` et `tazilo` parlent **anglais** (public américain, voix `andrew` ou `ava`).
 
 ## La fiche
@@ -78,6 +93,8 @@ le plus de vues sur Casa Giga, et en refaire le lendemain.
   "angle": "mystère jamais résolu ; cold open sur le bateau vide",
   "mise": "plein",
   "voix": "remy",
+  "levier": "cold open mystère",
+  "appel": "commente ton chiffre",
   "etiquette": "Affaire vraie",
   "legende": "Un navire retrouvé intact… et personne à bord. Toi, tu penses qu'il s'est passé quoi ? #mystere #histoirevraie",
   "sources": ["https://fr.wikipedia.org/wiki/Mary_Celeste"],
@@ -102,7 +119,9 @@ le plus de vues sur Casa Giga, et en refaire le lendemain.
   recherche Pexels si rien n'est trouvé), `{"casagiga": 39, "i": 2}` (la 3ᵉ photo de l'annonce 39), `{"url": "…"}`.
   Une personne célèbre se montre par `wiki` (son nom exact), jamais par Pexels.
 - **mise** : `plein` (l'image en grand, sous-titres mot à mot), `cadre` (l'image dans un cadre sur fond de couleur),
-  `journal` (papier, photo sépia, l'`etiquette` en manchette : l'histoire, les grands destins, la littérature).
+  `journal` (papier, photo sépia, l'`etiquette` en manchette : l'histoire, les grands destins, la littérature),
+  `jouet` (la 3D jouet mêlée aux vrais médias ; voir « La mise jouet »).
+- **levier** et **appel** : voir « Le calibrage n° 2 » ; obligatoires.
 - **voix** : `vivienne` ou `remy` (français), `andrew` ou `ava` (anglais) ; jamais une autre.
 - **Le jeu** (1 ou 2 par jour en tout, sur `3-secondes`) : ajouter
   `"quiz": {"question": "…", "choix": ["…", "…", "…"], "bonne": 1, "chrono": 5, "chrono_apres": 0}` ; la scène
@@ -110,6 +129,65 @@ le plus de vues sur Casa Giga, et en refaire le lendemain.
   réponse et l'expliquent.
 - **legende** : une phrase qui donne envie, une question, 3 à 5 hashtags ; ni lien ni @.
 - **heure** (facultatif) : `"18:30"`, heure du public, pour un rendez-vous ; sinon l'envoi étale la journée de 7 h 30 à 22 h 30.
+
+## La mise `jouet` (3D, depuis le 05/12/2026)
+
+Le style des vidéos TikTok « en jouet » : une villa en plastique mat (piscine, jacuzzi, baby-foot, ping-pong, barbecue,
+petit but de foot, panneau CASA GIGA), vingt petits bonshommes, le chiffre géant, les étiquettes arrondies, les
+sous-titres mot à mot ; **mêlée aux vrais médias** : un bonhomme présentateur devant un écran géant qui passe la vraie
+vidéo Pexels ou la vraie photo de l'annonce, ou la vraie photo plein cadre avec un bonhomme qui surgit dans le coin.
+Même voix Edge gratuite, même fiche, rien à coder.
+
+- **Quand** : Casa Giga (`escalade`) écrit **2 ou 3 de ses 15 fiches par jour** en `jouet` (jamais plus de 3 : le
+  rendu 3D est lent, `verifier.py` bloque au-delà) ; le reste est inchangé. Les bons sujets : les jeux (« devine le prix
+  par personne », « combien de couchages », « combien de potes rentrent dedans »), le concept expliqué par le
+  présentateur jouet devant de vraies images, le calcul hôtel contre Casa Giga. Toujours au moins une vraie maison
+  (`ecran` ou `photo` avec `{"casagiga": n, "i": k}`). Les autres comptes : pas encore ; on l'ouvrira si la 3D de Casa
+  Giga fait mieux que ses autres vidéos (le bilan, ligne « par mise »).
+- **Chaque scène** a un `plan` : un décor jouet — `villa` (vue large), `bande` (les potes devant, en gros plan),
+  `maison` (la façade et le panneau), `fete` (tout le monde saute), `hotel` (la tour grise de l'hôtel au fond, pour la
+  comparaison), `piscine`, `jacuzzi`, `barbecue`, `pingpong`, `babyfoot`, `foot`, `principe` (vue du dessus), `fin` (le
+  logo Casa Giga) — ou un vrai média : `ecran` (le présentateur montre un écran géant : téléphone pour une vidéo,
+  grand écran pour une photo ; le `media` est obligatoire) ou `photo` (le média plein cadre, un bonhomme dans le coin ;
+  `media` obligatoire). Les décors jouet n'ont pas besoin de `media` (sauf la scène 1, toujours : c'est aussi l'image de
+  secours).
+- Champs de scène en plus : `gros` (le chiffre géant) et `sous` (la ligne dessous : « par personne », « couchages ») ;
+  `etiquette` (l'étiquette arrondie en haut, 2 à 4 mots) ; `comparer` : `["Casa Giga", "40 €", "Hôtel", "100 € +"]` (deux
+  cartes, `sous` en dessous) ; `chrono` : 3 à 5 (après la phrase, autant de secondes de silence avec 3, 2, 1 géants :
+  le jeu ouvert, réponse en commentaire ; ne compte pas dans les 2 `quiz` du jour) ; `bulle` : « Ton chiffre en
+  commentaire » (seulement si l'`appel` est `commente ton chiffre`). Le `quiz` à choix marche aussi (et compte dans les 2).
+  Fiche : `etiquette` (l'étiquette de la première scène, ex. « Devine le prix ! ») ; `marque`, `slogan` (facultatifs).
+- **Garde-fou** : si le rendu 3D rate ou dépasse 40 min, la fiche part toute seule en `plein` avec ses médias (le journal
+  `fabrique` le note : `mise_voulue`, `repli`) ; elle n'arrête jamais le lot.
+- Exemple (6 à 9 scènes, 35 à 50 s) :
+
+```json
+{
+  "id": "2026-12-06-escalade-04", "compte": "escalade", "titre": "Devine le prix par personne : le domaine pour 14",
+  "format": "jeu devine le prix", "angle": "la maison en jouet, puis la vraie en preuve", "mise": "jouet",
+  "voix": "vivienne", "levier": "jeu devine le prix (compte à rebours)", "appel": "commente ton chiffre",
+  "etiquette": "Devine le prix !",
+  "legende": "Un domaine entier en Toscane pour 14 potes : tu dirais combien par personne ? Ton chiffre en commentaire. #casagiga #devineleprix #maisonagroupe",
+  "scenes": [
+    {"texte": "Une maison entière rien que pour votre bande, avec piscine, barbecue et ping-pong, près d'Arezzo en Toscane.",
+     "plan": "villa", "gros": "14", "sous": "couchages", "media": {"casagiga": 3793, "i": 0}},
+    {"texte": "Et elle existe en vrai : la voilà, c'est une vraie annonce qu'on a trouvée sur CasaGiga.",
+     "plan": "ecran", "etiquette": "La vraie maison", "media": {"casagiga": 3793, "i": 4}},
+    {"texte": "Alors combien ça coûte par personne et par nuit, si vous êtes quatorze ? Écris ton chiffre en commentaire.",
+     "plan": "bande", "gros": "? €", "sous": "par personne", "chrono": 3, "bulle": "Ton chiffre en commentaire"},
+    {"texte": "La réponse, c'est quarante euros chacun, pour toute la maison, la piscine comprise.",
+     "plan": "fete", "gros": "40 €", "sous": "par personne / nuit"},
+    {"texte": "À l'hôtel, pour le même prix, tu n'as même pas une chambre, et encore moins une piscine pour toi.",
+     "plan": "hotel", "comparer": ["Casa Giga", "40 €", "Hôtel", "100 € +"], "sous": "par personne / nuit"},
+    {"texte": "Le soir, tout le monde cuisine ensemble et mange à la même grande table, comme une vraie famille.",
+     "plan": "ecran", "etiquette": "Le soir", "media": {"video": "friends dinner table"}},
+    {"texte": "Et le matin, on ouvre les volets sur ce paysage-là, la Toscane rien que pour vous.",
+     "plan": "photo", "media": {"casagiga": 3793, "i": 8}},
+    {"texte": "C'est ça, une CasaGiga : une grande maison louée en entier, à plusieurs, et la note partagée entre tous.",
+     "plan": "fin", "sous": "La maison entière, pour toute la bande"}
+  ]
+}
+```
 
 ## Les pièges de la voix (Edge, gratuite)
 

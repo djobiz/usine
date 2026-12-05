@@ -51,7 +51,9 @@ jobs:
     needs: plan
     if: needs.plan.outputs.comptes != '[]'
     runs-on: ubuntu-latest
-    timeout-minutes: 150
+    # 300 min (le plafond GitHub est 360) : la mise « jouet » (3D, --gl=swangle, sans carte graphique) prend ~10 à 25 min
+    # par vidéo ; 3 au plus par compte (fabriquer.py), et un rendu 3D raté ou trop long retombe en « plein ».
+    timeout-minutes: 300
     strategy:
       fail-fast: false
       max-parallel: 12

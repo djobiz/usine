@@ -9,7 +9,7 @@ Pour chaque fiche : la voix Edge (gratuite, horodatée mot à mot) scène par sc
 (Pexels, Wikimedia Commons, photos des annonces CasaGiga), puis le rendu Remotion → out/<id>.mp4.
 Une fiche qui échoue n'arrête pas les autres ; le bilan s'écrit dans out/fabrique-<compte|tout>.jsonl.
 """
-import asyncio, json, os, re, subprocess, sys, time, urllib.parse, urllib.request, wave, random
+import asyncio, json, os, re, signal, subprocess, sys, time, urllib.parse, urllib.request, wave, random
 from pathlib import Path
 
 RACINE = Path(__file__).resolve().parent.parent
@@ -240,7 +240,10 @@ def fabriquer(fiche_path):
         dur = duree_wav(wav)
         sc = {"debut": round(t, 3), "mots": [{"t": m["t"], "d": round(t + m["d"], 3), "f": round(t + m["f"], 3)} for m in mots]}
         if s.get("gros"): sc["gros"] = s["gros"]
-        med = trouver(s.get("media") or {"photo": fi.get("titre", "city night")}, c["langue"])
+        for cle in ("plan", "etiquette", "sous", "comparer", "bulle"):   # la mise « jouet » (3D) ; ignorés par les autres
+            if s.get(cle): sc[cle] = s[cle]
+        jouet_seul = fi.get("mise") == "jouet" and not s.get("media")   # un décor jouet sans vrai média : rien à chercher
+        med = None if jouet_seul else trouver(s.get("media") or {"photo": fi.get("titre", "city night")}, c["langue"])
         if med:
             p = telecharger(med, d / f"m{k}")
             sc["media"] = {"type": med["type"], "src": f"{eid}/{p.name}"}
@@ -253,28 +256,84 @@ def fabriquer(fiche_path):
             q_info = {"question": quiz["question"], "choix": quiz["choix"], "bonne": int(quiz["bonne"]),
                       "chrono_debut": round(t, 3), "chrono_fin": round(t + chrono, 3)}
             pause = chrono
+        elif s.get("chrono"):   # « jouet » : un compte à rebours sans choix (« devine le prix », réponse en commentaire)
+            n = max(1, min(10, int(s["chrono"])))
+            sc["chrono"] = {"d": round(t + 0.2, 3), "f": round(t + 0.2 + n, 3)}
+            pause = n + 0.4
         morceaux.append(pause); t += pause
         scenes.append(sc)
     if scenes and "media" not in scenes[0]:
         raise RuntimeError("aucune image pour la première scène")
-    for k, sc in enumerate(scenes):   # une scène sans média garde celui d'avant
-        if "media" not in sc and k: sc["media"] = scenes[k - 1].get("media")
+    if fi.get("mise") != "jouet":
+        for k, sc in enumerate(scenes):   # une scène sans média garde celui d'avant
+            if "media" not in sc and k: sc["media"] = scenes[k - 1].get("media")
     morceaux.append(0.6); t += 0.6
     assembler(morceaux, d / "voix.wav")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(d / "voix.wav"), "-af", "loudnorm=I=-14:TP=-1.5",
                     "-c:a", "aac", "-b:a", "160k", str(d / "voix.m4a")], check=True)
-    props = {"duree": round(t, 3), "audio": f"{eid}/voix.m4a", "mise": fi.get("mise", "plein"), "scenes": scenes,
+    voulue = fi.get("mise", "plein")
+    props = {"duree": round(t, 3), "audio": f"{eid}/voix.m4a", "mise": voulue, "scenes": scenes,
              "theme": {"couleur": fi.get("couleur") or c["couleur"], "fond": c["fond"]}, "etiquette": fi.get("etiquette")}
-    if q_info: props["mise"], props["quiz"] = "quiz", q_info
-    (d / "props.json").write_text(json.dumps(props, ensure_ascii=False))
+    if q_info: props["quiz"] = q_info
     OUT.mkdir(exist_ok=True)
     dst = OUT / f"{eid}.mp4"
-    cmd = ["npx", "remotion", "render", "src/index.ts", "Usine", str(dst), f"--props={d / 'props.json'}", "--log=error", "--crf=25"]
-    if os.environ.get("REMOTION_CHROME"): cmd.append(f"--browser-executable={os.environ['REMOTION_CHROME']}")
-    subprocess.run(cmd, check=True, cwd=RACINE)
+    repli = None
+    if voulue == "jouet" and not jouet_permis(place):
+        repli = f"plus de {JOUET_MAX} vidéos jouet pour {place} aujourd'hui"
+    elif voulue == "jouet":
+        for cle, defaut in (("marque", "Casa Giga" if place == "escalade" else None), ("slogan", None)):
+            if fi.get(cle) or defaut: props[cle] = fi.get(cle) or defaut
+        (d / "props-jouet.json").write_text(json.dumps(props, ensure_ascii=False))
+        JOUET_FAITS[place] = JOUET_FAITS.get(place, 0) + 1
+        try:
+            rendre("src/jouet/index.ts", "Jouet", dst, d / "props-jouet.json", jouet=True)
+        except Exception as e:   # garde-fou : la 3D ne casse jamais le lot, la fiche part en « plein »
+            repli = f"rendu 3D raté : {str(e)[-200:]}"
+    if voulue == "jouet" and not repli:
+        mise = "jouet"
+    else:
+        mise = "plein" if voulue == "jouet" else voulue
+        if repli: print("  jouet → plein :", repli)
+        props["mise"] = "quiz" if q_info else mise
+        rendre("src/index.ts", "Usine", dst, d / "props.json", props=props)
+        if q_info: mise = "quiz"
     credits = sorted({s.get("credit", "") for s in scenes if s.get("credit")})
-    return {"id": eid, "compte": place, "video": str(dst.relative_to(RACINE)), "duree": props["duree"], "voix": nom_voix,
-            "mise": props["mise"], "credits": credits}
+    r = {"id": eid, "compte": place, "video": str(dst.relative_to(RACINE)), "duree": props["duree"], "voix": nom_voix,
+         "mise": mise, "credits": credits}
+    if repli: r["mise_voulue"], r["repli"] = voulue, repli
+    return r
+
+
+# ---------------- le rendu Remotion ----------------
+JOUET_MAX = 3   # 3D : lente (~10 min la vidéo de 40 s sur GitHub) → 3 par compte et par jour au plus
+JOUET_FAITS = {}
+JOUET_DELAI = int(os.environ.get("USINE_JOUET_DELAI", "2400"))   # au-delà, le rendu 3D est abandonné (repli « plein »)
+
+
+def jouet_permis(place):
+    if os.environ.get("USINE_SANS_JOUET"): return False   # interrupteur : tout en « plein »
+    return JOUET_FAITS.get(place, 0) < JOUET_MAX
+
+
+def rendre(entree, compo, dst, fprops, props=None, jouet=False):
+    if props is not None:
+        if props.get("mise") != "jouet":   # la mise « plein » veut une image à chaque scène, et pas les champs 3D
+            for k, sc in enumerate(props["scenes"]):
+                if "media" not in sc and k: sc["media"] = props["scenes"][k - 1].get("media")
+        Path(fprops).write_text(json.dumps(props, ensure_ascii=False))
+    cmd = ["npx", "remotion", "render", entree, compo, str(dst), f"--props={fprops}", "--log=error", "--crf=25"]
+    if jouet: cmd += ["--gl=swangle", f"--timeout={int(os.environ.get('USINE_JOUET_TIMEOUT_MS', '120000'))}"]
+    if os.environ.get("REMOTION_CHROME"): cmd.append(f"--browser-executable={os.environ['REMOTION_CHROME']}")
+    if not jouet:
+        subprocess.run(cmd, check=True, cwd=RACINE); return
+    # 3D : dans son propre groupe de processus, pour tout arrêter (npx, node, Chrome) si le délai est dépassé
+    pr = subprocess.Popen(cmd, cwd=RACINE, start_new_session=True)
+    try:
+        code = pr.wait(timeout=JOUET_DELAI)
+    except subprocess.TimeoutExpired:
+        os.killpg(pr.pid, signal.SIGKILL); pr.wait()
+        raise RuntimeError(f"rendu 3D arrêté après {JOUET_DELAI} s")
+    if code: raise RuntimeError(f"rendu 3D : code {code}")
 
 
 def main():

@@ -22,6 +22,29 @@ def get(path):
     except Exception: return {}
 
 
+CALIBRAGE = ("mise", "voix", "format", "levier", "appel")   # Julien, 05/12/2026 : voir ce qui marche, compte par compte
+
+
+def fiche(eid):
+    """2026-12-05-escalade-03 → fiches/2026-12-05/escalade-03.json"""
+    f = RACINE / "fiches" / eid[:10] / f"{eid[11:]}.json"
+    try: return json.loads(f.read_text())
+    except Exception: return {}
+
+
+def moyennes(ls):
+    """Une ligne par champ du calibrage : la moyenne des vues de chaque valeur (nombre de vidéos entre parenthèses)."""
+    out = []
+    for k in CALIBRAGE:
+        g = defaultdict(list)
+        for x in ls:
+            if x.get("vues") is not None: g[str(x.get(k) or "?")[:40]].append(x["vues"])
+        if not g: continue
+        out.append(f"- par {k} : " + " · ".join(f"{v} {round(sum(vs) / len(vs))} ({len(vs)})"
+                                              for v, vs in sorted(g.items(), key=lambda kv: -sum(kv[1]) / len(kv[1]))))
+    return out
+
+
 def main():
     j = RACINE / "journal" / "envois.jsonl"
     envois = [json.loads(l) for l in j.read_text().splitlines() if l.strip()] if j.exists() else []
@@ -33,6 +56,10 @@ def main():
         hist += lot
         if len(lot) < 50: break
     lignes, maintenant = [], datetime.now(timezone.utc)
+    for e in envois:   # les champs du calibrage viennent de la fiche (les vieux envois ne les ont pas tous)
+        fi = fiche(e["id"])
+        for k in CALIBRAGE:
+            if not e.get(k) and fi.get(k): e[k] = fi[k]
     for e in envois:
         h = next((h for h in hist if h.get("profile_username") == e["compte"] and h.get("platform") == "tiktok"
                   and (h.get("post_title") or "")[:60] == e.get("debut_legende")), None)
@@ -55,12 +82,14 @@ def main():
                                     "partages": l.get("partages")}, ensure_ascii=False) + "\n")
     par = defaultdict(list)
     for l in lignes: par[l["compte"]].append(l)
-    out = [f"# Bilan de l'usine — {jour}", "", "Vues TikTok des 5 derniers jours (relevé Upload-Post). id · format · mise · vues · likes · comm.", ""]
+    out = [f"# Bilan de l'usine — {jour}", "", "Vues TikTok des 5 derniers jours (relevé Upload-Post). Par compte : la moyenne des vues par mise, voix, format,",
+           "levier et appel (nombre de vidéos entre parenthèses), puis id · format · mise · levier · appel · vues · likes · comm.", ""]
     for c, ls in sorted(par.items(), key=lambda kv: -sum((x.get("vues") or 0) for x in kv[1])):
         vs = [x["vues"] for x in ls if x.get("vues") is not None]
         out.append(f"## {c} — moyenne {round(sum(vs) / len(vs)) if vs else '—'} sur {len(vs)} en ligne")
+        out += moyennes(ls)
         for x in sorted(ls, key=lambda x: -(x.get("vues") or -1)):
-            out.append(f"- {x['id']} · {x.get('format') or '?'} · {x.get('mise')} · "
+            out.append(f"- {x['id']} · {x.get('format') or '?'} · {x.get('mise')} · {x.get('levier') or '?'} · {x.get('appel') or '?'} · "
                        + (f"{x['vues']} · {x.get('likes')} · {x.get('commentaires')}" if x.get("vues") is not None else x["statut"]))
         out.append("")
     top = sorted([l for l in lignes if l.get("vues")], key=lambda l: -l["vues"])[:8]

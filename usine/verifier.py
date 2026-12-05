@@ -8,6 +8,11 @@ plus de 2 jeux dans la journée, voix inconnue, une phrase d'un seul mot (Edge M
 le texte en phrases-clés (calibrage n° 1 de Julien, 02/12/2026 : de vraies phrases, avec le contexte), une légende
 vide, un lien ou un @ dans la légende, une scène sans média.
 Alertes : total loin de 150, une vidéo hors 20-90 s estimés, deux fiches d'un même compte avec la même mise à la suite.
+
+Le calibrage (Julien, 05/12/2026) : chaque fiche dit sa `voix`, son `format`, son `angle`, sa `mise`, son `levier` (ce qui
+accroche) et son `appel` (UN seul appel à l'action par vidéo, parmi APPELS) ; sinon erreur. Un même appel sur plus de
+6 fiches d'un compte, ou deux appels dans la même vidéo : alerte (on les fait tourner et on mesure).
+La mise `jouet` (3D) : 3 par compte et par jour au plus, des `plan` connus, un vrai média pour `ecran` et `photo`.
 """
 import json, re, sys
 from collections import Counter
@@ -17,6 +22,14 @@ RACINE = Path(__file__).resolve().parent.parent
 COMPTES = json.loads((RACINE / "usine" / "comptes.json").read_text())
 VOIX = {"vivienne", "remy", "andrew", "ava"}
 MEDIAS = {"video", "photo", "wiki", "casagiga", "url", "repli"}
+MISES = {"plein", "cadre", "journal", "jouet"}
+APPELS = {"abonne-toi", "commente ton chiffre", "tague un ami", "partage", "aucun"}
+PLANS = {"villa", "bande", "maison", "fete", "hotel", "piscine", "jacuzzi", "barbecue", "pingpong", "babyfoot", "foot",
+         "principe", "fin", "ecran", "photo"}   # src/jouet/Jouet.tsx
+JOUET_MAX = 3
+# pour repérer deux appels dans une même vidéo (alerte seulement : « la note partagée » n'est pas un appel)
+APPEL_MOTS = {"abonne-toi": r"\babonne[zs]?[- ]|\bfollow\b", "commente ton chiffre": r"\ben commentaire|\bcommente[sz]?\b",
+              "tague un ami": r"\btague[sz]?\b|\btag (a|your)\b", "partage": r"\bpartage[sz]?[- ](la|cette|ça|à|avec)\b|\bshare (this|it|with)\b"}
 
 
 def phrases(t):
@@ -29,6 +42,7 @@ def main():
     j = RACINE / "journal" / "envois.jsonl"
     faits = {json.loads(l)["id"] for l in j.read_text().splitlines() if l.strip()} if j.exists() else set()
     ids, par_compte, jeux, total = set(), Counter(), 0, 0
+    jouets, appels = Counter(), Counter()
     for f in sorted(d.glob("*.json")):
         try: fi = json.loads(f.read_text())
         except Exception as e: erreurs.append(f"{f.name} : JSON illisible ({e})"); continue
@@ -41,6 +55,27 @@ def main():
         par_compte[c] += 1
         if fi.get("quiz"): jeux += 1
         if fi.get("voix") and fi["voix"] not in VOIX: erreurs.append(f"{n} : voix {fi['voix']} inconnue")
+        manque = [k for k in ("voix", "format", "angle", "mise", "levier", "appel") if not fi.get(k)]
+        if manque: erreurs.append(f"{n} : il manque {', '.join(manque)} (le calibrage : le bilan compare ces champs)")
+        mise = fi.get("mise", "plein")
+        if mise not in MISES: erreurs.append(f"{n} : mise {mise} inconnue ({', '.join(sorted(MISES))})")
+        ap = fi.get("appel")
+        if ap and ap not in APPELS: erreurs.append(f"{n} : appel « {ap} » inconnu (un seul parmi : {', '.join(sorted(APPELS))})")
+        if ap: appels[(c, ap)] += 1
+        tout = " ".join(s.get("texte", "") for s in fi.get("scenes") or []) + " " + fi.get("legende", "")
+        vus = [a for a, rx in APPEL_MOTS.items() if re.search(rx, tout, re.I)]
+        if len(vus) > 1: alertes.append(f"{n} : plusieurs appels dans la même vidéo ({', '.join(vus)}) ; un seul (l'`appel`)")
+        if mise == "jouet":
+            jouets[c] += 1
+            for k, s in enumerate(fi.get("scenes") or []):
+                pl = s.get("plan")
+                if pl and pl not in PLANS: erreurs.append(f"{n} scène {k + 1} : plan « {pl} » inconnu ({', '.join(sorted(PLANS))})")
+                if pl in ("ecran", "photo") and not (s.get("media") or {}).keys() & MEDIAS:
+                    erreurs.append(f"{n} scène {k + 1} : le plan {pl} montre un vrai média : il faut un `media`")
+                if s.get("chrono") is not None and not (isinstance(s["chrono"], int) and 1 <= s["chrono"] <= 10):
+                    erreurs.append(f"{n} scène {k + 1} : chrono = un nombre de secondes (1 à 10)")
+                if s.get("comparer") is not None and not (isinstance(s["comparer"], list) and len(s["comparer"]) == 4):
+                    erreurs.append(f"{n} scène {k + 1} : comparer = [titre, prix, titre, prix]")
         leg = fi.get("legende", "")
         if len(leg) < 20: erreurs.append(f"{n} : légende vide")
         if re.search(r"https?://|www\.|@\w", leg): erreurs.append(f"{n} : ni lien ni @ dans la légende")
@@ -65,6 +100,11 @@ def main():
                 erreurs.append(f"{n} : jeu mal formé")
     for c, k in par_compte.items():
         if k > 15: erreurs.append(f"{c} : {k} vidéos (15 au plus : le plafond TikTok par API)")
+    for c, k in jouets.items():
+        if k > JOUET_MAX: erreurs.append(f"{c} : {k} vidéos en mise jouet ({JOUET_MAX} au plus : le rendu 3D est lent)")
+        if c != "escalade": alertes.append(f"{c} : {k} jouet hors Casa Giga (permis seulement si la 3D de Casa Giga fait mieux)")
+    for (c, ap), k in appels.items():
+        if k > 6 and ap != "aucun": alertes.append(f"{c} : l'appel « {ap} » sur {k} fiches ; les faire tourner")
     if jeux > 2: erreurs.append(f"{jeux} jeux dans la journée (2 au plus : Julien, 02/12/2026)")
     if not 130 <= total <= 155: alertes.append(f"{total} fiches (150 visées : 15 par compte)")
     for a in alertes: print("alerte :", a)

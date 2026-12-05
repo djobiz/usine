@@ -108,6 +108,7 @@ def main():
         ligne = {"id": r["id"], "compte": compte, "tiktok": c["tiktok"], "creneau": t.isoformat(timespec="minutes"),
                  "le": datetime.now(timezone.utc).isoformat(timespec="minutes"), "etat": etat, "duree": r.get("duree"),
                  "mise": r.get("mise"), "voix": r.get("voix"), "debut_legende": legende[:60], "format": fi.get("format"), "angle": fi.get("angle"),
+                 "levier": fi.get("levier"), "appel": fi.get("appel"), "mise_voulue": r.get("mise_voulue"),
                  "reponse": {k: str(rep.get(k))[:300] for k in ("request_id", "job_id", "scheduled_post_id", "message", "error", "brut", "essai") if rep.get(k)}}
         with open(sortie, "a") as o: o.write(json.dumps(ligne, ensure_ascii=False) + "\n")
         print(f"{etat} : {r['id']} → {c['tiktok']} à {t:%d/%m %H:%M} ({c['fuseau']})", "" if etat == "programmé" else json.dumps(rep)[:300])
