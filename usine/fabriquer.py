@@ -46,8 +46,8 @@ def get(url, headers=None, tries=4):
 # ---------------- la voix ----------------
 def pour_la_voix(t):
     t = t.replace("*", "")
-    t = re.sub(r"\bCasaGiga\b", "Casa Guiga", t)    # Edge écorche « CasaGiga » (creation/voix-essai.md, 20/11/2026)
-    t = re.sub(r"\bCasaGigas\b", "Casa Guiga", t)
+    # Le G de « géant », pas de « guerre » (Julien, 05/12/2026) : « Casa Jiga » pour la voix
+    t = re.sub(r"\b[Cc]asa ?[Gg]igas?\b", "Casa Jiga", t)
     return t
 
 
@@ -74,11 +74,11 @@ def tts(texte, voix, rate, mp3):
 
 
 def recoller(mots):
-    """« Casa » + « Guiga » → « CasaGiga » à l'écran."""
+    """« Casa » + « Jiga » → « CasaGiga » à l'écran."""
     out = []
     for m in mots:
-        if out and out[-1]["t"].lower() == "casa" and m["t"].lower().startswith("guiga"):
-            out[-1] = {"t": "CasaGiga" + m["t"][5:], "d": out[-1]["d"], "f": m["f"]}
+        if out and out[-1]["t"].lower() == "casa" and m["t"].lower().startswith("jiga"):
+            out[-1] = {"t": "CasaGiga" + m["t"][4:], "d": out[-1]["d"], "f": m["f"]}
         else:
             out.append(dict(m))
     return out

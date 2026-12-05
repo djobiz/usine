@@ -46,6 +46,20 @@ littérature, la philosophie, la science, l'argent, CasaGiga. **@hiboofoo n'est 
 dans Grok). **@lescalade2 = CasaGiga** : le concept expliqué (une grande maison qu'on loue entière, à plusieurs, pour une
 fête, une famille, un groupe ; le prix par personne contre l'hôtel ; les vraies photos de l'annonce avec
 `{"casagiga": n°, "i": k}`), grossier et choc de temps en temps ; jamais la CasaGiga n° 1, jamais d'adresse.
+**Casa Giga, le cahier des angles (Julien, 05/12/2026 : le compte porte désormais le nom « Casa Giga » ; ce qui plaît, ce
+sont les vraies photos des maisons ; il veut du choc, de l'inventif, jamais la même vidéo)**. Les 15 du jour se
+répartissent ainsi : **5 « annonce »** (le format qui marche : une vraie maison, ses photos, le prix par personne ; le
+plus fou en tête : piscine, château, 30 couchages) ; **10 qui explorent, au moins 5 angles différents dans la journée**,
+parmi : la **soirée racontée** (« On était seize, il était trois heures du matin… », un récit vécu à la première
+personne, des vidéos Pexels de gens qui font la fête, dansent, trinquent, puis la vraie maison en preuve) ; les **types
+de potes en Casa Giga** (celui qui dort jamais, celle qui fait les comptes, le relou de la playlist) ; le **calcul qui
+choque** (hôtel contre Casa Giga, le chiffre géant) ; le **classement** (les 3 maisons les plus folles de la semaine) ;
+le **grossier/jeune** (argot, un gros mot assumé, l'enterrement de vie de garçon, le « ce qui se passe en Casa Giga reste
+en Casa Giga ») ; le **c'est quoi une Casa Giga** expliqué à quelqu'un qui n'en a jamais entendu parler. Les vidéos de fête
+(`{"video": "friends party dancing night"}`, « toast champagne friends », « pool party villa », « group dinner laughing »)
+donnent l'émotion, les photos de l'annonce la preuve : jamais une vidéo sans une vraie maison. Le nom s'écrit
+« CasaGiga » dans le texte (la voix dit « Casa Jiga », le G de géant). Chaque nuit, noter au JOURNAL.md quel angle a fait
+le plus de vues sur Casa Giga, et en refaire le lendemain.
 `le-fil` et `tazilo` parlent **anglais** (public américain, voix `andrew` ou `ava`).
 
 ## La fiche
