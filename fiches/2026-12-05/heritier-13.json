@@ -1,0 +1,82 @@
+{
+ "id": "2026-12-05-heritier-13",
+ "compte": "heritier",
+ "titre": "Chaplin, le cercueil volé",
+ "format": "dernier jour",
+ "angle": "cold open sur le vol du cercueil, puis le dernier Noël",
+ "mise": "journal",
+ "voix": "remy",
+ "etiquette": "Les derniers instants",
+ "legende": "Deux mois après sa mort, son cercueil a été volé. Quel film de Chaplin vous a fait le plus rire ? #chaplin #cinema #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Charlie_Chaplin"
+ ],
+ "scenes": [
+  {
+   "texte": "En mars 1978, deux mois après sa mort, le cercueil de Charlie Chaplin est volé dans un cimetière de Suisse, et retrouvé onze semaines plus tard enterré dans un champ de maïs.",
+   "media": {
+    "wiki": "Charlie Chaplin",
+    "repli": "cornfield rural switzerland",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/20257409/20257409-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 22,
+     "credit": "Pexels — Ching Monis"
+    }
+   },
+   "gros": "1978"
+  },
+  {
+   "texte": "Le matin de Noël 1977, Chaplin était mort dans son sommeil, dans sa maison de Vevey, au bord du lac Léman, à 88 ans.",
+   "media": {
+    "wiki": "Vevey",
+    "repli": "lake geneva vevey",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/15879997/15879997-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Evgenij Mikhailov"
+    }
+   }
+  },
+  {
+   "texte": "Il vivait en Suisse depuis 1952, après qu'on l'a empêché de revenir aux États-Unis en pleine chasse aux sorcières anticommuniste.",
+   "media": {
+    "wiki": "Charlie Chaplin",
+    "repli": "silent film projector",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8273667/8273667-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 36,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "En 1972, l'Amérique l'avait pourtant invité pour lui offrir un Oscar d'honneur, sous une ovation qui a duré 12 minutes.",
+   "media": {
+    "wiki": "Academy Awards",
+    "repli": "red carpet oscars",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/15396440/15396440-hd_1000_1500_30fps.mp4",
+     "type": "video",
+     "vdur": 21,
+     "credit": "Pexels — Carmen y Carmen"
+    }
+   }
+  },
+  {
+   "texte": "Quel film de Charlot vous a fait le plus rire, ou le plus pleurer ?",
+   "media": {
+    "video": "silent film projector",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7984182/7984182-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   }
+  }
+ ]
+}

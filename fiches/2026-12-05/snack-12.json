@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-05-snack-12",
+ "compte": "snack",
+ "titre": "Rabelais : science sans conscience",
+ "format": "une citation décortiquée",
+ "angle": "la phrase que tout le monde cite",
+ "mise": "plein",
+ "voix": "remy",
+ "etiquette": "Littérature",
+ "legende": "Science sans conscience n'est que ruine de l'âme : vous connaissiez l'auteur ? #citation #rabelais #litterature",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/François_Rabelais",
+  "https://fr.wikipedia.org/wiki/Pantagruel"
+ ],
+ "scenes": [
+  {
+   "texte": "Science sans conscience n'est que ruine de l'âme : tout le monde connaît cette phrase, mais pas forcément son auteur, François Rabelais.",
+   "media": {
+    "wiki": "François Rabelais",
+    "repli": "old library books candle",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/12904440/12904440-hd_1080_1620_30fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — beytlik"
+    }
+   }
+  },
+  {
+   "texte": "Elle vient d'une lettre de Gargantua à son fils Pantagruel, dans le roman publié en 1532, pour lui expliquer comment être un homme complet.",
+   "media": {
+    "video": "old letter quill ink",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/41008481/17545953_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Asiye Betül Dokuyucu"
+    }
+   },
+   "gros": "1532"
+  },
+  {
+   "texte": "À l'époque, on découvrait l'imprimerie, les langues anciennes, les sciences, et Rabelais craignait qu'on devienne savant sans devenir meilleur.",
+   "media": {
+    "video": "printing press old books",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39359745/16754230_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Israyosoy S."
+    }
+   }
+  },
+  {
+   "texte": "Aujourd'hui, ça donne : un ingénieur qui sait tout faire avec l'intelligence artificielle, mais ne se demande jamais à quoi ça sert.",
+   "media": {
+    "video": "engineer computer code night",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/30284959/12981872_720_1366_60fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — IsaaK Alexandre KaRslian"
+    }
+   }
+  },
+  {
+   "texte": "La conscience dont il parle, c'est autant la morale que la capacité à savoir ce qu'on fait.",
+   "media": {
+    "video": "scientist laboratory microscope",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8771135/8771135-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — Gustavo Fring"
+    }
+   }
+  },
+  {
+   "texte": "Selon vous, quelle invention récente aurait demandé un peu plus de conscience ?",
+   "media": {
+    "video": "old library books candle",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/17542799/17542799-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Feyza Daştan"
+    }
+   }
+  }
+ ]
+}

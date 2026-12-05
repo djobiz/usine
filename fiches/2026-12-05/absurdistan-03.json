@@ -1,0 +1,97 @@
+{
+ "id": "2026-12-05-absurdistan-03",
+ "compte": "absurdistan",
+ "titre": "Le vote à 16 ans, les Français n'en veulent pas",
+ "format": "chiffres et contexte",
+ "angle": "sondage + majorité à 18 ans depuis 1974",
+ "mise": "cadre",
+ "voix": "remy",
+ "etiquette": "Actu",
+ "legende": "La gauche veut voter à 16 ans, les Français disent non d'après un sondage. Et vous, pour ou contre ? #vote16ans #sondage #politique",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Majorit%C3%A9_(droit)",
+  "https://fr.wikipedia.org/wiki/Vote_%C3%A0_16_ans",
+  "https://news.google.com/"
+ ],
+ "scenes": [
+  {
+   "texte": "Selon un sondage exclusif publié par Le HuffPost le 4 décembre, la gauche réclame le droit de vote à 16 ans, mais les Français n'en veulent pas.",
+   "media": {
+    "video": "voting booth ballot box",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/1585622/1585622-hd_720_1280_30fps.mp4",
+     "type": "video",
+     "vdur": 21,
+     "credit": "Pexels — Salomé Renard"
+    }
+   },
+   "gros": "16 ans"
+  },
+  {
+   "texte": "En France, on vote à partir de 18 ans, la majorité civique qu'on appelle aussi la majorité légale.",
+   "media": {
+    "video": "young people ballot paper",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8847564/8847564-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — Mikhail Nilov"
+    }
+   },
+   "gros": "18 ans"
+  },
+  {
+   "texte": "Avant 1974, il fallait avoir 21 ans, et c'est une loi du 5 juillet 1974 qui a abaissé l'âge à 18 ans.",
+   "media": {
+    "wiki": "Valéry Giscard d'Estaing",
+    "repli": "french president 1974 portrait",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/30237026/12963485_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Samar Layek"
+    }
+   },
+   "gros": "1974"
+  },
+  {
+   "texte": "Ailleurs, certains pays ont déjà franchi le pas : l'Autriche fait voter dès 16 ans depuis 2007, et au Brésil le vote est facultatif entre 16 et 17 ans.",
+   "media": {
+    "wiki": "Vienna",
+    "repli": "vienna austria city",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34141276/14475579_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Airam Dato-on"
+    }
+   },
+   "gros": "16 ans"
+  },
+  {
+   "texte": "Les partisans disent que les jeunes sont concernés par les décisions d'avenir, les opposants jugent qu'ils ne sont pas encore assez mûrs.",
+   "media": {
+    "video": "teenagers talking school yard",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5886756/5886756-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Mary Taylor"
+    }
+   }
+  },
+  {
+   "texte": "Et vous, à 16 ans, vous auriez voulu voter ?",
+   "media": {
+    "video": "voting booth ballot box",
+    "i": 2,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8847526/8847526-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 28,
+     "credit": "Pexels — Mikhail Nilov"
+    }
+   }
+  }
+ ]
+}

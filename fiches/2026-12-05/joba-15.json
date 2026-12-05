@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-05-joba-15",
+ "compte": "joba",
+ "titre": "La maison à 31 500 dollars de Warren Buffett",
+ "format": "comment les riches font",
+ "angle": "le milliardaire qui n'a pas déménagé",
+ "mise": "journal",
+ "voix": "remy",
+ "etiquette": "Fortune",
+ "legende": "L'un des hommes les plus riches du monde a acheté sa maison en 1958 pour 31 500 dollars. Pourquoi ne pas la changer ? #buffett #riches #argent",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Warren_Buffett"
+ ],
+ "scenes": [
+  {
+   "texte": "En 1958, Warren Buffett achète une maison à Omaha, dans le Nebraska, pour 31 500 dollars, et il y a vécu pendant des décennies.",
+   "media": {
+    "wiki": "Warren Buffett",
+    "repli": "omaha nebraska house suburb",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/20536063/20536063-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Ozge Alpaslan"
+    }
+   },
+   "gros": "31 500 $"
+  },
+  {
+   "texte": "Il était déjà un jeune investisseur, mais personne ne se doutait qu'il deviendrait l'un des plus riches de la planète.",
+   "media": {
+    "video": "old american house suburb",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39918438/17032534_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 29,
+     "credit": "Pexels — Nothing Ahead"
+    }
+   }
+  },
+  {
+   "texte": "Des décennies plus tard, avec une fortune de dizaines de milliards, il continuait à habiter dans la même maison.",
+   "media": {
+    "video": "old american house suburb",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38880375/16529845_1080_1920_50fps.mp4",
+     "type": "video",
+     "vdur": 26,
+     "credit": "Pexels — Altaf Shah"
+    }
+   }
+  },
+  {
+   "texte": "Il répète souvent qu'il ne voit pas ce qu'une plus grande maison lui apporterait, puisqu'il est heureux là où il est.",
+   "media": {
+    "wiki": "Berkshire Hathaway",
+    "repli": "omaha city downtown",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/38997407/16592564_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Uzay Yildirim"
+    }
+   }
+  },
+  {
+   "texte": "Son secret n'est pas de dépenser moins par avarice, mais de placer l'argent là où il travaille, dans des entreprises.",
+   "media": {
+    "video": "stock exchange trading floor",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7579561/7579561-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 22,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   }
+  },
+  {
+   "texte": "Et vous, vous préférez une grande maison ou un compte bien rempli ? Dites-moi pourquoi.",
+   "media": {
+    "video": "cozy house living room",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35426476/15010047_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — mohcen cherifi"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-05-joba-03",
+ "compte": "joba",
+ "titre": "Ingvar Kamprad et son étrange économie",
+ "format": "grand destin d'argent",
+ "angle": "la radinerie d'un milliardaire",
+ "mise": "journal",
+ "voix": "remy",
+ "etiquette": "Fortune",
+ "legende": "Il avait fondé IKEA à 17 ans et roulait dans une vieille Volvo. Pourquoi les très riches font-ils attention à chaque euro ? #ikea #fortune #argent",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Ingvar_Kamprad"
+ ],
+ "scenes": [
+  {
+   "texte": "Ingvar Kamprad fonde IKEA en 1943, à 17 ans, avec l'argent que son père lui a offert pour avoir réussi à l'école.",
+   "media": {
+    "wiki": "Ingvar Kamprad",
+    "repli": "swedish farm winter",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/36324881/15405102_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Efrem  Efre"
+    }
+   }
+  },
+  {
+   "texte": "Le nom vient de ses initiales, plus celles de la ferme d'Elmtaryd et du village d'Agunnaryd où il a grandi.",
+   "media": {
+    "video": "swedish countryside farm red house",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34743339/14728559_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 22,
+     "credit": "Pexels — Efrem  Efre"
+    }
+   }
+  },
+  {
+   "texte": "Au début, il vend des allumettes, puis des stylos, puis des meubles, d'abord par courrier à des clients de toute la Suède.",
+   "media": {
+    "video": "old furniture catalog pages",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/4899608/4899608-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Ivan S"
+    }
+   }
+  },
+  {
+   "texte": "En 1956, un employé démonte les pieds d'une table pour la faire entrer dans une voiture, et c'est la naissance du meuble en kit.",
+   "media": {
+    "video": "flat pack furniture assembly",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36227392/15363139_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 29,
+     "credit": "Pexels — Zpazio .es"
+    }
+   },
+   "gros": "1956"
+  },
+  {
+   "texte": "Devenu l'un des hommes les plus riches du monde, il voyageait en classe économique et conduisait une vieille Volvo.",
+   "media": {
+    "video": "old volvo car road",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/41272387/17683205_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 28,
+     "credit": "Pexels — Erik Mclean"
+    }
+   }
+  },
+  {
+   "texte": "Pour lui, l'économie était une règle de vie. Vous, vous gardez vos vieux meubles ou vous aimez changer ?",
+   "media": {
+    "video": "flat pack furniture assembly",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/4554543/4554543-hd_720_1366_50fps.mp4",
+     "type": "video",
+     "vdur": 31,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-05-snack-03",
+ "compte": "snack",
+ "titre": "Le mythe de Gygès",
+ "format": "idée de philo",
+ "angle": "et si personne ne pouvait vous voir",
+ "mise": "journal",
+ "voix": "remy",
+ "etiquette": "Philosophie",
+ "legende": "Avec un anneau d'invisibilité, resteriez-vous honnête ? #philosophie #platon #culture",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Anneau_de_Gygès"
+ ],
+ "scenes": [
+  {
+   "texte": "Dans La République, Platon raconte qu'un berger trouve un anneau qui le rend invisible dès qu'il tourne le chaton vers l'intérieur de sa main.",
+   "media": {
+    "wiki": "Plato",
+    "repli": "gold ring close up dark",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/3538273/3538273-hd_720_1280_30fps.mp4",
+     "type": "video",
+     "vdur": 4,
+     "credit": "Pexels — JACK AND GOD IS GRACIOUS"
+    }
+   }
+  },
+  {
+   "texte": "Il s'en sert pour séduire la reine, tuer le roi et prendre le pouvoir, sans que personne ne puisse rien prouver contre lui.",
+   "media": {
+    "video": "ancient greek ruins sunset",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/30404006/13030304_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Rose TheGuide"
+    }
+   },
+   "gros": "Platon"
+  },
+  {
+   "texte": "La question de Glaucon est simple : si vous pouviez agir sans jamais être vu, resteriez-vous juste, ou profiteriez-vous de la situation ?",
+   "media": {
+    "video": "shadow man walking alley",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34279707/14522399_1080_1920_50fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — Burak Bahadır  Büyükkılınç"
+    }
+   }
+  },
+  {
+   "texte": "Pensez à ce que vous faites quand personne ne regarde : le portefeuille trouvé par terre, la caisse sans surveillance, le message qui n'était pas pour vous.",
+   "media": {
+    "video": "wallet on street ground",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/28291031/12352028_1080_1920_50fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — iddea photo"
+    }
+   }
+  },
+  {
+   "texte": "Pour Platon, celui qui reste juste même invisible est le seul vraiment heureux, parce qu'il n'a pas peur de lui-même.",
+   "media": {
+    "video": "calm man lake sunrise",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/18291905/18291905-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Ольга  Видеомейкер"
+    }
+   }
+  },
+  {
+   "texte": "Et vous, que feriez-vous avec cet anneau pendant une seule journée ?",
+   "media": {
+    "video": "gold ring close up dark",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/41159716/17626326_1080_1920_50fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Shutter  Break"
+    }
+   }
+  }
+ ]
+}

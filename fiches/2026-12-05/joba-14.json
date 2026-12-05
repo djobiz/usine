@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-05-joba-14",
+ "compte": "joba",
+ "titre": "Aramco, l'introduction en Bourse la plus géante",
+ "format": "bourse expliquée",
+ "angle": "un record de fortune",
+ "mise": "cadre",
+ "voix": "vivienne",
+ "etiquette": "Bourse",
+ "legende": "En décembre 2019, une seule entreprise pétrolière a levé plus de 25 milliards de dollars en Bourse. #aramco #bourse #petrole",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Saudi_Aramco"
+ ],
+ "scenes": [
+  {
+   "texte": "En décembre 2019, la société pétrolière saoudienne Aramco entre en Bourse à Riyad, et lève plus de 25 milliards de dollars.",
+   "media": {
+    "wiki": "Saudi Aramco",
+    "repli": "oil refinery desert sunset",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/10677650/10677650-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Joan Costa"
+    }
+   },
+   "gros": "25 milliards $"
+  },
+  {
+   "texte": "C'était alors la plus grande introduction en Bourse de l'histoire, devant celle du géant chinois Alibaba.",
+   "media": {
+    "video": "stock exchange trading floor",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7579943/7579943-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   }
+  },
+  {
+   "texte": "L'entreprise valait environ 1 700 milliards de dollars à l'ouverture, plus que n'importe quelle autre société cotée.",
+   "media": {
+    "video": "oil pumpjack desert",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/10327270/10327270-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 22,
+     "credit": "Pexels — Andy Arthur"
+    }
+   }
+  },
+  {
+   "texte": "Mais il s'agissait d'une toute petite part du capital, car l'État saoudien en gardait la grande majorité.",
+   "media": {
+    "video": "oil pumpjack desert",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/10551547/10551547-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Andy Arthur"
+    }
+   }
+  },
+  {
+   "texte": "Pour un investisseur, acheter une part d'Aramco, c'est parier que le pétrole aura de la valeur pendant encore longtemps.",
+   "media": {
+    "video": "oil refinery night lights",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/17951653/17951653-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Cheng"
+    }
+   }
+  },
+  {
+   "texte": "Vous, vous investiriez dans le pétrole, ou vous préférez l'éviter ? Dites-moi pourquoi.",
+   "media": {
+    "video": "smartphone trading app hand",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34453413/14599279_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Jakub Zerdzicki"
+    }
+   }
+  }
+ ]
+}

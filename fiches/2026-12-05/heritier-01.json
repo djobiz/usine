@@ -1,0 +1,81 @@
+{
+ "id": "2026-12-05-heritier-01",
+ "compte": "heritier",
+ "titre": "Elvis, la dernière nuit à Graceland",
+ "format": "dernière nuit",
+ "angle": "cold open sur la mort du roi",
+ "mise": "journal",
+ "voix": "remy",
+ "etiquette": "Les derniers instants",
+ "legende": "Le roi du rock s'éteint chez lui, à 42 ans, et des milliers de fans arrivent. Quelle chanson d'Elvis vous touche le plus ? #elvis #histoire #rock",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Elvis_Presley"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 16 août 1977, à Graceland, Elvis Presley est retrouvé sans vie dans sa salle de bains, à seulement 42 ans.",
+   "media": {
+    "wiki": "Elvis Presley",
+    "repli": "1950s singer guitar",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8103281/8103281-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 26,
+     "credit": "Pexels — MART  PRODUCTION"
+    }
+   },
+   "gros": "1977"
+  },
+  {
+   "texte": "Il se trouvait chez lui, à Memphis, dans la grande maison qu'il avait achetée en 1957, quand il avait 22 ans, et il y a vécu jusqu'à sa mort.",
+   "media": {
+    "wiki": "Graceland",
+    "repli": "mansion gate night",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/30839677/13188088_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Azahel Calzada De La Luz"
+    }
+   }
+  },
+  {
+   "texte": "La nouvelle fait le tour du monde en quelques heures, et des dizaines de milliers de fans se pressent devant les grilles de la propriété.",
+   "media": {
+    "video": "crowd candles night",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36108469/15313664_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Airam Dato-on"
+    }
+   }
+  },
+  {
+   "texte": "Il repose aujourd'hui dans le jardin de Graceland, près de sa mère, et la maison est devenue un musée que l'on visite du monde entier.",
+   "media": {
+    "video": "crowd candles night",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/41364081/17737346_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 23,
+     "credit": "Pexels — Tafsin Naeem"
+    }
+   }
+  },
+  {
+   "texte": "Quelle chanson d'Elvis vous met la chair de poule, et pourquoi celle-là ?",
+   "media": {
+    "video": "vinyl record player",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/17850211/17850211-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Elina"
+    }
+   }
+  }
+ ]
+}

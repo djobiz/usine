@@ -1,0 +1,94 @@
+{
+ "id": "2026-12-05-heritier-14",
+ "compte": "heritier",
+ "titre": "Lincoln, la dernière soirée au théâtre",
+ "format": "dernière nuit",
+ "angle": "cold open sur la loge du théâtre Ford",
+ "mise": "journal",
+ "voix": "remy",
+ "etiquette": "Les derniers instants",
+ "legende": "Il était venu voir une comédie, cinq jours après la fin de la guerre. Qu'auriez-vous fait à la place de Booth ? #lincoln #histoire #usa",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Abraham_Lincoln"
+ ],
+ "scenes": [
+  {
+   "texte": "Le soir du 14 avril 1865, le président Abraham Lincoln reçoit une balle dans la tête, dans sa loge du théâtre Ford, à Washington.",
+   "media": {
+    "wiki": "Ford's Theatre",
+    "repli": "old theater balcony",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/15776271/15776271-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Руслана Стельмах"
+    }
+   },
+   "gros": "1865"
+  },
+  {
+   "texte": "Il assistait à une pièce, Our American Cousin, avec sa femme Mary, cinq jours seulement après la reddition du général Lee qui mettait fin à la guerre de Sécession.",
+   "media": {
+    "wiki": "Abraham Lincoln",
+    "repli": "american civil war soldiers",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/9467030/9467030-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 21,
+     "credit": "Pexels — Mikhail Nilov"
+    }
+   }
+  },
+  {
+   "texte": "L'assassin, l'acteur John Wilkes Booth, saute sur la scène en criant en latin Sic semper tyrannis, puis s'enfuit à cheval.",
+   "media": {
+    "video": "theater stage curtain",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/10507431/10507431-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 40,
+     "credit": "Pexels — Ron Lach"
+    }
+   }
+  },
+  {
+   "texte": "Lincoln est transporté dans une pension en face du théâtre, et il y meurt le lendemain matin, 15 avril, à 7 h 22.",
+   "media": {
+    "video": "old wooden bed candle",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7131557/7131557-hd_720_1366_30fps.mp4",
+     "type": "video",
+     "vdur": 22,
+     "credit": "Pexels — KATRIN  BOLOVTSOVA"
+    }
+   }
+  },
+  {
+   "texte": "Il avait 56 ans, et son secrétaire à la Guerre aurait dit : Maintenant, il appartient aux siècles.",
+   "media": {
+    "wiki": "Lincoln Memorial",
+    "repli": "lincoln memorial washington",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/36190722/15348468_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Tatianaa Co"
+    }
+   }
+  },
+  {
+   "texte": "Selon vous, le pays aurait-il pris un autre chemin s'il avait survécu ?",
+   "media": {
+    "video": "lincoln memorial washington",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/30399897/13028275_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Hasan İNCE"
+    }
+   }
+  }
+ ]
+}

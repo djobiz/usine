@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-05-le-fil-08",
+ "compte": "le-fil",
+ "titre": "Democrats reach 260 House seats",
+ "format": "one number story",
+ "angle": "one number story",
+ "mise": "plein",
+ "voix": "ava",
+ "etiquette": "US Politics",
+ "legende": "Democrats have won 260 House seats, the most since 1990, according to The Washington Post. What does it change? #midterms #news #house",
+ "sources": [
+  "https://en.wikipedia.org/wiki/United_States_House_of_Representatives",
+  "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections"
+ ],
+ "scenes": [
+  {
+   "texte": "The Washington Post reports that Democrats have now won 260 seats in the House of Representatives, the most since 1990.",
+   "media": {
+    "video": "capitol building day",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/40401020/17262648_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Hanna M"
+    }
+   },
+   "gros": "260"
+  },
+  {
+   "texte": "The House has 435 voting members, so a party needs 218 for a majority.",
+   "media": {
+    "wiki": "United States House of Representatives",
+    "repli": "capitol building day",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/40401012/17262645_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Hanna M"
+    }
+   },
+   "gros": "435"
+  },
+  {
+   "texte": "That means a 260 seat total would put Democrats well above the line they need to control the chamber.",
+   "media": {
+    "video": "voting booth election",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5925174/5925174-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Sora Shimazaki"
+    }
+   }
+  },
+  {
+   "texte": "The House writes spending bills, runs investigations, and can pass articles of impeachment, so control of it matters a lot.",
+   "media": {
+    "video": "congress chamber desks",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/1585620/1585620-hd_720_1280_30fps.mp4",
+     "type": "video",
+     "vdur": 26,
+     "credit": "Pexels — Salomé Renard"
+    }
+   }
+  },
+  {
+   "texte": "Voters choose all 435 members every two years, which is why the House reacts faster to the mood of the country than the Senate does.",
+   "media": {
+    "video": "voting booth election",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/1585622/1585622-hd_720_1280_30fps.mp4",
+     "type": "video",
+     "vdur": 21,
+     "credit": "Pexels — Salomé Renard"
+    }
+   }
+  },
+  {
+   "texte": "Is a big majority good for the country, or does it hide how divided Americans still are?",
+   "media": {
+    "video": "crowd american flags",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5924969/5924969-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Sora Shimazaki"
+    }
+   }
+  }
+ ]
+}

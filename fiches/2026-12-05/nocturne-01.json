@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-05-nocturne-01",
+ "compte": "nocturne",
+ "titre": "Les empreintes digitales du koala",
+ "format": "fait étonnant",
+ "angle": "animal improbable ; cold open sur le koala qui piège la police",
+ "mise": "plein",
+ "voix": "remy",
+ "etiquette": "Le saviez-vous ?",
+ "legende": "Un koala pourrait brouiller une scène de crime. Vous en connaissiez, des animaux avec des empreintes ? #animaux #science #saviezvous",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Koala"
+ ],
+ "scenes": [
+  {
+   "texte": "Un koala a des empreintes digitales presque impossibles à distinguer de celles d'un humain, même au microscope.",
+   "media": {
+    "wiki": "Koala",
+    "repli": "koala eucalyptus tree",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/37501817/15887969_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Joolsmagools  ®️"
+    }
+   },
+   "gros": "koala"
+  },
+  {
+   "texte": "Ce n'est pas de la famille : les koalas sont des marsupiaux, et les primates comme nous sont très loin de leur arbre généalogique.",
+   "media": {
+    "video": "koala climbing tree",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/37969268/16111561_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — Joolsmagools  ®️"
+    }
+   }
+  },
+  {
+   "texte": "Les deux espèces ont développé ces petits sillons chacune de leur côté, ce qu'on appelle une évolution convergente.",
+   "media": {
+    "video": "koala climbing tree",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/37701111/15985678_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Joolsmagools  ®️"
+    }
+   }
+  },
+  {
+   "texte": "Pour un koala, ces sillons servent à bien s'accrocher aux branches d'eucalyptus, comme pour nous à saisir les objets.",
+   "media": {
+    "video": "fingerprint macro",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/10617221/10617221-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 23,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Des chercheurs ont même étudié le sujet, en se demandant si les empreintes d'un koala pourraient tromper des enquêteurs.",
+   "media": {
+    "video": "fingerprint macro",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34516347/14624305_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — 정규송 Nui MALAMA"
+    }
+   }
+  },
+  {
+   "texte": "Alors, quel animal aurait pu laisser l'empreinte la plus surprenante sur une scène de crime ?",
+   "media": {
+    "video": "koala sleeping branch",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36133640/15323426_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 22,
+     "credit": "Pexels — Joolsmagools  ®️"
+    }
+   }
+  }
+ ]
+}

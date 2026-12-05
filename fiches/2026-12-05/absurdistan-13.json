@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-05-absurdistan-13",
+ "compte": "absurdistan",
+ "titre": "Une plante cousine du tabac produit un anticancéreux",
+ "format": "fait étonnant",
+ "angle": "ironie de la science, famille des solanacées",
+ "mise": "cadre",
+ "voix": "vivienne",
+ "etiquette": "Science",
+ "legende": "Une cousine du tabac qui fabrique un anticancéreux, l'ironie de la science. Vous l'auriez cru ? #science #cancer #plantes",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Solanaceae",
+  "https://news.google.com/"
+ ],
+ "scenes": [
+  {
+   "texte": "Ironie de la science : selon La Provence, une plante de la famille du tabac peut produire l'un des anticancéreux les plus utilisés.",
+   "media": {
+    "video": "tobacco plant green leaves",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6319583/6319583-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Vanessa Garcia"
+    }
+   }
+  },
+  {
+   "texte": "Cette famille botanique, les solanacées, regroupe aussi la tomate, la pomme de terre et l'aubergine, que l'on mange tous les jours.",
+   "media": {
+    "video": "tomatoes potatoes eggplant market",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7889702/7889702-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — MART  PRODUCTION"
+    }
+   }
+  },
+  {
+   "texte": "Beaucoup de médicaments viennent d'abord de plantes, que des chercheurs étudient pour isoler la molécule utile.",
+   "media": {
+    "wiki": "Pharmacognosy",
+    "repli": "laboratory scientist plants",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8513980/8513980-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Yaroslav Shuraev"
+    }
+   }
+  },
+  {
+   "texte": "Produire une molécule en grande quantité reste un défi, car dans la nature la plante n'en fabrique souvent que de très petites doses.",
+   "media": {
+    "video": "laboratory scientist plants",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8514761/8514761-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — Yaroslav Shuraev"
+    }
+   }
+  },
+  {
+   "texte": "Du coup, l'idée est de faire pousser ces plantes pour récupérer le médicament, plutôt que de le fabriquer entièrement en usine.",
+   "media": {
+    "video": "tobacco plant green leaves",
+    "i": 2,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/4042978/4042978-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Habib Khan"
+    }
+   }
+  },
+  {
+   "texte": "Vous pensiez qu'une plante du tabac pouvait servir à soigner ?",
+   "media": {
+    "video": "tomatoes potatoes eggplant market",
+    "i": 2,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/40897218/17484466_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Christian Werner"
+    }
+   }
+  }
+ ]
+}

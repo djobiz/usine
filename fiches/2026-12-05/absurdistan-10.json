@@ -1,0 +1,98 @@
+{
+ "id": "2026-12-05-absurdistan-10",
+ "compte": "absurdistan",
+ "titre": "Christine Lagarde prend la tête de Davos",
+ "format": "vous vous souvenez de",
+ "angle": "portrait express, FMI puis BCE",
+ "mise": "journal",
+ "voix": "remy",
+ "etiquette": "Éco",
+ "legende": "Christine Lagarde à la tête du Forum de Davos, vous l'aviez deviné ? #lagarde #davos #economie",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Christine_Lagarde",
+  "https://fr.wikipedia.org/wiki/Forum_%C3%A9conomique_mondial",
+  "https://news.google.com/"
+ ],
+ "scenes": [
+  {
+   "texte": "Christine Lagarde a été élue à la tête du Forum économique mondial de Davos, annonce Le Monde ce vendredi 4 décembre.",
+   "media": {
+    "wiki": "Christine Lagarde",
+    "repli": "woman economist speaking conference",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8344233/8344233-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Pavel Danilyuk"
+    }
+   },
+   "gros": "Davos"
+  },
+  {
+   "texte": "Le Forum, fondé en 1971, réunit chaque hiver des dirigeants politiques et économiques dans une station de ski suisse.",
+   "media": {
+    "wiki": "Davos",
+    "repli": "davos switzerland snow town",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/35416883/15005264_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Vladimir Srajber"
+    }
+   },
+   "gros": "1971"
+  },
+  {
+   "texte": "Vous vous souvenez de son parcours ? Elle a été ministre française de l'Économie, puis directrice générale du Fonds monétaire international de 2011 à 2019.",
+   "media": {
+    "video": "international bank building",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35176129/14902750_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Nirjhar Basak"
+    }
+   },
+   "gros": "2011-2019"
+  },
+  {
+   "texte": "Depuis 2019, elle préside la Banque centrale européenne, l'institution qui fixe les taux d'intérêt de la zone euro.",
+   "media": {
+    "wiki": "European Central Bank",
+    "repli": "european central bank frankfurt",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/20665916/20665916-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 4,
+     "credit": "Pexels — Jasmin kaemmerer"
+    }
+   }
+  },
+  {
+   "texte": "Le rendez-vous de Davos est souvent critiqué comme un entre-soi, mais il reste un lieu où se croisent les décideurs du monde entier.",
+   "media": {
+    "video": "davos switzerland snow town",
+    "i": 2,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/29035462/12552637_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Oskar Gross"
+    }
+   }
+  },
+  {
+   "texte": "Selon vous, une économiste est la bonne personne pour diriger ce forum ?",
+   "media": {
+    "video": "european central bank frankfurt",
+    "i": 2,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/31422038/13404045_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Teju"
+    }
+   }
+  }
+ ]
+}

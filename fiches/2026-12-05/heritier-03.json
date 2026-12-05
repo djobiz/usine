@@ -1,0 +1,81 @@
+{
+ "id": "2026-12-05-heritier-03",
+ "compte": "heritier",
+ "titre": "De Gaulle, le dernier soir à Colombey",
+ "format": "dernier jour",
+ "angle": "dernier jour d'un général, une réussite de cartes",
+ "mise": "journal",
+ "voix": "remy",
+ "etiquette": "Les derniers instants",
+ "legende": "Il faisait une réussite quand la douleur l'a saisi. Pour vous, de Gaulle, c'est l'homme du 18 juin ou celui de Colombey ? #degaulle #histoire #france",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Charles_de_Gaulle"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 9 novembre 1970, en fin d'après-midi, le général de Gaulle fait une réussite, une partie de cartes en solitaire, dans sa maison de Colombey-les-Deux-Églises.",
+   "media": {
+    "wiki": "Charles de Gaulle",
+    "repli": "playing cards solitaire table",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/6813638/6813638-hd_1080_1872_30fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — ROMAN ODINTSOV"
+    }
+   },
+   "gros": "1970"
+  },
+  {
+   "texte": "Soudain, il se plaint d'une douleur dans le dos, et quelques minutes plus tard, il meurt d'une rupture d'anévrisme, à 79 ans.",
+   "media": {
+    "video": "old french house evening",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/26834753/12017167_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Andrey Denin"
+    }
+   }
+  },
+  {
+   "texte": "Il avait laissé des consignes très précises pour ses obsèques : une cérémonie simple, dans l'église du village, sans président ni ministre.",
+   "media": {
+    "wiki": "Colombey-les-Deux-Églises",
+    "repli": "french village church",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34403990/14574771_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Magali H."
+    }
+   }
+  },
+  {
+   "texte": "Le 12 novembre, tandis que ses compagnons l'enterrent à Colombey, les chefs d'État du monde entier se réunissent à Notre-Dame de Paris.",
+   "media": {
+    "wiki": "Notre-Dame de Paris",
+    "repli": "notre dame paris cathedral",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/32786342/13975440_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Tatiana Tzviatkova"
+    }
+   }
+  },
+  {
+   "texte": "Pour vous, de Gaulle, c'est l'homme du 18 juin 1940 ou le vieux monsieur de Colombey ?",
+   "media": {
+    "video": "old french house evening",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/14517238/14517238-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Beyza Kaplan"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-05-snack-10",
+ "compte": "snack",
+ "titre": "L'Albatros de Baudelaire",
+ "format": "un poème en une bouchée",
+ "angle": "le poème expliqué par un exemple de bureau",
+ "mise": "journal",
+ "voix": "vivienne",
+ "etiquette": "Littérature",
+ "legende": "Maladroit sur le pont, roi dans le ciel : ça vous rappelle quelqu'un ? #poesie #baudelaire #litterature",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/L'Albatros_(poème)",
+  "https://fr.wikipedia.org/wiki/Charles_Baudelaire"
+ ],
+ "scenes": [
+  {
+   "texte": "Dans Les Fleurs du mal, Baudelaire décrit des marins qui attrapent un albatros, ce grand oiseau des mers, et le posent sur le pont de leur bateau.",
+   "media": {
+    "wiki": "Charles Baudelaire",
+    "repli": "albatross flying ocean",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/7539468/7539468-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Anastasia  Shuraeva"
+    }
+   }
+  },
+  {
+   "texte": "Dans le ciel, il est magnifique, mais sur le pont, il est gauche et honteux, ses grandes ailes blanches traînent comme des avirons.",
+   "media": {
+    "video": "seabird ship deck",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36477440/15468031_1080_1920_50fps.mp4",
+     "type": "video",
+     "vdur": 21,
+     "credit": "Pexels — Sururi Ballıdağ Director"
+    }
+   }
+  },
+  {
+   "texte": "Les marins se moquent de lui, l'un lui met une pipe dans le bec, l'autre imite en boitant l'oiseau qui volait si haut.",
+   "media": {
+    "video": "sailors ship rope sea",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36012648/15270735_1080_1920_50fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Memet Öz"
+    }
+   }
+  },
+  {
+   "texte": "Baudelaire conclut que le poète leur ressemble : prince des nuées sur terre, il est exilé et ridiculisé parmi les hommes.",
+   "media": {
+    "video": "man alone stormy cliff",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/16711031/16711031-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Erik Mclean"
+    }
+   }
+  },
+  {
+   "texte": "Pensez à ce collègue brillant en création qui n'arrive jamais à parler en réunion : en dehors de son élément, il a l'air d'un autre.",
+   "media": {
+    "video": "office meeting nervous man",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7812403/7812403-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Pavel Danilyuk"
+    }
+   }
+  },
+  {
+   "texte": "Où êtes-vous un albatros, et où êtes-vous sur le pont ?",
+   "media": {
+    "video": "albatross flying ocean",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35546521/15059687_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Mauro Morandini"
+    }
+   }
+  }
+ ]
+}

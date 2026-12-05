@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-05-le-fil-03",
+ "compte": "le-fil",
+ "titre": "Questions about a deadly force video in Chicago",
+ "format": "question first",
+ "angle": "question first",
+ "mise": "cadre",
+ "voix": "andrew",
+ "etiquette": "US News",
+ "legende": "New video analysis raises questions about a deadly shooting in Chicago. How should force be judged? #chicago #news #law",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Chicago"
+ ],
+ "scenes": [
+  {
+   "texte": "Can a video change the story of a shooting that has already made national headlines?",
+   "media": {
+    "video": "chicago skyline night",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39481319/16817335_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Airam Dato-on"
+    }
+   }
+  },
+  {
+   "texte": "CNN reports that a new video analysis of a deadly shooting in Chicago adds to questions about how immigration agents justify the use of force.",
+   "media": {
+    "video": "police lights night street",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5450601/5450601-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Gustavo Fring"
+    }
+   }
+  },
+  {
+   "texte": "Federal agents are generally allowed to use deadly force only when they believe someone poses an imminent threat of death or serious injury.",
+   "media": {
+    "video": "law books library",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6101353/6101353-hd_720_1366_30fps.mp4",
+     "type": "video",
+     "vdur": 30,
+     "credit": "Pexels — KATRIN  BOLOVTSOVA"
+    }
+   }
+  },
+  {
+   "texte": "The hard part is that the rule depends on what the agent saw and believed in a few seconds, and video can show a different angle.",
+   "media": {
+    "video": "video camera screen footage",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/32320363/13785523_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Matheus Bertelli"
+    }
+   }
+  },
+  {
+   "texte": "Investigations usually compare the footage with the agents' statements, and those reviews can take months.",
+   "media": {
+    "video": "chicago skyline night",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/30175521/12939254_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 23,
+     "credit": "Pexels — Samar  Kaushal"
+    }
+   }
+  },
+  {
+   "texte": "What would you want to see before deciding whether force was justified?",
+   "media": {
+    "video": "courthouse steps",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35818187/15186896_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 46,
+     "credit": "Pexels — Yousaf Abbasi"
+    }
+   }
+  }
+ ]
+}

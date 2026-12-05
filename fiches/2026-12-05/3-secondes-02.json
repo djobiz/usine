@@ -1,0 +1,95 @@
+{
+ "id": "2026-12-05-3-secondes-02",
+ "compte": "3-secondes",
+ "titre": "Le plus haut barrage du monde",
+ "format": "classement",
+ "angle": "le podium des barrages",
+ "mise": "cadre",
+ "voix": "remy",
+ "etiquette": "Classement",
+ "legende": "Un mur de béton plus haut que la tour Eiffel. Lequel est le plus fou pour vous ? #record #barrage #ingenierie",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Barrage_de_Jinping-I"
+ ],
+ "scenes": [
+  {
+   "texte": "En Chine, un mur de béton de 305 mètres retient un fleuve entier, et il est plus haut que la tour Eiffel.",
+   "media": {
+    "wiki": "Jinping-I Dam",
+    "repli": "huge concrete dam",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/36215585/15357754_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 32,
+     "credit": "Pexels — Maksym  Parovenko"
+    }
+   },
+   "gros": "305 m"
+  },
+  {
+   "texte": "C'est le barrage de Jinping-I, sur le fleuve Yalong, dans la province du Sichuan, le plus haut barrage en service sur Terre.",
+   "media": {
+    "video": "huge dam water",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/27771102/12220396_1080_1920_240fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — ARGA"
+    }
+   }
+  },
+  {
+   "texte": "À côté, le barrage de Nurek, au Tadjikistan, mesure 300 mètres et a longtemps tenu le record du monde.",
+   "media": {
+    "wiki": "Nurek Dam",
+    "repli": "dam mountains water",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/27700827/12208514_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Sarah Choi"
+    }
+   },
+   "gros": "300 m"
+  },
+  {
+   "texte": "Le barrage des Trois-Gorges, lui, n'est pas le plus haut, mais c'est le plus puissant, avec une centrale géante.",
+   "media": {
+    "wiki": "Three Gorges Dam",
+    "repli": "hydroelectric power plant",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/10884417/10884417-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 47,
+     "credit": "Pexels — Diego da Silva"
+    }
+   }
+  },
+  {
+   "texte": "Pour tenir face à des millions de tonnes d'eau, ces murs sont en forme d'arc, et la pression les plaque contre la montagne.",
+   "media": {
+    "video": "huge dam water",
+    "i": 2,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/10315162/10315162-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 30,
+     "credit": "Pexels — Sathyaprabha Rakkimuthu"
+    }
+   }
+  },
+  {
+   "texte": "Seriez-vous capable de marcher en bas, juste devant ce mur ?",
+   "media": {
+    "video": "river canyon mountains",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39286273/16716605_1080_1920_57fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — IRINA"
+    }
+   }
+  }
+ ]
+}

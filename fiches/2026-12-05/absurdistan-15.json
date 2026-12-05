@@ -1,0 +1,95 @@
+{
+ "id": "2026-12-05-absurdistan-15",
+ "compte": "absurdistan",
+ "titre": "Le GIEC bloqué sur son calendrier",
+ "format": "explication simple",
+ "angle": "c'est quoi le GIEC et pourquoi ça bloque",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "Science",
+ "legende": "Au GIEC, le blocage reste total sur le calendrier des rapports. Vous saviez à quoi sert cette instance ? #giec #climat #science",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Groupe_d%27experts_intergouvernemental_sur_l%27%C3%A9volution_du_climat",
+  "https://news.google.com/"
+ ],
+ "scenes": [
+  {
+   "texte": "Selon Le Monde, au GIEC, le blocage reste total sur le calendrier de publication des rapports phares sur le réchauffement climatique.",
+   "media": {
+    "video": "glacier melting arctic",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8678453/8678453-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Nadezhda Moryak"
+    }
+   },
+   "gros": "GIEC"
+  },
+  {
+   "texte": "Le GIEC, c'est le Groupe d'experts intergouvernemental sur l'évolution du climat, créé en 1988 sous l'égide de l'ONU.",
+   "media": {
+    "video": "scientists meeting conference room",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39931085/17038127_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — This And No Internet 25"
+    }
+   },
+   "gros": "1988"
+  },
+  {
+   "texte": "Ses rapports résument ce que dit la recherche scientifique sur le climat, et ce sont les États membres qui valident leur présentation.",
+   "media": {
+    "video": "scientists meeting conference room",
+    "i": 2,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7255750/7255750-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — MART  PRODUCTION"
+    }
+   }
+  },
+  {
+   "texte": "Quand les pays ne s'accordent pas sur le calendrier, cela peut retarder des rapports que les gouvernements utilisent pour préparer leurs décisions.",
+   "media": {
+    "video": "glacier melting arctic",
+    "i": 2,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36134172/15323610_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Efrem  Efre"
+    }
+   }
+  },
+  {
+   "texte": "Le dernier cycle de rapports a été achevé en 2023, et les États discutent maintenant de la suite.",
+   "media": {
+    "video": "climate data charts screen",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/37676204/15972793_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Jakub Zerdzicki"
+    }
+   },
+   "gros": "2023"
+  },
+  {
+   "texte": "Selon vous, les États doivent-ils avoir leur mot à dire sur les rapports de scientifiques ?",
+   "media": {
+    "video": "climate data charts screen",
+    "i": 2,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6931577/6931577-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Mikhail Nilov"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "id": "2026-12-05-absurdistan-02",
+ "compte": "absurdistan",
+ "titre": "Lyon : la grève des TCL avant la Fête des Lumières",
+ "format": "actu du jour",
+ "angle": "grève + origine de la fête en 1852",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "Actu",
+ "legende": "Métros à l'arrêt à Lyon juste avant la Fête des Lumières. Vous y étiez déjà allé ? #lyon #greve #feteDesLumieres",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/F%C3%AAte_des_Lumi%C3%A8res_(Lyon)",
+  "https://news.google.com/"
+ ],
+ "scenes": [
+  {
+   "texte": "Vendredi 4 décembre, une grève massive paralyse les transports en commun lyonnais : métros à l'arrêt et bus supprimés, d'après Actu.fr.",
+   "media": {
+    "video": "subway station empty platform",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34975555/14816092_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 33,
+     "credit": "Pexels — ANUJ TIWARI"
+    }
+   },
+   "gros": "grève TCL"
+  },
+  {
+   "texte": "Le mouvement tombe à quelques jours de la Fête des Lumières, qui attire chaque année des centaines de milliers de visiteurs dans la ville.",
+   "media": {
+    "wiki": "Fête des Lumières",
+    "repli": "lyon city night lights",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/37225430/15769884_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 27,
+     "credit": "Pexels — Tahina Feracho"
+    }
+   }
+  },
+  {
+   "texte": "Pour beaucoup de Lyonnais comme de visiteurs, le métro est le moyen le plus simple de rejoindre le centre et la colline de Fourvière.",
+   "media": {
+    "video": "subway station empty platform",
+    "i": 2,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35412473/15004146_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Orhan Pergel"
+    }
+   }
+  },
+  {
+   "texte": "Cette fête a une origine précise : en 1852, l'inauguration d'une statue de la Vierge sur la colline de Fourvière est repoussée au 8 décembre à cause d'une crue.",
+   "media": {
+    "wiki": "Basilique Notre-Dame de Fourvière",
+    "repli": "lyon hill basilica",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/38605283/16396209_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Efrem  Efre"
+    }
+   },
+   "gros": "1852"
+  },
+  {
+   "texte": "Ce soir-là, les Lyonnais ont posé des bougies à leurs fenêtres, et la tradition des lumignons ne s'est jamais arrêtée depuis.",
+   "media": {
+    "video": "candles on window sill night",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/10833065/10833065-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — Mart Des"
+    }
+   }
+  },
+  {
+   "texte": "Et vous, vous iriez quand même voir les lumières à pied, malgré la grève ?",
+   "media": {
+    "video": "lyon city night lights",
+    "i": 2,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/11390251/11390251-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 60,
+     "credit": "Pexels — Altaf Shah"
+    }
+   }
+  }
+ ]
+}

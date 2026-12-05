@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-05-escalade-10",
+ "compte": "escalade",
+ "titre": "Le prix par personne, expliqué en 20 secondes",
+ "format": "comment ça marche",
+ "angle": "concept expliqué avec exemple chiffré",
+ "mise": "plein",
+ "voix": "remy",
+ "etiquette": "CasaGiga",
+ "legende": "On divise le prix de la maison par le nombre d'invités. Simple, non ? #casagiga #prixparpersonne #astuce",
+ "sources": [
+  "https://casagiga.com"
+ ],
+ "scenes": [
+  {
+   "texte": "Quand on loue une grande maison à plusieurs, le prix de la nuit se divise par le nombre de personnes, et c'est ça qui change tout.",
+   "media": {
+    "casagiga": 434,
+    "i": 2,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/2242/photo-03.webp",
+     "type": "image",
+     "credit": "CasaGiga 434"
+    }
+   }
+  },
+  {
+   "texte": "Prenez un gîte du Jura pour 21 personnes à 26 euros par personne : la maison coûte 546 euros pour la nuit.",
+   "media": {
+    "casagiga": 434,
+    "i": 6,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/2242/photo-07.webp",
+     "type": "image",
+     "credit": "CasaGiga 434"
+    }
+   },
+   "gros": "546 €"
+  },
+  {
+   "texte": "Chaque invité paie donc 26 euros pour dormir, avec une vraie cuisine, un salon et un jardin à disposition.",
+   "media": {
+    "casagiga": 434,
+    "i": 10,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/2242/photo-11.webp",
+     "type": "image",
+     "credit": "CasaGiga 434"
+    }
+   }
+  },
+  {
+   "texte": "Et si vous restez trois nuits, il suffit de multiplier par trois, ce qui donne 78 euros chacun.",
+   "media": {
+    "casagiga": 434,
+    "i": 14,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/2242/photo-15.webp",
+     "type": "image",
+     "credit": "CasaGiga 434"
+    }
+   },
+   "gros": "78 €"
+  },
+  {
+   "texte": "Vous aviez déjà fait ce calcul pour votre dernier week-end à plusieurs ?",
+   "media": {
+    "casagiga": 434,
+    "i": 17,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/2242/photo-18.webp",
+     "type": "image",
+     "credit": "CasaGiga 434"
+    }
+   }
+  }
+ ]
+}

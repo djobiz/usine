@@ -1,0 +1,94 @@
+{
+ "id": "2026-12-05-snack-14",
+ "compte": "snack",
+ "titre": "Cyrano et son panache",
+ "format": "un livre en une bouchée",
+ "angle": "l'amour par procuration, exemple d'un SMS",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "Littérature",
+ "legende": "Il écrit les plus belles lettres, mais c'est un autre qui signe : vous connaissiez la fin ? #cyrano #litterature #theatre",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Cyrano_de_Bergerac_(Rostand)",
+  "https://fr.wikipedia.org/wiki/Edmond_Rostand"
+ ],
+ "scenes": [
+  {
+   "texte": "Cyrano est un poète à l'épée aussi rapide que sa plume, mais il a un très grand nez, et il n'ose pas avouer son amour à sa cousine Roxane.",
+   "media": {
+    "wiki": "Cyrano de Bergerac",
+    "repli": "sword fencing duel candle",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/6536898/6536898-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   }
+  },
+  {
+   "texte": "Roxane est amoureuse du beau Christian, qui est timide et sans esprit, alors Cyrano lui prête ses mots pour séduire sa cousine.",
+   "media": {
+    "video": "love letter handwriting candle",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34680752/14699704_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 41,
+     "credit": "Pexels — Fahdah Abdulaziz"
+    }
+   }
+  },
+  {
+   "texte": "Pensez à un ami qui vous demande de rédiger le SMS pour lui, parce qu'il n'ose pas, alors que vous êtes secrètement amoureux de la même personne.",
+   "media": {
+    "video": "man texting phone night",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7815137/7815137-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — George Pak"
+    }
+   },
+   "gros": "1897"
+  },
+  {
+   "texte": "Christian meurt à la guerre, Roxane entre au couvent, et pendant 14 ans Cyrano vient la voir chaque semaine sans rien dire.",
+   "media": {
+    "video": "old monastery garden autumn leaves",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/29175471/12598538_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Alyona Nagel"
+    }
+   },
+   "gros": "14 ans"
+  },
+  {
+   "texte": "Un soir, blessé à la tête, il lui lit la dernière lettre, et Roxane reconnaît enfin sa voix : c'était lui depuis le début.",
+   "media": {
+    "wiki": "Edmond Rostand",
+    "repli": "theatre stage curtain",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/27395048/12133667_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — WeStarMoney  Rec"
+    }
+   }
+  },
+  {
+   "texte": "Et vous, vous diriez la vérité tout de suite, ou vous attendriez 14 ans ?",
+   "media": {
+    "video": "love letter handwriting candle",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7612468/7612468-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — alleksana"
+    }
+   }
+  }
+ ]
+}

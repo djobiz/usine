@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-05-joba-08",
+ "compte": "joba",
+ "titre": "La première entreprise cotée en Bourse",
+ "format": "histoire de la bourse",
+ "angle": "l'invention de l'action",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "Bourse",
+ "legende": "Depuis 1602, on peut devenir propriétaire d'un petit bout d'une entreprise. Ça a commencé à Amsterdam. #bourse #actions #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Compagnie_n%C3%A9erlandaise_des_Indes_orientales"
+ ],
+ "scenes": [
+  {
+   "texte": "En 1602, à Amsterdam, des gens font la queue pour acheter des parts d'une société qui envoie des navires chercher des épices en Asie.",
+   "media": {
+    "wiki": "Dutch East India Company",
+    "repli": "amsterdam old harbor ships",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/18871180/18871180-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — Patrick Jaksic"
+    }
+   },
+   "gros": "1602"
+  },
+  {
+   "texte": "Elle s'appelle la Compagnie néerlandaise des Indes orientales, et c'est l'une des premières à vendre des actions au grand public.",
+   "media": {
+    "video": "old sailing ship harbor",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39332906/16738113_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Teju"
+    }
+   }
+  },
+  {
+   "texte": "Le principe est neuf, car un voyage coûte très cher et peut finir au fond de l'eau, alors on partage le risque entre beaucoup d'investisseurs.",
+   "media": {
+    "video": "old sailing ship ocean storm",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/19842311/19842311-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Ahmet Bolu"
+    }
+   }
+  },
+  {
+   "texte": "Les actions peuvent être revendues à quelqu'un d'autre, et c'est ce qui crée la bourse d'Amsterdam.",
+   "media": {
+    "video": "stock exchange trading floor",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38431825/16320066_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Zulfugar Karimov"
+    }
+   }
+  },
+  {
+   "texte": "La compagnie a duré près de deux siècles, jusqu'en 1799, et reste l'un des plus grands noms de l'histoire du commerce.",
+   "media": {
+    "video": "old sailing ship harbor",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36575613/15507259_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 21,
+     "credit": "Pexels — Joolsmagools  ®️"
+    }
+   }
+  },
+  {
+   "texte": "Aujourd'hui, vous pouvez acheter une action en deux clics. Et vous, vous en avez déjà acheté ?",
+   "media": {
+    "video": "smartphone trading app hand",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7579667/7579667-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   }
+  }
+ ]
+}

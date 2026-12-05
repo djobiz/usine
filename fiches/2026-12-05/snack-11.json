@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-05-snack-11",
+ "compte": "snack",
+ "titre": "Achille et la tortue",
+ "format": "idée de philo",
+ "angle": "paradoxe, expliqué avec un bus",
+ "mise": "cadre",
+ "voix": "remy",
+ "etiquette": "Philosophie",
+ "legende": "Achille ne rattrape jamais la tortue : où est l'erreur ? #philosophie #paradoxe #maths",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Paradoxes_de_Zénon"
+ ],
+ "scenes": [
+  {
+   "texte": "Le philosophe grec Zénon d'Élée prétend qu'Achille, le plus rapide des hommes, ne rattrapera jamais une tortue, pourvu qu'on lui laisse un peu d'avance.",
+   "media": {
+    "wiki": "Zeno of Elea",
+    "repli": "tortoise walking grass",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/29666467/12761540_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Alvin David"
+    }
+   }
+  },
+  {
+   "texte": "Son raisonnement est le suivant : pendant qu'Achille court jusqu'à l'endroit où était la tortue, elle a avancé un petit peu.",
+   "media": {
+    "video": "runner track sprint",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/31229039/13338735_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 44,
+     "credit": "Pexels — Mharee Lynn Eulanda Guillena"
+    }
+   }
+  },
+  {
+   "texte": "Quand il arrive à ce nouvel endroit, elle a encore avancé, et ainsi de suite, à l'infini, avec toujours un petit écart à combler.",
+   "media": {
+    "video": "tortoise walking grass",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/32419310/13828593_1080_1920_50fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Zeynep Gül Ceylan"
+    }
+   }
+  },
+  {
+   "texte": "C'est un peu comme courir après un bus qui démarre : chaque fois que vous arrivez à l'arrêt, il est déjà à quelques mètres de plus.",
+   "media": {
+    "video": "man running after bus",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34185697/14491098_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Trishik Bose"
+    }
+   }
+  },
+  {
+   "texte": "Pourtant, dans la vie, vous le rattrapez, et pendant des siècles les mathématiciens ont cherché à expliquer pourquoi.",
+   "media": {
+    "video": "math equations blackboard",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6272048/6272048-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — kaboompics"
+    }
+   }
+  },
+  {
+   "texte": "La réponse vient d'une somme infinie qui peut tout de même donner un résultat fini. Vous l'auriez trouvée tout seul ?",
+   "media": {
+    "video": "runner track sprint",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/37264421/15786523_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Official Amit"
+    }
+   }
+  }
+ ]
+}

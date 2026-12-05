@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-05-heritier-10",
+ "compte": "heritier",
+ "titre": "Houdini, la dernière nuit d'Halloween",
+ "format": "dernière nuit",
+ "angle": "le grand évadé et un message promis d'outre-tombe",
+ "mise": "journal",
+ "voix": "remy",
+ "etiquette": "Les derniers instants",
+ "legende": "Il avait promis d'envoyer un message depuis l'au-delà, et sa femme a attendu dix ans. Vous croyez qu'il a réussi ? #houdini #halloween #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Harry_Houdini"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 31 octobre 1926, soir d'Halloween, Harry Houdini meurt dans un hôpital de Détroit, à 52 ans.",
+   "media": {
+    "wiki": "Harry Houdini",
+    "repli": "magician stage vintage",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/6259138/6259138-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   },
+   "gros": "1926"
+  },
+  {
+   "texte": "Le grand évadé, qui sortait de coffres cadenassés jetés sous l'eau, est vaincu par une simple péritonite, due à une appendicite.",
+   "media": {
+    "video": "water chains escape",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/10608295/10608295-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Ron Lach"
+    }
+   }
+  },
+  {
+   "texte": "Quelques jours plus tôt, à Montréal, un étudiant lui avait donné des coups de poing dans le ventre, et on a longtemps cru que c'était la cause.",
+   "media": {
+    "wiki": "Montreal",
+    "repli": "montreal old street",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/38675250/16428269_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 48,
+     "credit": "Pexels — Matthew Padilla"
+    }
+   }
+  },
+  {
+   "texte": "Il avait pourtant joué sur scène à Détroit avec la fièvre, avant d'être emmené à l'hôpital, où il est mort quelques jours plus tard.",
+   "media": {
+    "video": "theater stage curtain",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/10507430/10507430-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 28,
+     "credit": "Pexels — Ron Lach"
+    }
+   }
+  },
+  {
+   "texte": "Avant de mourir, il avait promis à sa femme Bess de lui envoyer un message de l'au-delà, et elle a organisé des séances de spiritisme chaque 31 octobre pendant dix ans.",
+   "media": {
+    "video": "candle seance dark",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7265713/7265713-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Pavel Danilyuk"
+    }
+   }
+  },
+  {
+   "texte": "Selon vous, a-t-il réussi à lui envoyer ce message, ou était-ce son dernier tour de magie ?",
+   "media": {
+    "video": "candle seance dark",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7265714/7265714-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — Pavel Danilyuk"
+    }
+   }
+  }
+ ]
+}

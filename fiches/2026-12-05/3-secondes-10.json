@@ -1,0 +1,95 @@
+{
+ "id": "2026-12-05-3-secondes-10",
+ "compte": "3-secondes",
+ "titre": "Le plus vieux livre imprimé du monde",
+ "format": "découverte d'archive",
+ "angle": "un livre caché pendant des siècles",
+ "mise": "journal",
+ "voix": "remy",
+ "etiquette": "Record",
+ "legende": "Un livre imprimé 600 ans avant Gutenberg. Il était caché dans une grotte fermée. #histoire #livre #chine",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Sûtra_du_Diamant"
+ ],
+ "scenes": [
+  {
+   "texte": "Le plus vieux livre imprimé daté, le Sûtra du Diamant, date de l'an 868, soit près de 600 ans avant Gutenberg.",
+   "media": {
+    "wiki": "Diamond Sutra",
+    "repli": "ancient chinese scroll",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/27613481/12185879_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Şeyma  Gül"
+    }
+   },
+   "gros": "868"
+  },
+  {
+   "texte": "C'est un rouleau de 5 mètres de long, fait de 7 feuilles de papier collées, imprimées avec des planches de bois gravées.",
+   "media": {
+    "video": "ancient scroll paper",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5986566/5986566-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — cottonbro studio"
+    }
+   },
+   "gros": "5 m"
+  },
+  {
+   "texte": "Il a été trouvé en 1900 dans les grottes de Mogao, près de Dunhuang, en Chine, murées pendant des siècles avec 40 000 documents.",
+   "media": {
+    "wiki": "Mogao Caves",
+    "repli": "chinese cave temple desert",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/36402986/15437076_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — ÀniL"
+    }
+   },
+   "gros": "1900"
+  },
+  {
+   "texte": "Un moine, Wang Yuanlu, a découvert la cache par hasard, et un explorateur britannique l'a achetée pour une somme dérisoire.",
+   "media": {
+    "video": "desert cave entrance",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39626904/16891932_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 44,
+     "credit": "Pexels — Onur Polat"
+    }
+   }
+  },
+  {
+   "texte": "Le rouleau est aujourd'hui à la British Library, à Londres, et on peut en voir une version numérique.",
+   "media": {
+    "wiki": "British Library",
+    "repli": "library london",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/37850535/16056415_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Eduardo Lopez Aleman"
+    }
+   }
+  },
+  {
+   "texte": "Un livre qui a survécu 1 100 ans, qui dit que le papier ne dure jamais ?",
+   "media": {
+    "video": "ancient scroll paper",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35928408/15242776_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 42,
+     "credit": "Pexels — ivi nnnnnn"
+    }
+   }
+  }
+ ]
+}

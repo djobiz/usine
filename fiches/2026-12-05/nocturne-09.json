@@ -1,0 +1,90 @@
+{
+ "id": "2026-12-05-nocturne-09",
+ "compte": "nocturne",
+ "titre": "Le chocolat fondu qui a inventé le micro-ondes",
+ "format": "invention par hasard",
+ "angle": "invention ; cold open sur la barre chocolatée",
+ "mise": "journal",
+ "voix": "remy",
+ "etiquette": "Une invention née par hasard",
+ "legende": "Une barre chocolatée fondue dans une poche a changé nos cuisines. Vous l'utilisez tous les jours ? #invention #microondes #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Percy_Spencer"
+ ],
+ "scenes": [
+  {
+   "texte": "En 1945, un ingénieur américain a senti une barre chocolatée fondre dans sa poche, alors qu'il travaillait près d'un appareil radar.",
+   "media": {
+    "wiki": "Percy Spencer",
+    "repli": "radar vintage laboratory",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/10276362/10276362-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — Ron Lach"
+    }
+   },
+   "gros": "1945"
+  },
+  {
+   "texte": "Il s'appelait Percy Spencer, il travaillait pour l'entreprise Raytheon, et il testait des magnétrons, des tubes qui produisent des micro-ondes.",
+   "media": {
+    "video": "vintage laboratory engineer",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8666764/8666764-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Intrigué, il a placé du maïs devant le tube, et les grains ont éclaté en pop-corn, puis il a essayé avec un œuf, qui a explosé.",
+   "media": {
+    "video": "popcorn popping",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7438480/7438480-hd_1080_1872_30fps.mp4",
+     "type": "video",
+     "vdur": 21,
+     "credit": "Pexels — ROMAN ODINTSOV"
+    }
+   }
+  },
+  {
+   "texte": "Il avait compris que ces ondes pouvaient chauffer les aliments de l'intérieur, en agitant les molécules d'eau.",
+   "media": {
+    "video": "water boiling closeup",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34355146/14554556_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Evgenij Mikhailov"
+    }
+   }
+  },
+  {
+   "texte": "En 1947, la société a vendu le premier four à micro-ondes, qui mesurait environ 1,80 mètre et pesait plus de 300 kilos.",
+   "media": {
+    "video": "vintage kitchen 1950s",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/28514868/12405186_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Amar  Preciado"
+    }
+   }
+  },
+  {
+   "texte": "Quelle invention du quotidien pensez-vous être née d'une erreur ?",
+   "media": {
+    "video": "microwave oven kitchen",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/9473240/9473240-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Liliana Drew"
+    }
+   }
+  }
+ ]
+}

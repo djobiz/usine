@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-05-heritier-07",
+ "compte": "heritier",
+ "titre": "Gagarine, 108 minutes autour de la Terre",
+ "format": "premier jour",
+ "angle": "premier homme dans l'espace, minute par minute",
+ "mise": "journal",
+ "voix": "vivienne",
+ "etiquette": "Le premier jour",
+ "legende": "108 minutes ont suffi pour changer l'histoire. Auriez-vous osé monter dans cette fusée ? #gagarine #espace #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Youri_Gagarine"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 12 avril 1961, à 27 ans, Youri Gagarine devient le premier être humain à voyager dans l'espace.",
+   "media": {
+    "wiki": "Yuri Gagarin",
+    "repli": "rocket launch night",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/29266990/12625121_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Rohan Gamit"
+    }
+   },
+   "gros": "1961"
+  },
+  {
+   "texte": "Il décolle de Baïkonour à bord de la capsule Vostok 1, et il ne fait qu'un seul tour de la Terre.",
+   "media": {
+    "wiki": "Vostok 1",
+    "repli": "rocket launch smoke",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/19661436/19661436-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Andrey Denin"
+    }
+   }
+  },
+  {
+   "texte": "Le vol dure 108 minutes, et Gagarine revient en parachute, éjecté de sa capsule quelques kilomètres avant le sol.",
+   "media": {
+    "video": "parachute sky descent",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/32187305/13726002_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Muhammed siyad"
+    }
+   }
+  },
+  {
+   "texte": "Dans l'espace, il aurait dit que la Terre est bleue, et que, vue d'en haut, elle est merveilleuse.",
+   "media": {
+    "video": "earth from space blue",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38845657/16516363_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Beyza Emişen"
+    }
+   }
+  },
+  {
+   "texte": "Moscou le fête avec une immense parade sur la place Rouge, et il devient en quelques jours le héros le plus célèbre du monde.",
+   "media": {
+    "wiki": "Red Square",
+    "repli": "red square moscow crowd",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/37789252/16029323_1080_1920_50fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — Arseniy Kulik"
+    }
+   }
+  },
+  {
+   "texte": "Auriez-vous osé monter dans cette petite capsule, sans savoir si vous reviendriez ?",
+   "media": {
+    "video": "earth from space blue",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34568849/14646376_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Ne Hayaldesin"
+    }
+   }
+  }
+ ]
+}

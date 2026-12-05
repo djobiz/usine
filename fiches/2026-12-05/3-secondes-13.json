@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-05-3-secondes-13",
+ "compte": "3-secondes",
+ "titre": "Quiz : la montagne la plus haute, vue d'en bas",
+ "format": "jeu interactif",
+ "angle": "la réponse qui surprend",
+ "mise": "plein",
+ "voix": "remy",
+ "etiquette": "Quiz",
+ "legende": "Pas l'Everest ! Mesurée depuis sa base, une autre montagne est plus haute. Laquelle ? #quiz #montagne #jeu",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Mauna_Kea"
+ ],
+ "scenes": [
+  {
+   "texte": "Voici un jeu pour vous : si on mesure depuis sa base, sous l'océan, quelle est la montagne la plus haute du monde ?",
+   "media": {
+    "video": "tall mountain peak",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39712616/16932363_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 48,
+     "credit": "Pexels — Onur Polat"
+    }
+   },
+   "gros": "Quiz"
+  },
+  {
+   "texte": "C'est le Mauna Kea, à Hawaï, qui mesure environ 10 210 mètres de sa base au sommet, mais dont 4 207 mètres seulement dépassent de l'eau.",
+   "media": {
+    "wiki": "Mauna Kea",
+    "repli": "mauna kea summit",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/32693346/13938106_1080_1918_30fps.mp4",
+     "type": "video",
+     "vdur": 33,
+     "credit": "Pexels — Alex Chasiguano"
+    }
+   },
+   "gros": "10 210 m"
+  },
+  {
+   "texte": "L'Everest, lui, culmine à 8 849 mètres au-dessus de la mer, c'est le plus haut sommet, mais sa base est déjà très haute.",
+   "media": {
+    "wiki": "Mount Everest",
+    "repli": "mount everest summit",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34649241/14685933_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 21,
+     "credit": "Pexels — Mohammed Irfu"
+    }
+   },
+   "gros": "8 849 m"
+  },
+  {
+   "texte": "Au sommet du Mauna Kea, des télescopes profitent d'un ciel parmi les plus clairs de la planète.",
+   "media": {
+    "video": "telescope observatory mountain",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/18308550/18308550-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 60,
+     "credit": "Pexels — Matthias Groeneveld"
+    }
+   }
+  },
+  {
+   "texte": "Vous aviez trouvé du premier coup ?",
+   "media": {
+    "video": "tall mountain peak",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/32486345/13853119_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 31,
+     "credit": "Pexels — Ahmet Mert"
+    }
+   }
+  }
+ ],
+ "quiz": {
+  "question": "Mesurée depuis sa base, quelle est la montagne la plus haute ?",
+  "choix": [
+   "L'Everest",
+   "Le Mauna Kea",
+   "Le K2"
+  ],
+  "bonne": 1,
+  "chrono": 5,
+  "chrono_apres": 0
+ }
+}

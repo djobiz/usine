@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-05-mars-14",
+ "compte": "mars",
+ "titre": "Les faux carnets d'Hitler",
+ "format": "arnaque démontée",
+ "angle": "la presse allemande piégée en 1983",
+ "mise": "journal",
+ "voix": "remy",
+ "etiquette": "Arnaque vraie",
+ "legende": "Un magazine a payé des millions pour de faux carnets d'Hitler, et personne n'a vérifié. Pourquoi ? #hitlerdiaries #faux #histoirevraie",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Faux_carnets_d%27Hitler"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 25 avril 1983, le magazine allemand Stern annonce en conférence de presse qu'il détient les journaux intimes secrets d'Adolf Hitler.",
+   "gros": "1983",
+   "media": {
+    "wiki": "Stern (magazine)",
+    "repli": "press conference journalists",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/35701014/15130669_1080_1620_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Airam Dato-on"
+    }
+   }
+  },
+  {
+   "texte": "Le journaliste Gerd Heidemann avait acheté une soixantaine de carnets à un homme qui disait les tenir d'un officier, et le magazine avait versé plus de 9 millions de marks.",
+   "media": {
+    "video": "old notebooks diary",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/20380665/20380665-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Sara mazin"
+    }
+   }
+  },
+  {
+   "texte": "Même un historien célèbre, Hugh Trevor-Roper, les déclare authentiques avant de se rétracter peu après.",
+   "media": {
+    "video": "historian old books desk",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7977563/7977563-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  },
+  {
+   "texte": "Les analystes découvrent vite que le papier et la colle utilisés n'existaient pas encore à l'époque de la guerre.",
+   "gros": "Faux",
+   "media": {
+    "video": "forensic laboratory paper",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/3831742/3831742-hd_720_1366_50fps.mp4",
+     "type": "video",
+     "vdur": 26,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Le vrai auteur était un faussaire, Konrad Kujau, et il est condamné avec Heidemann à plus de 4 ans de prison en 1985.",
+   "gros": "1985",
+   "media": {
+    "video": "courtroom wooden judge",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5637306/5637306-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Sora Shimazaki"
+    }
+   }
+  },
+  {
+   "texte": "La question qui reste, c'est de savoir pourquoi autant de gens voulaient y croire, et vous, qu'en pensez-vous ?",
+   "media": {
+    "video": "old notebooks diary",
+    "i": 2,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/28452229/12387502_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Muhtelifane"
+    }
+   }
+  }
+ ]
+}

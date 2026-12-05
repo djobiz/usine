@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-05-heritier-02",
+ "compte": "heritier",
+ "titre": "Lennon, le dernier jour à New York",
+ "format": "dernier jour",
+ "angle": "cold open sur l'autographe signé à son futur meurtrier",
+ "mise": "journal",
+ "voix": "vivienne",
+ "etiquette": "Les derniers instants",
+ "legende": "Il a signé un autographe à celui qui allait le tuer quelques heures plus tard. Quelle chanson de Lennon vous suit depuis toujours ? #lennon #beatles #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/John_Lennon"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 8 décembre 1980, John Lennon signe un autographe sur un album pour un homme qui l'attend devant chez lui, et cet homme s'appelle Mark Chapman.",
+   "media": {
+    "wiki": "John Lennon",
+    "repli": "new york winter street",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/35262334/14939040_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Thakor Kaushik"
+    }
+   },
+   "gros": "1980"
+  },
+  {
+   "texte": "Il passe ensuite l'après-midi en studio, au Record Plant, pour travailler sur un morceau de Yoko Ono, comme n'importe quel jour de travail.",
+   "media": {
+    "video": "recording studio mixing console",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8134920/8134920-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — ANTONI SHKRABA production"
+    }
+   }
+  },
+  {
+   "texte": "Vers 22 h 50, en rentrant avec elle, il est touché de plusieurs coups de feu à l'entrée du Dakota, son immeuble de Central Park, et il meurt peu après à l'hôpital.",
+   "media": {
+    "wiki": "Dakota (building)",
+    "repli": "new york apartment building night",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/36205993/15353607_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Ben Prater"
+    }
+   }
+  },
+  {
+   "texte": "Il avait 40 ans, et son disque Double Fantasy, son premier depuis cinq ans, était sorti trois semaines plus tôt.",
+   "media": {
+    "video": "recording studio mixing console",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/12330889/12330889-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — utopia 36"
+    }
+   }
+  },
+  {
+   "texte": "Quelques jours plus tard, des milliers de personnes se réunissent à Central Park pour lui rendre hommage dans le silence.",
+   "media": {
+    "video": "central park autumn",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35193378/14909539_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Edvinas Jakunskas"
+    }
+   }
+  },
+  {
+   "texte": "Quelle chanson des Beatles ou de Lennon vous a suivi toute votre vie ?",
+   "media": {
+    "video": "vinyl record player",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/16453329/16453329-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 60,
+     "credit": "Pexels — Jonathan Cooper"
+    }
+   }
+  }
+ ]
+}

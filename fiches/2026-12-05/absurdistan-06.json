@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-05-absurdistan-06",
+ "compte": "absurdistan",
+ "titre": "La chasse à la flotte fantôme russe",
+ "format": "explication simple",
+ "angle": "c'est quoi la flotte fantôme",
+ "mise": "cadre",
+ "voix": "remy",
+ "etiquette": "Expliqué",
+ "legende": "Les Européens veulent intercepter les navires de la flotte fantôme russe. Vous saviez ce que c'était ? #flottefantome #russie #ukraine",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Flotte_fant%C3%B4me_russe",
+  "https://news.google.com/"
+ ],
+ "scenes": [
+  {
+   "texte": "« Nous allons intercepter ces navires » : selon Les Echos, les Européens intensifient la chasse contre la flotte fantôme russe.",
+   "media": {
+    "video": "oil tanker at sea",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/26329253/11948323_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Thiago  Matos"
+    }
+   },
+   "gros": "flotte fantôme"
+  },
+  {
+   "texte": "Cette flotte, ce sont des pétroliers, souvent anciens, qui servent à vendre le pétrole russe malgré les sanctions européennes.",
+   "media": {
+    "video": "oil tanker at sea",
+    "i": 2,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36892805/15628676_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Sururi Ballıdağ Director"
+    }
+   }
+  },
+  {
+   "texte": "Ils changent souvent de propriétaire et naviguent sous des drapeaux d'autres pays, ce qui rend leur suivi plus difficile.",
+   "media": {
+    "video": "ship flag cargo harbor",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/37651562/15960450_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 46,
+     "credit": "Pexels — Zeynep Coşkun"
+    }
+   }
+  },
+  {
+   "texte": "Intercepter un navire en mer est délicat, car le droit de la mer protège la liberté de circulation en dehors des eaux territoriales.",
+   "media": {
+    "video": "coast guard boat sea",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/32336067/13794185_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 40,
+     "credit": "Pexels — Betül  Taşdemir"
+    }
+   }
+  },
+  {
+   "texte": "Vendredi 4 décembre, les capitales européennes ont aussi dénoncé une manœuvre de Moscou dans les négociations sur l'Ukraine.",
+   "media": {
+    "video": "kremlin moscow",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/20406993/20406993-hd_614_1366_30fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — Galiya Tenisheva"
+    }
+   }
+  },
+  {
+   "texte": "À votre avis, arrêter ces navires peut vraiment changer le cours de la guerre ?",
+   "media": {
+    "video": "ship flag cargo harbor",
+    "i": 2,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39448930/16800371_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 22,
+     "credit": "Pexels — Sümerya Sümer"
+    }
+   }
+  }
+ ]
+}

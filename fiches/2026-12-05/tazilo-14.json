@@ -1,0 +1,65 @@
+{
+ "id": "2026-12-05-tazilo-14",
+ "compte": "tazilo",
+ "titre": "The Zimmermann Telegram",
+ "format": "spy story",
+ "angle": "spy story",
+ "mise": "plein",
+ "voix": "andrew",
+ "etiquette": "Spies",
+ "legende": "One secret message pulled America into World War I. Would you have believed it? #history #ww1 #spies",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Zimmermann_Telegram"
+ ],
+ "scenes": [
+  {
+   "texte": "In January 1917, British codebreakers read a secret German telegram that offered Mexico a deal to attack the United States.",
+   "media": {
+    "wiki": "Zimmermann Telegram",
+    "repli": "old telegram paper secret"
+   },
+   "gros": "1917"
+  },
+  {
+   "texte": "The telegram came from the German foreign minister, Arthur Zimmermann, and it was sent in a secret code.",
+   "media": {
+    "wiki": "Arthur Zimmermann",
+    "repli": "german diplomat 1910s"
+   }
+  },
+  {
+   "texte": "A team in the Admiralty known as Room 40 had broken that code, and they had to hide how they got the message.",
+   "media": {
+    "video": "old codebreaker desk typewriter"
+   }
+  },
+  {
+   "texte": "The Germans promised Mexico its lost lands in Texas, New Mexico, and Arizona if it joined the war.",
+   "media": {
+    "video": "map old texas arizona",
+    "i": 1
+   }
+  },
+  {
+   "texte": "When the news reached American newspapers in March, the public was furious, and even Zimmermann admitted that it was real.",
+   "media": {
+    "video": "vintage newspaper printing press"
+   }
+  },
+  {
+   "texte": "On April 6, 1917, the United States declared war on Germany, and the war changed for good.",
+   "media": {
+    "wiki": "American entry into World War I",
+    "repli": "world war 1 soldiers marching"
+   },
+   "gros": "April 6"
+  },
+  {
+   "texte": "Can one single message really change the course of a war?",
+   "media": {
+    "video": "old telegraph machine",
+    "i": 1
+   }
+  }
+ ]
+}

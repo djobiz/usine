@@ -1,0 +1,106 @@
+{
+ "id": "2026-12-05-tazilo-10",
+ "compte": "tazilo",
+ "titre": "The lost colony of Roanoke",
+ "format": "unsolved mystery",
+ "angle": "unsolved mystery",
+ "mise": "journal",
+ "voix": "andrew",
+ "etiquette": "Mystery",
+ "legende": "Over 100 settlers vanished, and all they left was one word carved in a post. What happened to them? #history #roanoke #mystery",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Roanoke_Colony"
+ ],
+ "scenes": [
+  {
+   "texte": "When a ship returned to Roanoke Island in 1590, the village was empty, and the only clue was a word carved into a post.",
+   "media": {
+    "wiki": "Roanoke Colony",
+    "repli": "abandoned wooden houses forest",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34776133/14743337_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Alexey Chudin"
+    }
+   },
+   "gros": "1590"
+  },
+  {
+   "texte": "The word was CROATOAN, and it was the name of a nearby island and of a Native American group.",
+   "media": {
+    "video": "carved wooden post",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34929892/14795739_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 26,
+     "credit": "Pexels — Alla Zelcer"
+    }
+   }
+  },
+  {
+   "texte": "The settlers had arrived in 1587, led by John White, and they were about 115 men, women, and children.",
+   "media": {
+    "wiki": "John White (colonist)",
+    "repli": "old sailing ship ocean",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39332558/16737896_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Teju"
+    }
+   }
+  },
+  {
+   "texte": "White sailed back to England for supplies, but a war with Spain kept him from returning for three long years.",
+   "media": {
+    "video": "stormy sea ship",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/14041722/14041722-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Ferhat  Kocakaya"
+    }
+   }
+  },
+  {
+   "texte": "He found no sign of a struggle and no cross, which was the signal they had agreed on in case of danger.",
+   "media": {
+    "video": "old forest path fog",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35035013/14840903_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Daniel Maurício Bertoli"
+    }
+   }
+  },
+  {
+   "texte": "Some historians think the settlers joined local tribes, but nobody has proved it, and the colony is still a mystery.",
+   "media": {
+    "wiki": "Roanoke Colony",
+    "repli": "island beach marsh sunrise",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/16176904/16176904-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 38,
+     "credit": "Pexels — Matthias Groeneveld"
+    }
+   }
+  },
+  {
+   "texte": "If you were in that colony, where would you have gone?",
+   "media": {
+    "video": "lone tree beach",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/14520517/14520517-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Peggy Anke"
+    }
+   }
+  }
+ ]
+}

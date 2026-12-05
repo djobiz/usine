@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-05-snack-07",
+ "compte": "snack",
+ "titre": "Sartre et le garçon de café",
+ "format": "idée de philo",
+ "angle": "un métier joué comme un rôle",
+ "mise": "cadre",
+ "voix": "vivienne",
+ "etiquette": "Philosophie",
+ "legende": "Jouer un rôle toute la journée, c'est de la mauvaise foi ? #philosophie #sartre #culture",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Mauvaise_foi_(philosophie)",
+  "https://fr.wikipedia.org/wiki/Jean-Paul_Sartre"
+ ],
+ "scenes": [
+  {
+   "texte": "Dans L'Être et le Néant, en 1943, Sartre décrit un garçon de café qui se déplace avec des gestes trop précis, trop rapides, un peu trop appliqués.",
+   "media": {
+    "wiki": "Jean-Paul Sartre",
+    "repli": "cafe waiter tray serving",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39625180/16891151_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Ebahir"
+    }
+   }
+  },
+  {
+   "texte": "Il joue à être garçon de café, comme un acteur, et Sartre dit qu'il se cache ainsi sa liberté de faire autre chose.",
+   "media": {
+    "video": "waiter serving coffee cafe",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6816195/6816195-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Yan Krukau"
+    }
+   },
+   "gros": "1943"
+  },
+  {
+   "texte": "Ce que Sartre appelle la mauvaise foi, c'est de se raconter qu'on ne peut pas faire autrement, alors qu'on le pourrait.",
+   "media": {
+    "video": "man office desk tired",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6614775/6614775-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 25,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   }
+  },
+  {
+   "texte": "Pensez au collègue qui dit toujours : moi, je suis comme ça, on ne me changera pas, ou à vous quand vous dites : je n'ai pas le choix.",
+   "media": {
+    "video": "people office meeting talking",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7491320/7491320-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  },
+  {
+   "texte": "La liberté fait peur, parce que si on peut changer, alors on est responsable de ne pas l'avoir fait.",
+   "media": {
+    "video": "open door light hallway",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/29513615/12704007_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 26,
+     "credit": "Pexels — Lydia Griva"
+    }
+   }
+  },
+  {
+   "texte": "Quelle phrase du type je n'ai pas le choix vous répétez trop souvent ?",
+   "media": {
+    "video": "waiter serving coffee cafe",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/32521304/13868214_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Alberto Escalona"
+    }
+   }
+  }
+ ]
+}

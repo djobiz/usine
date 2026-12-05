@@ -1,0 +1,94 @@
+{
+ "id": "2026-12-05-absurdistan-08",
+ "compte": "absurdistan",
+ "titre": "Le zellige, une affaire entre l'Algérie et le Maroc",
+ "format": "explication simple",
+ "angle": "patrimoine immatériel Unesco",
+ "mise": "journal",
+ "voix": "remy",
+ "etiquette": "Culture",
+ "legende": "Le zellige entre à l'Unesco et fâche l'Algérie et le Maroc. Vous en avez déjà vu en vrai ? #zellige #unesco #maroc",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Zellige",
+  "https://news.google.com/"
+ ],
+ "scenes": [
+  {
+   "texte": "Le zellige vient d'être inscrit au patrimoine immatériel de l'Unesco, et selon France 24, cette décision devient un nouvel objet de discorde entre l'Algérie et le Maroc.",
+   "media": {
+    "wiki": "Zellige",
+    "repli": "moroccan tile mosaic",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34527220/14628540_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Earth Photart"
+    }
+   },
+   "gros": "Unesco"
+  },
+  {
+   "texte": "Le zellige est une mosaïque faite de petits carreaux d'argile émaillée, découpés à la main un par un, puis assemblés en motifs géométriques.",
+   "media": {
+    "video": "moroccan tile mosaic",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34527200/14628538_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Earth Photart"
+    }
+   }
+  },
+  {
+   "texte": "On en voit sur les murs, les fontaines et les sols des palais et des mosquées du Maghreb, et la ville de Fès est célèbre pour cet artisanat.",
+   "media": {
+    "wiki": "Fez, Morocco",
+    "repli": "fes medina morocco",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34745806/14729742_1440_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — pressthebutton"
+    }
+   }
+  },
+  {
+   "texte": "Le patrimoine immatériel, ce n'est pas un monument : ce sont des savoir-faire, des traditions et des gestes transmis de génération en génération.",
+   "media": {
+    "video": "craftsman cutting tiles hands",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7219277/7219277-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 57,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Chaque pays revendique sa part de cet héritage, et la décision de l'Unesco relance cette rivalité de longue date.",
+   "media": {
+    "video": "moroccan tile mosaic",
+    "i": 2,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/40059047/17099157_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — licht sam1"
+    }
+   }
+  },
+  {
+   "texte": "Pour vous, un savoir-faire peut-il appartenir à un seul pays ?",
+   "media": {
+    "video": "craftsman cutting tiles hands",
+    "i": 2,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/40871328/17469705_1080_1920_50fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Ravi Kant"
+    }
+   }
+  }
+ ]
+}

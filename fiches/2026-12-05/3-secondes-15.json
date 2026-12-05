@@ -1,0 +1,94 @@
+{
+ "id": "2026-12-05-3-secondes-15",
+ "compte": "3-secondes",
+ "titre": "Le premier homme dans l'espace",
+ "format": "le premier",
+ "angle": "108 minutes qui changent l'histoire",
+ "mise": "journal",
+ "voix": "remy",
+ "etiquette": "Le premier",
+ "legende": "Le 12 avril 1961, un homme de 27 ans quitte la Terre pour 108 minutes. Il s'appelait Gagarine. #espace #histoire #premier",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Iouri_Gagarine"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 12 avril 1961, un pilote de 27 ans, Iouri Gagarine, quitte la Terre à bord de Vostok 1, et personne n'avait jamais fait ça.",
+   "media": {
+    "wiki": "Yuri Gagarin",
+    "repli": "vintage rocket launch",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/7106859/7106859-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Kindel Media"
+    }
+   },
+   "gros": "12 avril 1961"
+  },
+  {
+   "texte": "Son voyage a duré 108 minutes, le temps de faire un tour complet de la planète, à plus de 300 kilomètres d'altitude.",
+   "media": {
+    "video": "earth from space orbit",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/20349219/20349219-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Iceberg San"
+    }
+   },
+   "gros": "108 min"
+  },
+  {
+   "texte": "Il aurait dit en décollant « Poïekhali », « on y va » en russe, et la fusée est partie depuis Baïkonour, au Kazakhstan.",
+   "media": {
+    "wiki": "Baikonur Cosmodrome",
+    "repli": "rocket launch night",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/7106862/7106862-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 23,
+     "credit": "Pexels — Kindel Media"
+    }
+   }
+  },
+  {
+   "texte": "À son retour, il s'est éjecté de la capsule à 7 kilomètres d'altitude et il a atterri en parachute, près d'un village.",
+   "media": {
+    "video": "parachute sky",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36092472/15306667_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — khusnul huda"
+    }
+   }
+  },
+  {
+   "texte": "Il est devenu un héros mondial du jour au lendemain, mais il est mort en 1968 dans un accident d'avion d'entraînement.",
+   "media": {
+    "video": "old soviet monument",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/12238818/12238818-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Dimitri Shteizel"
+    }
+   },
+   "gros": "1968"
+  },
+  {
+   "texte": "Auriez-vous accepté d'être le premier ?",
+   "media": {
+    "video": "earth from space orbit",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39431915/16792076_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — Nicola Narracci"
+    }
+   }
+  }
+ ]
+}

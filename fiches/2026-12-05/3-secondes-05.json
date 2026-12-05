@@ -1,0 +1,94 @@
+{
+ "id": "2026-12-05-3-secondes-05",
+ "compte": "3-secondes",
+ "titre": "La plus grosse pépite d'or jamais trouvée",
+ "format": "histoire d'un record",
+ "angle": "une trouvaille par hasard",
+ "mise": "journal",
+ "voix": "vivienne",
+ "etiquette": "Record",
+ "legende": "Deux hommes butent sur une pierre et deviennent riches. Elle pesait 72 kilos d'or. #or #record #australie",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Welcome_Stranger"
+ ],
+ "scenes": [
+  {
+   "texte": "En 1869, en Australie, deux mineurs butent sur une pierre à 3 centimètres sous la surface, et elle est faite d'or.",
+   "media": {
+    "wiki": "Welcome Stranger nugget",
+    "repli": "gold nugget mining",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/35714713/15136405_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Kleison  Leopoldino"
+    }
+   },
+   "gros": "1869"
+  },
+  {
+   "texte": "Elle pèse plus de 72 kilos, c'est la plus grosse pépite d'or jamais trouvée, et on l'a appelée Welcome Stranger.",
+   "media": {
+    "video": "gold nugget hand",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/3402186/3402186-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 21,
+     "credit": "Pexels — cottonbro studio"
+    }
+   },
+   "gros": "72 kg"
+  },
+  {
+   "texte": "Les deux hommes, John Deason et Richard Oates, la trouvent près de Moliagul, dans l'État de Victoria, en frappant à la pioche.",
+   "media": {
+    "video": "old gold mine",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36433471/15448657_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Alex Moliski"
+    }
+   }
+  },
+  {
+   "texte": "Elle était si grosse qu'il a fallu la casser en morceaux pour la peser, car aucune balance du coin n'était assez grande.",
+   "media": {
+    "video": "old gold mine",
+    "i": 2,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/37003841/15676647_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — HÜSEYİN AVCI"
+    }
+   }
+  },
+  {
+   "texte": "Ils ont vendu l'or sur place, et la pépite a été fondue, alors on n'en garde aujourd'hui que des dessins et une réplique.",
+   "media": {
+    "video": "melting gold bar",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/30211454/12952953_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 36,
+     "credit": "Pexels — Sergei Starostin"
+    }
+   }
+  },
+  {
+   "texte": "Vous marcheriez sur un caillou en vous demandant s'il vaut une fortune ?",
+   "media": {
+    "video": "gold nugget hand",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8369956/8369956-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  }
+ ]
+}

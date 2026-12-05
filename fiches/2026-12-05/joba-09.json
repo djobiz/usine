@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-05-joba-09",
+ "compte": "joba",
+ "titre": "Le Monopoly a été inventé par une femme",
+ "format": "anecdote d'argent",
+ "angle": "un jeu et une injustice",
+ "mise": "journal",
+ "voix": "remy",
+ "etiquette": "Histoire",
+ "legende": "Le Monopoly devait dénoncer les propriétaires trop riches. Mais ce n'est pas l'histoire qu'on raconte d'habitude. #monopoly #histoire #argent",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Monopoly"
+ ],
+ "scenes": [
+  {
+   "texte": "En 1935, la société Parker Brothers rachète pour 500 dollars le brevet d'une femme, Elizabeth Magie, pour sortir le Monopoly.",
+   "media": {
+    "wiki": "Elizabeth Magie",
+    "repli": "vintage board game pieces",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/6600370/6600370-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   },
+   "gros": "500 $"
+  },
+  {
+   "texte": "Elle avait inventé son jeu dès 1904, sous le nom de The Landlord's Game, le jeu du propriétaire.",
+   "media": {
+    "video": "vintage board game",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6958303/6958303-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — kaboompics"
+    }
+   }
+  },
+  {
+   "texte": "Son but était de montrer que le fait de posséder les terres enrichit toujours les mêmes, et appauvrit tous les autres.",
+   "media": {
+    "video": "old houses street poor",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/27987389/12282017_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — Serkan  Gönültaş"
+    }
+   }
+  },
+  {
+   "texte": "Un autre homme, Charles Darrow, avait vendu sa propre version à Parker Brothers, et il a été présenté comme l'inventeur.",
+   "media": {
+    "wiki": "Charles Darrow",
+    "repli": "vintage board game pieces",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/4691640/4691640-hd_720_1366_50fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Pendant des décennies, l'histoire officielle a donc oublié celle qui avait eu l'idée du jeu.",
+   "media": {
+    "video": "vintage board game",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7688812/7688812-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — KoolShooters"
+    }
+   }
+  },
+  {
+   "texte": "Un jeu fait pour critiquer l'argent est devenu un symbole de la réussite. Ça vous fait rire ou grincer des dents ?",
+   "media": {
+    "video": "monopoly money hotel pieces",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/4008530/4008530-hd_720_1366_50fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-05-snack-13",
+ "compte": "snack",
+ "titre": "Demain, dès l'aube de Victor Hugo",
+ "format": "un poème en une bouchée",
+ "angle": "le sens caché du poème",
+ "mise": "journal",
+ "voix": "vivienne",
+ "etiquette": "Littérature",
+ "legende": "Un poème qu'on lit comme une promenade, mais qui parle d'une tombe : vous le saviez ? #poesie #victorhugo #litterature",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Demain,_dès_l'aube…",
+  "https://fr.wikipedia.org/wiki/Victor_Hugo"
+ ],
+ "scenes": [
+  {
+   "texte": "Demain, dès l'aube, à l'heure où blanchit la campagne, je partirai : on croit lire un poème de promenade, alors que c'est un poème de deuil.",
+   "media": {
+    "wiki": "Victor Hugo",
+    "repli": "foggy country road dawn",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/18675414/18675414-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 33,
+     "credit": "Pexels — Matthias Groeneveld"
+    }
+   }
+  },
+  {
+   "texte": "Victor Hugo l'écrit le 4 octobre 1847, et il parle de sa fille Léopoldine, morte quatre ans plus tôt, en 1843, noyée dans la Seine à Villequier.",
+   "media": {
+    "video": "river seine boat",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/19040958/19040958-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Késsio Lemos"
+    }
+   },
+   "gros": "1843"
+  },
+  {
+   "texte": "Elle avait 19 ans, elle venait de se marier, et son mari est mort avec elle en voulant la sauver.",
+   "media": {
+    "video": "old photo couple wedding",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6625066/6625066-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Alex Green"
+    }
+   }
+  },
+  {
+   "texte": "Hugo marche vers sa tombe, les yeux fixés sur ses pensées, sans rien voir autour de lui, le dos courbé, les mains croisées.",
+   "media": {
+    "video": "man walking path cemetery",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/10499645/10499645-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 33,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Le dernier vers parle d'un bouquet de houx vert et de bruyère en fleur, et on sent que ce geste est tout ce qui lui reste.",
+   "media": {
+    "video": "holly branch flowers grave",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35478815/15030139_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — zeynep sipahi"
+    }
+   }
+  },
+  {
+   "texte": "Qui est-ce que vous iriez voir, dès l'aube, si vous le pouviez ?",
+   "media": {
+    "video": "foggy country road dawn",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/15365456/15365456-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 24,
+     "credit": "Pexels — Matthias Groeneveld"
+    }
+   }
+  }
+ ]
+}

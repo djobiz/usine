@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-05-heritier-12",
+ "compte": "heritier",
+ "titre": "Picasso, le dernier dîner de Mougins",
+ "format": "dernière nuit",
+ "angle": "un dernier toast, une œuvre immense",
+ "mise": "cadre",
+ "voix": "vivienne",
+ "etiquette": "Les derniers instants",
+ "legende": "Il a levé son verre une dernière fois la veille de sa mort. Quel tableau de Picasso vous marque le plus ? #picasso #art #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Pablo_Picasso"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 8 avril 1973, Pablo Picasso s'éteint dans sa villa de Mougins, près de Cannes, à l'âge de 91 ans.",
+   "media": {
+    "wiki": "Pablo Picasso",
+    "repli": "painter studio paint brushes",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/6800087/6800087-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Ivan S"
+    }
+   },
+   "gros": "91 ans"
+  },
+  {
+   "texte": "La veille, il recevait des amis à dîner, et selon des proches, il aurait levé son verre en leur disant de boire à sa santé.",
+   "media": {
+    "video": "dinner table wine friends",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/3189290/3189290-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Jusqu'à ses derniers mois, il a continué à dessiner et à graver presque tous les jours, comme s'il avait peur de manquer de temps.",
+   "media": {
+    "video": "painter studio paint brushes",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/3796271/3796271-hd_720_1366_50fps.mp4",
+     "type": "video",
+     "vdur": 31,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Il laisse des dizaines de milliers d'œuvres : peintures, dessins, sculptures, gravures, céramiques.",
+   "media": {
+    "wiki": "Guernica (Picasso)",
+    "repli": "museum paintings gallery",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/37273773/15790522_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Ludovic Delot"
+    }
+   }
+  },
+  {
+   "texte": "Il est enterré dans le parc du château de Vauvenargues, près d'Aix-en-Provence, qu'il avait acheté en 1958.",
+   "media": {
+    "wiki": "Château de Vauvenargues",
+    "repli": "provence castle park",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39200555/16680072_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — Martin Alargent"
+    }
+   }
+  },
+  {
+   "texte": "Quel tableau de Picasso vous touche le plus, et pourquoi celui-là ?",
+   "media": {
+    "video": "museum paintings gallery",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34648915/14685494_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 33,
+     "credit": "Pexels — Jovana De Obaldia"
+    }
+   }
+  }
+ ]
+}

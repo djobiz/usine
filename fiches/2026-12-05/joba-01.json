@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-05-joba-01",
+ "compte": "joba",
+ "titre": "Le message caché du premier bitcoin",
+ "format": "histoire du bitcoin",
+ "angle": "cold open sur le message du bloc 0",
+ "mise": "plein",
+ "voix": "remy",
+ "etiquette": "Bitcoin",
+ "legende": "Le premier bloc du bitcoin contient une phrase tirée d'un journal. Vous savez laquelle ? #bitcoin #satoshi #crypto",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Bitcoin"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 3 janvier 2009, quelqu'un enregistre le tout premier bloc du bitcoin, et il y glisse une phrase tirée du journal The Times.",
+   "media": {
+    "video": "newspaper print close up",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/10449873/10449873-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Deepa Godiawala"
+    }
+   },
+   "gros": "2009"
+  },
+  {
+   "texte": "La phrase dit que le ministre des Finances britannique est sur le point de renflouer les banques une deuxième fois.",
+   "media": {
+    "video": "newspaper print close up",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36570936/15505104_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Aero Drone"
+    }
+   }
+  },
+  {
+   "texte": "C'est à la fois la preuve que le bloc ne date pas d'avant ce jour-là, et un message politique contre le système bancaire.",
+   "media": {
+    "video": "bank building city",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35012567/14832551_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Ömer Faruk Feyat"
+    }
+   }
+  },
+  {
+   "texte": "Le créateur signe Satoshi Nakamoto, un pseudonyme, et personne n'a jamais prouvé qui se cache derrière.",
+   "media": {
+    "wiki": "Satoshi Nakamoto",
+    "repli": "mysterious hooded figure silhouette",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39917273/17027188_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Nothing Ahead"
+    }
+   }
+  },
+  {
+   "texte": "Ce premier bloc rapportait 50 bitcoins, et ils n'ont jamais pu être dépensés, ils dorment toujours là.",
+   "media": {
+    "video": "computer code screen dark",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/33315117/14188163_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Jakub Zerdzicki"
+    }
+   }
+  },
+  {
+   "texte": "Dix-sept ans plus tard, le bitcoin vient de passer sous les 50 000 dollars, une première depuis 2024. Vous y croyez encore ?",
+   "media": {
+    "video": "stock market chart falling",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35606045/15089453_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Jakub Zerdzicki"
+    }
+   },
+   "gros": "50 000 $"
+  }
+ ]
+}

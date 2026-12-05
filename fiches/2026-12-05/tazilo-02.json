@@ -1,0 +1,107 @@
+{
+ "id": "2026-12-05-tazilo-02",
+ "compte": "tazilo",
+ "titre": "The Great Smog of London",
+ "format": "disaster explained",
+ "angle": "disaster explained",
+ "mise": "journal",
+ "voix": "ava",
+ "etiquette": "Disaster",
+ "legende": "A fog so thick buses stopped, and thousands died. It began on this day in 1952. Could it happen again? #history #london #1952",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Great_Smog_of_London"
+ ],
+ "scenes": [
+  {
+   "texte": "In December 1952, a fog settled over London so thick that people could not see their own feet.",
+   "media": {
+    "wiki": "Great Smog of London",
+    "repli": "london fog street night",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/35320204/14963998_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 42,
+     "credit": "Pexels — Leo Mak"
+    }
+   },
+   "gros": "1952"
+  },
+  {
+   "texte": "It began on December 5, and for about five days it stayed, trapped by cold air and a lack of wind.",
+   "media": {
+    "video": "thick fog city street",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36480475/15468869_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Grigoriy Bunkov"
+    }
+   }
+  },
+  {
+   "texte": "Londoners were burning cheap, sulfur heavy coal to stay warm, and the smoke had nowhere to go but into the fog.",
+   "media": {
+    "video": "coal smoke chimneys",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36164483/15337133_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Ivan Chumak"
+    }
+   }
+  },
+  {
+   "texte": "The air turned yellow and black, buses stopped running, and in some theatres the audience could not see the stage.",
+   "media": {
+    "video": "london double decker bus fog",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35817590/15186779_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Yousaf Abbasi"
+    }
+   }
+  },
+  {
+   "texte": "Doctors later counted around 4,000 deaths in those days, and newer studies say it may have been closer to 12,000.",
+   "media": {
+    "wiki": "Great Smog of London",
+    "repli": "hospital corridor old",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/29241126/12618418_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — SN.CHE"
+    }
+   },
+   "gros": "12,000"
+  },
+  {
+   "texte": "The disaster led to the Clean Air Act of 1956, which limited smoke from coal in cities.",
+   "media": {
+    "video": "clean blue sky city",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7065807/7065807-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Laura Tancredi"
+    }
+   }
+  },
+  {
+   "texte": "What everyday habit today do you think we will regret in 70 years?",
+   "media": {
+    "video": "city skyline smog",
+    "i": 2,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35592877/15083582_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Emrul Kausar Emon"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-05-mars-08",
+ "compte": "mars",
+ "titre": "La bande à Bonnot",
+ "format": "affaire racontée",
+ "angle": "les premiers braqueurs en automobile",
+ "mise": "cadre",
+ "voix": "remy",
+ "etiquette": "Affaire vraie",
+ "legende": "Ils ont inventé le braquage en voiture, à Paris, en 1911. Admirés ou détestés ? #bonnot #parishistoire #affairevraie",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Bande_%C3%A0_Bonnot"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 21 décembre 1911, rue Ordener à Paris, un encaisseur de la Société générale est attaqué, et ses agresseurs s'enfuient en voiture.",
+   "gros": "1911",
+   "media": {
+    "video": "vintage car paris street",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/26705194/11989644_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Samar Layek"
+    }
+   }
+  },
+  {
+   "texte": "C'est la bande à Bonnot, un groupe d'anarchistes qu'on présente souvent comme les premiers à utiliser une automobile pour leurs coups.",
+   "media": {
+    "video": "vintage car paris street",
+    "i": 2,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35206143/14915077_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Samar Layek"
+    }
+   }
+  },
+  {
+   "texte": "En 1911, une voiture est une machine rare et rapide, et les gendarmes à cheval ou à vélo ne peuvent pas la suivre.",
+   "media": {
+    "video": "old bicycle street",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/31574776/13456185_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Alyona Nagel"
+    }
+   }
+  },
+  {
+   "texte": "Pendant des mois, la presse suit la traque, et la police parisienne se retrouve ridiculisée, ce qui pousse le gouvernement à réagir.",
+   "media": {
+    "video": "newspaper printing press",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39134702/16653325_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Edwin Lopez"
+    }
+   }
+  },
+  {
+   "texte": "Jules Bonnot est tué le 28 avril 1912 à Choisy-le-Roi après un siège qui dure plusieurs heures.",
+   "gros": "1912",
+   "media": {
+    "video": "old brick house street",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/29167599/12595562_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 52,
+     "credit": "Pexels — Mustafa Gökhan Ertin"
+    }
+   }
+  },
+  {
+   "texte": "Pour vous, étaient-ils des criminels ou des révoltés de leur époque ?",
+   "media": {
+    "video": "vintage car paris street",
+    "i": 3,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35221470/14921250_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Samar Layek"
+    }
+   }
+  }
+ ]
+}

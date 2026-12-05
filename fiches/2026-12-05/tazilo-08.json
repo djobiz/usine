@@ -1,0 +1,108 @@
+{
+ "id": "2026-12-05-tazilo-08",
+ "compte": "tazilo",
+ "titre": "Mickey and the lost rabbit",
+ "format": "origin story",
+ "angle": "origin story",
+ "mise": "cadre",
+ "voix": "andrew",
+ "etiquette": "Origins",
+ "legende": "Walt Disney, born December 5, 1901, lost his first big hit and then made Mickey. Would you have kept going? #history #disney #waltdisney",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Walt_Disney",
+  "https://en.wikipedia.org/wiki/Oswald_the_Lucky_Rabbit"
+ ],
+ "scenes": [
+  {
+   "texte": "In 1928, Walt Disney lost the rights to his first big cartoon star, a rabbit named Oswald, and he almost lost his whole studio.",
+   "media": {
+    "wiki": "Oswald the Lucky Rabbit",
+    "repli": "old cartoon film reel",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8382686/8382686-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 21,
+     "credit": "Pexels — cottonbro studio"
+    }
+   },
+   "gros": "1928"
+  },
+  {
+   "texte": "He had been born on December 5, 1901, and he had worked hard for years to get to that point.",
+   "media": {
+    "wiki": "Walt Disney",
+    "repli": "vintage animation desk",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8321996/8321996-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 36,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   }
+  },
+  {
+   "texte": "His distributor, Charles Mintz, took the character and hired away most of his animators, and Walt could do nothing.",
+   "media": {
+    "video": "empty office desk old",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8347238/8347238-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Kampus Production"
+    }
+   }
+  },
+  {
+   "texte": "On the train ride home, Walt reportedly started sketching a new character, a mouse with big round ears.",
+   "media": {
+    "video": "train window passing landscape",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/32160480/13713281_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — C1 Superstar"
+    }
+   }
+  },
+  {
+   "texte": "That mouse became Mickey, and in November 1928 he starred in Steamboat Willie, one of the first cartoons with synchronized sound.",
+   "media": {
+    "wiki": "Steamboat Willie",
+    "repli": "vintage cartoon steamboat",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/37952102/16103681_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Marlon Castor"
+    }
+   },
+   "gros": "1928"
+  },
+  {
+   "texte": "Decades later, in 2006, Disney even got Oswald back in a trade, and the rabbit came home.",
+   "media": {
+    "video": "rabbit cartoon drawing",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8500933/8500933-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Liliana Drew"
+    }
+   }
+  },
+  {
+   "texte": "What was your biggest setback that turned into something better?",
+   "media": {
+    "video": "sunrise mountain road",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/37968195/16111168_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Mustafa Necati Oksuz"
+    }
+   }
+  }
+ ]
+}

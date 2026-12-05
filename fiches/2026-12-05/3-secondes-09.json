@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-05-3-secondes-09",
+ "compte": "3-secondes",
+ "titre": "L'homme le plus grand de l'histoire",
+ "format": "portrait record",
+ "angle": "un géant au cœur fragile",
+ "mise": "journal",
+ "voix": "vivienne",
+ "etiquette": "Record",
+ "legende": "Il mesurait 2,72 mètres et il n'a jamais cessé de grandir. Son histoire est triste. #histoire #record #geant",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Robert_Wadlow"
+ ],
+ "scenes": [
+  {
+   "texte": "Robert Wadlow mesurait 2 mètres 72, et c'est l'homme le plus grand dont la taille a été prouvée.",
+   "media": {
+    "wiki": "Robert Wadlow",
+    "repli": "tall man vintage photo",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/7618433/7618433-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 44,
+     "credit": "Pexels — cottonbro studio"
+    }
+   },
+   "gros": "2,72 m"
+  },
+  {
+   "texte": "Il est né en 1918 dans l'Illinois, aux États-Unis, et il pesait un poids tout à fait normal à la naissance.",
+   "media": {
+    "video": "old american town",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38930150/16557829_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Efrem  Efre"
+    }
+   },
+   "gros": "1918"
+  },
+  {
+   "texte": "Une glande qui produisait trop d'hormone de croissance l'a fait grandir toute sa vie, jusqu'à 1 mètre 80 à l'âge de 8 ans.",
+   "media": {
+    "video": "old black and white street",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36161145/15335309_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Samar Layek"
+    }
+   }
+  },
+  {
+   "texte": "Ses chaussures faisaient 47 centimètres, et il portait des attelles aux jambes pour marcher, parce qu'il sentait mal ses pieds.",
+   "media": {
+    "video": "old leather shoes",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/3512344/3512344-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Bran Sodre"
+    }
+   },
+   "gros": "47 cm"
+  },
+  {
+   "texte": "En 1940, une ampoule causée par une attelle s'est infectée, et il est mort à 22 ans, dans son sommeil.",
+   "media": {
+    "video": "old cemetery fog",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/10499737/10499737-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 60,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Des milliers de personnes ont suivi son cercueil, et sa statue se dresse encore dans sa ville, Alton.",
+   "media": {
+    "wiki": "Alton, Illinois",
+    "repli": "statue small town",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/38087064/16170463_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — K"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-05-3-secondes-14",
+ "compte": "3-secondes",
+ "titre": "La plongée en apnée la plus profonde",
+ "format": "record humain",
+ "angle": "retenir son souffle à 214 mètres",
+ "mise": "cadre",
+ "voix": "vivienne",
+ "etiquette": "Record",
+ "legende": "214 mètres sous l'eau, sans bouteille, avec une seule inspiration. Vous tiendriez combien de secondes ? #apnee #record #mer",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Herbert_Nitsch"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 6 juin 2012, l'Autrichien Herbert Nitsch descend à 214 mètres de profondeur, avec une seule inspiration.",
+   "media": {
+    "wiki": "Herbert Nitsch",
+    "repli": "freediver deep blue sea",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/26595511/11968741_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 35,
+     "credit": "Pexels — Dai Nogucih"
+    }
+   },
+   "gros": "214 m"
+  },
+  {
+   "texte": "Il est parti au large de Santorin, en Grèce, accroché à un lest qui l'entraînait vers le fond.",
+   "media": {
+    "video": "deep blue ocean underwater",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/37885088/16073600_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — JUN HO LEE"
+    }
+   }
+  },
+  {
+   "texte": "À cette profondeur, la pression est plus de 20 fois celle de la surface, et les poumons se compressent comme une balle.",
+   "media": {
+    "video": "deep blue ocean underwater",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/31059311/13273437_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — JUN HO LEE"
+    }
+   },
+   "gros": "21 bars"
+  },
+  {
+   "texte": "Il est remonté, mais il a fait un grave accident de décompression, et il a mis des années à récupérer.",
+   "media": {
+    "video": "diver bubbles ocean",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34311622/14535741_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — JUN HO LEE"
+    }
+   }
+  },
+  {
+   "texte": "Son record, dans la catégorie sans limites, tient depuis ce jour, tant les risques sont énormes.",
+   "media": {
+    "video": "diver bubbles ocean",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35703568/15132014_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — JUN HO LEE"
+    }
+   }
+  },
+  {
+   "texte": "Vous osez retenir votre souffle jusqu'où ?",
+   "media": {
+    "video": "swimmer underwater pool",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38239059/16236830_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 23,
+     "credit": "Pexels — Josué Rodríguez"
+    }
+   }
+  }
+ ]
+}

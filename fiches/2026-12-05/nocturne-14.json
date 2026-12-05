@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-05-nocturne-14",
+ "compte": "nocturne",
+ "titre": "Les couchers de soleil bleus de Mars",
+ "format": "fait étonnant",
+ "angle": "espace ; cold open sur le bleu",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "L'espace en chiffres",
+ "legende": "Sur Mars, le ciel est rouge le jour, et bleu au coucher du soleil. Vous l'aviez deviné ? #mars #espace #science",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Mars_(plan%C3%A8te)"
+ ],
+ "scenes": [
+  {
+   "texte": "Sur Mars, le coucher de soleil est bleu, alors que le ciel de la planète rouge est plutôt couleur beige ou rosé en plein jour.",
+   "media": {
+    "wiki": "Mars",
+    "repli": "mars red planet surface",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8474606/8474606-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   },
+   "gros": "bleu"
+  },
+  {
+   "texte": "L'atmosphère martienne est remplie de fines particules de poussière, qui diffusent la lumière autrement que l'air de la Terre.",
+   "media": {
+    "video": "dust storm desert",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/17282486/17282486-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Denney.fpv"
+    }
+   }
+  },
+  {
+   "texte": "La lumière rouge passe à travers ces particules, mais la lumière bleue est diffusée vers l'avant, tout près du Soleil.",
+   "media": {
+    "video": "sunset horizon",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/27644218/12192979_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Ayşegül"
+    }
+   }
+  },
+  {
+   "texte": "Ce sont les caméras des robots, comme Spirit et Curiosity, qui ont photographié ces crépuscules bleus.",
+   "media": {
+    "wiki": "Curiosity (rover)",
+    "repli": "rover mars desert",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8474682/8474682-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  },
+  {
+   "texte": "Sur Terre, c'est exactement l'inverse : le ciel est bleu en journée, et le coucher de soleil est rouge ou orange.",
+   "media": {
+    "video": "sunset horizon",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/13663887/13663887-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Ahmed ؜"
+    }
+   }
+  },
+  {
+   "texte": "Si vous pouviez voir un seul paysage de Mars, ce serait lequel ?",
+   "media": {
+    "video": "mars red planet surface",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8474616/8474616-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  }
+ ]
+}

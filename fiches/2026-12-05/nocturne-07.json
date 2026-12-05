@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-05-nocturne-07",
+ "compte": "nocturne",
+ "titre": "Un bébé a plus d'os que vous",
+ "format": "fait étonnant",
+ "angle": "corps ; cold open sur les 300 os",
+ "mise": "journal",
+ "voix": "remy",
+ "etiquette": "Le corps humain",
+ "legende": "À la naissance, vous aviez environ 100 os de plus qu'aujourd'hui. Où sont-ils passés ? #corps #science #saviezvous",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Squelette_humain"
+ ],
+ "scenes": [
+  {
+   "texte": "À la naissance, un bébé a environ 300 os, alors qu'un adulte n'en a que 206, donc une centaine ont disparu en route.",
+   "media": {
+    "wiki": "Human skeleton",
+    "repli": "skeleton xray",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/40360253/17243318_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — BJ Zurc"
+    }
+   },
+   "gros": "300 os"
+  },
+  {
+   "texte": "Ils ne disparaissent pas vraiment, ils fusionnent, les petits os se soudent entre eux au fil de la croissance.",
+   "media": {
+    "video": "baby hand holding",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6392156/6392156-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — William  Fortunato"
+    }
+   }
+  },
+  {
+   "texte": "Le crâne en est un bon exemple : chez un nouveau-né, il est fait de plusieurs plaques séparées par des espaces souples, qu'on appelle les fontanelles.",
+   "media": {
+    "video": "baby sleeping closeup",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6391718/6391718-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — William  Fortunato"
+    }
+   }
+  },
+  {
+   "texte": "Cette souplesse aide le bébé à passer lors de l'accouchement, puis permet au cerveau de grandir très vite.",
+   "media": {
+    "video": "newborn baby",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/27128485/12080940_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 4,
+     "credit": "Pexels — Ali Hammod"
+    }
+   }
+  },
+  {
+   "texte": "Le bas de la colonne vertébrale suit le même chemin, avec des vertèbres qui se soudent pour former le sacrum et le coccyx.",
+   "media": {
+    "video": "skeleton xray",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8460389/8460389-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Los Muertos Crew"
+    }
+   }
+  },
+  {
+   "texte": "Vous avez déjà essayé de compter les os de votre main, et vous êtes arrivé à combien ?",
+   "media": {
+    "video": "baby hand holding",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7267515/7267515-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Sarah  Chai"
+    }
+   }
+  }
+ ]
+}

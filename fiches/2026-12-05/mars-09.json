@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-05-mars-09",
+ "compte": "mars",
+ "titre": "Demara, le faux chirurgien",
+ "format": "faux et faussaires",
+ "angle": "un imposteur opère en pleine guerre",
+ "mise": "journal",
+ "voix": "vivienne",
+ "etiquette": "Histoire vraie",
+ "legende": "Il n'avait jamais fait médecine et pourtant il a opéré des blessés de guerre. Vous y croiriez ? #imposteur #corée #histoirevraie",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Ferdinand_Waldo_Demara"
+ ],
+ "scenes": [
+  {
+   "texte": "Au début des années 1950, un homme qui n'a jamais fait d'études de médecine se retrouve médecin sur un navire de guerre canadien.",
+   "gros": "1951",
+   "media": {
+    "wiki": "Ferdinand Waldo Demara",
+    "repli": "navy ship deck",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/28498941/12400059_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — Mehmed Ali Bekman"
+    }
+   }
+  },
+  {
+   "texte": "Il s'appelle Ferdinand Waldo Demara, et on le surnomme le Grand Imposteur, parce qu'il a déjà joué plusieurs rôles sous de faux noms.",
+   "media": {
+    "video": "old documents passport",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7009542/7009542-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   }
+  },
+  {
+   "texte": "Il a pris l'identité d'un vrai médecin, le docteur Joseph Cyr, et il embarque sur le HMCS Cayuga, en route pour la guerre de Corée.",
+   "media": {
+    "video": "navy ship deck",
+    "i": 2,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/32996889/14063090_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — İrem Yılmaztürk"
+    }
+   }
+  },
+  {
+   "texte": "Il apprend dans un manuel de médecine avant chaque soin, et d'après son récit, tous les blessés qu'il opère survivent.",
+   "media": {
+    "video": "medical textbook pages",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6245711/6245711-hd_720_1366_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Monstera Production"
+    }
+   }
+  },
+  {
+   "texte": "Sa supercherie est découverte parce que la presse parle de lui, et que la mère du vrai docteur Cyr reconnaît le nom de son fils.",
+   "media": {
+    "video": "newspaper old reading",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/25957041/11923740_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Esra Erdem"
+    }
+   }
+  },
+  {
+   "texte": "Selon vous, est-ce du génie ou de la folie d'oser jouer avec la vie des autres ?",
+   "media": {
+    "video": "navy ship deck",
+    "i": 3,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/29035391/12552725_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 56,
+     "credit": "Pexels — Sururi Ballıdağ Director"
+    }
+   }
+  }
+ ]
+}

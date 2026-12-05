@@ -1,0 +1,106 @@
+{
+ "id": "2026-12-05-tazilo-05",
+ "compte": "tazilo",
+ "titre": "Cannae",
+ "format": "battle explained",
+ "angle": "battle explained",
+ "mise": "cadre",
+ "voix": "andrew",
+ "etiquette": "War",
+ "legende": "Hannibal surrounded a much bigger army without a single trick of magic. How did he do it? #history #rome #hannibal",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Battle_of_Cannae"
+ ],
+ "scenes": [
+  {
+   "texte": "In 216 BC, a Roman army of about 80,000 men marched into a trap, and almost none walked out alive.",
+   "media": {
+    "wiki": "Battle of Cannae",
+    "repli": "ancient roman soldiers battle",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/9466137/9466137-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 21,
+     "credit": "Pexels — Mikhail Nilov"
+    }
+   },
+   "gros": "216 BC"
+  },
+  {
+   "texte": "The man who set that trap was Hannibal of Carthage, and he had only about 50,000 soldiers.",
+   "media": {
+    "wiki": "Hannibal",
+    "repli": "carthage ancient statue",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/31238100/13341759_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — sayari bechir"
+    }
+   }
+  },
+  {
+   "texte": "He placed his weakest troops in the center and let them bend back slowly, like a bow that is pulled.",
+   "media": {
+    "video": "archer pulling bow",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6668847/6668847-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  },
+  {
+   "texte": "The Romans pushed forward, thinking they were winning, and they packed themselves tighter and tighter.",
+   "media": {
+    "video": "crowd marching soldiers",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/28580589/12425666_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Anya  Juárez Tenorio"
+    }
+   }
+  },
+  {
+   "texte": "Then Hannibal's cavalry closed behind them, and the Roman soldiers were surrounded on every side.",
+   "media": {
+    "video": "horses galloping field",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36863366/15616938_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — BRADOST NATORE"
+    }
+   }
+  },
+  {
+   "texte": "Historians think tens of thousands of Romans died in a single afternoon, one of the worst days in Roman history.",
+   "media": {
+    "wiki": "Battle of Cannae",
+    "repli": "ancient battlefield ruins",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39568411/16864041_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Mugdha Peter"
+    }
+   }
+  },
+  {
+   "texte": "Armies still study that battle today, so can you think of a smarter plan?",
+   "media": {
+    "video": "chess pieces board",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6032047/6032047-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — kaboompics"
+    }
+   }
+  }
+ ]
+}

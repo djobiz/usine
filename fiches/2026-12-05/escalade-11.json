@@ -1,0 +1,77 @@
+{
+ "id": "2026-12-05-escalade-11",
+ "compte": "escalade",
+ "titre": "Le groupe de 15 qui ne rentre dans aucun hôtel",
+ "format": "idée CasaGiga",
+ "angle": "problème du groupe, solution maison",
+ "mise": "cadre",
+ "voix": "vivienne",
+ "etiquette": "CasaGiga",
+ "legende": "Un groupe de 15, ça ne rentre nulle part, sauf dans une grande maison. #casagiga #groupe #weekend",
+ "sources": [
+  "https://casagiga.com"
+ ],
+ "scenes": [
+  {
+   "texte": "Quinze personnes qui arrivent ensemble à la réception d'un hôtel, ça fait vite une file d'attente et des chambres éparpillées sur trois étages.",
+   "media": {
+    "video": "hotel reception luggage group",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7820494/7820494-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Mikhail Nilov"
+    }
+   }
+  },
+  {
+   "texte": "Dans une grande maison, tout le monde arrive en même temps et choisit sa chambre sans faire la queue.",
+   "media": {
+    "casagiga": 2004,
+    "i": 6,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/1886/photo-07.webp",
+     "type": "image",
+     "credit": "CasaGiga 2004"
+    }
+   }
+  },
+  {
+   "texte": "En Aveyron, une maison avec piscine pour 15 personnes démarre à 46 euros par personne et par nuit, d'après CasaGiga.",
+   "media": {
+    "casagiga": 2004,
+    "i": 10,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/1886/photo-11.webp",
+     "type": "image",
+     "credit": "CasaGiga 2004"
+    }
+   },
+   "gros": "15"
+  },
+  {
+   "texte": "On gagne un grand salon, une cuisine et un jardin, et on perd les couloirs, les clés magnétiques et les ascenseurs.",
+   "media": {
+    "casagiga": 2004,
+    "i": 14,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/1886/photo-15.webp",
+     "type": "image",
+     "credit": "CasaGiga 2004"
+    }
+   }
+  },
+  {
+   "texte": "Vous êtes plutôt le groupe qui réserve en avance ou celui qui panique la veille ?",
+   "media": {
+    "casagiga": 2004,
+    "i": 13,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/1886/photo-14.webp",
+     "type": "image",
+     "credit": "CasaGiga 2004"
+    }
+   }
+  }
+ ]
+}

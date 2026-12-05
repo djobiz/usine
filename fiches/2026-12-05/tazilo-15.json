@@ -1,0 +1,66 @@
+{
+ "id": "2026-12-05-tazilo-15",
+ "compte": "tazilo",
+ "titre": "The Antikythera Mechanism",
+ "format": "ancient invention",
+ "angle": "ancient invention",
+ "mise": "cadre",
+ "voix": "ava",
+ "etiquette": "Inventions",
+ "legende": "Sponge divers found a lump of bronze, and it turned out to be an ancient computer. Can you believe that? #history #ancientgreece #invention",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Antikythera_mechanism"
+ ],
+ "scenes": [
+  {
+   "texte": "In 1901, sponge divers near the Greek island of Antikythera found a shipwreck, and inside was a corroded lump of bronze.",
+   "media": {
+    "wiki": "Antikythera mechanism",
+    "repli": "ancient bronze artifact corroded"
+   },
+   "gros": "1901"
+  },
+  {
+   "texte": "The wreck was about 2,000 years old, and it was full of statues, coins, and pottery.",
+   "media": {
+    "video": "underwater shipwreck diver",
+    "i": 1
+   }
+  },
+  {
+   "texte": "For decades, nobody understood the bronze, until scientists used X-rays and saw dozens of tiny gears inside.",
+   "media": {
+    "video": "brass gears turning close up"
+   }
+  },
+  {
+   "texte": "It turned out to be a hand cranked device that could predict the movement of the Sun, the Moon, and eclipses.",
+   "media": {
+    "wiki": "Antikythera mechanism",
+    "repli": "ancient greek astronomy sky"
+   }
+  },
+  {
+   "texte": "Nothing this complicated is known to have been built again for well over 1,000 years.",
+   "media": {
+    "video": "old clock mechanism",
+    "i": 1
+   },
+   "gros": "1,000 years"
+  },
+  {
+   "texte": "Who built it is still debated, and some experts think that it may have been inspired by the work of Archimedes.",
+   "media": {
+    "wiki": "Archimedes",
+    "repli": "ancient greek statue"
+   }
+  },
+  {
+   "texte": "What else do you think is still lying at the bottom of the sea?",
+   "media": {
+    "video": "deep blue ocean underwater",
+    "i": 2
+   }
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "id": "2026-12-05-absurdistan-11",
+ "compte": "absurdistan",
+ "titre": "L'OCDE relève la croissance mondiale, mais pas pour la France",
+ "format": "actu du jour",
+ "angle": "les prévisions de l'OCDE",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "Éco",
+ "legende": "La croissance mondiale revue à la hausse, mais pas celle de la France. Vous le ressentez dans votre quotidien ? #ocde #croissance #economie",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Organisation_de_coop%C3%A9ration_et_de_d%C3%A9veloppement_%C3%A9conomiques",
+  "https://news.google.com/"
+ ],
+ "scenes": [
+  {
+   "texte": "Selon franceinfo, l'OCDE relève sa prévision de croissance mondiale pour 2026, mais elle abaisse celle de la France.",
+   "media": {
+    "wiki": "OECD",
+    "repli": "paris conference building",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/29249784/12620627_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 4,
+     "credit": "Pexels — BAE  JUN"
+    }
+   },
+   "gros": "OCDE"
+  },
+  {
+   "texte": "L'OCDE, l'Organisation de coopération et de développement économiques, est un club de pays créé en 1961 qui publie régulièrement des prévisions.",
+   "media": {
+    "video": "world map economy charts",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8829568/8829568-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Lara Jameson"
+    }
+   },
+   "gros": "1961"
+  },
+  {
+   "texte": "La croissance, c'est l'augmentation de la richesse produite par un pays sur une année, mesurée par le produit intérieur brut.",
+   "media": {
+    "video": "stock market charts screen",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35606106/15089539_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — Jakub Zerdzicki"
+    }
+   }
+  },
+  {
+   "texte": "Quand elle ralentit, les recettes de l'État baissent, les entreprises embauchent moins et le budget devient plus difficile à boucler.",
+   "media": {
+    "video": "factory workers production line",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38362060/16290365_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Dmitriy Steinke"
+    }
+   }
+  },
+  {
+   "texte": "Les prévisions ne sont pas des certitudes : elles sont révisées plusieurs fois par an, selon la situation du moment.",
+   "media": {
+    "video": "world map economy charts",
+    "i": 2,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/11245736/11245736-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 22,
+     "credit": "Pexels — Bahram Yaghooti"
+    }
+   }
+  },
+  {
+   "texte": "Et vous, vous sentez que l'économie va mieux ou moins bien autour de vous ?",
+   "media": {
+    "video": "stock market charts screen",
+    "i": 2,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35417493/15005769_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 22,
+     "credit": "Pexels — Jakub Zerdzicki"
+    }
+   }
+  }
+ ]
+}

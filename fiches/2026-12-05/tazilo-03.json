@@ -1,0 +1,107 @@
+{
+ "id": "2026-12-05-tazilo-03",
+ "compte": "tazilo",
+ "titre": "Flight 19",
+ "format": "mystery history",
+ "angle": "mystery history",
+ "mise": "plein",
+ "voix": "andrew",
+ "etiquette": "Mystery",
+ "legende": "Five bombers took off on December 5, 1945, and none came back. What do you think happened? #history #bermudatriangle #mystery",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Flight_19"
+ ],
+ "scenes": [
+  {
+   "texte": "On the afternoon of December 5, 1945, five Navy bombers took off from Florida for a routine training flight, and none ever returned.",
+   "media": {
+    "wiki": "Flight 19",
+    "repli": "old navy torpedo bomber plane",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/33800545/14346448_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Giannis Brakopoulos"
+    }
+   },
+   "gros": "5 planes"
+  },
+  {
+   "texte": "There were 14 airmen aboard, led by an experienced instructor named Lieutenant Charles Taylor.",
+   "media": {
+    "video": "vintage airplane cockpit",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/29726095/12779816_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Shafiq 🇺🇸"
+    }
+   }
+  },
+  {
+   "texte": "Over the radio, Taylor said his compasses were not working and that he did not know where they were.",
+   "media": {
+    "video": "compass needle spinning",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/16277044/16277044-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 35,
+     "credit": "Pexels — Matthias Groeneveld"
+    }
+   }
+  },
+  {
+   "texte": "The weather turned rough, the sun was setting, and the planes were running low on fuel over the open ocean.",
+   "media": {
+    "video": "stormy ocean sunset aerial",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39336191/16739484_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Adit Syahfiar"
+    }
+   }
+  },
+  {
+   "texte": "A rescue plane with 13 men aboard went out to search, and it vanished too, so 27 men were lost in a single night.",
+   "media": {
+    "wiki": "Martin PBM Mariner",
+    "repli": "search plane ocean waves",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/28747962/12465926_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Etmeeya"
+    }
+   },
+   "gros": "27"
+  },
+  {
+   "texte": "The Navy blamed confusion and bad navigation, but the story helped build the legend of the Bermuda Triangle.",
+   "media": {
+    "wiki": "Bermuda Triangle",
+    "repli": "dark ocean horizon storm",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34582976/14654464_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Aleksandr Jak"
+    }
+   }
+  },
+  {
+   "texte": "Do you think it was a simple mistake, or is there more to the story?",
+   "media": {
+    "video": "airplane sky clouds sunset",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/29069414/12564034_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Hāyca"
+    }
+   }
+  }
+ ]
+}

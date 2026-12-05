@@ -1,0 +1,108 @@
+{
+ "id": "2026-12-05-tazilo-06",
+ "compte": "tazilo",
+ "titre": "Bell and Gray",
+ "format": "invention story",
+ "angle": "invention story",
+ "mise": "plein",
+ "voix": "ava",
+ "etiquette": "Inventions",
+ "legende": "Two men filed for the telephone on the very same day in 1876. Who deserves the credit? #history #telephone #invention",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Alexander_Graham_Bell",
+  "https://en.wikipedia.org/wiki/Elisha_Gray"
+ ],
+ "scenes": [
+  {
+   "texte": "On February 14, 1876, two men walked into the patent office with almost the same idea, a machine that could carry a voice.",
+   "media": {
+    "wiki": "Alexander Graham Bell",
+    "repli": "vintage patent office papers",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/27375116/12127622_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Furkan Elveren"
+    }
+   },
+   "gros": "1876"
+  },
+  {
+   "texte": "One was Alexander Graham Bell, a teacher of deaf students, and the other was an inventor named Elisha Gray.",
+   "media": {
+    "wiki": "Elisha Gray",
+    "repli": "old inventor workshop",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/40787638/17423072_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Kenan Turguç"
+    }
+   }
+  },
+  {
+   "texte": "Bell's lawyer filed his application first, and that small difference in timing changed history.",
+   "media": {
+    "video": "old fountain pen signing paper",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7344851/7344851-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — MART  PRODUCTION"
+    }
+   }
+  },
+  {
+   "texte": "A month later, on March 10, Bell spoke the first sentence over the wire, asking his assistant Watson to come to him.",
+   "media": {
+    "wiki": "Thomas A. Watson",
+    "repli": "vintage telephone",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/15394149/15394149-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — hello aesthe"
+    }
+   },
+   "gros": "March 10"
+  },
+  {
+   "texte": "Bell's patent became one of the most valuable patents ever, and it led to a company that grew into a giant.",
+   "media": {
+    "video": "old telephone switchboard operator",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/16657013/16657013-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Erik Mclean"
+    }
+   }
+  },
+  {
+   "texte": "Gray lost a long legal fight, and most people today have never heard his name.",
+   "media": {
+    "video": "old wires telegraph poles",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36688669/15552279_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — ela sultan"
+    }
+   }
+  },
+  {
+   "texte": "Is the first person to file really the real inventor?",
+   "media": {
+    "video": "rotary phone dial close up",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/10397449/10397449-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Ron Lach"
+    }
+   }
+  }
+ ]
+}

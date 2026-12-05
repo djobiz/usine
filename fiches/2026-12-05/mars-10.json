@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-05-mars-10",
+ "compte": "mars",
+ "titre": "Theranos, la goutte de sang qui valait 9 milliards",
+ "format": "arnaque démontée",
+ "angle": "une fondatrice de 19 ans et une machine qui ne marche pas",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "Arnaque vraie",
+ "legende": "Une goutte de sang, 9 milliards de dollars, et une machine qui ne marchait pas. Comment a-t-elle pu tromper tout le monde ? #theranos #arnaque #elizabethholmes",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Theranos"
+ ],
+ "scenes": [
+  {
+   "texte": "En 2003, Elizabeth Holmes quitte l'université de Stanford à 19 ans pour lancer Theranos, une entreprise qui promet des analyses de sang à partir d'une seule goutte.",
+   "gros": "2003",
+   "media": {
+    "wiki": "Theranos",
+    "repli": "blood test laboratory",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8381266/8381266-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Pavel Danilyuk"
+    }
+   }
+  },
+  {
+   "texte": "Les investisseurs adorent l'idée, et à son sommet en 2014, l'entreprise est valorisée environ 9 milliards de dollars.",
+   "gros": "9 milliards",
+   "media": {
+    "video": "silicon valley office glass",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/41384496/17745167_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 24,
+     "credit": "Pexels — JaredShots"
+    }
+   }
+  },
+  {
+   "texte": "Elle apparaît partout en col roulé noir, on la compare à Steve Jobs, et personne ne vérifie vraiment si la machine fonctionne.",
+   "media": {
+    "video": "business woman presentation stage",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38672314/16427250_1080_1920_59fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Dani Mendez"
+    }
+   }
+  },
+  {
+   "texte": "En 2015, le journaliste John Carreyrou publie une enquête dans le Wall Street Journal, qui révèle que les résultats sont peu fiables.",
+   "media": {
+    "video": "newspaper old reading",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/19586535/19586535-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Salih Sezgen"
+    }
+   }
+  },
+  {
+   "texte": "En novembre 2022, Elizabeth Holmes est condamnée à plus de 11 ans de prison pour avoir trompé des investisseurs.",
+   "gros": "11 ans",
+   "media": {
+    "video": "courtroom wooden judge",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6101349/6101349-hd_720_1366_30fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — KATRIN  BOLOVTSOVA"
+    }
+   }
+  },
+  {
+   "texte": "Et vous, auriez-vous investi à l'époque si vous aviez vu cette promesse ?",
+   "media": {
+    "video": "blood test laboratory",
+    "i": 2,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6631154/6631154-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 24,
+     "credit": "Pexels — kaboompics"
+    }
+   }
+  }
+ ]
+}

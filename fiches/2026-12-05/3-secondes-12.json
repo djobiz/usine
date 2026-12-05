@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-05-3-secondes-12",
+ "compte": "3-secondes",
+ "titre": "Le plus grand bâtiment du monde",
+ "format": "classement",
+ "angle": "un hangar qui contient une ville",
+ "mise": "plein",
+ "voix": "remy",
+ "etiquette": "Record",
+ "legende": "Un seul bâtiment où l'on pourrait ranger 75 terrains de football. On y fabrique des avions. #record #avion #usine",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Usine_Boeing_d'Everett"
+ ],
+ "scenes": [
+  {
+   "texte": "Dans l'État de Washington, un seul bâtiment est si grand que le Disneyland de Californie tiendrait dans son parking.",
+   "media": {
+    "wiki": "Boeing Everett Factory",
+    "repli": "huge factory interior airplane",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/35069365/14855376_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Diego Castro Calderon"
+    }
+   }
+  },
+  {
+   "texte": "C'est l'usine Boeing d'Everett, où l'on assemble des avions de ligne, et c'est le plus grand bâtiment du monde par son volume.",
+   "media": {
+    "video": "airplane factory assembly",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34948758/14804681_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Emrul Kausar Emon"
+    }
+   },
+   "gros": "13 M m³"
+  },
+  {
+   "texte": "Elle a été construite en 1967 pour fabriquer le 747, qui était à l'époque le plus gros avion du monde.",
+   "media": {
+    "wiki": "Boeing 747",
+    "repli": "boeing 747 airplane",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/28467261/12391871_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — Nadin"
+    }
+   },
+   "gros": "1967"
+  },
+  {
+   "texte": "Pour traverser l'usine, des milliers d'employés se déplacent à vélo, et des tunnels passent sous les chaînes de montage.",
+   "media": {
+    "video": "factory workers bicycle",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/41111554/17599837_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Adem Albayrak"
+    }
+   }
+  },
+  {
+   "texte": "Il y a même une visite pour le public, qui permet de voir des avions en train d'être assemblés, juste sous nos yeux.",
+   "media": {
+    "video": "airplane factory assembly",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34948763/14804690_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Emrul Kausar Emon"
+    }
+   }
+  },
+  {
+   "texte": "Vous aimeriez visiter, ou ça vous donne le vertige ?",
+   "media": {
+    "video": "airplane wing close",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/11292266/11292266-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 69,
+     "credit": "Pexels — Alireza Akhlaghi"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-05-le-fil-07",
+ "compte": "le-fil",
+ "titre": "House Ethics closes its Gooden inquiry",
+ "format": "US news explained",
+ "angle": "US news explained",
+ "mise": "journal",
+ "voix": "andrew",
+ "etiquette": "US Politics",
+ "legende": "The House Ethics Committee has closed its inquiry into Rep. Lance Gooden. What should we know about this process? #news #congress #ethics",
+ "sources": [
+  "https://en.wikipedia.org/wiki/United_States_House_Committee_on_Ethics",
+  "https://en.wikipedia.org/wiki/Lance_Gooden"
+ ],
+ "scenes": [
+  {
+   "texte": "The House Ethics Committee has closed its inquiry into Representative Lance Gooden, Politico reports.",
+   "media": {
+    "video": "capitol building day",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35288165/14950008_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 26,
+     "credit": "Pexels — Stephen Leonardi"
+    }
+   }
+  },
+  {
+   "texte": "Gooden is a Republican from Texas who has served in the House since 2019.",
+   "media": {
+    "wiki": "Lance Gooden",
+    "repli": "texas flag",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/31051124/13270385_720_1558_30fps.mp4",
+     "type": "video",
+     "vdur": 40,
+     "credit": "Pexels — Marcelo Rodrigo"
+    }
+   }
+  },
+  {
+   "texte": "The Ethics Committee is made up of an equal number of Democrats and Republicans, and it looks into complaints about the conduct of members.",
+   "media": {
+    "video": "committee meeting room",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39931085/17038127_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — This And No Internet 25"
+    }
+   }
+  },
+  {
+   "texte": "When it closes an inquiry, it does not always mean the matter is over, because the committee sometimes publishes a report explaining its decision.",
+   "media": {
+    "video": "documents stack office",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6100897/6100897-hd_720_1366_30fps.mp4",
+     "type": "video",
+     "vdur": 30,
+     "credit": "Pexels — KATRIN  BOLOVTSOVA"
+    }
+   }
+  },
+  {
+   "texte": "The process is meant to be slow and careful, because the findings can affect a lawmaker's career.",
+   "media": {
+    "video": "capitol building day",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35288164/14950036_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 80,
+     "credit": "Pexels — Stephen Leonardi"
+    }
+   }
+  },
+  {
+   "texte": "Do you think Congress can fairly police itself?",
+   "media": {
+    "video": "committee meeting room",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8847914/8847914-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Mikhail Nilov"
+    }
+   }
+  }
+ ]
+}

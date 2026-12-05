@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-05-snack-04",
+ "compte": "snack",
+ "titre": "Le pari de Pascal",
+ "format": "idée de philo",
+ "angle": "raisonnement de joueur, exemple du billet de loto",
+ "mise": "cadre",
+ "voix": "vivienne",
+ "etiquette": "Philosophie",
+ "legende": "Un raisonnement de joueur pour parler de Dieu : tu en penses quoi ? #philosophie #pascal #culture",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Pari_de_Pascal",
+  "https://fr.wikipedia.org/wiki/Blaise_Pascal"
+ ],
+ "scenes": [
+  {
+   "texte": "Blaise Pascal, qui était aussi mathématicien, propose dans ses Pensées un raisonnement de joueur : il faut parier sur l'existence de Dieu.",
+   "media": {
+    "wiki": "Blaise Pascal",
+    "repli": "old paper handwriting quill",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/40777858/17417589_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 103,
+     "credit": "Pexels — azra melek"
+    }
+   }
+  },
+  {
+   "texte": "Son idée est la suivante : si vous pariez que Dieu existe et que vous vous trompez, vous perdez peu de chose, mais si vous avez raison, vous gagnez tout.",
+   "media": {
+    "video": "casino cards table chips",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36415776/15441207_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 27,
+     "credit": "Pexels — Alexander CueLove"
+    }
+   }
+  },
+  {
+   "texte": "C'est comme un billet de loterie à 2 euros dont le gros lot serait infini : même avec très peu de chances, ça vaut le coup de jouer.",
+   "media": {
+    "video": "lottery ticket hand",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7252267/7252267-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — MART  PRODUCTION"
+    }
+   },
+   "gros": "2 euros"
+  },
+  {
+   "texte": "Les critiques répondent qu'on ne choisit pas de croire comme on choisit un billet, et que ce calcul ressemble à de l'intérêt plus qu'à de la foi.",
+   "media": {
+    "video": "man thinking street crowd",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7866266/7866266-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Barbara Olsen"
+    }
+   }
+  },
+  {
+   "texte": "Pascal le savait, et il conseille d'agir comme si on croyait, en espérant que la croyance suive avec le temps.",
+   "media": {
+    "video": "church candles quiet",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6671108/6671108-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Anna Shvets"
+    }
+   }
+  },
+  {
+   "texte": "Et vous, un pari peut-il remplacer une conviction ?",
+   "media": {
+    "video": "casino cards table chips",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7607102/7607102-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Pavel Danilyuk"
+    }
+   }
+  }
+ ]
+}

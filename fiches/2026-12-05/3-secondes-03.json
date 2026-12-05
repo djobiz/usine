@@ -1,0 +1,94 @@
+{
+ "id": "2026-12-05-3-secondes-03",
+ "compte": "3-secondes",
+ "titre": "Le marathon le plus rapide de l'histoire",
+ "format": "record battu",
+ "angle": "un record battu de justesse",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "Record",
+ "legende": "2 heures et 35 secondes pour 42 kilomètres. Vous tiendriez combien de minutes ? #marathon #record #sport",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Kelvin_Kiptum"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 8 octobre 2023, à Chicago, Kelvin Kiptum a couru un marathon en 2 heures et 35 secondes, un record du monde.",
+   "media": {
+    "wiki": "Kelvin Kiptum",
+    "repli": "marathon runner city",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/37057433/15698287_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Aldo Aravena"
+    }
+   },
+   "gros": "2 h 00 min 35"
+  },
+  {
+   "texte": "Il avait 23 ans, il venait du Kenya, et il courait à plus de 20 kilomètres par heure pendant 42 kilomètres.",
+   "media": {
+    "video": "marathon runners street",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/37697596/15984245_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Aldo Aravena"
+    }
+   },
+   "gros": "42 km"
+  },
+  {
+   "texte": "Cela fait un kilomètre toutes les 2 minutes 51, un rythme que presque personne ne tient sur un seul kilomètre.",
+   "media": {
+    "video": "runner stopwatch",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/32740424/13957993_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 33,
+     "credit": "Pexels — Eduardo Holanda"
+    }
+   }
+  },
+  {
+   "texte": "Le seuil des 2 heures pile n'a toujours pas été franchi en course officielle, même si Eliud Kipchoge y est arrivé en 2019, dans un essai hors compétition.",
+   "media": {
+    "wiki": "Eliud Kipchoge",
+    "repli": "runner finish line",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/31229035/13338711_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 23,
+     "credit": "Pexels — Mharee Lynn Eulanda Guillena"
+    }
+   }
+  },
+  {
+   "texte": "Kelvin Kiptum est mort en février 2024 dans un accident de la route, à seulement 24 ans.",
+   "media": {
+    "video": "empty road dusk",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/26609644/11973055_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Bushra Mix"
+    }
+   }
+  },
+  {
+   "texte": "Son record tient toujours, et il laisse une question : qui sera le premier sous les 2 heures en course ?",
+   "media": {
+    "video": "runner stopwatch",
+    "i": 2,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8484855/8484855-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Liliana Drew"
+    }
+   }
+  }
+ ]
+}

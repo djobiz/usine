@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-05-le-fil-11",
+ "compte": "le-fil",
+ "titre": "The Strait of Hormuz, explained",
+ "format": "US news explained",
+ "angle": "US news explained",
+ "mise": "journal",
+ "voix": "andrew",
+ "etiquette": "World",
+ "legende": "Attacks are rising in the Strait of Hormuz, one of the world's key shipping routes. Why does it matter? #hormuz #oil #news",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Strait_of_Hormuz"
+ ],
+ "scenes": [
+  {
+   "texte": "Al Jazeera asks why attacks are intensifying in the Strait of Hormuz, and what could happen next.",
+   "media": {
+    "wiki": "Strait of Hormuz",
+    "repli": "oil tanker ship sea",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/26329253/11948323_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Thiago  Matos"
+    }
+   }
+  },
+  {
+   "texte": "The strait is a narrow waterway between Iran and Oman, only about 21 miles wide at its narrowest point.",
+   "media": {
+    "wiki": "Strait of Hormuz",
+    "repli": "map persian gulf",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/35696631/15128788_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Nelemson G"
+    }
+   },
+   "gros": "21 miles"
+  },
+  {
+   "texte": "Roughly a fifth of the world's oil passes through it, so trouble there can push prices up far away.",
+   "media": {
+    "video": "oil tanker ship sea",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34738183/14726374_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 62,
+     "credit": "Pexels — Logan Voss"
+    }
+   }
+  },
+  {
+   "texte": "Ships that travel through it come from countries across the Gulf, and many head to Asia, Europe, and the US.",
+   "media": {
+    "video": "cargo ship container sea",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35165670/14896224_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Pumsawat"
+    }
+   }
+  },
+  {
+   "texte": "When attacks happen, insurance costs for ships rise and navies are often asked to increase their patrols.",
+   "media": {
+    "video": "navy warship ocean",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39495535/16824563_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Mary Ann Foreman"
+    }
+   }
+  },
+  {
+   "texte": "Do you think gas prices are really connected to places like this?",
+   "media": {
+    "video": "gas station prices",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35560146/15067422_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Luca Dross"
+    }
+   }
+  }
+ ]
+}

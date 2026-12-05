@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-05-nocturne-04",
+ "compte": "nocturne",
+ "titre": "Le wombat et ses crottes cubiques",
+ "format": "fait étonnant",
+ "angle": "animal improbable ; cold open sur les cubes",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "Le saviez-vous ?",
+ "legende": "Le seul animal à fabriquer des cubes, et personne ne savait comment. Vous deviniez ? #animaux #science #wombat",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Wombat"
+ ],
+ "scenes": [
+  {
+   "texte": "Le wombat est le seul animal connu qui produit des crottes en forme de cubes, et ça intrigue les scientifiques depuis longtemps.",
+   "media": {
+    "wiki": "Wombat",
+    "repli": "wombat Australia",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/20616586/20616586-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Petra Nesti"
+    }
+   },
+   "gros": "cubes"
+  },
+  {
+   "texte": "Il vit en Australie, et il s'en sert pour marquer son territoire, en les empilant sur des rochers ou des troncs.",
+   "media": {
+    "video": "Australia bush wildlife",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38160121/16201489_720_1282_30fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Joolsmagools  ®️"
+    }
+   }
+  },
+  {
+   "texte": "Comme elles sont cubiques, elles ne roulent pas, donc elles restent bien en place là où il les a posées.",
+   "media": {
+    "video": "wombat walking",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38087092/16170648_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — K"
+    }
+   }
+  },
+  {
+   "texte": "En 2018, une équipe a étudié des intestins de wombats et a montré que la forme vient de l'élasticité de la paroi, qui varie d'un endroit à l'autre.",
+   "media": {
+    "video": "laboratory science microscope",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6130312/6130312-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  },
+  {
+   "texte": "Les contractions de l'intestin le façonnent peu à peu, jusqu'à obtenir des petits cubes d'environ 2 centimètres.",
+   "media": {
+    "video": "laboratory science microscope",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5722113/5722113-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 39,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Un wombat en produit plusieurs milliers par an, de quoi remplir pas mal de boîtes à chaussures.",
+   "media": {
+    "video": "wombat walking",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/30894629/13208808_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Efrem  Efre"
+    }
+   }
+  }
+ ]
+}

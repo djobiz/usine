@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-05-escalade-02",
+ "compte": "escalade",
+ "titre": "Un gîte pour 21 dans le Jura à 26 euros",
+ "format": "annonce CasaGiga",
+ "angle": "cold open sur 26 euros",
+ "mise": "cadre",
+ "voix": "remy",
+ "etiquette": "CasaGiga",
+ "legende": "26 euros par personne et par nuit dans le Jura, pour 21. C'est qui qui s'occupe de réserver ? #casagiga #jura #weekendentreamis",
+ "sources": [
+  "https://casagiga.com",
+  "https://fr.wikipedia.org/wiki/Jura_(département)"
+ ],
+ "scenes": [
+  {
+   "texte": "Vingt-six euros par personne et par nuit, c'est ce que coûte une place dans un gîte du Jura qui accueille 21 personnes.",
+   "media": {
+    "casagiga": 434,
+    "i": 0,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/2242/photo-01.webp",
+     "type": "image",
+     "credit": "CasaGiga 434"
+    }
+   },
+   "gros": "26 €"
+  },
+  {
+   "texte": "Sur CasaGiga, on loue la maison entière, donc les 21 invités se retrouvent dans le même salon, avec la même cuisine et la même table.",
+   "media": {
+    "casagiga": 434,
+    "i": 5,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/2242/photo-06.webp",
+     "type": "image",
+     "credit": "CasaGiga 434"
+    }
+   }
+  },
+  {
+   "texte": "Pour une nuit, la maison revient à 546 euros au total, divisés entre 21 personnes, ce qui fait bien 26 euros chacun.",
+   "media": {
+    "casagiga": 434,
+    "i": 9,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/2242/photo-10.webp",
+     "type": "image",
+     "credit": "CasaGiga 434"
+    }
+   },
+   "gros": "546 €"
+  },
+  {
+   "texte": "Imaginez le même groupe dans un hôtel de centre-ville, avec 11 chambres, 11 clés et un petit-déjeuner à payer en plus.",
+   "media": {
+    "casagiga": 434,
+    "i": 13,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/2242/photo-14.webp",
+     "type": "image",
+     "credit": "CasaGiga 434"
+    }
+   }
+  },
+  {
+   "texte": "Le gîte a 20 photos sur l'annonce, avec des pièces assez grandes pour y mettre tout le monde.",
+   "media": {
+    "casagiga": 434,
+    "i": 17,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/2242/photo-18.webp",
+     "type": "image",
+     "credit": "CasaGiga 434"
+    }
+   }
+  },
+  {
+   "texte": "Et vous, vous connaissez 21 personnes qui diraient oui tout de suite ?",
+   "media": {
+    "casagiga": 434,
+    "i": 19,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/2242/photo-20.webp",
+     "type": "image",
+     "credit": "CasaGiga 434"
+    }
+   }
+  }
+ ]
+}

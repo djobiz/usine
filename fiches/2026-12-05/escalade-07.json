@@ -1,0 +1,79 @@
+{
+ "id": "2026-12-05-escalade-07",
+ "compte": "escalade",
+ "titre": "Une maison pour 30 en Corrèze",
+ "format": "annonce CasaGiga",
+ "angle": "annonce, 48 euros",
+ "mise": "cadre",
+ "voix": "vivienne",
+ "etiquette": "CasaGiga",
+ "legende": "Trente personnes en Corrèze, dès 48 euros par personne. Il faut juste trouver les 29 autres. #casagiga #correze #groupe",
+ "sources": [
+  "https://casagiga.com",
+  "https://fr.wikipedia.org/wiki/Corrèze"
+ ],
+ "scenes": [
+  {
+   "texte": "Trente personnes dans une maison en Corrèze, dès 48 euros par personne et par nuit, voilà l'annonce 37 de CasaGiga.",
+   "media": {
+    "casagiga": 37,
+    "i": 0,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p37_4aab555e67fca695.jpg",
+     "type": "image",
+     "credit": "CasaGiga 37"
+    }
+   },
+   "gros": "30"
+  },
+  {
+   "texte": "Pour une nuit, ça fait 1440 euros pour toute la maison, et chacun paie 48 euros, soit moins qu'un restaurant pour deux.",
+   "media": {
+    "casagiga": 37,
+    "i": 5,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p37_262f96f4caec4d96.jpg",
+     "type": "image",
+     "credit": "CasaGiga 37"
+    }
+   },
+   "gros": "1440 €"
+  },
+  {
+   "texte": "Pas besoin de réserver quinze chambres, de vérifier les étages ou de demander si on peut s'asseoir ensemble au petit-déjeuner.",
+   "media": {
+    "casagiga": 37,
+    "i": 9,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p37_bd90d904ba9db359.jpg",
+     "type": "image",
+     "credit": "CasaGiga 37"
+    }
+   }
+  },
+  {
+   "texte": "Tout le monde est au même endroit, on se croise dans le salon, dans la cuisine, dans le jardin.",
+   "media": {
+    "casagiga": 37,
+    "i": 13,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p37_8eae7e6ceca134f0.jpg",
+     "type": "image",
+     "credit": "CasaGiga 37"
+    }
+   }
+  },
+  {
+   "texte": "Vous avez déjà organisé un week-end à 30 ? Racontez-nous comment ça s'est passé.",
+   "media": {
+    "casagiga": 37,
+    "i": 17,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p37_7a75eb676a40e74a.jpg",
+     "type": "image",
+     "credit": "CasaGiga 37"
+    }
+   }
+  }
+ ]
+}

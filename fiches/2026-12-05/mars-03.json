@@ -1,0 +1,94 @@
+{
+ "id": "2026-12-05-mars-03",
+ "compte": "mars",
+ "titre": "Anna Anderson, la fausse Anastasia",
+ "format": "faux et faussaires",
+ "angle": "une femme jure être la fille du tsar ; l'ADN tranche",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "Mystère vrai",
+ "legende": "Elle a convaincu des gens pendant 60 ans qu'elle était la fille du tsar. Et vous, l'auriez cru ? #anastasia #romanov #histoirevraie",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Anna_Anderson"
+ ],
+ "scenes": [
+  {
+   "texte": "En 1920, une inconnue est repêchée dans un canal de Berlin, et quelques années plus tard elle affirme être Anastasia, la fille du dernier tsar.",
+   "gros": "1920",
+   "media": {
+    "wiki": "Anna Anderson",
+    "repli": "berlin canal winter",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/35061775/14852322_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Vladimir Srajber"
+    }
+   }
+  },
+  {
+   "texte": "Toute la famille impériale avait été exécutée à Iekaterinbourg en 1918, mais certains pensaient que la plus jeune avait pu s'échapper.",
+   "media": {
+    "wiki": "Romanov family",
+    "repli": "russian palace old photo",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/4929274/4929274-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Anna Anderson donne des détails, reconnaît des proches, et une partie de l'aristocratie européenne prend sa défense pendant des décennies.",
+   "media": {
+    "video": "old photographs vintage woman",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/41044296/17564322_1080_1920_38fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Ninety Seven Years"
+    }
+   }
+  },
+  {
+   "texte": "Elle meurt en 1984 aux États-Unis, sans jamais avoir renoncé à son histoire, et sans qu'on puisse la prouver.",
+   "gros": "1984",
+   "media": {
+    "video": "old photographs vintage woman",
+    "i": 2,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8087608/8087608-hd_720_1366_24fps.mp4",
+     "type": "video",
+     "vdur": 23,
+     "credit": "Pexels — Yaroslav Shuraev"
+    }
+   }
+  },
+  {
+   "texte": "En 1994, un test ADN réalisé sur un échantillon de ses tissus montre qu'elle n'avait aucun lien de parenté avec les Romanov.",
+   "gros": "ADN 1994",
+   "media": {
+    "video": "dna laboratory microscope",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34862503/14774574_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Nicola Narracci"
+    }
+   }
+  },
+  {
+   "texte": "Les restes des enfants du tsar retrouvés ensuite ont confirmé que personne n'avait survécu, alors pourquoi tant de gens voulaient-ils y croire ?",
+   "media": {
+    "video": "snow forest russia",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/10671797/10671797-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 35,
+     "credit": "Pexels — Dmitry Marchenkov"
+    }
+   }
+  }
+ ]
+}

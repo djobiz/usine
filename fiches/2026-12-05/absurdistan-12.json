@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-05-absurdistan-12",
+ "compte": "absurdistan",
+ "titre": "Le CHU de Bordeaux visé par une cyberattaque",
+ "format": "actu du jour",
+ "angle": "fait + conseils pratiques",
+ "mise": "plein",
+ "voix": "remy",
+ "etiquette": "Actu",
+ "legende": "Les données de 4 millions de patients exposées au CHU de Bordeaux. Vous auriez des réflexes pour vous protéger ? #cyberattaque #bordeaux #donnees",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Hame%C3%A7onnage",
+  "https://news.google.com/"
+ ],
+ "scenes": [
+  {
+   "texte": "Les données personnelles de 4 millions de patients seraient exposées après une cyberattaque contre le CHU de Bordeaux, rapporte Le Monde le 4 décembre.",
+   "media": {
+    "video": "hospital corridor",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/29241126/12618418_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — SN.CHE"
+    }
+   },
+   "gros": "4 millions"
+  },
+  {
+   "texte": "Un CHU, c'est un centre hospitalier universitaire : il garde des dossiers médicaux, des adresses et des numéros de téléphone.",
+   "media": {
+    "video": "hospital corridor",
+    "i": 2,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/40791480/17423522_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Fernando Capetillo"
+    }
+   }
+  },
+  {
+   "texte": "Ces informations peuvent ensuite servir à des escrocs pour envoyer de faux messages très convaincants, ce qu'on appelle l'hameçonnage.",
+   "media": {
+    "video": "hacker typing laptop dark",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6331006/6331006-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 4,
+     "credit": "Pexels — Matias Mango"
+    }
+   }
+  },
+  {
+   "texte": "Si vous recevez un mail ou un SMS qui parle de votre santé, ne cliquez pas sur le lien et vérifiez avec l'établissement par un moyen officiel.",
+   "media": {
+    "video": "smartphone message notification",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7822022/7822022-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  },
+  {
+   "texte": "Changer ses mots de passe et ne jamais donner de code reçu par message sont aussi deux réflexes simples.",
+   "media": {
+    "video": "hacker typing laptop dark",
+    "i": 2,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5495890/5495890-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Pavel Danilyuk"
+    }
+   }
+  },
+  {
+   "texte": "Vous, vous avez déjà reçu un faux message qui avait l'air vrai ?",
+   "media": {
+    "video": "smartphone message notification",
+    "i": 2,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36124120/15319560_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Pexels User"
+    }
+   }
+  }
+ ]
+}

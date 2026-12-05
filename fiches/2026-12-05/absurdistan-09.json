@@ -1,0 +1,94 @@
+{
+ "id": "2026-12-05-absurdistan-09",
+ "compte": "absurdistan",
+ "titre": "Les démocrates à 260 sièges, un record depuis 1990",
+ "format": "chiffre du jour",
+ "angle": "260 sur 435",
+ "mise": "cadre",
+ "voix": "vivienne",
+ "etiquette": "Actu",
+ "legende": "260 sièges pour les démocrates à la Chambre, du jamais vu depuis 1990. Vous aviez vu venir ça ? #usa #democrates #midterms",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Chambre_des_repr%C3%A9sentants_des_%C3%89tats-Unis",
+  "https://news.google.com/"
+ ],
+ "scenes": [
+  {
+   "texte": "260 sièges : c'est le nombre de députés démocrates à la Chambre des représentants américaine, le plus haut niveau depuis 1990, selon le Washington Post.",
+   "media": {
+    "wiki": "United States Capitol",
+    "repli": "us capitol building",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/29549360/12719952_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Nika Navi"
+    }
+   },
+   "gros": "260"
+  },
+  {
+   "texte": "La Chambre compte 435 sièges au total, et il en faut 218 pour détenir la majorité.",
+   "media": {
+    "video": "us capitol building",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35288165/14950008_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 26,
+     "credit": "Pexels — Stephen Leonardi"
+    }
+   },
+   "gros": "435"
+  },
+  {
+   "texte": "Les élections de mi-mandat, les midterms, ont lieu tous les 2 ans, au milieu du mandat du président américain.",
+   "media": {
+    "video": "voting booth usa flag",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8847509/8847509-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 26,
+     "credit": "Pexels — Mikhail Nilov"
+    }
+   }
+  },
+  {
+   "texte": "À chaque scrutin, les 435 sièges sont remis en jeu, ce qui fait de la Chambre un thermomètre assez rapide de l'opinion.",
+   "media": {
+    "video": "us capitol building",
+    "i": 2,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35288164/14950036_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 80,
+     "credit": "Pexels — Stephen Leonardi"
+    }
+   }
+  },
+  {
+   "texte": "Ce chiffre ne dit pas tout du pays, mais il donne le rapport de force au Congrès pour les prochains mois.",
+   "media": {
+    "video": "congress hearing room",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34488756/14613448_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Luis Quintero"
+    }
+   }
+  },
+  {
+   "texte": "Selon vous, ce score va peser sur la politique américaine ?",
+   "media": {
+    "video": "voting booth usa flag",
+    "i": 2,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5925167/5925167-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Sora Shimazaki"
+    }
+   }
+  }
+ ]
+}

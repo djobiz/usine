@@ -1,0 +1,77 @@
+{
+ "id": "2026-12-05-escalade-12",
+ "compte": "escalade",
+ "titre": "La cuisine à 25, le vrai test",
+ "format": "idée CasaGiga",
+ "angle": "sketch cuisine collective",
+ "mise": "plein",
+ "voix": "remy",
+ "etiquette": "CasaGiga",
+ "legende": "Cuisiner à 25 dans la même maison, c'est un sport. Qui tient la poêle ? #casagiga #cuisine #entreamis",
+ "sources": [
+  "https://casagiga.com"
+ ],
+ "scenes": [
+  {
+   "texte": "Cuisiner pour 25 personnes dans la même villa, c'est le genre de défi qu'on n'a jamais dans un hôtel.",
+   "media": {
+    "casagiga": 99,
+    "i": 3,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p99_4a7851038709ecd0.jpg",
+     "type": "image",
+     "credit": "CasaGiga 99"
+    }
+   }
+  },
+  {
+   "texte": "Il y a toujours quelqu'un qui épluche les pommes de terre, un autre qui oublie le sel et un troisième qui goûte tout avant tout le monde.",
+   "media": {
+    "video": "cooking big group kitchen",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8870901/8870901-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — ANTONI SHKRABA production"
+    }
+   }
+  },
+  {
+   "texte": "Dans la villa du Haut-Rhin, il y a de la place pour tout le monde autour de la table, dès 62 euros par personne et par nuit.",
+   "media": {
+    "casagiga": 99,
+    "i": 9,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p99_0c28d1a2aa75e332.jpg",
+     "type": "image",
+     "credit": "CasaGiga 99"
+    }
+   },
+   "gros": "25"
+  },
+  {
+   "texte": "Le soir, la vaisselle devient une affaire d'équipe, et on rigole plus qu'on ne râle.",
+   "media": {
+    "casagiga": 99,
+    "i": 15,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p99_311484e66b290ed9.jpg",
+     "type": "image",
+     "credit": "CasaGiga 99"
+    }
+   }
+  },
+  {
+   "texte": "Vous, vous êtes plutôt à la cuisine ou au canapé ?",
+   "media": {
+    "casagiga": 99,
+    "i": 20,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p99_a272bd069b0ed180.jpg",
+     "type": "image",
+     "credit": "CasaGiga 99"
+    }
+   }
+  }
+ ]
+}

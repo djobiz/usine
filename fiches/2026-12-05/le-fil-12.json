@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-05-le-fil-12",
+ "compte": "le-fil",
+ "titre": "A blast at a Russian nuclear research center",
+ "format": "breaking news recap",
+ "angle": "breaking news recap",
+ "mise": "cadre",
+ "voix": "ava",
+ "etiquette": "World",
+ "legende": "A blast at a Russian nuclear arms research center killed 5 people. Officials say no radiation leaked. #news #russia #nuclear",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Nuclear_weapon"
+ ],
+ "scenes": [
+  {
+   "texte": "A blast at Russia's main nuclear arms research center killed 5 people, but officials say that no radiation leaked, according to the Associated Press.",
+   "media": {
+    "video": "industrial building smoke",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35923573/15240404_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Teju"
+    }
+   },
+   "gros": "5 dead"
+  },
+  {
+   "texte": "The Associated Press reported the details from Russian officials, so what happened inside has not been independently confirmed.",
+   "media": {
+    "video": "news reporter microphone",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/10464574/10464574-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "A nuclear research site has many different kinds of work going on, and not all of it involves radioactive material.",
+   "media": {
+    "video": "laboratory scientists",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8852749/8852749-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Mikhail Nilov"
+    }
+   }
+  },
+  {
+   "texte": "Radiation monitors around such sites are checked all the time, which is how officials can say quickly whether there is a danger.",
+   "media": {
+    "video": "radiation detector",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5722223/5722223-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "For now, the main points are the number of victims and the statement that people nearby are safe.",
+   "media": {
+    "video": "industrial building smoke",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36880756/15623386_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 46,
+     "credit": "Pexels — Matthias Groeneveld"
+    }
+   }
+  },
+  {
+   "texte": "When officials say there is no danger, how much do you trust the first statement?",
+   "media": {
+    "video": "news reporter microphone",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/10464565/10464565-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 44,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  }
+ ]
+}

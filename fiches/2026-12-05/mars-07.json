@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-05-mars-07",
+ "compte": "mars",
+ "titre": "Amelia Earhart, disparue en plein ciel",
+ "format": "mystère jamais résolu",
+ "angle": "trois hypothèses en face",
+ "mise": "plein",
+ "voix": "remy",
+ "etiquette": "Mystère vrai",
+ "legende": "La plus célèbre aviatrice du monde n'est jamais revenue. Trois théories, laquelle choisissez-vous ? #ameliaearhart #mystere #aviation",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Amelia_Earhart"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 2 juillet 1937, Amelia Earhart décolle de Lae, en Nouvelle-Guinée, pour la partie la plus dangereuse de son tour du monde en avion.",
+   "gros": "1937",
+   "media": {
+    "wiki": "Amelia Earhart",
+    "repli": "vintage airplane propeller",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/29386241/12657940_1080_1920_32fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — JA"
+    }
+   }
+  },
+  {
+   "texte": "Avec son navigateur Fred Noonan, elle doit retrouver une minuscule île du Pacifique, l'île Howland, à plus de 4 000 kilomètres de là.",
+   "media": {
+    "video": "pacific ocean aerial island",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/28616455/12437959_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 60,
+     "credit": "Pexels — Logan Voss"
+    }
+   }
+  },
+  {
+   "texte": "Ses derniers messages radio disent qu'elle manque de carburant et qu'elle ne voit pas l'île, puis plus rien n'est entendu.",
+   "media": {
+    "video": "vintage radio old",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/9750815/9750815-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "La marine américaine mène des recherches immenses pendant des jours, sans trouver ni l'avion ni les deux aviateurs.",
+   "media": {
+    "video": "navy ship ocean",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/29548540/12719374_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 30,
+     "credit": "Pexels — Juan Camilo Trujillo  Botero 🇨🇴📸"
+    }
+   }
+  },
+  {
+   "texte": "Première théorie, ils sont tombés dans la mer à court d'essence, et deuxième théorie, ils ont atterri sur une île déserte voisine.",
+   "media": {
+    "video": "pacific ocean aerial island",
+    "i": 2,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/28616638/12437168_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 33,
+     "credit": "Pexels — Logan Voss"
+    }
+   }
+  },
+  {
+   "texte": "Aucune preuve définitive n'existe encore, alors quelle explication vous paraît la plus logique ?",
+   "media": {
+    "video": "vintage airplane propeller",
+    "i": 2,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/32326493/13789371_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Shafiq 🇺🇸"
+    }
+   }
+  }
+ ]
+}

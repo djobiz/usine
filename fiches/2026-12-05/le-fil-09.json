@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-05-le-fil-09",
+ "compte": "le-fil",
+ "titre": "Disinformation, and what Russia claims",
+ "format": "news explained",
+ "angle": "news explained",
+ "mise": "cadre",
+ "voix": "andrew",
+ "etiquette": "World",
+ "legende": "Two leaders call a Russian claim disinformation. How do you spot a fake call? #news #disinformation #ukraine",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Disinformation"
+ ],
+ "scenes": [
+  {
+   "texte": "Reuters reports that the UK and French leaders slammed what they called disinformation after Russia said a recorded call showed they want war.",
+   "media": {
+    "video": "news studio broadcast",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38868674/16523089_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Yusuf Çelik"
+    }
+   }
+  },
+  {
+   "texte": "Paris and London say the call is a fake, and Le Monde reports that French officials called it a gross forgery.",
+   "media": {
+    "video": "telephone call smartphone",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7710459/7710459-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — kaboompics"
+    }
+   }
+  },
+  {
+   "texte": "Disinformation is false information spread on purpose, and a leaked call is one of the oldest ways to do it.",
+   "media": {
+    "video": "computer screen code",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/33315117/14188163_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Jakub Zerdzicki"
+    }
+   }
+  },
+  {
+   "texte": "Because audio and video can now be edited or generated with software, experts advise waiting for confirmation from independent sources.",
+   "media": {
+    "video": "audio waveform editing",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/12330877/12330877-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — utopia 36"
+    }
+   }
+  },
+  {
+   "texte": "A good rule is to ask who published it first, whether anyone else can confirm it, and who benefits from you believing it.",
+   "media": {
+    "video": "newspaper reading",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8134314/8134314-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — kaboompics"
+    }
+   }
+  },
+  {
+   "texte": "How do you check a story before you share it?",
+   "media": {
+    "video": "telephone call smartphone",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8347686/8347686-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Kampus Production"
+    }
+   }
+  }
+ ]
+}

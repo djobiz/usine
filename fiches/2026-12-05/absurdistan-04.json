@@ -1,0 +1,95 @@
+{
+ "id": "2026-12-05-absurdistan-04",
+ "compte": "absurdistan",
+ "titre": "John Bolton condamné à 6 mois de prison",
+ "format": "actu du jour",
+ "angle": "fait établi + réaction de Trump",
+ "mise": "plein",
+ "voix": "remy",
+ "etiquette": "Actu",
+ "legende": "L'ancien conseiller de Trump condamné à 6 mois de prison. Vous en pensez quoi ? #bolton #trump #usa",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/John_Bolton",
+  "https://news.google.com/"
+ ],
+ "scenes": [
+  {
+   "texte": "John Bolton a été condamné à 6 mois de prison pour avoir partagé des documents classifiés, rapporte la radio américaine NPR ce vendredi 4 décembre.",
+   "media": {
+    "wiki": "John Bolton",
+    "repli": "us government official speaking",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8847403/8847403-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 31,
+     "credit": "Pexels — Mikhail Nilov"
+    }
+   },
+   "gros": "6 mois"
+  },
+  {
+   "texte": "Il a été le conseiller à la sécurité nationale de Donald Trump de 2018 à 2019, avant de devenir l'un de ses adversaires politiques.",
+   "media": {
+    "wiki": "White House",
+    "repli": "white house washington",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/40228220/17181733_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — nguyen"
+    }
+   },
+   "gros": "2018-2019"
+  },
+  {
+   "texte": "Un document classifié est une information que l'État juge sensible, et que seules certaines personnes habilitées ont le droit de consulter.",
+   "media": {
+    "video": "classified documents folder desk",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8135783/8135783-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — kaboompics"
+    }
+   }
+  },
+  {
+   "texte": "Le président américain s'est félicité de cette condamnation, en qualifiant son ancien conseiller de « parfaite raclure », d'après Le Figaro.",
+   "media": {
+    "video": "white house washington",
+    "i": 2,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36190723/15348458_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Tatianaa Co"
+    }
+   }
+  },
+  {
+   "texte": "Dans le système américain, un juge fixe la peine après le verdict, et les recours restent possibles.",
+   "media": {
+    "video": "courtroom judge gavel",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34535564/14632802_1080_1920_50fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — khezez  | خزاز"
+    }
+   }
+  },
+  {
+   "texte": "Selon vous, partager des secrets d'État, ça doit toujours finir en prison ?",
+   "media": {
+    "video": "classified documents folder desk",
+    "i": 2,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5896048/5896048-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — Gustavo Fring"
+    }
+   }
+  }
+ ]
+}

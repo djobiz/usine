@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-05-le-fil-15",
+ "compte": "le-fil",
+ "titre": "Why presidents pardon people at the end of the year",
+ "format": "explainer with history",
+ "angle": "explainer with history",
+ "mise": "cadre",
+ "voix": "andrew",
+ "etiquette": "US Politics",
+ "legende": "A president's power to pardon is written right into the Constitution. How far does it go? #pardon #news #law",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Pardon"
+ ],
+ "scenes": [
+  {
+   "texte": "The power to pardon is written in Article 2 of the Constitution, which gives the president the power to grant pardons for federal crimes.",
+   "media": {
+    "video": "us constitution document",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8731291/8731291-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Mikhail Nilov"
+    }
+   }
+  },
+  {
+   "texte": "A pardon can erase the punishment for a federal offense, but it does not apply to state crimes or to civil lawsuits.",
+   "media": {
+    "video": "courthouse steps",
+    "i": 3,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5636768/5636768-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Sora Shimazaki"
+    }
+   }
+  },
+  {
+   "texte": "Presidents have used the power for centuries, and the end of the year is a traditional time for them to announce clemency.",
+   "media": {
+    "video": "white house winter snow",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35689329/15125712_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Physical  Pixel"
+    }
+   }
+  },
+  {
+   "texte": "In 1974, Gerald Ford granted Richard Nixon a pardon for crimes he might have committed while in office, which stirred a huge debate.",
+   "media": {
+    "wiki": "Gerald Ford",
+    "repli": "gerald ford portrait",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/18289045/18289045-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Sofi Verasaluse"
+    }
+   },
+   "gros": "1974"
+  },
+  {
+   "texte": "The courts have said the power is very broad, which is why most limits on it come from public opinion instead of from judges.",
+   "media": {
+    "video": "judge gavel desk",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34536748/14633437_1080_1920_50fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — khezez  | خزاز"
+    }
+   }
+  },
+  {
+   "texte": "Should a president's pardon power have any limits at all?",
+   "media": {
+    "video": "white house winter snow",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/30056720/12892318_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Numan Gilgil"
+    }
+   }
+  }
+ ]
+}

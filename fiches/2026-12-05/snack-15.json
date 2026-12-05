@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-05-snack-15",
+ "compte": "snack",
+ "titre": "Descartes et le malin génie",
+ "format": "idée de philo",
+ "angle": "et si tout était un rêve, exemple du réveil",
+ "mise": "journal",
+ "voix": "remy",
+ "etiquette": "Philosophie",
+ "legende": "Et si un démon vous trompait sur tout ? Descartes y a vraiment pensé. #philosophie #descartes #culture",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/René_Descartes",
+  "https://fr.wikipedia.org/wiki/Malin_génie"
+ ],
+ "scenes": [
+  {
+   "texte": "Et si tout ce que vous voyez était faux, planté dans votre tête par un génie malin et puissant qui s'amuse à vous tromper ?",
+   "media": {
+    "wiki": "René Descartes",
+    "repli": "dark room candle man thinking",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/7279738/7279738-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 25,
+     "credit": "Pexels — MART  PRODUCTION"
+    }
+   }
+  },
+  {
+   "texte": "Cette hypothèse, c'est René Descartes qui l'imagine en 1641 dans ses Méditations métaphysiques, pour tester ce dont on peut être vraiment sûr.",
+   "media": {
+    "video": "old book candle writing",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/17542800/17542800-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Feyza Daştan"
+    }
+   },
+   "gros": "1641"
+  },
+  {
+   "texte": "Vous avez déjà fait un rêve si réel que vous vous êtes réveillé en croyant qu'il s'était passé quelque chose : c'est ce doute qu'il prend au sérieux.",
+   "media": {
+    "video": "man waking up bed morning",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7641378/7641378-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 30,
+     "credit": "Pexels — MART  PRODUCTION"
+    }
+   }
+  },
+  {
+   "texte": "Il retire tout ce qui pourrait être faux, le monde, le corps, les maths, et il cherche ce qui résiste encore à ce doute.",
+   "media": {
+    "video": "fog empty room light",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/18941350/18941350-hd_1080_1920_50fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Siddharth Kashyap"
+    }
+   }
+  },
+  {
+   "texte": "Ce qui reste, c'est qu'il doute, donc qu'il pense, donc qu'il existe : le point de départ de toute sa philosophie.",
+   "media": {
+    "video": "candle flame dark",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/19997487/19997487-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Rachit  Gupta"
+    }
+   }
+  },
+  {
+   "texte": "Et vous, de quoi êtes-vous absolument certain ce matin ?",
+   "media": {
+    "video": "man waking up bed morning",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/9615652/9615652-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 29,
+     "credit": "Pexels — Ron Lach"
+    }
+   }
+  }
+ ]
+}

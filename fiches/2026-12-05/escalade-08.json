@@ -1,0 +1,79 @@
+{
+ "id": "2026-12-05-escalade-08",
+ "compte": "escalade",
+ "titre": "Une villa pour 25 dans le Haut-Rhin",
+ "format": "annonce CasaGiga",
+ "angle": "annonce, 62 euros",
+ "mise": "plein",
+ "voix": "remy",
+ "etiquette": "CasaGiga",
+ "legende": "Villa pour 25 dans le Haut-Rhin, dès 62 euros par personne. Réveillon, mariage ou famille ? #casagiga #hautrhin #villa",
+ "sources": [
+  "https://casagiga.com",
+  "https://fr.wikipedia.org/wiki/Haut-Rhin"
+ ],
+ "scenes": [
+  {
+   "texte": "Une villa pour 25 personnes dans le Haut-Rhin, dès 62 euros par personne et par nuit, c'est l'annonce 99 de CasaGiga.",
+   "media": {
+    "casagiga": 99,
+    "i": 0,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p99_1693675ce255f300.jpg",
+     "type": "image",
+     "credit": "CasaGiga 99"
+    }
+   },
+   "gros": "62 €"
+  },
+  {
+   "texte": "Vingt-cinq personnes, ça fait 1550 euros la nuit pour toute la villa, soit 62 euros chacun si l'on partage en parts égales.",
+   "media": {
+    "casagiga": 99,
+    "i": 6,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p99_b09c43ae8e144cf2.jpg",
+     "type": "image",
+     "credit": "CasaGiga 99"
+    }
+   },
+   "gros": "1550 €"
+  },
+  {
+   "texte": "L'annonce montre 32 photos, avec des salons très grands, des tables longues et des chambres pour tout le monde.",
+   "media": {
+    "casagiga": 99,
+    "i": 12,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p99_124581e699a859a2.jpg",
+     "type": "image",
+     "credit": "CasaGiga 99"
+    }
+   }
+  },
+  {
+   "texte": "Pour un réveillon ou un long week-end d'hiver, c'est le genre de maison où l'on allume la cheminée tous ensemble.",
+   "media": {
+    "video": "fireplace cozy house winter",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6617220/6617220-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Pavel Danilyuk"
+    }
+   }
+  },
+  {
+   "texte": "Vous inviteriez qui en premier, pour remplir la villa ?",
+   "media": {
+    "casagiga": 99,
+    "i": 25,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p99_1313fd9c80ba8c8b.jpg",
+     "type": "image",
+     "credit": "CasaGiga 99"
+    }
+   }
+  }
+ ]
+}

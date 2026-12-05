@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-05-nocturne-06",
+ "compte": "nocturne",
+ "titre": "Le trou le plus profond jamais creusé",
+ "format": "fait étonnant",
+ "angle": "Terre ; cold open sur les 12 km",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "Le saviez-vous ?",
+ "legende": "On a creusé 12 kilomètres dans la Terre, et on s'est arrêté à cause de la chaleur. Vous saviez ? #terre #science #russie",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Puits_de_Kola"
+ ],
+ "scenes": [
+  {
+   "texte": "En Russie, près de la frontière norvégienne, des scientifiques ont creusé un trou de plus de 12 kilomètres de profondeur.",
+   "media": {
+    "wiki": "Kola Superdeep Borehole",
+    "repli": "drilling rig snow",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/35664639/15113907_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Zenith"
+    }
+   },
+   "gros": "12 km"
+  },
+  {
+   "texte": "Le forage a commencé en 1970, et il a atteint 12 262 mètres en 1989, ce qui reste un record pour un trou creusé par l'humanité.",
+   "media": {
+    "video": "drilling rig snow",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38939027/16562340_1080_1920_59fps.mp4",
+     "type": "video",
+     "vdur": 26,
+     "credit": "Pexels — Dio Hasbi Saniskoro"
+    }
+   }
+  },
+  {
+   "texte": "C'est plus profond que le point le plus bas de l'océan, mais ça ne représente qu'une toute petite partie de la distance jusqu'au centre de la Terre.",
+   "media": {
+    "video": "earth core illustration",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7431389/7431389-hd_720_1366_30fps.mp4",
+     "type": "video",
+     "vdur": 30,
+     "credit": "Pexels — Monstera Production"
+    }
+   }
+  },
+  {
+   "texte": "À cette profondeur, la température a atteint environ 180 degrés, bien plus que prévu, et la roche se comportait presque comme du plastique.",
+   "media": {
+    "video": "lava glowing rock",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/19777570/19777570-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Nicola Narracci"
+    }
+   }
+  },
+  {
+   "texte": "Les équipes ont aussi trouvé de l'eau à une profondeur où personne n'en attendait, ce qui a surpris les géologues.",
+   "media": {
+    "video": "rock layers cliff",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/15272396/15272396-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 30,
+     "credit": "Pexels — Media Loopers"
+    }
+   }
+  },
+  {
+   "texte": "Le chantier a fini par s'arrêter en 1992, car il devenait trop chaud pour continuer, et il a été refermé ensuite.",
+   "media": {
+    "video": "drilling rig snow",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/4054710/4054710-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Jamin Djuang"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-05-joba-10",
+ "compte": "joba",
+ "titre": "Le jour où deux hommes ont voulu acheter tout l'or",
+ "format": "krach raconté",
+ "angle": "un coup de poker de 1869",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "Krach",
+ "legende": "Le 24 septembre 1869, deux spéculateurs ont failli ruiner Wall Street avec de l'or. #wallstreet #krach #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Black_Friday_(1869)"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 24 septembre 1869, l'or s'envole à Wall Street, et des centaines d'investisseurs comprennent qu'ils vont être ruinés.",
+   "media": {
+    "video": "stock exchange crowd old black and white",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39569280/16864592_1080_1620_30fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — Arief Hendriawan"
+    }
+   },
+   "gros": "1869"
+  },
+  {
+   "texte": "Derrière, il y a deux financiers, Jay Gould et James Fisk, qui ont acheté de grandes quantités d'or pour faire monter son prix.",
+   "media": {
+    "wiki": "Jay Gould",
+    "repli": "victorian businessman portrait",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8247069/8247069-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Henri Mathieu-Saint-Laurent"
+    }
+   }
+  },
+  {
+   "texte": "Leur plan repose sur une idée, que le gouvernement ne vendra pas d'or tant que les prix montent.",
+   "media": {
+    "video": "gold bars stack",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/33212388/14153622_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 32,
+     "credit": "Pexels — Tim Friedrich Weber"
+    }
+   }
+  },
+  {
+   "texte": "Ils ont même essayé de gagner la confiance du président Ulysses Grant, par l'intermédiaire de son beau-frère.",
+   "media": {
+    "wiki": "Ulysses S. Grant",
+    "repli": "19th century american president",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/35072873/14857046_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Samar Layek"
+    }
+   }
+  },
+  {
+   "texte": "Mais le Trésor américain décide de vendre de l'or, et en quelques minutes, le prix s'effondre.",
+   "media": {
+    "video": "gold bars stack",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/27452884/12147449_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 51,
+     "credit": "Pexels — Engin Akyurt"
+    }
+   }
+  },
+  {
+   "texte": "Beaucoup de petits investisseurs sont ruinés ce jour-là, qu'on appelle le Vendredi noir. Vous auriez su rester calme ?",
+   "media": {
+    "video": "stock market chart falling",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35606045/15089453_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Jakub Zerdzicki"
+    }
+   }
+  }
+ ]
+}

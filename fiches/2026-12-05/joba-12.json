@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-05-joba-12",
+ "compte": "joba",
+ "titre": "John Law, le Écossais qui a ruiné la France",
+ "format": "grand destin d'argent",
+ "angle": "la bulle du Mississippi",
+ "mise": "journal",
+ "voix": "vivienne",
+ "etiquette": "Fortune",
+ "legende": "Il a inventé le papier-monnaie en France, et la bulle qu'il a créée a explosé en 1720. #johnlaw #bulle #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/John_Law"
+ ],
+ "scenes": [
+  {
+   "texte": "En décembre 1720, John Law quitte la France en secret, après avoir été l'homme le plus puissant du royaume sur le plan financier.",
+   "media": {
+    "wiki": "John Law (economist)",
+    "repli": "18th century paris street",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/37552093/15911941_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Tripatpal Singh"
+    }
+   },
+   "gros": "1720"
+  },
+  {
+   "texte": "Cet Écossais avait convaincu le Régent, Philippe d'Orléans, de créer une banque qui émettrait des billets en 1716.",
+   "media": {
+    "video": "old banknotes pile",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/4836695/4836695-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Peggy Anke"
+    }
+   }
+  },
+  {
+   "texte": "Il fonde ensuite la Compagnie du Mississippi, qui promet des fortunes grâce aux terres de Louisiane.",
+   "media": {
+    "wiki": "Mississippi Company",
+    "repli": "old map america colonial",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/5138030/5138030-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Les actions montent si haut qu'on voit des gens s'enrichir en quelques semaines, rue Quincampoix, à Paris.",
+   "media": {
+    "video": "old paris street crowd",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/15743404/15743404-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Zied R"
+    }
+   }
+  },
+  {
+   "texte": "Mais quand les gens veulent récupérer leur argent en or, la banque ne peut pas tenir, et la bulle éclate.",
+   "media": {
+    "video": "stock market chart falling",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39006630/16598106_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Jakub Zerdzicki"
+    }
+   }
+  },
+  {
+   "texte": "Beaucoup de Français ont tout perdu. Une promesse de fortune facile, ça vous a déjà tenté ?",
+   "media": {
+    "video": "old coins gold",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7080974/7080974-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  }
+ ]
+}

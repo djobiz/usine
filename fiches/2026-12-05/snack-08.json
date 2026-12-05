@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-05-snack-08",
+ "compte": "snack",
+ "titre": "La Boétie et la servitude volontaire",
+ "format": "idée de philo",
+ "angle": "un texte écrit à 18 ans",
+ "mise": "journal",
+ "voix": "remy",
+ "etiquette": "Philosophie",
+ "legende": "Les tyrans ne sont forts que parce qu'on se met à genoux : vous êtes d'accord ? #philosophie #laboetie #culture",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Étienne_de_La_Boétie"
+ ],
+ "scenes": [
+  {
+   "texte": "Étienne de La Boétie écrit vers l'âge de 18 ans un texte qui dérange encore : un tyran n'est fort que parce que les gens acceptent de le servir.",
+   "media": {
+    "wiki": "Étienne de La Boétie",
+    "repli": "old manuscript candle",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/17542801/17542801-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Feyza Daştan"
+    }
+   }
+  },
+  {
+   "texte": "Il ne les voit pas comme des victimes, mais comme des gens qui se mettent à genoux tout seuls, par habitude, par confort ou par peur.",
+   "media": {
+    "video": "crowd people walking city",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35972076/15252488_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Ar Nadurata"
+    }
+   },
+   "gros": "18 ans"
+  },
+  {
+   "texte": "Sa phrase la plus connue est : les grands ne nous paraissent grands que parce que nous sommes à genoux, levons-nous.",
+   "media": {
+    "video": "man standing crowd sitting",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8264021/8264021-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Henri Mathieu-Saint-Laurent"
+    }
+   }
+  },
+  {
+   "texte": "Pensez à une règle absurde dans votre travail que tout le monde critique en réunion, mais que personne n'ose refuser en face.",
+   "media": {
+    "video": "office meeting silent people",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7643614/7643614-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — MART  PRODUCTION"
+    }
+   }
+  },
+  {
+   "texte": "Son ami Montaigne l'a aimé comme un frère, et c'est Montaigne qui a fait connaître ce texte après sa mort en 1563.",
+   "media": {
+    "wiki": "Michel de Montaigne",
+    "repli": "old library books",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/9115655/9115655-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Büşra  Yaman"
+    }
+   },
+   "gros": "1563"
+  },
+  {
+   "texte": "Quelle habitude acceptez-vous seulement parce que tout le monde le fait ?",
+   "media": {
+    "video": "man standing crowd sitting",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39890727/17016005_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Gönüldenbirkare"
+    }
+   }
+  }
+ ]
+}

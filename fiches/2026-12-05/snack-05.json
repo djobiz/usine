@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-05-snack-05",
+ "compte": "snack",
+ "titre": "L'âne de Buridan",
+ "format": "idée de philo",
+ "angle": "dilemme du quotidien : le menu du resto",
+ "mise": "journal",
+ "voix": "vivienne",
+ "etiquette": "Philosophie",
+ "legende": "Face à deux choix parfaits, on reste planté là : ça vous arrive ? #philosophie #choix #culture",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Âne_de_Buridan"
+ ],
+ "scenes": [
+  {
+   "texte": "Un âne a faim et soif, et il se trouve exactement entre un seau d'eau et un tas de foin, à la même distance de chacun.",
+   "media": {
+    "wiki": "Buridan's ass",
+    "repli": "donkey field farm",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/12344001/12344001-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Hasan İNCE"
+    }
+   }
+  },
+  {
+   "texte": "Comme rien ne le pousse plus vers l'un que vers l'autre, l'âne ne bouge pas, et il finit par mourir de faim et de soif.",
+   "media": {
+    "video": "donkey standing field",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/4918208/4918208-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "On attribue cette image à Jean Buridan, un philosophe français du XIVe siècle, même si on ne la trouve pas telle quelle dans ses textes.",
+   "media": {
+    "video": "medieval manuscript pages",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/27613481/12185879_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Şeyma  Gül"
+    }
+   },
+   "gros": "XIVe siècle"
+  },
+  {
+   "texte": "C'est exactement vous devant un menu où deux plats vous tentent autant l'un que l'autre, pendant que le serveur attend à côté de la table.",
+   "media": {
+    "video": "restaurant menu choosing table",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/4255455/4255455-hd_720_1366_50fps.mp4",
+     "type": "video",
+     "vdur": 54,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Le même piège existe devant deux séries à regarder, deux appartements à visiter ou deux métiers à choisir, et on perd des heures à comparer.",
+   "media": {
+    "video": "woman laptop couch deciding",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8788564/8788564-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Darina Belonogova"
+    }
+   }
+  },
+  {
+   "texte": "La morale de l'histoire, c'est qu'un mauvais choix vaut parfois mieux que pas de choix du tout. Quelle décision traîne chez vous depuis des semaines ?",
+   "media": {
+    "video": "coin flip hand",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8816948/8816948-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — cottonbro CG studio"
+    }
+   }
+  }
+ ]
+}

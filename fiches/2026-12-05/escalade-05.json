@@ -1,0 +1,79 @@
+{
+ "id": "2026-12-05-escalade-05",
+ "compte": "escalade",
+ "titre": "14 personnes dans le Gard, avec piscine",
+ "format": "annonce CasaGiga",
+ "angle": "annonce en mise journal",
+ "mise": "journal",
+ "voix": "vivienne",
+ "etiquette": "CasaGiga",
+ "legende": "Gard, piscine, 14 personnes, dès 46 euros par personne. À partager avec qui ? #casagiga #gard #piscine",
+ "sources": [
+  "https://casagiga.com",
+  "https://fr.wikipedia.org/wiki/Gard"
+ ],
+ "scenes": [
+  {
+   "texte": "Dans le Gard, une maison avec piscine accueille 14 personnes dès 46 euros par personne et par nuit, d'après l'annonce 24 de CasaGiga.",
+   "media": {
+    "casagiga": 24,
+    "i": 0,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p24_d679a3a11b06eda5.jpg",
+     "type": "image",
+     "credit": "CasaGiga 24"
+    }
+   },
+   "gros": "14"
+  },
+  {
+   "texte": "Quatorze personnes, ça tient dans une seule maison, avec de vraies chambres et un grand espace pour manger tous ensemble.",
+   "media": {
+    "casagiga": 24,
+    "i": 5,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p24_944271e31be3dd4e.jpg",
+     "type": "image",
+     "credit": "CasaGiga 24"
+    }
+   }
+  },
+  {
+   "texte": "Pour une nuit, il faut compter 644 euros pour la maison entière, soit 46 euros chacun, ce qui fait moins qu'une chambre d'hôtel pour deux dans beaucoup de villes.",
+   "media": {
+    "casagiga": 24,
+    "i": 9,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p24_9bb5c2bc8eaba0ea.jpg",
+     "type": "image",
+     "credit": "CasaGiga 24"
+    }
+   },
+   "gros": "644 €"
+  },
+  {
+   "texte": "L'annonce propose 20 photos, de quoi voir où dormira chacun avant de réserver.",
+   "media": {
+    "casagiga": 24,
+    "i": 14,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p24_cbb8f553e70784d6.jpg",
+     "type": "image",
+     "credit": "CasaGiga 24"
+    }
+   }
+  },
+  {
+   "texte": "Le Gard, la piscine et les amis, ça vous parle ?",
+   "media": {
+    "casagiga": 24,
+    "i": 18,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p24_b94d13bd70a4a550.jpg",
+     "type": "image",
+     "credit": "CasaGiga 24"
+    }
+   }
+  }
+ ]
+}

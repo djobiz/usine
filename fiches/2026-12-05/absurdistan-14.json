@@ -1,0 +1,94 @@
+{
+ "id": "2026-12-05-absurdistan-14",
+ "compte": "absurdistan",
+ "titre": "Les centres antipoison débordés par les conseils de l'IA",
+ "format": "contexte et conseil",
+ "angle": "santé et chatbots",
+ "mise": "journal",
+ "voix": "remy",
+ "etiquette": "Santé",
+ "legende": "Des centres antipoison débordés à cause de conseils d'IA, d'après franceinfo. Vous demandez parfois un avis santé à un chatbot ? #ia #sante #antipoison",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Centre_antipoison",
+  "https://news.google.com/"
+ ],
+ "scenes": [
+  {
+   "texte": "Les centres antipoison sont débordés à cause des conseils donnés par des intelligences artificielles, rapporte franceinfo ce 4 décembre.",
+   "media": {
+    "video": "pharmacy shelves medicine",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8657333/8657333-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 61,
+     "credit": "Pexels — cottonbro studio"
+    }
+   },
+   "gros": "antipoison"
+  },
+  {
+   "texte": "Un centre antipoison, c'est une équipe de médecins et de toxicologues qui répond jour et nuit aux urgences d'intoxication.",
+   "media": {
+    "video": "emergency call center operator",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7706612/7706612-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 31,
+     "credit": "Pexels — MART  PRODUCTION"
+    }
+   }
+  },
+  {
+   "texte": "Un chatbot fabrique ses réponses à partir de textes, mais il ne voit pas la personne, ne connaît pas son poids ni ce qu'elle a avalé.",
+   "media": {
+    "video": "person typing chatbot smartphone",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7279035/7279035-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 26,
+     "credit": "Pexels — MART  PRODUCTION"
+    }
+   }
+  },
+  {
+   "texte": "Une réponse fausse ou trop sûre d'elle peut pousser quelqu'un à attendre ou à se soigner seul, alors qu'il faudrait appeler les secours.",
+   "media": {
+    "video": "person typing chatbot smartphone",
+    "i": 2,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7362700/7362700-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  },
+  {
+   "texte": "En cas de doute sur une intoxication, le bon réflexe est d'appeler le 15, le numéro du SAMU, ou de contacter un centre antipoison.",
+   "media": {
+    "video": "emergency call center operator",
+    "i": 2,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7706620/7706620-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 37,
+     "credit": "Pexels — MART  PRODUCTION"
+    }
+   },
+   "gros": "le 15"
+  },
+  {
+   "texte": "Vous, vous feriez confiance à une IA pour une question de santé ?",
+   "media": {
+    "video": "pharmacy shelves medicine",
+    "i": 2,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8667458/8667458-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 45,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  }
+ ]
+}

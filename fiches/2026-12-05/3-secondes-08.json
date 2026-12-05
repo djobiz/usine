@@ -1,0 +1,94 @@
+{
+ "id": "2026-12-05-3-secondes-08",
+ "compte": "3-secondes",
+ "titre": "Le saut à la perche le plus haut de l'histoire",
+ "format": "record battu",
+ "angle": "un homme qui bat son record à chaque fois",
+ "mise": "cadre",
+ "voix": "remy",
+ "etiquette": "Record",
+ "legende": "6 mètres 30, à la hauteur d'un immeuble de 2 étages. Vous auriez le vertige ? #sport #record #perche",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Armand_Duplantis"
+ ],
+ "scenes": [
+  {
+   "texte": "En 2025, à Tokyo, Armand Duplantis a sauté 6 mètres 30, une barre à peu près à la hauteur d'un immeuble de 2 étages.",
+   "media": {
+    "wiki": "Armand Duplantis",
+    "repli": "pole vault athlete",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/10420910/10420910-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 37,
+     "credit": "Pexels — Stanislav Gaberov"
+    }
+   },
+   "gros": "6,30 m"
+  },
+  {
+   "texte": "Il est suédois, il est né aux États-Unis, et il a commencé à sauter dans le jardin de ses parents, à l'âge de 3 ans.",
+   "media": {
+    "video": "pole vault",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6572838/6572838-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   }
+  },
+  {
+   "texte": "En 2020, il a battu le record du monde de Sergueï Bubka, qui tenait depuis 1994, et depuis il l'a battu de nombreuses fois, centimètre après centimètre.",
+   "media": {
+    "wiki": "Sergey Bubka",
+    "repli": "pole vault stadium",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/29996514/12870655_1080_1920_28fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — Mharee Lynn Eulanda Guillena"
+    }
+   },
+   "gros": "1994"
+  },
+  {
+   "texte": "Pour monter si haut, il court à presque 36 kilomètres par heure avant de planter sa perche, qui plie comme un arc.",
+   "media": {
+    "video": "pole vault",
+    "i": 2,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34354781/14554443_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Oye Yogi"
+    }
+   }
+  },
+  {
+   "texte": "Le plus fou, c'est qu'il retombe sur un matelas, 6 mètres plus bas, avec le sourire.",
+   "media": {
+    "video": "athletics stadium crowd",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/40867849/17467719_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 51,
+     "credit": "Pexels — Suarez Media"
+    }
+   }
+  },
+  {
+   "texte": "Jusqu'où, selon vous, cet homme peut-il monter ?",
+   "media": {
+    "video": "pole vault",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/29269016/12625513_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Alejandro De Roa"
+    }
+   }
+  }
+ ]
+}

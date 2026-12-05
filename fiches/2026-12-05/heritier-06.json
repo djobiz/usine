@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-05-heritier-06",
+ "compte": "heritier",
+ "titre": "Pelé, le jour où un garçon de 17 ans devient roi",
+ "format": "jour de gloire",
+ "angle": "jour de gloire d'un adolescent en finale",
+ "mise": "plein",
+ "voix": "remy",
+ "etiquette": "Le plus beau jour",
+ "legende": "À 17 ans, il marque deux buts en finale de Coupe du monde. Pelé, Maradona ou Messi : vous choisissez qui ? #pele #football #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Pelé"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 29 juin 1958, à Stockholm, un garçon de 17 ans marque deux buts en finale de la Coupe du monde et devient champion du monde.",
+   "media": {
+    "wiki": "Pelé",
+    "repli": "football stadium 1950s",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/16265185/16265185-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 44,
+     "credit": "Pexels — KJeremy"
+    }
+   },
+   "gros": "17 ans"
+  },
+  {
+   "texte": "Il s'appelle Edson Arantes do Nascimento, mais le monde entier va bientôt le connaître sous le nom de Pelé.",
+   "media": {
+    "wiki": "Pelé",
+    "repli": "football player brazil yellow shirt",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/36637442/15533009_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — De.nirann"
+    }
+   }
+  },
+  {
+   "texte": "Le Brésil bat la Suède 5 à 2, et c'est son tout premier titre mondial, après des années de déception.",
+   "media": {
+    "video": "soccer ball stadium grass",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/11710901/11710901-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Unal Batmaz"
+    }
+   }
+  },
+  {
+   "texte": "Pelé avait déjà marqué trois buts en demi-finale contre la France, et il n'avait pas encore 18 ans.",
+   "media": {
+    "video": "soccer ball stadium grass",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/19980219/19980219-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 31,
+     "credit": "Pexels — FAISEL KAPPIL"
+    }
+   }
+  },
+  {
+   "texte": "Il sera champion du monde trois fois, en 1958, 1962 et 1970, un record qui reste unique.",
+   "media": {
+    "video": "world cup trophy gold",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8342142/8342142-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  },
+  {
+   "texte": "Pelé, Maradona ou Messi : quel est pour vous le plus grand de tous les temps ?",
+   "media": {
+    "video": "soccer fans celebrating",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34514149/14623447_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Necip Duman"
+    }
+   }
+  }
+ ]
+}

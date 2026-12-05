@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-05-mars-04",
+ "compte": "mars",
+ "titre": "Marie Besnard, la bonne dame de Loudun",
+ "format": "procès",
+ "angle": "l'affaire qui a divisé les experts ; acquittée après 12 ans",
+ "mise": "journal",
+ "voix": "remy",
+ "etiquette": "Affaire vraie",
+ "legende": "Accusée d'avoir empoisonné 12 personnes, elle a été acquittée après 12 ans. Coupable ou victime ? #besnard #loudun #affairevraie",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Marie_Besnard"
+ ],
+ "scenes": [
+  {
+   "texte": "En 1949, Marie Besnard est arrêtée à Loudun, accusée d'avoir empoisonné douze personnes de son entourage à l'arsenic.",
+   "gros": "1949",
+   "media": {
+    "wiki": "Marie Besnard",
+    "repli": "french village old street",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39820251/16984559_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Andrey Denin"
+    }
+   }
+  },
+  {
+   "texte": "La presse la surnomme la bonne dame de Loudun, et le pays entier suit son procès, qui sera recommencé à trois reprises.",
+   "media": {
+    "video": "newspaper printing press",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38071228/16162328_1080_1920_59fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Tawseef Ahmad"
+    }
+   }
+  },
+  {
+   "texte": "Les experts trouvent de l'arsenic dans les corps exhumés, mais d'autres expliquent que la terre du cimetière en contient naturellement.",
+   "media": {
+    "video": "cemetery fog village",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/10499737/10499737-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 60,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Les analyses se contredisent tellement que les juges finissent par douter, ce qui est rare dans une affaire aussi célèbre.",
+   "media": {
+    "video": "courtroom wooden judge",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6101348/6101348-hd_720_1366_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — KATRIN  BOLOVTSOVA"
+    }
+   }
+  },
+  {
+   "texte": "Le 12 décembre 1961, après plus de 10 ans de procédure, elle est enfin acquittée, et elle meurt libre en 1980.",
+   "gros": "1961",
+   "media": {
+    "video": "courtroom wooden judge",
+    "i": 2,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34535567/14632757_1080_1920_50fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — khezez  | خزاز"
+    }
+   }
+  },
+  {
+   "texte": "D'après vous, faut-il croire les experts ou le doute quand la science se contredit elle-même ?",
+   "media": {
+    "video": "french village old street",
+    "i": 2,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39825028/16986087_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Stephan Leuzinger"
+    }
+   }
+  }
+ ]
+}

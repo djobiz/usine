@@ -1,0 +1,80 @@
+{
+ "id": "2026-12-05-snack-06",
+ "compte": "snack",
+ "titre": "Diogène et Alexandre : ôte-toi de mon soleil",
+ "format": "un dialogue en une bouchée",
+ "angle": "scène de dialogue, chute drôle",
+ "mise": "journal",
+ "voix": "remy",
+ "etiquette": "Histoire de la pensée",
+ "legende": "Le plus puissant du monde face à un homme dans un tonneau : qui a gagné ? #philosophie #diogene #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Diogène_de_Sinope",
+  "https://fr.wikipedia.org/wiki/Alexandre_le_Grand"
+ ],
+ "scenes": [
+  {
+   "texte": "Un jour, le roi Alexandre le Grand, maître de la Grèce, s'approche d'un homme assis par terre qui se chauffe au soleil, et lui propose de lui accorder ce qu'il veut.",
+   "media": {
+    "wiki": "Alexander the Great",
+    "repli": "ancient greek soldier statue",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/30905962/13213828_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Yetkin Ağaç"
+    }
+   }
+  },
+  {
+   "texte": "Cet homme, c'est Diogène, un philosophe qui vit dans un grand jarre de terre cuite, qui n'a ni maison, ni argent, ni honte de le dire.",
+   "media": {
+    "wiki": "Diogenes",
+    "repli": "old man sitting ground sun",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/4830366/4830366-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 44,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Alexandre lui demande ce qu'il désire, et Diogène répond simplement : ôte-toi de mon soleil.",
+   "media": {
+    "video": "sun rays shadow man",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/19697685/19697685-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — iPhone Life"
+    }
+   },
+   "gros": "Ôte-toi de mon soleil"
+  },
+  {
+   "texte": "Les courtisans rient, mais Alexandre aurait dit que s'il n'était pas Alexandre, il voudrait être Diogène.",
+   "media": {
+    "video": "ancient greece ruins sunset",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/27374638/12127475_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Aaron Hairston"
+    }
+   }
+  },
+  {
+   "texte": "Pensez au collègue qui n'a besoin ni de la voiture de fonction ni du titre pour avoir l'air heureux : ça vous fait envie ou ça vous agace ?",
+   "media": {
+    "video": "man relaxing park bench",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5632068/5632068-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Ono  Kosuki"
+    }
+   }
+  }
+ ]
+}

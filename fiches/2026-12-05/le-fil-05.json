@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-05-le-fil-05",
+ "compte": "le-fil",
+ "titre": "The Lutnick hearing fight in the Senate",
+ "format": "Congress explained",
+ "angle": "Congress explained",
+ "mise": "cadre",
+ "voix": "andrew",
+ "etiquette": "US Politics",
+ "legende": "Senators from both parties want Commerce at the table for the Lutnick hearing. Is that the right call? #senate #news #congress",
+ "sources": [
+  "https://en.wikipedia.org/wiki/United_States_Senate_Committee_on_Banking,_Housing,_and_Urban_Affairs",
+  "https://en.wikipedia.org/wiki/Howard_Lutnick"
+ ],
+ "scenes": [
+  {
+   "texte": "Politico reports that bipartisan pressure is growing on the Senate Banking Committee to let the Commerce Committee join a hearing on Howard Lutnick.",
+   "media": {
+    "video": "senate hearing room",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34550101/14640398_1080_1920_50fps.mp4",
+     "type": "video",
+     "vdur": 56,
+     "credit": "Pexels — khezez  | خزاز"
+    }
+   }
+  },
+  {
+   "texte": "Lutnick is the Commerce Secretary, and the department he runs oversees trade, export controls, and much of the government's work on technology.",
+   "media": {
+    "wiki": "Howard Lutnick",
+    "repli": "commerce department building",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/35288161/14949996_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 28,
+     "credit": "Pexels — Stephen Leonardi"
+    }
+   }
+  },
+  {
+   "texte": "In the Senate, committees have their own areas of responsibility, so who holds a hearing decides which questions get asked.",
+   "media": {
+    "video": "capitol dome washington",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34783185/14746693_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Airam Dato-on"
+    }
+   }
+  },
+  {
+   "texte": "Letting a second committee join would widen the list of senators who can question him in public.",
+   "media": {
+    "video": "senate hearing room",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34535564/14632802_1080_1920_50fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — khezez  | خزاز"
+    }
+   }
+  },
+  {
+   "texte": "When both parties push for the same thing, it often means the committee leaders will have a hard time saying no.",
+   "media": {
+    "video": "politicians meeting table",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8731242/8731242-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Mikhail Nilov"
+    }
+   }
+  },
+  {
+   "texte": "Should hearings like this be open to more committees, or kept narrow?",
+   "media": {
+    "video": "capitol dome washington",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38374241/16296431_720_1282_30fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Ch  Jawad"
+    }
+   }
+  }
+ ]
+}

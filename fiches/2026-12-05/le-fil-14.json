@@ -1,0 +1,94 @@
+{
+ "id": "2026-12-05-le-fil-14",
+ "compte": "le-fil",
+ "titre": "The Espionage Act, in plain English",
+ "format": "history behind the headline",
+ "angle": "history behind the headline",
+ "mise": "journal",
+ "voix": "ava",
+ "etiquette": "Law",
+ "legende": "The Espionage Act is more than a century old and is still used today. What is it? #law #news #history",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Espionage_Act_of_1917"
+ ],
+ "scenes": [
+  {
+   "texte": "The Espionage Act was signed in 1917, during the First World War, and it is still part of American law today.",
+   "media": {
+    "wiki": "Espionage Act of 1917",
+    "repli": "old newspaper 1917",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/41343979/17724553_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 40,
+     "credit": "Pexels — Tomy R.  Putra"
+    }
+   },
+   "gros": "1917"
+  },
+  {
+   "texte": "Congress passed it to punish people who help the enemy or who interfere with the military during wartime.",
+   "media": {
+    "video": "world war one soldiers",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/9466144/9466144-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — Mikhail Nilov"
+    }
+   }
+  },
+  {
+   "texte": "Over the years, it has also been used in cases about leaks and the mishandling of national defense information.",
+   "media": {
+    "video": "classified documents folder",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8135783/8135783-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — kaboompics"
+    }
+   }
+  },
+  {
+   "texte": "The law is one reason that the Bolton sentencing is in the news, because the case is about classified materials.",
+   "media": {
+    "video": "courthouse steps",
+    "i": 2,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/13931582/13931582-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Mizuno K"
+    }
+   }
+  },
+  {
+   "texte": "Critics say the law is old and broad, while supporters say the government needs it to protect secrets.",
+   "media": {
+    "video": "law books library",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/40165025/17157425_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Defrino Maasy"
+    }
+   }
+  },
+  {
+   "texte": "Do you think a law from 1917 should still decide cases in the digital age?",
+   "media": {
+    "video": "computer screen code",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/33314914/14188115_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Jakub Zerdzicki"
+    }
+   }
+  }
+ ]
+}

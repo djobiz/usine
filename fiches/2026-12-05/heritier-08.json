@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-05-heritier-08",
+ "compte": "heritier",
+ "titre": "Jesse Owens, quatre médailles à Berlin",
+ "format": "jour de gloire",
+ "angle": "l'athlète qui gagne tout dans l'Allemagne nazie",
+ "mise": "cadre",
+ "voix": "vivienne",
+ "etiquette": "Le plus beau jour",
+ "legende": "Quatre médailles d'or en une semaine, dans l'Allemagne nazie. Que feriez-vous à sa place ? #jesseowens #jo1936 #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Jesse_Owens"
+ ],
+ "scenes": [
+  {
+   "texte": "En août 1936, à Berlin, dans l'Allemagne nazie, Jesse Owens remporte quatre médailles d'or aux Jeux olympiques.",
+   "media": {
+    "wiki": "Jesse Owens",
+    "repli": "sprinter running track vintage",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/32067871/13668496_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Airam Dato-on"
+    }
+   },
+   "gros": "4 ors"
+  },
+  {
+   "texte": "Il gagne le 100 mètres, le 200 mètres, le saut en longueur et le relais 4 fois 100 mètres, tout en une semaine.",
+   "media": {
+    "video": "sprinter running track",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/11123558/11123558-hd_720_1282_50fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — Vera Piastro"
+    }
+   }
+  },
+  {
+   "texte": "Il avait 22 ans, il était le fils d'un métayer de l'Alabama et le petit-fils d'esclaves, et il courait pour un pays qui le ségréguait.",
+   "media": {
+    "wiki": "1936 Summer Olympics",
+    "repli": "berlin olympic stadium",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/36690401/15552940_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — Marc Barcelona"
+    }
+   }
+  },
+  {
+   "texte": "Son rival allemand, Luz Long, est le premier à le féliciter après le saut en longueur, et les deux hommes restent amis.",
+   "media": {
+    "video": "long jump sand athlete",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/31229030/13338679_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Mharee Lynn Eulanda Guillena"
+    }
+   }
+  },
+  {
+   "texte": "De retour aux États-Unis, Owens n'est pas invité à la Maison-Blanche, et il doit parfois gagner sa vie en courant contre des chevaux.",
+   "media": {
+    "video": "racing horse track",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/32086211/13677495_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Shuttercraftsman"
+    }
+   }
+  },
+  {
+   "texte": "À votre avis, comment fait-on pour rester calme devant un tel stade ?",
+   "media": {
+    "video": "sprinter running track",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/30997018/13249548_1080_1920_28fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Mharee Lynn Eulanda Guillena"
+    }
+   }
+  }
+ ]
+}

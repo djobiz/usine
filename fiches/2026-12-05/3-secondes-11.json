@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-05-3-secondes-11",
+ "compte": "3-secondes",
+ "titre": "Le plus grand lac du monde",
+ "format": "classement",
+ "angle": "un lac qui est presque une mer",
+ "mise": "cadre",
+ "voix": "vivienne",
+ "etiquette": "Classement",
+ "legende": "Plus grand que l'Allemagne et pourtant on l'appelle une mer. Vous aviez la réponse ? #geographie #record #lac",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Mer_Caspienne"
+ ],
+ "scenes": [
+  {
+   "texte": "Le plus grand lac du monde fait 371 000 kilomètres carrés, plus que l'Allemagne, et on l'appelle pourtant une mer.",
+   "media": {
+    "wiki": "Caspian Sea",
+    "repli": "caspian sea coast",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/35372459/14987514_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Zulfugar Karimov"
+    }
+   },
+   "gros": "371 000 km²"
+  },
+  {
+   "texte": "C'est la mer Caspienne, entourée par 5 pays : la Russie, le Kazakhstan, le Turkménistan, l'Iran et l'Azerbaïdjan.",
+   "media": {
+    "video": "large lake horizon",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/29987600/12867567_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Teju"
+    }
+   }
+  },
+  {
+   "texte": "Son eau est salée, environ trois fois moins que l'océan, et on y trouve des esturgeons, dont on tire le caviar.",
+   "media": {
+    "video": "sturgeon fish underwater",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34660139/14691520_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Stephan Leuzinger"
+    }
+   }
+  },
+  {
+   "texte": "Elle est aussi riche en pétrole, et depuis des décennies, ses rives sont un enjeu entre les pays voisins.",
+   "media": {
+    "video": "oil platform sea",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36401677/15436800_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Shubh Agrawal"
+    }
+   }
+  },
+  {
+   "texte": "Le deuxième plus grand lac, le lac Supérieur, en Amérique du Nord, fait 82 000 kilomètres carrés, soit 4 fois moins.",
+   "media": {
+    "wiki": "Lake Superior",
+    "repli": "lake superior shore",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34622571/14673468_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 23,
+     "credit": "Pexels — fish socks"
+    }
+   },
+   "gros": "82 000 km²"
+  },
+  {
+   "texte": "Mer ou lac, vous voteriez pour quoi ?",
+   "media": {
+    "video": "large lake horizon",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/37708446/15990603_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Andrey Mertvishchev"
+    }
+   }
+  }
+ ]
+}

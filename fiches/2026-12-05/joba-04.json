@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-05-joba-04",
+ "compte": "joba",
+ "titre": "Henry Ford double les salaires",
+ "format": "grand destin d'argent",
+ "angle": "l'idée contre-intuitive du patron",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "Business",
+ "legende": "Un patron qui double le salaire de ses ouvriers pour devenir plus riche. Ça marche ? #henryford #business #argent",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Henry_Ford"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 5 janvier 1914, Henry Ford annonce que ses ouvriers toucheront 5 dollars par jour, soit plus du double du salaire habituel.",
+   "media": {
+    "wiki": "Henry Ford",
+    "repli": "vintage car factory workers",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/41111554/17599837_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Adem Albayrak"
+    }
+   },
+   "gros": "5 $"
+  },
+  {
+   "texte": "À l'époque, son usine avait un gros problème, car les ouvriers n'y restaient pas et il fallait sans cesse en former de nouveaux.",
+   "media": {
+    "video": "vintage car factory assembly line",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/40381971/17254025_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 24,
+     "credit": "Pexels — Jose Cruz"
+    }
+   }
+  },
+  {
+   "texte": "En même temps, il réduit la journée de travail à 8 heures, ce qui permet de faire tourner l'usine en trois équipes.",
+   "media": {
+    "video": "factory workers 1920s black and white",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7479050/7479050-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 37,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Le but caché est simple, ses propres ouvriers pourraient acheter les voitures qu'ils fabriquent, à commencer par la Ford T.",
+   "media": {
+    "wiki": "Ford Model T",
+    "repli": "old black ford car",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/14085590/14085590-hd_720_1280_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Luan Gracioli"
+    }
+   }
+  },
+  {
+   "texte": "Les candidats se pressent devant l'usine de Detroit, et le départ des ouvriers chute fortement les mois suivants.",
+   "media": {
+    "video": "crowd waiting factory gate old",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34658141/14690350_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Niihar Doshi"
+    }
+   }
+  },
+  {
+   "texte": "Payer mieux pour gagner plus, c'est de la générosité ou du calcul ? Dites-moi ce que vous en pensez.",
+   "media": {
+    "video": "vintage car factory assembly line",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34948763/14804690_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Emrul Kausar Emon"
+    }
+   }
+  }
+ ]
+}

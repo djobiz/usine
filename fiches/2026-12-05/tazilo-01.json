@@ -1,0 +1,108 @@
+{
+ "id": "2026-12-05-tazilo-01",
+ "compte": "tazilo",
+ "titre": "Prohibition ends",
+ "format": "anniversary story",
+ "angle": "anniversary story",
+ "mise": "plein",
+ "voix": "andrew",
+ "etiquette": "On this day",
+ "legende": "On December 5, 1933, America got its drinks back after 13 years. Would you have voted to end it? #history #prohibition #onthisday",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Prohibition_in_the_United_States",
+  "https://en.wikipedia.org/wiki/Twenty-first_Amendment_to_the_United_States_Constitution"
+ ],
+ "scenes": [
+  {
+   "texte": "On December 5, 1933, Utah became the 36th state to say yes, and America's 13 year ban on alcohol was over.",
+   "media": {
+    "wiki": "Prohibition in the United States",
+    "repli": "cheering crowd bar celebration",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/30628321/13111364_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Alberto Escalona"
+    }
+   },
+   "gros": "1933"
+  },
+  {
+   "texte": "Prohibition had started in 1920 with the 18th Amendment, and it was meant to make the country healthier and safer.",
+   "media": {
+    "video": "old whiskey barrel cellar",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5537823/5537823-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Instead, people drank in secret bars called speakeasies, and gangsters like Al Capone got rich selling illegal liquor.",
+   "media": {
+    "wiki": "Al Capone",
+    "repli": "vintage speakeasy bar",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/30197463/12947820_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 30,
+     "credit": "Pexels — Sergei Starostin"
+    }
+   }
+  },
+  {
+   "texte": "By the early 1930s the Great Depression hit, and the country badly needed jobs and tax money from legal alcohol.",
+   "media": {
+    "video": "1930s empty street city",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35904421/15229614_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Samar Layek"
+    }
+   }
+  },
+  {
+   "texte": "So Congress passed the 21st Amendment, and it is the only amendment ever that repealed another one.",
+   "media": {
+    "wiki": "Twenty-first Amendment to the United States Constitution",
+    "repli": "american flag capitol",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/26288374/11944859_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Teju"
+    }
+   },
+   "gros": "21st"
+  },
+  {
+   "texte": "Within hours, bars and breweries reopened, and the first legal beer in years poured out across the country.",
+   "media": {
+    "video": "beer pouring glass",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/14415499/14415499-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Connor Scott McManus"
+    }
+   }
+  },
+  {
+   "texte": "Do you think a ban on something so popular could ever work today?",
+   "media": {
+    "video": "people toasting glasses",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6396009/6396009-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 28,
+     "credit": "Pexels — Pavel Danilyuk"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-05-mars-06",
+ "compte": "mars",
+ "titre": "Patty Hearst, l'otage devenue braqueuse",
+ "format": "affaire racontée",
+ "angle": "cold open sur l'image de la caméra de la banque",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "Affaire vraie",
+ "legende": "Une héritière enlevée devient braqueuse sous l'œil des caméras. Victime ou complice ? #pattyhearst #histoirevraie #enlevement",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Patty_Hearst"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 15 avril 1974, une caméra de surveillance filme une jeune femme armée en train de braquer une banque de San Francisco, et c'est Patty Hearst.",
+   "gros": "1974",
+   "media": {
+    "wiki": "Patty Hearst",
+    "repli": "bank robbery security camera",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/6266656/6266656-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   }
+  },
+  {
+   "texte": "Deux mois plus tôt, à 19 ans, elle avait été enlevée dans son appartement de Berkeley par un groupe qui se faisait appeler l'Armée de libération symbionaise.",
+   "media": {
+    "video": "college apartment night street",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/25401762/11901194_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 44,
+     "credit": "Pexels — Barış  Karagöz"
+    }
+   }
+  },
+  {
+   "texte": "Petite-fille du magnat de la presse William Randolph Hearst, elle devient du jour au lendemain l'otage la plus célèbre des États-Unis.",
+   "media": {
+    "wiki": "William Randolph Hearst",
+    "repli": "newspaper old press",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/41343980/17724621_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 48,
+     "credit": "Pexels — Tomy R.  Putra"
+    }
+   }
+  },
+  {
+   "texte": "Quelques semaines plus tard, elle annonce qu'elle rejoint ses ravisseurs, et le FBI la recherche à son tour.",
+   "media": {
+    "video": "fbi agents car",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/37575497/15923194_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Mansi Trivedi"
+    }
+   }
+  },
+  {
+   "texte": "Arrêtée en 1975, elle est condamnée, mais le président Carter commue sa peine, et Bill Clinton la gracie en 2001.",
+   "gros": "2001",
+   "media": {
+    "video": "prison bars cell",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/10475255/10475255-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Ron Lach"
+    }
+   }
+  },
+  {
+   "texte": "Son avocat parlait d'un lavage de cerveau, alors à votre avis, a-t-elle agi de son plein gré ?",
+   "media": {
+    "video": "bank robbery security camera",
+    "i": 2,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6282309/6282309-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Monstera Production"
+    }
+   }
+  }
+ ]
+}

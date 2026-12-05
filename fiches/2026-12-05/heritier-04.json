@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-05-heritier-04",
+ "compte": "heritier",
+ "titre": "Freddie Mercury, 24 heures après l'aveu",
+ "format": "dernier jour",
+ "angle": "cold open sur l'annonce publique de la maladie",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "Les derniers instants",
+ "legende": "Il l'a annoncé un jour, et il est parti le lendemain. Quelle chanson de Queen écoutez-vous encore et encore ? #freddiemercury #queen #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Freddie_Mercury"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 23 novembre 1991, Freddie Mercury annonce publiquement qu'il est atteint du sida, et il meurt moins de 24 heures plus tard.",
+   "media": {
+    "wiki": "Freddie Mercury",
+    "repli": "rock singer stage microphone",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/17047083/17047083-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Luna Joie"
+    }
+   },
+   "gros": "24 h"
+  },
+  {
+   "texte": "Il avait 45 ans, et il s'éteint chez lui, à Londres, dans sa maison de Kensington, entouré de ses proches.",
+   "media": {
+    "video": "london house night rain",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38137678/16192422_1080_1920_50fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Altaf Shah"
+    }
+   }
+  },
+  {
+   "texte": "Dans les derniers mois, malgré la maladie, il avait enregistré avec Queen ses dernières chansons, dont Mother Love.",
+   "media": {
+    "video": "recording studio microphone",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/12330883/12330883-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — utopia 36"
+    }
+   }
+  },
+  {
+   "texte": "En décembre 1991, Bohemian Rhapsody revient en tête des ventes au Royaume-Uni, dix-sept ans après sa sortie.",
+   "media": {
+    "wiki": "Bohemian Rhapsody",
+    "repli": "vinyl record",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/16277046/16277046-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Matthias Groeneveld"
+    }
+   }
+  },
+  {
+   "texte": "Le 20 avril 1992, un immense concert d'hommage réunit environ 72 000 personnes au stade de Wembley.",
+   "media": {
+    "wiki": "Wembley Stadium",
+    "repli": "stadium crowd concert lights",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39930652/17037850_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Alexander Oshiame"
+    }
+   }
+  },
+  {
+   "texte": "Quelle est votre chanson préférée de Queen, celle qu'on chante à tue-tête ?",
+   "media": {
+    "video": "stadium crowd concert lights",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35340082/14973775_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 38,
+     "credit": "Pexels — Harrun  Muhammad"
+    }
+   }
+  }
+ ]
+}

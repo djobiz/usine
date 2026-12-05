@@ -1,0 +1,79 @@
+{
+ "id": "2026-12-05-escalade-09",
+ "compte": "escalade",
+ "titre": "Votre chambre d'hôtel contre la maison à 22",
+ "format": "idée CasaGiga",
+ "angle": "comparaison hôtel / maison",
+ "mise": "journal",
+ "voix": "vivienne",
+ "etiquette": "CasaGiga",
+ "legende": "Une chambre pour 2 ou une maison pour 22 ? Faites le calcul avec nous. #casagiga #hotel #prixparpersonne",
+ "sources": [
+  "https://casagiga.com",
+  "https://fr.wikipedia.org/wiki/Hôtellerie"
+ ],
+ "scenes": [
+  {
+   "texte": "Si vous réservez 11 chambres d'hôtel pour 22 personnes, il vous faut 11 clés, 11 portes et 11 petits-déjeuners à organiser.",
+   "media": {
+    "casagiga": 6,
+    "i": 2,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p6_a428c1f4c5d31c42.jpg",
+     "type": "image",
+     "credit": "CasaGiga 6"
+    }
+   },
+   "gros": "11"
+  },
+  {
+   "texte": "Sur CasaGiga, une maison pour 22 personnes dans le Lot-et-Garonne démarre à 60 euros par personne et par nuit.",
+   "media": {
+    "casagiga": 6,
+    "i": 5,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p6_b7c8752b67cef564.jpg",
+     "type": "image",
+     "credit": "CasaGiga 6"
+    }
+   },
+   "gros": "60 €"
+  },
+  {
+   "texte": "Imaginons une chambre d'hôtel pour deux à 120 euros : ça fait aussi 60 euros chacun, mais vous dormez dans un couloir au lieu d'une maison.",
+   "media": {
+    "casagiga": 6,
+    "i": 8,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p6_0effe7d88573cd9f.jpg",
+     "type": "image",
+     "credit": "CasaGiga 6"
+    }
+   }
+  },
+  {
+   "texte": "Avec la maison, il y a un salon, une cuisine, un jardin, et tout le monde peut manger ensemble le soir.",
+   "media": {
+    "casagiga": 6,
+    "i": 12,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p6_88a1899171325ff8.jpg",
+     "type": "image",
+     "credit": "CasaGiga 6"
+    }
+   }
+  },
+  {
+   "texte": "Après ça, vous choisissez quoi, la clé numéro 7 ou la grande table ?",
+   "media": {
+    "casagiga": 6,
+    "i": 15,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p6_2bc2a190090211a7.jpg",
+     "type": "image",
+     "credit": "CasaGiga 6"
+    }
+   }
+  }
+ ]
+}

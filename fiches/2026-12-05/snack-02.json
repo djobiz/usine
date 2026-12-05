@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-05-snack-02",
+ "compte": "snack",
+ "titre": "Le bateau de Thésée",
+ "format": "idée de philo",
+ "angle": "paradoxe expliqué par une voiture",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "Philosophie",
+ "legende": "Si on remplace toutes les pièces, est-ce toujours le même objet ? #philosophie #paradoxe #culture",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Bateau_de_Thésée"
+ ],
+ "scenes": [
+  {
+   "texte": "Selon Plutarque, les Athéniens gardaient le bateau de Thésée, et à mesure que le bois pourrissait, ils remplaçaient chaque planche par une neuve.",
+   "media": {
+    "wiki": "Theseus",
+    "repli": "old wooden ship harbor",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39635051/16896210_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Joolsmagools  ®️"
+    }
+   }
+  },
+  {
+   "texte": "Au bout de quelques siècles, il ne restait plus une seule pièce d'origine, et les philosophes se sont demandé si c'était encore le même bateau.",
+   "media": {
+    "video": "wooden boat repair workshop",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5095291/5095291-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Pensez à la vieille voiture de votre grand-père : moteur changé, portières changées, peinture refaite, et vous continuez à dire que c'est la sienne.",
+   "media": {
+    "video": "old car garage repair",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8470297/8470297-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 49,
+     "credit": "Pexels — Anastasia  Shuraeva"
+    }
+   }
+  },
+  {
+   "texte": "Maintenant, imaginez qu'on garde toutes les vieilles planches et qu'on reconstruise un second bateau avec : lequel est le vrai ?",
+   "media": {
+    "video": "wood planks pile",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/4480606/4480606-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Pavel Danilyuk"
+    }
+   }
+  },
+  {
+   "texte": "Le même casse-tête se pose pour vous, puisque presque toutes les cellules de votre corps se renouvellent au fil des années.",
+   "media": {
+    "video": "man mirror portrait",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6278929/6278929-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — ShotPot"
+    }
+   }
+  },
+  {
+   "texte": "Pour vous, c'est quoi qui fait qu'une chose reste la même : la matière, la forme ou l'histoire ?",
+   "media": {
+    "video": "old car garage repair",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8469667/8469667-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — Anastasia  Shuraeva"
+    }
+   }
+  }
+ ]
+}

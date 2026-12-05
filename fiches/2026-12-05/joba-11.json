@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-05-joba-11",
+ "compte": "joba",
+ "titre": "1923, un dollar vaut 4 000 milliards de marks",
+ "format": "hyperinflation racontée",
+ "angle": "quand l'argent ne vaut plus rien",
+ "mise": "journal",
+ "voix": "remy",
+ "etiquette": "Inflation",
+ "legende": "En Allemagne, en 1923, on payait son pain avec une brouette de billets. Comment c'est possible ? #inflation #histoire #argent",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Hyperinflation_en_R%C3%A9publique_de_Weimar"
+ ],
+ "scenes": [
+  {
+   "texte": "En novembre 1923, en Allemagne, un dollar vaut plus de 4 000 milliards de marks, et les gens transportent leur argent en brouette.",
+   "media": {
+    "wiki": "Weimar Republic",
+    "repli": "old german street 1920s black and white",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/31395143/13396459_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Samar Layek"
+    }
+   },
+   "gros": "4 000 milliards"
+  },
+  {
+   "texte": "Après la guerre, l'Allemagne doit payer de lourdes réparations, et l'État imprime des billets pour couvrir ses dépenses.",
+   "media": {
+    "video": "old banknotes pile",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5125515/5125515-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Peggy Anke"
+    }
+   }
+  },
+  {
+   "texte": "En 1923, la France et la Belgique occupent la Ruhr, et la production s'arrête, alors les prix montent chaque jour plus vite.",
+   "media": {
+    "video": "old factory chimney smoke",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/41338517/17721291_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 30,
+     "credit": "Pexels — shamim hosen"
+    }
+   }
+  },
+  {
+   "texte": "Les salaires sont payés deux fois par jour, et il faut courir au magasin avant que les prix ne changent encore.",
+   "media": {
+    "video": "old banknotes pile",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34812214/14759432_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Jakub Zerdzicki"
+    }
+   }
+  },
+  {
+   "texte": "Les économies de toute une vie ne valent plus un pain, et les classes moyennes sont ruinées.",
+   "media": {
+    "video": "old bakery bread",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/41343977/17724547_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 31,
+     "credit": "Pexels — Tomy R.  Putra"
+    }
+   }
+  },
+  {
+   "texte": "Une nouvelle monnaie, le Rentenmark, arrive en novembre 1923 et stoppe la chute. Que feriez-vous de votre argent dans un tel chaos ?",
+   "media": {
+    "video": "old coins gold",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/41044355/17564471_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Ninety Seven Years"
+    }
+   }
+  }
+ ]
+}

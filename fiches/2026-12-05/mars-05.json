@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-05-mars-05",
+ "compte": "mars",
+ "titre": "L'affaire Dominici, Lurs 1952",
+ "format": "enquête en pistes",
+ "angle": "un crime près d'une route de Provence ; condamnation puis grâce",
+ "mise": "cadre",
+ "voix": "remy",
+ "etiquette": "Affaire vraie",
+ "legende": "Un crime en Provence, un vieux paysan condamné, puis gracié. Qui était vraiment coupable ? #dominici #lurs #affairevraie",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Affaire_Dominici"
+ ],
+ "scenes": [
+  {
+   "texte": "Dans la nuit du 4 au 5 août 1952, près du village de Lurs, une famille anglaise en vacances est retrouvée sans vie à côté de sa voiture.",
+   "gros": "1952",
+   "media": {
+    "wiki": "Lurs",
+    "repli": "provence countryside road",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39200555/16680072_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — Martin Alargent"
+    }
+   }
+  },
+  {
+   "texte": "Parmi les victimes se trouve Sir Jack Drummond, un chimiste britannique réputé, et l'enquête devient vite une affaire nationale.",
+   "media": {
+    "video": "old car countryside road",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/27581867/12174565_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 39,
+     "credit": "Pexels — Matthias Groeneveld"
+    }
+   }
+  },
+  {
+   "texte": "Les gendarmes interrogent la famille Dominici, qui habite la ferme voisine, et le patriarche Gaston Dominici finit par avouer avant de se rétracter.",
+   "media": {
+    "video": "provence farmhouse stone",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/29672322/12763481_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — Matthias Groeneveld"
+    }
+   }
+  },
+  {
+   "texte": "En 1954, il est condamné à mort, mais sa peine est commuée, et le général de Gaulle le gracie en 1960.",
+   "gros": "1960",
+   "media": {
+    "video": "courtroom wooden judge",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6101694/6101694-hd_720_1366_30fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — KATRIN  BOLOVTSOVA"
+    }
+   }
+  },
+  {
+   "texte": "Depuis, des livres, un film et plusieurs émissions ont remis en cause le verdict, et les spécialistes se disputent toujours.",
+   "media": {
+    "video": "old books library",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/11384843/11384843-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Sahil Sharma"
+    }
+   }
+  },
+  {
+   "texte": "Pour vous, les enquêteurs ont-ils eu le bon coupable, ou la vérité reste-t-elle cachée quelque part en Provence ?",
+   "media": {
+    "video": "provence countryside road",
+    "i": 2,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34566528/14645536_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Betül Mengene"
+    }
+   }
+  }
+ ]
+}

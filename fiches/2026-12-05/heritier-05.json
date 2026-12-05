@@ -1,0 +1,94 @@
+{
+ "id": "2026-12-05-heritier-05",
+ "compte": "heritier",
+ "titre": "Coluche, le dernier jour de moto",
+ "format": "dernier jour",
+ "angle": "cold open sur l'accident, puis l'héritage des Restos",
+ "mise": "cadre",
+ "voix": "remy",
+ "etiquette": "Les derniers instants",
+ "legende": "Il est parti un 19 juin sur sa moto, mais ses repas chauds continuent. Vous connaissez quelqu'un qui est allé aux Restos du Cœur ? #coluche #restosducoeur #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Coluche"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 19 juin 1986, Coluche roule à moto sur une route d'Opio, dans les Alpes-Maritimes, quand un camion surgit en face de lui.",
+   "media": {
+    "wiki": "Coluche",
+    "repli": "motorcycle road south france",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34298564/14530725_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — SHOX ART"
+    }
+   },
+   "gros": "1986"
+  },
+  {
+   "texte": "Il meurt sur le coup, à 41 ans, et la France entière a l'impression de perdre un ami de la famille.",
+   "media": {
+    "video": "motorcycle road sunset",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/11172232/11172232-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 25,
+     "credit": "Pexels — Dronepilot Chile"
+    }
+   }
+  },
+  {
+   "texte": "En 1980, il avait annoncé sa candidature à la présidentielle, avant de se retirer quelques mois plus tard.",
+   "media": {
+    "wiki": "Coluche",
+    "repli": "motorcycle road south france",
+    "i": 1,
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39013563/16601385_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Eli karaki"
+    }
+   }
+  },
+  {
+   "texte": "En 1985, il fonde les Restos du Cœur, et dès l'hiver 1985, des repas chauds sont distribués gratuitement à ceux qui n'ont rien.",
+   "media": {
+    "wiki": "Restos du Cœur",
+    "repli": "hot meal soup bowl",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8051348/8051348-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Annushka  Ahuja"
+    }
+   }
+  },
+  {
+   "texte": "Aujourd'hui encore, des centaines de milliers de personnes y mangent chaque année, et ils sont des milliers de bénévoles.",
+   "media": {
+    "video": "volunteers food distribution",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6590948/6590948-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Quelle blague de Coluche vous fait encore rire aujourd'hui ?",
+   "media": {
+    "video": "motorcycle road sunset",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/32902284/14022739_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Hasan basri Yentekün"
+    }
+   }
+  }
+ ]
+}

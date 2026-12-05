@@ -1,0 +1,79 @@
+{
+ "id": "2026-12-05-escalade-15",
+ "compte": "escalade",
+ "titre": "Le Nouvel An pour 38 dans l'Aude",
+ "format": "annonce CasaGiga",
+ "angle": "annonce thématique fêtes",
+ "mise": "cadre",
+ "voix": "vivienne",
+ "etiquette": "CasaGiga",
+ "legende": "Le Nouvel An à 38 dans une maison avec piscine, dès 68 euros par personne. #casagiga #nouvelan #aude",
+ "sources": [
+  "https://casagiga.com",
+  "https://fr.wikipedia.org/wiki/Aude"
+ ],
+ "scenes": [
+  {
+   "texte": "Fêter le Nouvel An avec 38 personnes dans la même maison, dans l'Aude, dès 68 euros par personne et par nuit, c'est possible sur CasaGiga.",
+   "media": {
+    "casagiga": 4,
+    "i": 2,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p4_360ea8353bee3f31.jpg",
+     "type": "image",
+     "credit": "CasaGiga 4"
+    }
+   },
+   "gros": "38"
+  },
+  {
+   "texte": "Une grande maison avec piscine, cela veut dire de la place pour danser, pour dormir et pour cuisiner en même temps.",
+   "media": {
+    "casagiga": 4,
+    "i": 10,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p4_17ee0540508e8220.jpg",
+     "type": "image",
+     "credit": "CasaGiga 4"
+    }
+   }
+  },
+  {
+   "texte": "À minuit, on se retrouve tous dans le même salon, les verres levés, sans avoir à chercher un taxi pour rentrer.",
+   "media": {
+    "video": "new year eve fireworks celebration",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/27036589/12053133_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 35,
+     "credit": "Pexels — Aneesh Prodduturu"
+    }
+   }
+  },
+  {
+   "texte": "Pour une nuit, la maison revient à 2584 euros, que les 38 invités se partagent en parts égales.",
+   "media": {
+    "casagiga": 4,
+    "i": 25,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p4_c88c69b0a9f43e46.jpg",
+     "type": "image",
+     "credit": "CasaGiga 4"
+    }
+   },
+   "gros": "2584 €"
+  },
+  {
+   "texte": "Vous passeriez quel réveillon dans une maison pareille ?",
+   "media": {
+    "casagiga": 4,
+    "i": 33,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p4_11e407ca4b2a9a4d.jpg",
+     "type": "image",
+     "credit": "CasaGiga 4"
+    }
+   }
+  }
+ ]
+}

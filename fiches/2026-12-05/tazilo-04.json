@@ -1,0 +1,109 @@
+{
+ "id": "2026-12-05-tazilo-04",
+ "compte": "tazilo",
+ "titre": "The fall of Constantinople",
+ "format": "empire story",
+ "angle": "empire story",
+ "mise": "journal",
+ "voix": "ava",
+ "etiquette": "Empires",
+ "legende": "After 1,000 years, one great wall finally fell on May 29, 1453. What would you have done? #history #byzantine #ottoman",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Fall_of_Constantinople"
+ ],
+ "scenes": [
+  {
+   "texte": "For more than 1,000 years, the walls of Constantinople had stopped every army that came, until the spring of 1453.",
+   "media": {
+    "wiki": "Walls of Constantinople",
+    "repli": "ancient stone city walls",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34270310/14520041_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Stephan Leuzinger"
+    }
+   },
+   "gros": "1,000 years"
+  },
+  {
+   "texte": "A young sultan named Mehmed the Second, only 21 years old, had decided to take the city at any cost.",
+   "media": {
+    "wiki": "Mehmed the Conqueror",
+    "repli": "ottoman sultan painting",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/27690242/12205501_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Rahime Gül"
+    }
+   }
+  },
+  {
+   "texte": "He hired a Hungarian engineer named Orban, who built giant cannons that fired stone balls at the old walls.",
+   "media": {
+    "wiki": "Orban (cannon engineer)",
+    "repli": "medieval cannon",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39992949/17065039_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — SN.CHE"
+    }
+   }
+  },
+  {
+   "texte": "The defenders had only about 7,000 men, while the Ottoman army was several times larger.",
+   "media": {
+    "video": "medieval army battlefield",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/9467029/9467029-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 28,
+     "credit": "Pexels — Mikhail Nilov"
+    }
+   }
+  },
+  {
+   "texte": "On May 29, after 53 days of siege, the Ottomans broke through, and the last Byzantine emperor died fighting.",
+   "media": {
+    "wiki": "Constantine XI Palaiologos",
+    "repli": "burning medieval city night",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/40323907/17226031_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 84,
+     "credit": "Pexels — Stephen Leonardi"
+    }
+   },
+   "gros": "May 29"
+  },
+  {
+   "texte": "The Roman Empire, which had lasted since Augustus, finally ended, and the city became Istanbul.",
+   "media": {
+    "wiki": "Hagia Sophia",
+    "repli": "istanbul skyline sunset",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39339999/16742487_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Nihat Kaşıkçı"
+    }
+   }
+  },
+  {
+   "texte": "Do you think any city today could hold out for 1,000 years?",
+   "media": {
+    "video": "old city walls sunrise",
+    "i": 2,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/26964467/12037439_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Julien Goettelmann"
+    }
+   }
+  }
+ ]
+}

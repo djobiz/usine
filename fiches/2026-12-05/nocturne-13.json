@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-05-nocturne-13",
+ "compte": "nocturne",
+ "titre": "Neptune n'a fait qu'un tour",
+ "format": "fait étonnant",
+ "angle": "espace ; cold open sur l'année de Neptune",
+ "mise": "journal",
+ "voix": "remy",
+ "etiquette": "L'espace en chiffres",
+ "legende": "Une année sur Neptune dure 165 ans, et on n'en a vécu qu'une depuis sa découverte. Vous imaginez ? #espace #neptune #science",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Neptune_(plan%C3%A8te)"
+ ],
+ "scenes": [
+  {
+   "texte": "En 2011, Neptune a fini son premier tour complet autour du Soleil depuis sa découverte, 165 ans plus tôt.",
+   "media": {
+    "wiki": "Neptune",
+    "repli": "neptune blue planet space",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39431915/16792076_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — Nicola Narracci"
+    }
+   },
+   "gros": "165 ans"
+  },
+  {
+   "texte": "Elle a été repérée en 1846 par l'astronome Johann Galle, à l'observatoire de Berlin, d'après les calculs de Urbain Le Verrier.",
+   "media": {
+    "wiki": "Urbain Le Verrier",
+    "repli": "old telescope observatory",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/36362237/15422372_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Jyoti Singh"
+    }
+   }
+  },
+  {
+   "texte": "Une année sur Neptune dure environ 165 années terrestres, parce que la planète est à 4,5 milliards de kilomètres du Soleil.",
+   "media": {
+    "video": "solar system planets space",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/14618955/14618955-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Zelch Csaba"
+    }
+   }
+  },
+  {
+   "texte": "Là-bas, la lumière du Soleil met plus de 4 heures à arriver, et elle est des centaines de fois plus faible que chez nous.",
+   "media": {
+    "video": "sun rays space",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/40360815/17243438_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 36,
+     "credit": "Pexels — Matthias Groeneveld"
+    }
+   }
+  },
+  {
+   "texte": "Les vents y soufflent à plus de 2 000 kilomètres par heure, parmi les plus rapides jamais mesurés dans le système solaire.",
+   "media": {
+    "video": "neptune blue planet space",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39433173/16792650_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — Nicola Narracci"
+    }
+   }
+  },
+  {
+   "texte": "Si vous pouviez y habiter, vous fêteriez combien de fois votre anniversaire en une vie ?",
+   "media": {
+    "video": "birthday candles cake",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8901133/8901133-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — Ivan S"
+    }
+   }
+  }
+ ]
+}

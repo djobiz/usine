@@ -1,0 +1,109 @@
+{
+ "id": "2026-12-05-tazilo-07",
+ "compte": "tazilo",
+ "titre": "The women who broke Enigma first",
+ "format": "forgotten heroes",
+ "angle": "forgotten heroes",
+ "mise": "journal",
+ "voix": "ava",
+ "etiquette": "Forgotten",
+ "legende": "Before Turing, three Polish mathematicians had already cracked Enigma. Why do so few people know? #history #enigma #wwii",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Marian_Rejewski",
+  "https://en.wikipedia.org/wiki/Cipher_Bureau_(Poland)"
+ ],
+ "scenes": [
+  {
+   "texte": "Most people think Alan Turing was the first to crack the Enigma code, but the real first break came years earlier in Poland.",
+   "media": {
+    "wiki": "Enigma machine",
+    "repli": "enigma machine close up",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/5846713/5846713-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   },
+   "gros": "1932"
+  },
+  {
+   "texte": "In 1932, a young Polish mathematician named Marian Rejewski began working on the German machine.",
+   "media": {
+    "wiki": "Marian Rejewski",
+    "repli": "old math notebook equations",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/5184347/5184347-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Pavel Danilyuk"
+    }
+   }
+  },
+  {
+   "texte": "With two other mathematicians, Jerzy Różycki and Henryk Zygalski, he found a way to read German military messages.",
+   "media": {
+    "wiki": "Cipher Bureau (Poland)",
+    "repli": "vintage code papers desk",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/33315143/14188175_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Jakub Zerdzicki"
+    }
+   }
+  },
+  {
+   "texte": "They also built machines called bombes to speed things up, and they did it with very little money.",
+   "media": {
+    "video": "old mechanical machine gears",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35069356/14855353_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Diego Castro Calderon"
+    }
+   }
+  },
+  {
+   "texte": "In July 1939, just before the war, Poland shared everything it knew with British and French intelligence.",
+   "media": {
+    "wiki": "Bletchley Park",
+    "repli": "english mansion estate",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/12497919/12497919-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — Altaf Shah"
+    }
+   },
+   "gros": "1939"
+  },
+  {
+   "texte": "That gift gave Bletchley Park a head start, and some historians think it saved years of fighting.",
+   "media": {
+    "video": "world war 2 radio operator",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39189491/16675436_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Ebahir"
+    }
+   }
+  },
+  {
+   "texte": "Who else do you think was left out of the history books?",
+   "media": {
+    "video": "old library books",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/40140484/17143223_1080_1920_50fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Ali  Jafar"
+    }
+   }
+  }
+ ]
+}

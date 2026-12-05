@@ -1,0 +1,108 @@
+{
+ "id": "2026-12-05-3-secondes-01",
+ "compte": "3-secondes",
+ "titre": "La plus grande bibliothèque du monde",
+ "format": "record",
+ "angle": "un chiffre qui écrase tout",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "Record",
+ "legende": "Plus de 170 millions d'objets sous un seul toit. Vous en avez lu combien, vous ? #record #livres #culture",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Bibliothèque_du_Congrès"
+ ],
+ "scenes": [
+  {
+   "texte": "À Washington, une seule bibliothèque garde plus de 170 millions d'objets, et personne au monde n'en possède autant.",
+   "media": {
+    "wiki": "Library of Congress",
+    "repli": "big library shelves",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34677869/14698501_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Jabeer Alhassan"
+    }
+   },
+   "gros": "170 M"
+  },
+  {
+   "texte": "C'est la Bibliothèque du Congrès, créée en 1800 pour les parlementaires américains, avec quelques centaines de livres au départ.",
+   "media": {
+    "wiki": "Library of Congress Jefferson Building",
+    "repli": "old library interior",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/38530094/16364115_1080_1920_23fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Filip Aurel Vlček"
+    }
+   },
+   "gros": "1800"
+  },
+  {
+   "texte": "En 1814, les troupes britanniques ont brûlé le Capitole, et la collection est partie en fumée.",
+   "media": {
+    "video": "old books burning fire",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34296442/14530313_1080_1920_32fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Ravi Kant"
+    }
+   }
+  },
+  {
+   "texte": "Thomas Jefferson a alors vendu ses 6 487 livres personnels pour reconstruire la bibliothèque.",
+   "media": {
+    "wiki": "Thomas Jefferson",
+    "repli": "antique books library",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34818991/14762066_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Shuttercraftsman"
+    }
+   },
+   "gros": "6 487"
+  },
+  {
+   "texte": "Aujourd'hui, elle compte des livres, des cartes, des films, des enregistrements, et même des partitions de plusieurs siècles.",
+   "media": {
+    "video": "library shelves books",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35298829/14955810_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Salih Sezgen"
+    }
+   }
+  },
+  {
+   "texte": "Il faudrait des centaines de kilomètres d'étagères pour tout ranger, alors imaginez le plus grand rayon que vous ayez jamais vu.",
+   "media": {
+    "video": "library shelves books",
+    "i": 2,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6549980/6549980-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 23,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   }
+  },
+  {
+   "texte": "Et vous, quel est le dernier livre que vous avez fini ?",
+   "media": {
+    "video": "reading book cozy",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/4962646/4962646-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   }
+  }
+ ]
+}

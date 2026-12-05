@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-05-escalade-06",
+ "compte": "escalade",
+ "titre": "38 personnes dans l'Aude, à 68 euros",
+ "format": "annonce CasaGiga",
+ "angle": "plus grosse maison : 38 personnes",
+ "mise": "plein",
+ "voix": "remy",
+ "etiquette": "CasaGiga",
+ "legende": "38 personnes dans la même maison avec piscine, dans l'Aude. Vous en connaissez 38 ? #casagiga #aude #grandgroupe",
+ "sources": [
+  "https://casagiga.com",
+  "https://fr.wikipedia.org/wiki/Aude"
+ ],
+ "scenes": [
+  {
+   "texte": "Trente-huit personnes dans la même maison avec piscine, dans l'Aude, dès 68 euros par personne et par nuit : c'est l'annonce 4 de CasaGiga.",
+   "media": {
+    "casagiga": 4,
+    "i": 0,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p4_4bce9c4a45d296fc.jpg",
+     "type": "image",
+     "credit": "CasaGiga 4"
+    }
+   },
+   "gros": "38"
+  },
+  {
+   "texte": "Un mariage, un anniversaire de 40 ans ou une réunion de famille, tout le monde peut dormir sous le même toit.",
+   "media": {
+    "casagiga": 4,
+    "i": 6,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p4_7908f43b9de2977b.jpg",
+     "type": "image",
+     "credit": "CasaGiga 4"
+    }
+   }
+  },
+  {
+   "texte": "Pour la nuit complète, le calcul donne 2584 euros pour 38 personnes, soit 68 euros chacun.",
+   "media": {
+    "casagiga": 4,
+    "i": 12,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p4_b4d7b4c27b2da0a0.jpg",
+     "type": "image",
+     "credit": "CasaGiga 4"
+    }
+   },
+   "gros": "2584 €"
+  },
+  {
+   "texte": "Imaginez le réveil, avec 38 personnes qui cherchent le café en même temps dans la même cuisine.",
+   "media": {
+    "video": "crowd kitchen morning coffee",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39210399/16685225_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Melike"
+    }
+   }
+  },
+  {
+   "texte": "L'annonce a 37 photos, c'est la plus fournie qu'on ait vue cette semaine.",
+   "media": {
+    "casagiga": 4,
+    "i": 20,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p4_1f32280ca34ed50b.jpg",
+     "type": "image",
+     "credit": "CasaGiga 4"
+    }
+   }
+  },
+  {
+   "texte": "À quel moment de l'année vous la rempliriez ?",
+   "media": {
+    "casagiga": 4,
+    "i": 30,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p4_be75f25cadf1b2cc.jpg",
+     "type": "image",
+     "credit": "CasaGiga 4"
+    }
+   }
+  }
+ ]
+}

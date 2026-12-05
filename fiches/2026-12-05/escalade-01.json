@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-05-escalade-01",
+ "compte": "escalade",
+ "titre": "Un domaine pour 14 près d'Arezzo",
+ "format": "annonce CasaGiga",
+ "angle": "cold open sur le prix 40 euros",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "CasaGiga",
+ "legende": "Dès 40 euros par personne et par nuit, un domaine italien pour 14. Vous partez avec qui ? #casagiga #italie #maisonagroupe",
+ "sources": [
+  "https://casagiga.com",
+  "https://fr.wikipedia.org/wiki/Arezzo"
+ ],
+ "scenes": [
+  {
+   "texte": "Quarante euros par personne et par nuit pour dormir dans un domaine près d'Arezzo, en Toscane, c'est l'annonce qu'on vient de trouver sur CasaGiga.",
+   "media": {
+    "casagiga": 3793,
+    "i": 0,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3793_a6efed201a85cf38.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3793"
+    }
+   },
+   "gros": "40 €"
+  },
+  {
+   "texte": "Le domaine accueille 14 personnes, donc toute la bande entre dans la même maison, sans devoir réserver sept chambres séparées.",
+   "media": {
+    "casagiga": 3793,
+    "i": 4,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3793_d6e29fd34ad70d29.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3793"
+    }
+   }
+  },
+  {
+   "texte": "Si vous faites le calcul pour 14 personnes, la nuit complète revient à 560 euros pour tout le monde, soit 40 euros chacun.",
+   "media": {
+    "casagiga": 3793,
+    "i": 8,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3793_0612353ce0a3b45f.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3793"
+    }
+   },
+   "gros": "560 €"
+  },
+  {
+   "texte": "Le soir, on cuisine ensemble, on mange à la même table et personne ne rentre seul dans une chambre d'hôtel à l'autre bout du couloir.",
+   "media": {
+    "video": "friends dinner table italy",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6645817/6645817-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 68,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  },
+  {
+   "texte": "Le domaine a 21 photos sur l'annonce, de quoi choisir sa chambre avant même de partir.",
+   "media": {
+    "casagiga": 3793,
+    "i": 14,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3793_b871f6ae495f51b0.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3793"
+    }
+   }
+  },
+  {
+   "texte": "Vous l'emmèneriez où, votre groupe d'amis, en Italie ou ailleurs ?",
+   "media": {
+    "casagiga": 3793,
+    "i": 18,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3793_12e6e91e4c8cbbe3.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3793"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "id": "2026-12-05-absurdistan-05",
+ "compte": "absurdistan",
+ "titre": "Explosion dans un centre nucléaire russe",
+ "format": "vous vous souvenez de",
+ "angle": "5 morts, pas de fuite annoncée ; rappel de Tchernobyl",
+ "mise": "journal",
+ "voix": "vivienne",
+ "etiquette": "Actu",
+ "legende": "5 morts dans un centre de recherche nucléaire russe, sans fuite de radiations selon les autorités. Ça vous rassure ? #nucleaire #russie #actu",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Catastrophe_de_Tchernobyl",
+  "https://news.google.com/"
+ ],
+ "scenes": [
+  {
+   "texte": "Cinq personnes sont mortes dans une explosion survenue dans le principal centre de recherche sur les armes nucléaires de la Russie, d'après l'agence AP.",
+   "media": {
+    "video": "industrial building smoke fire",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36880756/15623386_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 46,
+     "credit": "Pexels — Matthias Groeneveld"
+    }
+   },
+   "gros": "5 morts"
+  },
+  {
+   "texte": "Les autorités russes affirment qu'aucune radiation ne s'est échappée, une information que l'on ne peut pas vérifier de façon indépendante pour l'instant.",
+   "media": {
+    "video": "radiation warning sign",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/12950311/12950311-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Nothing Ahead"
+    }
+   }
+  },
+  {
+   "texte": "Un incendie sur un site nucléaire ne veut pas dire forcément qu'il y a une fuite, tout dépend de ce qui brûle et de où se trouve la matière radioactive.",
+   "media": {
+    "video": "nuclear power plant cooling towers",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/15536876/15536876-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 21,
+     "credit": "Pexels — Yauheni Anhaliuk"
+    }
+   }
+  },
+  {
+   "texte": "Vous vous souvenez de Tchernobyl ? Le 26 avril 1986, un réacteur explose en Ukraine, alors soviétique, et le nuage radioactif traverse une partie de l'Europe.",
+   "media": {
+    "wiki": "Chernobyl disaster",
+    "repli": "chernobyl abandoned building",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/32583498/13894057_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — SN.CHE"
+    }
+   },
+   "gros": "1986"
+  },
+  {
+   "texte": "À l'époque, l'information est restée longtemps cachée, et c'est une station suédoise qui a donné l'alerte.",
+   "media": {
+    "video": "chernobyl abandoned building",
+    "i": 2,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/4882453/4882453-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 27,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Aujourd'hui, croyez-vous aux déclarations officielles, ou attendez-vous des preuves ?",
+   "media": {
+    "video": "radiation warning sign",
+    "i": 2,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/30849422/13192635_1080_1620_30fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Airam Dato-on"
+    }
+   }
+  }
+ ]
+}

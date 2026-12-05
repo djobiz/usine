@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-05-heritier-15",
+ "compte": "heritier",
+ "titre": "Marilyn, le matin du 5 août 1962",
+ "format": "dernière nuit",
+ "angle": "cold open sur la découverte, puis la robe cousue",
+ "mise": "journal",
+ "voix": "vivienne",
+ "etiquette": "Les derniers instants",
+ "legende": "Elle a chanté pour un président dans une robe cousue sur elle, et trois mois plus tard elle n'était plus là. Que pensez-vous de sa légende ? #marilynmonroe #cinema #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Marilyn_Monroe"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 5 août 1962, au petit matin, Marilyn Monroe est retrouvée sans vie dans sa maison de Brentwood, à Los Angeles, à 36 ans.",
+   "media": {
+    "wiki": "Marilyn Monroe",
+    "repli": "los angeles house night",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/35552574/15063640_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 30,
+     "credit": "Pexels — Aero Drone"
+    }
+   },
+   "gros": "1962"
+  },
+  {
+   "texte": "Elle avait tourné son dernier film terminé, Les Désaxés, avec Clark Gable, et son film suivant, Something's Got to Give, restait inachevé.",
+   "media": {
+    "wiki": "The Misfits (1961 film)",
+    "repli": "old hollywood film set",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/7322339/7322339-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "En mai 1962, elle avait chanté Happy Birthday à John Kennedy, dans une robe si moulante qu'on l'avait cousue sur elle.",
+   "media": {
+    "wiki": "Happy Birthday, Mr. President",
+    "repli": "microphone stage spotlight",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8042698/8042698-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — ANTONI SHKRABA production"
+    }
+   }
+  },
+  {
+   "texte": "L'enquête a conclu à une surdose de barbituriques, probablement un suicide, mais le débat n'a jamais cessé.",
+   "media": {
+    "video": "los angeles house night",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34431232/14587313_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 47,
+     "credit": "Pexels — Tue Simon"
+    }
+   }
+  },
+  {
+   "texte": "Joe DiMaggio, son ancien mari, a fait déposer des roses sur sa tombe, plusieurs fois par semaine, pendant vingt ans.",
+   "media": {
+    "video": "red roses grave",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6841017/6841017-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 25,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  },
+  {
+   "texte": "Que reste-t-il de Marilyn pour vous : une actrice, une icône ou un mystère ?",
+   "media": {
+    "video": "old hollywood film set",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38075316/16164118_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — David Pickup |  Advertising & Marketing  🇬🇧"
+    }
+   }
+  }
+ ]
+}

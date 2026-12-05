@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-05-escalade-14",
+ "compte": "escalade",
+ "titre": "Qui dort où dans une maison de 21 ?",
+ "format": "idée CasaGiga",
+ "angle": "humour : la bataille des chambres",
+ "mise": "plein",
+ "voix": "remy",
+ "etiquette": "CasaGiga",
+ "legende": "Dans un gîte pour 21, la vraie bataille, c'est la chambre du fond. #casagiga #humour #gite",
+ "sources": [
+  "https://casagiga.com"
+ ],
+ "scenes": [
+  {
+   "texte": "Dans un gîte du Jura pour 21 personnes, la vraie guerre commence dès l'arrivée, quand tout le monde court vers la plus grande chambre.",
+   "media": {
+    "casagiga": 434,
+    "i": 3,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/2242/photo-04.webp",
+     "type": "image",
+     "credit": "CasaGiga 434"
+    }
+   },
+   "gros": "21"
+  },
+  {
+   "texte": "Les couples veulent le calme, les enfants veulent les lits superposés et les copains veulent juste le matelas le plus proche de la cuisine.",
+   "media": {
+    "casagiga": 434,
+    "i": 7,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/2242/photo-08.webp",
+     "type": "image",
+     "credit": "CasaGiga 434"
+    }
+   }
+  },
+  {
+   "texte": "Il y a toujours quelqu'un qui est arrivé le premier et qui jure qu'il a déjà posé son sac depuis longtemps.",
+   "media": {
+    "video": "suitcase bedroom friends laughing",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7429367/7429367-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — Vlada Karpovich"
+    }
+   }
+  },
+  {
+   "texte": "Le plus drôle, c'est qu'à 26 euros par personne et par nuit, personne ne se plaint vraiment du lit.",
+   "media": {
+    "casagiga": 434,
+    "i": 12,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/2242/photo-13.webp",
+     "type": "image",
+     "credit": "CasaGiga 434"
+    }
+   },
+   "gros": "26 €"
+  },
+  {
+   "texte": "Vous, vous seriez la chambre du fond ou le canapé du salon ?",
+   "media": {
+    "casagiga": 434,
+    "i": 18,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/2242/photo-19.webp",
+     "type": "image",
+     "credit": "CasaGiga 434"
+    }
+   }
+  }
+ ]
+}

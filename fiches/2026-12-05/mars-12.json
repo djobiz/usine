@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-05-mars-12",
+ "compte": "mars",
+ "titre": "Fortaleza, le tunnel à 164 millions",
+ "format": "affaire racontée",
+ "angle": "cold open sur la fausse entreprise de gazon",
+ "mise": "plein",
+ "voix": "remy",
+ "etiquette": "Affaire vraie",
+ "legende": "Ils ont creusé un tunnel de 78 mètres sous une banque en se faisant passer pour des jardiniers. Génial ou fou ? #braquage #bresil #affairevraie",
+ "sources": [
+  "https://en.wikipedia.org/wiki/2005_Banco_Central_burglary"
+ ],
+ "scenes": [
+  {
+   "texte": "En 2005, une petite entreprise de gazon artificiel ouvre à Fortaleza, au Brésil, et personne ne se doute que ce n'est qu'une façade.",
+   "gros": "2005",
+   "media": {
+    "video": "artificial grass lawn",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/29460437/12681566_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — David Pickup |  Advertising & Marketing  🇬🇧"
+    }
+   }
+  },
+  {
+   "texte": "Les faux jardiniers louent une maison à quelques rues de la banque centrale, et ils se mettent à creuser un tunnel de 78 mètres.",
+   "gros": "78 mètres",
+   "media": {
+    "video": "underground tunnel digging",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/28846877/12493891_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 81,
+     "credit": "Pexels — nvid studio"
+    }
+   }
+  },
+  {
+   "texte": "Pour que les voisins ne soupçonnent rien, ils évacuent la terre dans des sacs, qui sont emportés petit à petit sous couvert de livraisons.",
+   "media": {
+    "video": "construction worker shovel",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34679723/14699507_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Daniels grijalva"
+    }
+   }
+  },
+  {
+   "texte": "Dans la nuit du 6 au 7 août 2005, ils arrivent dans la salle des coffres et repartent avec environ 164 millions de reais.",
+   "gros": "164 millions",
+   "media": {
+    "video": "bank vault door",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/13964902/13964902-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Julio Lopez"
+    }
+   }
+  },
+  {
+   "texte": "Le lundi matin, les employés découvrent le vol, et la police arrête plusieurs membres de la bande, mais une partie seulement de l'argent est récupérée.",
+   "media": {
+    "video": "police tape crime scene",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/10476429/10476429-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Avec un plan pareil, diriez-vous qu'ils méritaient une réussite ou la prison ?",
+   "media": {
+    "video": "bank vault door",
+    "i": 2,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6083619/6083619-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Keira Burton"
+    }
+   }
+  }
+ ]
+}

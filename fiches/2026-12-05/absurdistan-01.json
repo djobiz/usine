@@ -1,0 +1,97 @@
+{
+ "id": "2026-12-05-absurdistan-01",
+ "compte": "absurdistan",
+ "titre": "Sarkozy réagit après sa condamnation en appel",
+ "format": "vous vous souvenez de",
+ "angle": "contexte : Chirac 2011 et la Cour de cassation",
+ "mise": "journal",
+ "voix": "remy",
+ "etiquette": "Actu",
+ "legende": "Un ancien président condamné en appel, ce n'est pas la première fois. Selon vous, la justice doit-elle traiter tout le monde pareil ? #sarkozy #justice #actu",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Nicolas_Sarkozy",
+  "https://fr.wikipedia.org/wiki/Jacques_Chirac",
+  "https://news.google.com/"
+ ],
+ "scenes": [
+  {
+   "texte": "Quatre jours après sa condamnation en appel, Nicolas Sarkozy a réagi publiquement pour la première fois, ce vendredi 4 décembre, d'après Le HuffPost.",
+   "media": {
+    "wiki": "Nicolas Sarkozy",
+    "repli": "french politician speech",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8847404/8847404-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 25,
+     "credit": "Pexels — Mikhail Nilov"
+    }
+   },
+   "gros": "4 décembre"
+  },
+  {
+   "texte": "L'ancien président de la République, élu en 2007 et resté à l'Élysée jusqu'en 2012, a connu plusieurs procédures judiciaires depuis son départ.",
+   "media": {
+    "wiki": "Élysée Palace",
+    "repli": "paris presidential palace",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/31638255/13479012_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Earth Photart"
+    }
+   }
+  },
+  {
+   "texte": "Une condamnation en appel n'est pas toujours définitive, car il reste la possibilité de se pourvoir en cassation.",
+   "media": {
+    "video": "courtroom judge gavel",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34536748/14633437_1080_1920_50fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — khezez  | خزاز"
+    }
+   }
+  },
+  {
+   "texte": "La Cour de cassation ne rejuge pas les faits, elle vérifie seulement que la loi a été bien appliquée.",
+   "media": {
+    "video": "law books library",
+    "i": 2,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/40165025/17157425_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Defrino Maasy"
+    }
+   }
+  },
+  {
+   "texte": "Vous vous souvenez de Jacques Chirac, condamné en 2011 à 2 ans de prison avec sursis dans l'affaire des emplois fictifs de la Ville de Paris ?",
+   "media": {
+    "wiki": "Jacques Chirac",
+    "repli": "french president portrait old",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/41044296/17564322_1080_1920_38fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Ninety Seven Years"
+    }
+   },
+   "gros": "2011"
+  },
+  {
+   "texte": "Selon vous, la justice doit-elle traiter un ancien président comme n'importe quel citoyen ?",
+   "media": {
+    "video": "courtroom judge gavel",
+    "i": 2,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34535567/14632757_1080_1920_50fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — khezez  | خزاز"
+    }
+   }
+  }
+ ]
+}

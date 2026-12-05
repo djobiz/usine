@@ -1,0 +1,95 @@
+{
+ "id": "2026-12-05-tazilo-09",
+ "compte": "tazilo",
+ "titre": "The Terracotta Army",
+ "format": "discovery story",
+ "angle": "discovery story",
+ "mise": "plein",
+ "voix": "ava",
+ "etiquette": "Discovery",
+ "legende": "Farmers digging a well found an army that had slept underground for 2,200 years. How is that possible? #history #china #archaeology",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Terracotta_Army"
+ ],
+ "scenes": [
+  {
+   "texte": "In 1974, some farmers digging a well near Xi'an, China, hit something hard, and it turned out to be a clay soldier's head.",
+   "media": {
+    "wiki": "Terracotta Army",
+    "repli": "terracotta warriors rows",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/6540513/6540513-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   },
+   "gros": "1974"
+  },
+  {
+   "texte": "It belonged to an army of thousands of life sized soldiers, buried over 2,200 years ago to guard an emperor.",
+   "media": {
+    "video": "terracotta warriors statues",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/32938028/14038121_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Raul Luna"
+    }
+   }
+  },
+  {
+   "texte": "That emperor was Qin Shi Huang, who united China in 221 BC and became its first emperor.",
+   "media": {
+    "wiki": "Qin Shi Huang",
+    "repli": "ancient chinese emperor painting",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8814125/8814125-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — ANTONI SHKRABA production"
+    }
+   },
+   "gros": "221 BC"
+  },
+  {
+   "texte": "No two faces are exactly the same, and the soldiers once had bright paint, which faded quickly after the air touched it.",
+   "media": {
+    "video": "terracotta warrior face close up",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7299417/7299417-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — Kindel Media"
+    }
+   }
+  },
+  {
+   "texte": "Archaeologists have found thousands of soldiers, plus horses and chariots, and the tomb of the emperor himself has not been opened.",
+   "media": {
+    "wiki": "Mausoleum of the First Qin Emperor",
+    "repli": "archaeologists dig excavation",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/30402665/13029594_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 32,
+     "credit": "Pexels — Samir Smier"
+    }
+   }
+  },
+  {
+   "texte": "Why do you think an emperor needed an army after death?",
+   "media": {
+    "video": "ancient chinese pottery",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/41127999/17609683_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Da Na"
+    }
+   }
+  }
+ ]
+}

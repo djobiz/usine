@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-05-joba-05",
+ "compte": "joba",
+ "titre": "Hermès avant les sacs de luxe",
+ "format": "luxe et marques",
+ "angle": "l'origine modeste d'une maison",
+ "mise": "cadre",
+ "voix": "remy",
+ "etiquette": "Luxe",
+ "legende": "Avant les sacs à plusieurs milliers d'euros, Hermès fabriquait des harnais pour chevaux. Vous le saviez ? #hermes #luxe #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Herm%C3%A8s_(entreprise)"
+ ],
+ "scenes": [
+  {
+   "texte": "En 1837, un artisan nommé Thierry Hermès ouvre un atelier à Paris pour fabriquer des harnais pour les chevaux.",
+   "media": {
+    "wiki": "Hermès",
+    "repli": "leather workshop craftsman",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/40728669/17397935_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 36,
+     "credit": "Pexels — İsra Nilgün Özkan"
+    }
+   },
+   "gros": "1837"
+  },
+  {
+   "texte": "Ses clients sont les cavaliers et les propriétaires de calèches, et son cuir est tellement solide qu'il se fait vite remarquer.",
+   "media": {
+    "video": "horse carriage leather harness",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36783625/15587532_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 61,
+     "credit": "Pexels — abdellatif jellab"
+    }
+   }
+  },
+  {
+   "texte": "Quand les voitures remplacent les chevaux, la maison, devenue une affaire de famille, se tourne vers les sacs et les accessoires.",
+   "media": {
+    "video": "leather workshop craftsman",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5756318/5756318-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — Anna Shvets"
+    }
+   }
+  },
+  {
+   "texte": "En 1956, la princesse Grace de Monaco apparaît en couverture du magazine Life, un sac Hermès devant elle pour cacher sa grossesse.",
+   "media": {
+    "wiki": "Grace Kelly",
+    "repli": "1950s elegant woman handbag",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/6565836/6565836-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Tim Douglas"
+    }
+   }
+  },
+  {
+   "texte": "Le sac prend le nom de Kelly, et il devient l'un des objets de luxe les plus célèbres au monde.",
+   "media": {
+    "video": "luxury handbag leather closeup",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6649979/6649979-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 64,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Un petit artisan est devenu un géant du luxe. Quelle marque vous fait rêver, et pourquoi ?",
+   "media": {
+    "video": "luxury boutique paris window",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35192429/14909322_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Samar Layek"
+    }
+   }
+  }
+ ]
+}

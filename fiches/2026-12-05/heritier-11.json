@@ -1,0 +1,94 @@
+{
+ "id": "2026-12-05-heritier-11",
+ "compte": "heritier",
+ "titre": "Louis II de Bavière, le soir du lac",
+ "format": "dernier jour",
+ "angle": "le roi des châteaux, mort dans un lac",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "Les derniers instants",
+ "legende": "Le roi des châteaux de conte de fées est mort dans un lac, et le mystère reste entier. Accident, suicide ou autre chose ? #louis2 #baviere #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Louis_II_de_Bavière"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 13 juin 1886, le roi Louis II de Bavière est retrouvé mort dans les eaux peu profondes du lac de Starnberg, à 40 ans.",
+   "media": {
+    "wiki": "Ludwig II of Bavaria",
+    "repli": "bavarian lake dusk",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/38805851/16493978_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Marlon Castor"
+    }
+   },
+   "gros": "1886"
+  },
+  {
+   "texte": "Trois jours plus tôt, un comité de médecins l'avait déclaré malade mental sans l'avoir examiné, et il avait été enfermé au château de Berg.",
+   "media": {
+    "wiki": "Schloss Berg",
+    "repli": "castle lake bavaria",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/15249205/15249205-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Natália Falsetti"
+    }
+   }
+  },
+  {
+   "texte": "Le soir de sa mort, il sort se promener au bord du lac avec son médecin, Bernhard von Gudden, et on retrouvera les deux hommes morts dans l'eau.",
+   "media": {
+    "video": "lake shore evening mist",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/12631364/12631364-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 21,
+     "credit": "Pexels — Rebaz Geo"
+    }
+   }
+  },
+  {
+   "texte": "Suicide, accident ou autre chose ? Le mystère n'a jamais été vraiment résolu, et les historiens en débattent encore.",
+   "media": {
+    "video": "lake shore evening mist",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/19685571/19685571-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Bogdan Krupin"
+    }
+   }
+  },
+  {
+   "texte": "Il avait fait construire Neuschwanstein, le château de rêve qui a inspiré celui de la Belle au bois dormant de Disney.",
+   "media": {
+    "wiki": "Neuschwanstein Castle",
+    "repli": "fairytale castle mountains",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/35539033/15056188_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Oleksandr Zavorotnyy"
+    }
+   }
+  },
+  {
+   "texte": "À votre avis, que s'est-il vraiment passé sur les bords de ce lac ?",
+   "media": {
+    "video": "fairytale castle mountains",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36218583/15358994_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Anderson"
+    }
+   }
+  }
+ ]
+}

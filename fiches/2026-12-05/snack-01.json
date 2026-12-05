@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-05-snack-01",
+ "compte": "snack",
+ "titre": "Nietzsche et l'éternel retour",
+ "format": "idée de philo",
+ "angle": "cold open sur la question du démon",
+ "mise": "journal",
+ "voix": "remy",
+ "etiquette": "Philosophie",
+ "legende": "Revivre votre vie à l'identique, pour toujours : vous diriez oui ? #philosophie #nietzsche #culture",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Friedrich_Nietzsche",
+  "https://fr.wikipedia.org/wiki/Éternel_retour"
+ ],
+ "scenes": [
+  {
+   "texte": "Imaginez qu'un démon vienne vous voir dans votre plus grande solitude et vous dise : cette vie, vous devrez la revivre encore et encore, à l'identique.",
+   "media": {
+    "wiki": "Friedrich Nietzsche",
+    "repli": "lonely man night window",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8860241/8860241-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Cette scène, c'est Nietzsche qui l'écrit en 1882 dans Le Gai Savoir, et elle sert de test à tout ce qu'on fait de sa vie.",
+   "media": {
+    "video": "old book candle writing",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/13096728/13096728-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — beytlik"
+    }
+   },
+   "gros": "1882"
+  },
+  {
+   "texte": "Pas la peine de croire que ça arrive vraiment : la question est de savoir si vous accueilleriez cette idée avec joie ou en grinçant des dents.",
+   "media": {
+    "video": "man looking out window rain",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8087768/8087768-hd_720_1366_24fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Yaroslav Shuraev"
+    }
+   }
+  },
+  {
+   "texte": "Prenez votre lundi matin, le réveil, le retard, la queue au café : seriez-vous prêt à le revivre un million de fois ?",
+   "media": {
+    "video": "alarm clock morning bed",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7593903/7593903-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Miriam Alonso"
+    }
+   },
+   "gros": "1 000 000 fois"
+  },
+  {
+   "texte": "Si la réponse est non, ce n'est pas la vie qu'il faut changer en rêve, c'est ce que vous en faites dès aujourd'hui.",
+   "media": {
+    "video": "woman walking city sunrise",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34405389/14575569_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — SHOX ART"
+    }
+   }
+  },
+  {
+   "texte": "Alors, qu'est-ce que vous refuseriez de revivre dans votre semaine ?",
+   "media": {
+    "video": "man thinking coffee window",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6930967/6930967-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Mikhail Nilov"
+    }
+   }
+  }
+ ]
+}

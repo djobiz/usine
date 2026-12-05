@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-05-le-fil-01",
+ "compte": "le-fil",
+ "titre": "John Bolton gets 6 months in prison",
+ "format": "US news explained",
+ "angle": "US news explained",
+ "mise": "plein",
+ "voix": "andrew",
+ "etiquette": "US News",
+ "legende": "A former national security adviser is sentenced to 6 months over classified materials. Should the punishment be harsher or lighter? #news #bolton #law",
+ "sources": [
+  "https://en.wikipedia.org/wiki/John_Bolton"
+ ],
+ "scenes": [
+  {
+   "texte": "A federal judge has sentenced John Bolton to 6 months in prison over sharing classified materials, according to NPR.",
+   "media": {
+    "wiki": "John Bolton",
+    "repli": "courthouse steps",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/18699645/18699645-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Ahmed ؜"
+    }
+   },
+   "gros": "6 months"
+  },
+  {
+   "texte": "Bolton served as President Trump's national security adviser from 2018 to 2019, before he became one of his sharpest critics.",
+   "media": {
+    "wiki": "John Bolton",
+    "repli": "white house exterior",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39968234/17054309_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 22,
+     "credit": "Pexels — Altaf Shah"
+    }
+   }
+  },
+  {
+   "texte": "The case rests on the Espionage Act, a law passed in 1917 that governs how national defense information can be handled.",
+   "media": {
+    "video": "classified documents folder",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8814707/8814707-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Kampus Production"
+    }
+   },
+   "gros": "1917"
+  },
+  {
+   "texte": "Cases like this often turn on a simple question, which is whether the information was handled the way the rules require.",
+   "media": {
+    "video": "judge gavel desk",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6101365/6101365-hd_720_1366_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — KATRIN  BOLOVTSOVA"
+    }
+   }
+  },
+  {
+   "texte": "President Trump celebrated the verdict, which tells you how personal this fight has become in Washington.",
+   "media": {
+    "video": "washington capitol building",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/29549360/12719952_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Nika Navi"
+    }
+   }
+  },
+  {
+   "texte": "Do you think six months is the right punishment for sharing classified information?",
+   "media": {
+    "video": "courthouse steps",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5965068/5965068-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Charlotte May"
+    }
+   }
+  }
+ ]
+}

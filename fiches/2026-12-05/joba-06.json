@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-05-joba-06",
+ "compte": "joba",
+ "titre": "Bernard Arnault et la naissance de LVMH",
+ "format": "grand destin d'argent",
+ "angle": "comment on bâtit un empire du luxe",
+ "mise": "journal",
+ "voix": "vivienne",
+ "etiquette": "Fortune",
+ "legende": "Louis Vuitton, Moët et Hennessy ont fusionné en 1987. Et ensuite, un homme a pris le contrôle. Racontez-moi ce que vous en savez ! #lvmh #arnault #luxe",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/LVMH"
+ ],
+ "scenes": [
+  {
+   "texte": "En 1987, les maisons Louis Vuitton et Moët Hennessy fusionnent pour former le groupe LVMH, le plus grand du luxe au monde.",
+   "media": {
+    "wiki": "LVMH",
+    "repli": "luxury paris fashion store",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/35640358/15104247_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Alexandre Henry Alves"
+    }
+   },
+   "gros": "1987"
+  },
+  {
+   "texte": "Mais très vite, les deux familles se disputent, et la bataille de pouvoir s'installe au sommet du groupe.",
+   "media": {
+    "video": "boardroom meeting business tense",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7643473/7643473-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — MART  PRODUCTION"
+    }
+   }
+  },
+  {
+   "texte": "Un homme d'affaires français, Bernard Arnault, qui avait racheté le groupe Boussac et la maison Dior en 1984, voit l'occasion.",
+   "media": {
+    "wiki": "Bernard Arnault",
+    "repli": "french businessman suit",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/5520047/5520047-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Pavel Danilyuk"
+    }
+   }
+  },
+  {
+   "texte": "Il devient le premier actionnaire en 1989, puis prend la présidence du groupe qu'il ne quittera plus.",
+   "media": {
+    "video": "business man office window city",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8572407/8572407-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 64,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Depuis, LVMH a racheté des dizaines de marques, de la mode aux vins et aux bijoux.",
+   "media": {
+    "video": "luxury jewelry display",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8855209/8855209-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Lara Jameson"
+    }
+   }
+  },
+  {
+   "texte": "Un seul investisseur peut-il vraiment changer le destin d'un groupe entier ? Qu'en pensez-vous ?",
+   "media": {
+    "video": "business man office window city",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5483215/5483215-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  }
+ ]
+}

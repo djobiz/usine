@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-05-nocturne-05",
+ "compte": "nocturne",
+ "titre": "Pourquoi les flamants sont roses",
+ "format": "fait étonnant",
+ "angle": "animal ; cold open sur la couleur qui s'efface",
+ "mise": "cadre",
+ "voix": "remy",
+ "etiquette": "Le saviez-vous ?",
+ "legende": "Un flamant n'est pas rose de naissance, il le devient en mangeant. Vous le saviez ? #animaux #flamant #science",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Phoenicopteridae"
+ ],
+ "scenes": [
+  {
+   "texte": "Les poussins de flamants naissent avec un duvet gris, et ils ne deviennent roses que plusieurs années plus tard.",
+   "media": {
+    "wiki": "Flamingo",
+    "repli": "flamingo flock lake",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/32053411/13662596_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — Joost van Os"
+    }
+   },
+   "gros": "gris"
+  },
+  {
+   "texte": "Leur couleur vient de ce qu'ils mangent, surtout de petites crevettes et des algues riches en pigments appelés caroténoïdes.",
+   "media": {
+    "video": "flamingo lake",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35415841/15005000_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Atif Dar"
+    }
+   }
+  },
+  {
+   "texte": "Leur foie transforme ces pigments, et ils se déposent ensuite dans les plumes, la peau et les pattes.",
+   "media": {
+    "video": "flamingo lake",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38632146/16408210_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — Irina Fedotova"
+    }
+   }
+  },
+  {
+   "texte": "Un flamant qui mange moins de ces aliments finit par pâlir, ce qui arrive parfois dans les zoos quand le régime n'est pas adapté.",
+   "media": {
+    "video": "zoo bird pink",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34746928/14730128_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — peri ✨"
+    }
+   }
+  },
+  {
+   "texte": "C'est pareil pour le saumon, dont la chair est rose grâce à la même famille de pigments qu'il trouve dans ses proies.",
+   "media": {
+    "video": "salmon fish water",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36856188/15615345_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Shruthi Panekkara"
+    }
+   }
+  },
+  {
+   "texte": "Quel animal aimeriez-vous voir de près, une fois dans votre vie ?",
+   "media": {
+    "video": "flamingo lake",
+    "i": 2,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/19767770/19767770-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Tati Kiri"
+    }
+   }
+  }
+ ]
+}

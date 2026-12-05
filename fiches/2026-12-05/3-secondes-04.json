@@ -1,0 +1,95 @@
+{
+ "id": "2026-12-05-3-secondes-04",
+ "compte": "3-secondes",
+ "titre": "Le plus grand volcan du système solaire",
+ "format": "classement",
+ "angle": "les géants du ciel",
+ "mise": "journal",
+ "voix": "remy",
+ "etiquette": "Record",
+ "legende": "Un volcan 2 fois plus haut que l'Everest. Il est sur Mars, et vous le saviez ? #espace #mars #record",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Olympus_Mons"
+ ],
+ "scenes": [
+  {
+   "texte": "Sur Mars, un volcan s'élève à environ 22 kilomètres de haut, soit presque 2 fois et demie la hauteur de l'Everest.",
+   "media": {
+    "wiki": "Olympus Mons",
+    "repli": "mars surface red planet",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8474606/8474606-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   },
+   "gros": "22 km"
+  },
+  {
+   "texte": "Il s'appelle Olympus Mons, et sa base est large d'environ 600 kilomètres, presque la taille de la France.",
+   "media": {
+    "wiki": "Olympus Mons",
+    "repli": "mars volcano",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8474610/8474610-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   },
+   "gros": "600 km"
+  },
+  {
+   "texte": "Ses pentes sont si douces que, debout au pied, vous ne verriez même pas le sommet à cause de la courbure de la planète.",
+   "media": {
+    "video": "mars red planet",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8474658/8474658-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  },
+  {
+   "texte": "Ce volcan est probablement éteint, mais on pense qu'il a craché de la lave pendant des centaines de millions d'années.",
+   "media": {
+    "video": "volcano lava eruption",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/29171249/12597258_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — LauraB"
+    }
+   }
+  },
+  {
+   "texte": "Sur Terre, le plus gros volcan, le Mauna Loa à Hawaï, est minuscule à côté.",
+   "media": {
+    "wiki": "Mauna Loa",
+    "repli": "hawaii volcano",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/33378632/14210575_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 21,
+     "credit": "Pexels — James Lee"
+    }
+   }
+  },
+  {
+   "texte": "Si vous pouviez planter un drapeau là-haut, vous le feriez ?",
+   "media": {
+    "video": "astronaut mars",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8474666/8474666-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  }
+ ]
+}

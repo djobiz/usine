@@ -1,0 +1,90 @@
+{
+ "id": "2026-12-05-joba-13",
+ "compte": "joba",
+ "titre": "Nick Leeson, un seul trader contre une banque de 233 ans",
+ "format": "affaire d'argent",
+ "angle": "un trader qui cache ses pertes",
+ "mise": "plein",
+ "voix": "remy",
+ "etiquette": "Faillite",
+ "legende": "Un trader de 28 ans a fait tomber la plus ancienne banque d'Angleterre en cachant ses pertes dans un compte 88888. #barings #trader #bourse",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Nick_Leeson"
+ ],
+ "scenes": [
+  {
+   "texte": "En février 1995, la banque Barings, fondée en 1762, s'effondre à cause des pertes d'un seul trader basé à Singapour.",
+   "media": {
+    "wiki": "Barings Bank",
+    "repli": "london bank building old",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/15808771/15808771-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Efe Kuyu"
+    }
+   },
+   "gros": "1995"
+  },
+  {
+   "texte": "Il s'appelle Nick Leeson, il a 28 ans, et il a caché ses pertes dans un compte secret qu'il avait numéroté 88888.",
+   "media": {
+    "video": "trader screens worried night",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5716223/5716223-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Artem Podrez"
+    }
+   }
+  },
+  {
+   "texte": "Au début, il gagne beaucoup d'argent pour la banque, ce qui fait de lui une star, alors personne ne vérifie ce qu'il fait.",
+   "media": {
+    "video": "trading floor traders shouting",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8480284/8480284-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 30,
+     "credit": "Pexels — ArtHouse Studio"
+    }
+   }
+  },
+  {
+   "texte": "Puis le séisme de Kobe, en janvier 1995, fait chuter la Bourse de Tokyo, et ses paris perdent des sommes énormes.",
+   "media": {
+    "video": "earthquake city damage",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/30935046/13227635_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 31,
+     "credit": "Pexels — Wela Gujjar"
+    }
+   }
+  },
+  {
+   "texte": "Les pertes s'élèvent à environ 827 millions de livres, et la banque est vendue pour une livre symbolique à ING.",
+   "media": {
+    "video": "stock market chart falling",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/37676204/15972793_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Jakub Zerdzicki"
+    }
+   }
+  },
+  {
+   "texte": "Leeson est condamné à six ans et demi de prison à Singapour. Comment une banque entière a-t-elle pu ne rien voir ?",
+   "media": {
+    "video": "prison bars closeup",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/10475372/10475372-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Ron Lach"
+    }
+   }
+  }
+ ]
+}

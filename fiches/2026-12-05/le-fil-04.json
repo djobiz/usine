@@ -1,0 +1,94 @@
+{
+ "id": "2026-12-05-le-fil-04",
+ "compte": "le-fil",
+ "titre": "The Kennedy Center will close for two years",
+ "format": "US news explained",
+ "angle": "US news explained",
+ "mise": "plein",
+ "voix": "ava",
+ "etiquette": "US News",
+ "legende": "A judge lets the Kennedy Center's main building close for two years of renovations. Would you miss it? #kennedycenter #news #dc",
+ "sources": [
+  "https://en.wikipedia.org/wiki/John_F._Kennedy_Center_for_the_Performing_Arts"
+ ],
+ "scenes": [
+  {
+   "texte": "A judge has allowed the main building of the Kennedy Center in Washington to close temporarily for 2 years of renovations, CBS News reports.",
+   "media": {
+    "wiki": "John F. Kennedy Center for the Performing Arts",
+    "repli": "theater empty stage curtain",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/10507430/10507430-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 28,
+     "credit": "Pexels — Ron Lach"
+    }
+   },
+   "gros": "2 years"
+  },
+  {
+   "texte": "The center opened in 1971 on the banks of the Potomac River, as a living memorial to President John Kennedy.",
+   "media": {
+    "wiki": "John F. Kennedy Center for the Performing Arts",
+    "repli": "potomac river washington",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39199917/16679926_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 30,
+     "credit": "Pexels — Engin Bolat"
+    }
+   },
+   "gros": "1971"
+  },
+  {
+   "texte": "It hosts opera, ballet, the National Symphony Orchestra, and the yearly Kennedy Center Honors for artists.",
+   "media": {
+    "video": "orchestra concert hall",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/37644972/15956968_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Ch  Jawad"
+    }
+   }
+  },
+  {
+   "texte": "A closure that long means those performances will have to move somewhere else, or pause altogether.",
+   "media": {
+    "video": "theater empty stage curtain",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6899895/6899895-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "The judge's decision means the building can shut while the work is done.",
+   "media": {
+    "video": "construction workers building",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36236832/15367662_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — HisArt Studios"
+    }
+   }
+  },
+  {
+   "texte": "If you could save one tradition at the Kennedy Center, which would it be?",
+   "media": {
+    "video": "orchestra concert hall",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35690928/15126079_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Chayanan Chaisaart"
+    }
+   }
+  }
+ ]
+}

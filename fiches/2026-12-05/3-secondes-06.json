@@ -1,0 +1,106 @@
+{
+ "id": "2026-12-05-3-secondes-06",
+ "compte": "3-secondes",
+ "titre": "Le plus gros diamant jamais découvert",
+ "format": "affaire de joyaux",
+ "angle": "du caillou à la couronne",
+ "mise": "plein",
+ "voix": "remy",
+ "etiquette": "Record",
+ "legende": "Un diamant de 3 106 carats, large comme un poing. Il est dans la couronne d'un roi. #diamant #record #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Cullinan_(diamant)"
+ ],
+ "scenes": [
+  {
+   "texte": "En 1905, un contremaître trouve un diamant de 3 106 carats dans une mine d'Afrique du Sud, et il est gros comme un poing.",
+   "media": {
+    "wiki": "Cullinan Diamond",
+    "repli": "diamond rough stone",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8516639/8516639-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Hanna Pad"
+    }
+   },
+   "gros": "3 106 carats"
+  },
+  {
+   "texte": "La mine s'appelle Premier, près de Pretoria, et le diamant porte le nom de son propriétaire, Thomas Cullinan.",
+   "media": {
+    "video": "mining diamond mine",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/17285277/17285277-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Siarhei Dalivelia"
+    }
+   }
+  },
+  {
+   "texte": "Le gouvernement du Transvaal l'a offert au roi britannique Édouard VII, pour son anniversaire, en 1907.",
+   "media": {
+    "wiki": "Edward VII",
+    "repli": "royal palace london",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/4686172/4686172-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Atul Saini"
+    }
+   },
+   "gros": "1907"
+  },
+  {
+   "texte": "Pour le tailler, l'artisan Joseph Asscher d'Amsterdam a étudié la pierre pendant des mois avant de donner un seul coup.",
+   "media": {
+    "video": "diamond cutting",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8516635/8516635-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Hanna Pad"
+    }
+   }
+  },
+  {
+   "texte": "Il a donné son coup de marteau, et on raconte qu'il s'est évanoui de stress juste après, mais la pierre s'est bien fendue.",
+   "media": {
+    "video": "diamond cutting",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/41043604/17563598_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Adit Syahfiar"
+    }
+   }
+  },
+  {
+   "texte": "Les plus gros morceaux sont aujourd'hui dans le sceptre et la couronne des joyaux britanniques, à la Tour de Londres.",
+   "media": {
+    "wiki": "Tower of London",
+    "repli": "crown jewels",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8516555/8516555-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Hanna Pad"
+    }
+   }
+  },
+  {
+   "texte": "Auriez-vous osé frapper cette pierre ?",
+   "media": {
+    "video": "diamond sparkle",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8516556/8516556-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Hanna Pad"
+    }
+   }
+  }
+ ]
+}

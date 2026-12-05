@@ -1,0 +1,90 @@
+{
+ "id": "2026-12-05-joba-02",
+ "compte": "joba",
+ "titre": "Mt. Gox, 850 000 bitcoins évaporés",
+ "format": "affaire d'argent",
+ "angle": "faillite d'une bourse crypto",
+ "mise": "journal",
+ "voix": "vivienne",
+ "etiquette": "Faillite",
+ "legende": "En 2014, la plus grande bourse de bitcoins du monde a disparu avec les fonds de ses clients. Vous auriez confié vos bitcoins ? #bitcoin #mtgox #crypto",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Mt._Gox"
+ ],
+ "scenes": [
+  {
+   "texte": "En février 2014, la bourse Mt. Gox ferme son site du jour au lendemain, et des centaines de milliers de bitcoins manquent à l'appel.",
+   "media": {
+    "video": "empty office computers dark",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8347239/8347239-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Kampus Production"
+    }
+   },
+   "gros": "850 000"
+  },
+  {
+   "texte": "Basée à Tokyo, elle avait pourtant géré à un moment la grande majorité de tous les échanges de bitcoins dans le monde.",
+   "media": {
+    "wiki": "Tokyo",
+    "repli": "tokyo skyline night",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/41366564/17739320_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 32,
+     "credit": "Pexels — JaredShots"
+    }
+   }
+  },
+  {
+   "texte": "Elle avait commencé comme un site d'échange de cartes du jeu Magic, avant d'être rachetée et transformée en bourse de bitcoins.",
+   "media": {
+    "video": "trading cards game table",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8058006/8058006-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — Pavel Danilyuk"
+    }
+   }
+  },
+  {
+   "texte": "Le 28 février 2014, elle dépose le bilan, et annonce que près de 850 000 bitcoins ont été perdus, volés selon elle.",
+   "media": {
+    "video": "business man worried laptop",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5716221/5716221-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Artem Podrez"
+    }
+   }
+  },
+  {
+   "texte": "Environ 200 000 d'entre eux seront retrouvés plus tard, mais des milliers de clients ont attendu des années pour être remboursés.",
+   "media": {
+    "video": "waiting room clock",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5197397/5197397-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 21,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   }
+  },
+  {
+   "texte": "Aujourd'hui encore, on dit que vos clés, ce sont vos bitcoins. Vous gardez les vôtres où ?",
+   "media": {
+    "video": "hardware wallet crypto hand",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8369956/8369956-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-05-heritier-09",
+ "compte": "heritier",
+ "titre": "Diana, la dernière nuit à Paris",
+ "format": "dernière nuit",
+ "angle": "cold open sur le pont de l'Alma, puis les heures d'avant",
+ "mise": "journal",
+ "voix": "remy",
+ "etiquette": "Les derniers instants",
+ "legende": "Une nuit d'août 1997, Paris et le monde ont perdu la princesse. Vous vous rappelez où vous étiez ce matin-là ? #diana #histoire #paris",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Diana_Spencer"
+ ],
+ "scenes": [
+  {
+   "texte": "Dans la nuit du 30 au 31 août 1997, la princesse Diana meurt à Paris, dans un tunnel du pont de l'Alma, à 36 ans.",
+   "media": {
+    "wiki": "Diana, Princess of Wales",
+    "repli": "paris tunnel night",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34265741/14518487_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 21,
+     "credit": "Pexels — Matthew Irvine"
+    }
+   },
+   "gros": "1997"
+  },
+  {
+   "texte": "Quelques heures plus tôt, elle dînait avec Dodi Al-Fayed à l'hôtel Ritz, place Vendôme, au cœur de Paris.",
+   "media": {
+    "wiki": "Hôtel Ritz Paris",
+    "repli": "luxury hotel paris night",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/18897215/18897215-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — Annemarie Horne"
+    }
+   }
+  },
+  {
+   "texte": "Ils quittent le Ritz peu après minuit pour échapper aux photographes qui campent devant l'hôtel depuis des heures.",
+   "media": {
+    "video": "paparazzi cameras flash",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34582654/14654314_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Andrés Camacho"
+    }
+   }
+  },
+  {
+   "texte": "Leur voiture percute un pilier du tunnel, Dodi et le chauffeur meurent sur le coup, et Diana s'éteint à l'hôpital de la Pitié-Salpêtrière.",
+   "media": {
+    "video": "paris tunnel night",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38865989/16521743_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Efrem  Efre"
+    }
+   }
+  },
+  {
+   "texte": "Le 6 septembre, des millions de personnes suivent ses obsèques à Londres, et Elton John chante Candle in the Wind.",
+   "media": {
+    "wiki": "Westminster Abbey",
+    "repli": "london funeral flowers",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/7266218/7266218-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Pavel Danilyuk"
+    }
+   }
+  },
+  {
+   "texte": "Vous vous rappelez où vous étiez ce matin-là, quand la nouvelle est tombée ?",
+   "media": {
+    "video": "flowers tribute gates",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6841016/6841016-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  }
+ ]
+}

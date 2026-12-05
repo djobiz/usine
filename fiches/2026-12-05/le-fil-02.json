@@ -1,0 +1,94 @@
+{
+ "id": "2026-12-05-le-fil-02",
+ "compte": "le-fil",
+ "titre": "The plane that dropped leaflets over Havana",
+ "format": "history behind the headline",
+ "angle": "history behind the headline",
+ "mise": "journal",
+ "voix": "ava",
+ "etiquette": "Cuba and the US",
+ "legende": "A small plane drops leaflets over Havana, and old tensions come back. What do you think happens next? #cuba #news #history",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Cuba%E2%80%93United_States_relations",
+  "https://en.wikipedia.org/wiki/Bay_of_Pigs_Invasion"
+ ],
+ "scenes": [
+  {
+   "texte": "A small plane flew over Havana and dropped leaflets calling for the overthrow of Cuba's government, The New York Times reports.",
+   "media": {
+    "video": "airplane flying over city",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38688047/16433454_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Mst Haspia  Akter"
+    }
+   }
+  },
+  {
+   "texte": "Cuba lies only about 90 miles from Florida, which is why its politics have shaped American foreign policy for generations.",
+   "media": {
+    "wiki": "Havana",
+    "repli": "havana skyline",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39463142/16808335_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Vázquez Andrade Rosa Isela"
+    }
+   },
+   "gros": "90 miles"
+  },
+  {
+   "texte": "In April 1961, about 1,400 Cuban exiles trained by the CIA landed at the Bay of Pigs, and the invasion failed within days.",
+   "media": {
+    "wiki": "Bay of Pigs Invasion",
+    "repli": "beach cuba coast",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39322899/16732650_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 43,
+     "credit": "Pexels — ARod"
+    }
+   },
+   "gros": "1961"
+  },
+  {
+   "texte": "Since then, the US and Cuba have swung between sanctions, talks, and long stretches of silence.",
+   "media": {
+    "video": "cuban flag wind",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/20668182/20668182-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Peter Hanzo"
+    }
+   }
+  },
+  {
+   "texte": "An episode like this one raises tensions again, even though a leaflet drop is far from an invasion.",
+   "media": {
+    "video": "airplane flying over city",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39704757/16927887_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 25,
+     "credit": "Pexels — Şeyhmus Kino"
+    }
+   }
+  },
+  {
+   "texte": "Is this a stunt, or a sign of something bigger coming?",
+   "media": {
+    "video": "havana street old cars",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/28452947/12387713_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Eyüp Can Çağlar"
+    }
+   }
+  }
+ ]
+}

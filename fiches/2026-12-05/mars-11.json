@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-05-mars-11",
+ "compte": "mars",
+ "titre": "Seznec, le crime qu'on n'a jamais prouvé",
+ "format": "enquête en pistes",
+ "angle": "un disparu, une voiture, un bagnard",
+ "mise": "journal",
+ "voix": "remy",
+ "etiquette": "Affaire vraie",
+ "legende": "Un homme disparu, un autre au bagne pendant 20 ans, et aucun corps. Coupable ? #seznec #bretagne #affairevraie",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Affaire_Seznec"
+ ],
+ "scenes": [
+  {
+   "texte": "En mai 1923, Pierre Quéméneur, un conseiller général du Finistère, disparaît après un voyage en voiture entre Rennes et Paris.",
+   "gros": "1923",
+   "media": {
+    "wiki": "Guillaume Seznec",
+    "repli": "old car breton road",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/6944949/6944949-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 22,
+     "credit": "Pexels — Thirdman"
+    }
+   }
+  },
+  {
+   "texte": "Il voyageait avec Guillaume Seznec, un marchand de bois de Morlaix, et c'est lui que la police soupçonne rapidement.",
+   "media": {
+    "video": "sawmill wood logs",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/40160474/17153487_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Asep Taufik Hidayat"
+    }
+   }
+  },
+  {
+   "texte": "Sans corps retrouvé, l'enquête repose sur des témoignages et sur une machine à écrire, et Seznec dit qu'il est innocent.",
+   "media": {
+    "video": "old typewriter keys",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6037656/6037656-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "En novembre 1924, il est condamné aux travaux forcés, et il part au bagne en Guyane où il passe plus de 20 ans.",
+   "gros": "1924",
+   "media": {
+    "video": "prison cell old bars",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/10475476/10475476-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Ron Lach"
+    }
+   }
+  },
+  {
+   "texte": "Gracié en 1947, il continue de réclamer sa réhabilitation jusqu'à sa mort en 1954, tout comme sa famille après lui.",
+   "media": {
+    "video": "old documents paper",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6746602/6746602-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Gül Işık"
+    }
+   }
+  },
+  {
+   "texte": "Pour vous, un homme peut-il être condamné sans corps, sans aveu et sans preuve directe ?",
+   "media": {
+    "video": "old car breton road",
+    "i": 2,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36684823/15551362_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Harrun  Muhammad"
+    }
+   }
+  }
+ ]
+}

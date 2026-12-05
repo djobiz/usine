@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-05-nocturne-03",
+ "compte": "nocturne",
+ "titre": "Quand la foudre fabrique du verre",
+ "format": "fait étonnant",
+ "angle": "Terre ; cold open sur le sable transformé",
+ "mise": "journal",
+ "voix": "remy",
+ "etiquette": "Le saviez-vous ?",
+ "legende": "Un éclair peut transformer le sable en sculpture de verre. Vous en avez déjà vu ? #foudre #terre #science",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Fulgurite"
+ ],
+ "scenes": [
+  {
+   "texte": "Quand la foudre frappe une plage ou un désert, elle peut transformer le sable en un tube de verre, qu'on appelle une fulgurite.",
+   "media": {
+    "wiki": "Fulgurite",
+    "repli": "lightning storm desert",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/11889623/11889623-hd_720_1280_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Justin  James"
+    }
+   },
+   "gros": "verre"
+  },
+  {
+   "texte": "Un éclair atteint environ 30 000 degrés, bien plus que ce qu'il faut pour faire fondre le sable de silice.",
+   "media": {
+    "video": "lightning strike night",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/13422097/13422097-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Photoviewx"
+    }
+   }
+  },
+  {
+   "texte": "Le sable fond en une fraction de seconde, puis refroidit tout aussi vite, et garde la forme du chemin de l'éclair dans le sol.",
+   "media": {
+    "video": "lightning strike night",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/4412494/4412494-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Anish  Ps"
+    }
+   }
+  },
+  {
+   "texte": "On retrouve des fulgurites creuses et ramifiées comme des racines, qui font parfois plusieurs dizaines de centimètres de long.",
+   "media": {
+    "video": "sand dunes desert",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/19797595/19797595-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Andrey Denin"
+    }
+   }
+  },
+  {
+   "texte": "Elles gardent ainsi la trace exacte du trajet d'un éclair, un peu comme une photo en verre de l'orage.",
+   "media": {
+    "video": "lightning strike night",
+    "i": 2,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/28010460/12287248_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 50,
+     "credit": "Pexels — Matthias Groeneveld"
+    }
+   }
+  },
+  {
+   "texte": "Vous aimeriez en trouver une en vous promenant sur une plage ?",
+   "media": {
+    "video": "beach sand waves",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/20515518/20515518-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — Kabiur Rahman  Riyad"
+    }
+   }
+  }
+ ]
+}

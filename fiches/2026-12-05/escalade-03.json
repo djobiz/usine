@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-05-escalade-03",
+ "compte": "escalade",
+ "titre": "22 personnes dans le Lot-et-Garonne",
+ "format": "annonce CasaGiga",
+ "angle": "chiffre choc : 1320 euros la nuit",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "CasaGiga",
+ "legende": "Une maison pour 22 dans le Lot-et-Garonne, dès 60 euros par personne. Qui organise ? #casagiga #lotetgaronne #famille",
+ "sources": [
+  "https://casagiga.com",
+  "https://fr.wikipedia.org/wiki/Lot-et-Garonne"
+ ],
+ "scenes": [
+  {
+   "texte": "Une maison pour 22 personnes dans le Lot-et-Garonne, dès 60 euros par personne et par nuit, c'est l'annonce numéro 6 de CasaGiga.",
+   "media": {
+    "casagiga": 6,
+    "i": 0,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p6_dc900be33b9fa7f7.jpg",
+     "type": "image",
+     "credit": "CasaGiga 6"
+    }
+   },
+   "gros": "22"
+  },
+  {
+   "texte": "Ça paraît cher dit comme ça, mais 22 fois 60 euros, ça fait 1320 euros pour la maison entière, pour une nuit.",
+   "media": {
+    "casagiga": 6,
+    "i": 4,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p6_b4df42412226f251.jpg",
+     "type": "image",
+     "credit": "CasaGiga 6"
+    }
+   },
+   "gros": "1320 €"
+  },
+  {
+   "texte": "Pour comparer, essayez de trouver 11 chambres d'hôtel à deux lits, dans le même couloir, un samedi soir de vacances.",
+   "media": {
+    "video": "hotel corridor doors",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6429455/6429455-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Polina Tankilevitch"
+    }
+   }
+  },
+  {
+   "texte": "Ici, on a une maison avec 17 photos, une vraie cuisine, et tout le monde peut se retrouver au même endroit le matin.",
+   "media": {
+    "casagiga": 6,
+    "i": 9,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p6_bc993cd2e6068e57.jpg",
+     "type": "image",
+     "credit": "CasaGiga 6"
+    }
+   }
+  },
+  {
+   "texte": "Pour un anniversaire de famille ou des retrouvailles entre cousins, c'est exactement ce genre d'endroit qu'on cherche sans le savoir.",
+   "media": {
+    "casagiga": 6,
+    "i": 14,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p6_1bbf6f1d778c6649.jpg",
+     "type": "image",
+     "credit": "CasaGiga 6"
+    }
+   }
+  },
+  {
+   "texte": "Vous avez déjà essayé de réunir 22 personnes dans un seul week-end ?",
+   "media": {
+    "casagiga": 6,
+    "i": 16,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p6_25f56ad84886cc9c.jpg",
+     "type": "image",
+     "credit": "CasaGiga 6"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-05-nocturne-12",
+ "compte": "nocturne",
+ "titre": "Le requin qui a connu Louis XIV",
+ "format": "fait étonnant",
+ "angle": "animal ; cold open sur l'âge possible",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "Le saviez-vous ?",
+ "legende": "Un requin qui était peut-être déjà là sous Louis XIV. Vous y croyez ? #requin #animaux #science",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Requin_du_Groenland"
+ ],
+ "scenes": [
+  {
+   "texte": "Le requin du Groenland pourrait vivre plus de 270 ans, et certains individus auraient peut-être près de 400 ans.",
+   "media": {
+    "wiki": "Greenland shark",
+    "repli": "shark deep ocean dark",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/30982748/13244255_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — addhu maldives"
+    }
+   },
+   "gros": "400 ans"
+  },
+  {
+   "texte": "En 2016, des chercheurs ont daté le cristallin de leurs yeux par le carbone 14, et ils ont estimé un âge de 272 ans, avec une marge d'erreur importante.",
+   "media": {
+    "video": "shark deep ocean dark",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/12210147/12210147-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 22,
+     "credit": "Pexels — AHSAN  UDDIN SHAN"
+    }
+   }
+  },
+  {
+   "texte": "C'est le vertébré connu qui vit le plus longtemps, et il grandit très lentement, d'environ 1 centimètre par an.",
+   "media": {
+    "video": "arctic icy water",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/32344064/13798641_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Artem Yellow"
+    }
+   }
+  },
+  {
+   "texte": "Il vit dans les eaux glacées de l'Atlantique Nord, et il nage lentement, ce qui fait que son métabolisme est très ralenti.",
+   "media": {
+    "video": "arctic icy water",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8678453/8678453-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Nadezhda Moryak"
+    }
+   }
+  },
+  {
+   "texte": "Il ne devient adulte, d'après les estimations, qu'après environ 150 ans, ce qui est difficile à imaginer.",
+   "media": {
+    "video": "shark deep ocean dark",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39056884/16620055_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Tommy Shih"
+    }
+   }
+  },
+  {
+   "texte": "À votre avis, que verrait un animal qui a vécu plus de deux siècles sous l'eau ?",
+   "media": {
+    "video": "deep sea underwater",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/40483403/17299644_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — JUN HO LEE"
+    }
+   }
+  }
+ ]
+}

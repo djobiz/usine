@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-05-mars-01",
+ "compte": "mars",
+ "titre": "Brink's-Mat, l'or de Heathrow",
+ "format": "affaire racontée",
+ "angle": "cold open sur la surprise des voleurs devant l'or",
+ "mise": "plein",
+ "voix": "remy",
+ "etiquette": "Affaire vraie",
+ "legende": "Ils cherchaient de l'argent liquide et sont tombés sur 3 tonnes d'or. Que feriez-vous avec ? #braquage #histoirevraie #or",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Brink%27s-Mat"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 26 novembre 1983, six hommes armés entrent dans un entrepôt près de l'aéroport de Heathrow, et ils ne s'attendent pas à ce qu'ils vont trouver.",
+   "gros": "1983",
+   "media": {
+    "video": "airport warehouse night",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/33680608/14307819_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Altaf Shah"
+    }
+   }
+  },
+  {
+   "texte": "Ils pensaient repartir avec quelques millions de livres en billets, mais ils découvrent 6 800 barres d'or, soit près de 3 tonnes de métal.",
+   "gros": "3 tonnes",
+   "media": {
+    "video": "gold bars stacked",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7254961/7254961-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 24,
+     "credit": "Pexels — Eva Bronzini"
+    }
+   }
+  },
+  {
+   "texte": "Avec les diamants et l'argent liquide, le butin vaut environ 26 millions de livres, ce qui en fait alors le plus gros vol de l'histoire britannique.",
+   "media": {
+    "video": "gold bars stacked",
+    "i": 2,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7032155/7032155-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Micheile Henderson"
+    }
+   }
+  },
+  {
+   "texte": "Le problème, c'est que de l'or pareil ne se revend pas facilement, alors la bande le fait fondre pour le mélanger à d'autres métaux et à des bijoux.",
+   "media": {
+    "video": "melting gold furnace",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6033520/6033520-hd_720_1280_30fps.mp4",
+     "type": "video",
+     "vdur": 23,
+     "credit": "Pexels — Bruno  Tzuc Tun"
+    }
+   }
+  },
+  {
+   "texte": "La police finit par arrêter plusieurs membres du gang, mais une grande partie de l'or n'a jamais été retrouvée.",
+   "media": {
+    "video": "london police car night",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/14131504/14131504-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 39,
+     "credit": "Pexels — Boyan Minchev"
+    }
+   }
+  },
+  {
+   "texte": "Selon vous, où est passée cette montagne d'or, dans un coffre, dans des alliances ou dans des maisons de Londres ?",
+   "media": {
+    "video": "gold jewelry shop",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/40574112/17336732_1080_1920_50fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Daily  views"
+    }
+   }
+  }
+ ]
+}

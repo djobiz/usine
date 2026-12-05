@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-05-nocturne-08",
+ "compte": "nocturne",
+ "titre": "Le Sahara qui nourrit l'Amazonie",
+ "format": "fait étonnant",
+ "angle": "Terre ; cold open sur la poussière qui traverse l'Atlantique",
+ "mise": "cadre",
+ "voix": "vivienne",
+ "etiquette": "Le saviez-vous ?",
+ "legende": "Le plus grand désert chaud nourrit la plus grande forêt. Vous le saviez ? #terre #amazonie #science",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Poussi%C3%A8re_du_Sahara"
+ ],
+ "scenes": [
+  {
+   "texte": "Chaque année, des vents emportent de la poussière du Sahara à travers l'Atlantique, jusqu'au-dessus de la forêt amazonienne.",
+   "media": {
+    "video": "sahara dust storm",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/20554938/20554938-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 39,
+     "credit": "Pexels — Selman Urluca"
+    }
+   },
+   "gros": "5 000 km"
+  },
+  {
+   "texte": "Elle vient surtout de la dépression de Bodélé, au Tchad, un ancien lac asséché qui fournit la majorité de cette poussière.",
+   "media": {
+    "video": "desert sand dunes",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/12902301/12902301-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Mike Derkach"
+    }
+   }
+  },
+  {
+   "texte": "Cette poussière contient du phosphore, un élément dont les plantes ont besoin, et que les sols de l'Amazonie perdent avec les pluies.",
+   "media": {
+    "video": "rainforest rain",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/12322878/12322878-hd_1080_1920_50fps.mp4",
+     "type": "video",
+     "vdur": 23,
+     "credit": "Pexels — Ankit Rainloure"
+    }
+   }
+  },
+  {
+   "texte": "Selon des mesures de la NASA, environ 22 000 tonnes de phosphore tombent ainsi sur l'Amazonie chaque année.",
+   "media": {
+    "video": "amazon rainforest aerial",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39387422/16768392_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Juan Camilo Trujillo  Botero 🇨🇴📸"
+    }
+   }
+  },
+  {
+   "texte": "C'est à peu près ce que la forêt perd avec les pluies et les rivières, ce qui l'aide à rester fertile.",
+   "media": {
+    "video": "amazon rainforest aerial",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35527402/15050728_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 23,
+     "credit": "Pexels — MELQUIZEDEQUE ALMEIDA"
+    }
+   }
+  },
+  {
+   "texte": "Un désert qui nourrit une forêt à des milliers de kilomètres, vous trouvez ça logique ?",
+   "media": {
+    "video": "desert sand dunes",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/18897114/18897114-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Annemarie Horne"
+    }
+   }
+  }
+ ]
+}

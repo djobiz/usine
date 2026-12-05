@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-05-nocturne-10",
+ "compte": "nocturne",
+ "titre": "Le Post-it, une colle ratée",
+ "format": "invention par hasard",
+ "angle": "invention ; cold open sur la colle qui ne colle pas",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "Une invention née par hasard",
+ "legende": "Une colle qui ne colle pas, et un marque-page qui glissait. Vous collectionnez les Post-it ? #invention #postit #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Post-it"
+ ],
+ "scenes": [
+  {
+   "texte": "Le Post-it est né d'une colle qui ne collait pas assez, et pendant des années personne ne savait à quoi elle pouvait servir.",
+   "media": {
+    "video": "yellow sticky notes desk",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/31259979/13349862_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Jakub Zerdzicki"
+    }
+   },
+   "gros": "ratée"
+  },
+  {
+   "texte": "En 1968, un chimiste de l'entreprise 3M, Spencer Silver, cherchait une colle très forte et en a trouvé une très faible.",
+   "media": {
+    "video": "chemistry laboratory glass",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/10187282/10187282-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 40,
+     "credit": "Pexels — Ron Lach"
+    }
+   }
+  },
+  {
+   "texte": "Elle collait, mais se décollait sans laisser de trace, et il a passé des années à essayer de convaincre ses collègues de son intérêt.",
+   "media": {
+    "video": "chemistry laboratory glass",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7230866/7230866-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — MART  PRODUCTION"
+    }
+   }
+  },
+  {
+   "texte": "En 1974, un autre employé, Art Fry, cherchait un marque-page qui ne tombe pas de son livre de chants à l'église.",
+   "media": {
+    "video": "church choir book",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6267386/6267386-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Il a pensé à la colle de Silver, et l'entreprise a lancé les notes adhésives dans tout le pays en 1980.",
+   "media": {
+    "video": "yellow sticky notes desk",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/31485697/13424818_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Jakub Zerdzicki"
+    }
+   }
+  },
+  {
+   "texte": "Aujourd'hui, ils sont partout, et vous, de quelle couleur sont vos Post-it préférés ?",
+   "media": {
+    "video": "yellow sticky notes desk",
+    "i": 2,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/32893127/14018714_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Frank Litschel"
+    }
+   }
+  }
+ ]
+}

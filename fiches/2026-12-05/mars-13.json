@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-05-mars-13",
+ "compte": "mars",
+ "titre": "La photo du monstre du Loch Ness",
+ "format": "faux et faussaires",
+ "angle": "un faux célèbre démonté 60 ans plus tard",
+ "mise": "cadre",
+ "voix": "vivienne",
+ "etiquette": "Mystère vrai",
+ "legende": "La photo du monstre du Loch Ness qui a fait le tour du monde était un jouet. Vous l'aviez vu venir ? #lochness #canular #histoirevraie",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Photographie_du_chirurgien"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 21 avril 1934, le Daily Mail publie la photo d'une longue tête et d'un cou qui sortent de l'eau du Loch Ness, en Écosse.",
+   "gros": "1934",
+   "media": {
+    "wiki": "Loch Ness",
+    "repli": "loch ness scotland lake fog",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/16351929/16351929-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 42,
+     "credit": "Pexels — Boyan Minchev"
+    }
+   }
+  },
+  {
+   "texte": "On l'appelle la photo du chirurgien, parce qu'elle est attribuée à un gynécologue londonien nommé Robert Kenneth Wilson.",
+   "media": {
+    "video": "old photograph black white lake",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/11150377/11150377-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Alexey Chudin"
+    }
+   }
+  },
+  {
+   "texte": "Elle devient l'image la plus célèbre du monstre, et elle fait venir des milliers de curieux au bord du lac pendant des décennies.",
+   "media": {
+    "video": "tourists lake scotland",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39980283/17062615_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Tanita Lupa"
+    }
+   }
+  },
+  {
+   "texte": "En 1994, un homme du nom de Christian Spurling avoue avant sa mort qu'il avait fabriqué le monstre à partir d'un jouet et d'une tête sculptée.",
+   "gros": "1994",
+   "media": {
+    "video": "toy submarine model",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8014509/8014509-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Cup of  Couple"
+    }
+   }
+  },
+  {
+   "texte": "Le monstre faisait donc à peine quelques dizaines de centimètres, et il avait été photographié dans une eau peu profonde.",
+   "media": {
+    "video": "loch ness scotland lake fog",
+    "i": 2,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36074485/15299063_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Gabriele Pace"
+    }
+   }
+  },
+  {
+   "texte": "Même après cette révélation, les gens continuent à guetter le lac, alors vous, vous y croyez encore ?",
+   "media": {
+    "video": "loch ness scotland lake fog",
+    "i": 3,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/19688508/19688508-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Andrey Denin"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-05-joba-07",
+ "compte": "joba",
+ "titre": "Rolex, un nom trouvé pour tenir sur un cadran",
+ "format": "luxe et montres",
+ "angle": "l'origine d'un nom de marque",
+ "mise": "cadre",
+ "voix": "remy",
+ "etiquette": "Luxe",
+ "legende": "Rolex a été créée à Londres, pas en Suisse. Et la marque a prouvé l'étanchéité de sa montre avec une nageuse. #rolex #montres #luxe",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Rolex"
+ ],
+ "scenes": [
+  {
+   "texte": "En 1905, un jeune Allemand nommé Hans Wilsdorf crée à Londres une société d'horlogerie avec son beau-frère, Wilsdorf & Davis.",
+   "media": {
+    "wiki": "Hans Wilsdorf",
+    "repli": "london old street 1900",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/35818190/15186900_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 44,
+     "credit": "Pexels — Yousaf Abbasi"
+    }
+   },
+   "gros": "1905"
+  },
+  {
+   "texte": "Il veut vendre des montres-bracelets, alors qu'à l'époque, les hommes sérieux ne portaient que des montres de poche.",
+   "media": {
+    "video": "pocket watch vintage closeup",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34343459/14549436_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Ömer  BÜLBÜL"
+    }
+   }
+  },
+  {
+   "texte": "En 1908, il dépose le nom Rolex, un nom court, facile à dire dans toutes les langues et assez petit pour tenir sur un cadran.",
+   "media": {
+    "video": "luxury watch dial closeup",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/11267671/11267671-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Anton Kudryashov"
+    }
+   }
+  },
+  {
+   "texte": "En 1926, la marque lance l'Oyster, une montre étanche, mais il faut convaincre le public que ça marche vraiment.",
+   "media": {
+    "video": "watch underwater swimming",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/11042822/11042822-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Diana ✨"
+    }
+   }
+  },
+  {
+   "texte": "En 1927, la nageuse Mercedes Gleitze traverse la Manche avec une Oyster autour du cou, et la montre fonctionne à l'arrivée.",
+   "media": {
+    "wiki": "Mercedes Gleitze",
+    "repli": "english channel swimmer sea",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39561768/16858957_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 37,
+     "credit": "Pexels — David Pickup |  Advertising & Marketing  🇬🇧"
+    }
+   }
+  },
+  {
+   "texte": "Une bonne publicité vaut mieux qu'un long discours. Quel est votre plus beau coup de marketing préféré ?",
+   "media": {
+    "video": "luxury watch dial closeup",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/29280252/12629244_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Fot. Arkadiusz T"
+    }
+   }
+  }
+ ]
+}

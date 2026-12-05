@@ -1,0 +1,90 @@
+{
+ "id": "2026-12-05-le-fil-06",
+ "compte": "le-fil",
+ "titre": "Hostage situation in Montgomery County",
+ "format": "breaking news recap",
+ "angle": "breaking news recap",
+ "mise": "plein",
+ "voix": "ava",
+ "etiquette": "Breaking",
+ "legende": "Four deputies and a child were shot in a hostage situation in Montgomery County. Our thoughts are with them. #news #texas #breaking",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Montgomery_County,_Texas"
+ ],
+ "scenes": [
+  {
+   "texte": "Four sheriff's deputies and a child were shot during a hostage situation in Montgomery County, Texas, and the suspect was killed, KHOU reports.",
+   "media": {
+    "video": "police car lights night",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/10476419/10476419-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Situations like this begin when officers are called to a home or a business where someone is being held against their will.",
+   "media": {
+    "video": "police tape street",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/10466489/10466489-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 23,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Teams usually try to negotiate first, and they use force only when they believe lives are in immediate danger.",
+   "media": {
+    "video": "police officers standing street",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7713932/7713932-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Kindel Media"
+    }
+   }
+  },
+  {
+   "texte": "Montgomery County sits just north of Houston, and it is one of the fastest growing counties in the state.",
+   "media": {
+    "wiki": "Montgomery County, Texas",
+    "repli": "houston skyline",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39687110/16923826_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Mytho Digital"
+    }
+   }
+  },
+  {
+   "texte": "Details are still coming out, so it is wise to wait for official statements before drawing conclusions.",
+   "media": {
+    "video": "police car lights night",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/10476434/10476434-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 25,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "When news like this breaks, where do you go first to get reliable updates?",
+   "media": {
+    "video": "smartphone news reading",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6570510/6570510-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Pavel Danilyuk"
+    }
+   }
+  }
+ ]
+}

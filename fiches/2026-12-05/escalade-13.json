@@ -1,0 +1,80 @@
+{
+ "id": "2026-12-05-escalade-13",
+ "compte": "escalade",
+ "titre": "Trois nuits à 14, le vrai budget",
+ "format": "idée CasaGiga",
+ "angle": "calcul d'un séjour de 3 nuits",
+ "mise": "journal",
+ "voix": "vivienne",
+ "etiquette": "CasaGiga",
+ "legende": "3 nuits, 14 personnes, 120 euros chacun. Le calcul qui change tout. #casagiga #budget #toscane",
+ "sources": [
+  "https://casagiga.com",
+  "https://fr.wikipedia.org/wiki/Arezzo"
+ ],
+ "scenes": [
+  {
+   "texte": "Trois nuits dans un domaine près d'Arezzo pour 14 personnes, voilà un week-end qui paraît cher avant qu'on sorte la calculatrice.",
+   "media": {
+    "casagiga": 3793,
+    "i": 1,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3793_3b5274550a667bfe.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3793"
+    }
+   },
+   "gros": "3 nuits"
+  },
+  {
+   "texte": "À 40 euros par personne et par nuit, trois nuits font 120 euros par personne, tout compris pour dormir.",
+   "media": {
+    "casagiga": 3793,
+    "i": 5,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3793_66c8bbbb6ccd11a0.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3793"
+    }
+   },
+   "gros": "120 €"
+  },
+  {
+   "texte": "La maison coûte donc 1680 euros pour tout le groupe, soit 14 fois 120 euros, ni plus ni moins.",
+   "media": {
+    "casagiga": 3793,
+    "i": 9,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3793_0d7d2dab4c3c6b34.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3793"
+    }
+   },
+   "gros": "1680 €"
+  },
+  {
+   "texte": "Et sur place, il y a une grande table, un salon et de quoi accueillir les 14 invités dans le même bâtiment.",
+   "media": {
+    "casagiga": 3793,
+    "i": 13,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3793_c15e13065a2fe1e3.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3793"
+    }
+   }
+  },
+  {
+   "texte": "Vous mettriez combien dans un week-end à plusieurs, vous ?",
+   "media": {
+    "casagiga": 3793,
+    "i": 17,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3793_9b368fe2e5de0861.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3793"
+    }
+   }
+  }
+ ]
+}

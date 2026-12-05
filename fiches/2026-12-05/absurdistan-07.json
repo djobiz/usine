@@ -1,0 +1,95 @@
+{
+ "id": "2026-12-05-absurdistan-07",
+ "compte": "absurdistan",
+ "titre": "Un avion lâche des tracts sur La Havane",
+ "format": "actu du jour",
+ "angle": "fait + contexte de l'embargo",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "Actu",
+ "legende": "Des tracts lâchés par un avion au-dessus de La Havane, ça fait beaucoup parler. Qu'en pensez-vous ? #cuba #lahavane #actu",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Cuba",
+  "https://news.google.com/"
+ ],
+ "scenes": [
+  {
+   "texte": "Un petit avion a lâché des tracts au-dessus de La Havane, la capitale de Cuba, ce vendredi 4 décembre, rapporte Le Monde.",
+   "media": {
+    "video": "havana cuba street",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39463142/16808335_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Vázquez Andrade Rosa Isela"
+    }
+   },
+   "gros": "La Havane"
+  },
+  {
+   "texte": "Ces papiers appelaient à « l'indépendance du peuple cubain », et le New York Times évoque aussi un appel au renversement du gouvernement.",
+   "media": {
+    "wiki": "Havana",
+    "repli": "havana cuba old cars",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/28452947/12387713_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Eyüp Can Çağlar"
+    }
+   }
+  },
+  {
+   "texte": "Cuba est une île des Caraïbes d'environ 11 millions d'habitants, gouvernée depuis 1959 par un parti unique.",
+   "media": {
+    "video": "cuba island coast aerial",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34348759/14552506_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Matteo Sassola"
+    }
+   },
+   "gros": "1959"
+  },
+  {
+   "texte": "Depuis 1962, les États-Unis maintiennent un embargo économique contre l'île, et les tensions entre les deux pays n'ont jamais vraiment disparu.",
+   "media": {
+    "video": "havana cuba street",
+    "i": 2,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8249922/8249922-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   },
+   "gros": "1962"
+  },
+  {
+   "texte": "Pour l'instant, on ne sait pas qui a organisé ce vol, et rien ne permet de désigner un responsable.",
+   "media": {
+    "video": "small airplane flying low",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/31662106/13489833_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 4,
+     "credit": "Pexels — Fusión Costera"
+    }
+   }
+  },
+  {
+   "texte": "Selon vous, ce genre d'opération fait avancer les choses, ou ça ne fait qu'augmenter les tensions ?",
+   "media": {
+    "video": "small airplane flying low",
+    "i": 2,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34892614/14782481_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Rec Everywhere"
+    }
+   }
+  }
+ ]
+}

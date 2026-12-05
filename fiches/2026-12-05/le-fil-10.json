@@ -1,0 +1,90 @@
+{
+ "id": "2026-12-05-le-fil-10",
+ "compte": "le-fil",
+ "titre": "A friend pulled from the tracks just in time",
+ "format": "good news story",
+ "angle": "good news story",
+ "mise": "plein",
+ "voix": "ava",
+ "etiquette": "Caught on video",
+ "legende": "A man pulls his unconscious friend off the tracks just before a train arrives. Would you know what to do? #hero #news #subway",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Rail_transport"
+ ],
+ "scenes": [
+  {
+   "texte": "A man pulled his unconscious friend to safety just as a train thundered past, and the moment was caught on video, according to the New York Post.",
+   "media": {
+    "video": "subway train station platform",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/18870841/18870841-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Vikesh zen"
+    }
+   }
+  },
+  {
+   "texte": "The video shows him grabbing his friend and dragging him away from the edge, with only a few seconds to spare.",
+   "media": {
+    "video": "subway train arriving",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/12153167/12153167-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 22,
+     "credit": "Pexels — Bogdan Krupin"
+    }
+   }
+  },
+  {
+   "texte": "A moving train can take hundreds of yards to stop, so the driver could not have braked in time.",
+   "media": {
+    "video": "train tracks closeup",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/27627622/12188205_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Rahime Gül"
+    }
+   }
+  },
+  {
+   "texte": "Transit safety experts say that if someone falls, the safest choice is often to get help from staff or emergency services.",
+   "media": {
+    "video": "subway station people",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/40718208/17393824_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Kakha Mchedlidze"
+    }
+   }
+  },
+  {
+   "texte": "In this case, the quick reaction of one person made all the difference.",
+   "media": {
+    "video": "subway train station platform",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/16377188/16377188-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Gabriel Soares"
+    }
+   }
+  },
+  {
+   "texte": "Do you think you would have acted so fast under that pressure?",
+   "media": {
+    "video": "subway train arriving",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/32906662/14024488_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — Matthew Irvine"
+    }
+   }
+  }
+ ]
+}

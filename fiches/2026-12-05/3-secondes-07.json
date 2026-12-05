@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-05-3-secondes-07",
+ "compte": "3-secondes",
+ "titre": "Quiz : l'os le plus long du corps",
+ "format": "jeu interactif",
+ "angle": "une question, 5 secondes",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "Quiz",
+ "legende": "Cherchez la réponse en 5 secondes : quel est l'os le plus long du corps ? Dites-le en commentaire ! #quiz #corpshumain #jeu",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Fémur"
+ ],
+ "scenes": [
+  {
+   "texte": "Voici un jeu pour vous : quel est l'os le plus long du corps humain, celui qui nous permet de marcher ?",
+   "media": {
+    "video": "human skeleton anatomy",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8471502/8471502-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — MART  PRODUCTION"
+    }
+   },
+   "gros": "Quiz"
+  },
+  {
+   "texte": "C'est le fémur, l'os de la cuisse, qui mesure environ 48 centimètres chez un adulte, et c'est aussi le plus solide.",
+   "media": {
+    "video": "human skeleton anatomy",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5427161/5427161-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 22,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   },
+   "gros": "48 cm"
+  },
+  {
+   "texte": "Il peut supporter une charge de plusieurs fois le poids du corps, et il est presque aussi dur que certains métaux.",
+   "media": {
+    "video": "runner legs",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7876920/7876920-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — MART  PRODUCTION"
+    }
+   }
+  },
+  {
+   "texte": "Le plus petit os, lui, se cache dans l'oreille, c'est l'étrier, et il mesure environ 3 millimètres.",
+   "media": {
+    "video": "human ear closeup",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7477535/7477535-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Angela Roma"
+    }
+   },
+   "gros": "3 mm"
+  },
+  {
+   "texte": "Vous aviez trouvé du premier coup ?",
+   "media": {
+    "video": "walking legs street",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34913017/14789463_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 30,
+     "credit": "Pexels — Burak Elçi"
+    }
+   }
+  }
+ ],
+ "quiz": {
+  "question": "Quel est l'os le plus long du corps humain ?",
+  "choix": [
+   "Le tibia",
+   "Le fémur",
+   "L'humérus"
+  ],
+  "bonne": 1,
+  "chrono": 5,
+  "chrono_apres": 0
+ }
+}

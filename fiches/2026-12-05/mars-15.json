@@ -1,0 +1,95 @@
+{
+ "id": "2026-12-05-mars-15",
+ "compte": "mars",
+ "titre": "Dreyfus, le bordereau de la corbeille",
+ "format": "affaire racontée",
+ "angle": "cold open sur la dégradation publique",
+ "mise": "journal",
+ "voix": "vivienne",
+ "etiquette": "Histoire vraie",
+ "legende": "Un innocent dégradé devant la foule, et un pays coupé en deux. Que feriez-vous à sa place ? #dreyfus #histoirevraie #justice",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Affaire_Dreyfus"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 5 janvier 1895, dans la cour de l'École militaire à Paris, on arrache les galons du capitaine Alfred Dreyfus devant la foule.",
+   "gros": "1895",
+   "media": {
+    "wiki": "Alfred Dreyfus",
+    "repli": "paris military parade old",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/17629031/17629031-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Uncle mom’s"
+    }
+   }
+  },
+  {
+   "texte": "Il est accusé d'avoir livré des secrets à l'Allemagne, à cause d'un simple papier, le bordereau, retrouvé dans l'ambassade allemande.",
+   "media": {
+    "video": "old documents paper desk",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34719410/14717157_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — Jakub Zerdzicki"
+    }
+   }
+  },
+  {
+   "texte": "Dreyfus est condamné pour trahison et envoyé à l'île du Diable, au large de la Guyane, où il vit isolé pendant des années.",
+   "media": {
+    "video": "tropical island rocks sea",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/33332047/14194020_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 59,
+     "credit": "Pexels — Engin Akyurt"
+    }
+   }
+  },
+  {
+   "texte": "En 1896, un officier découvre que l'écriture du bordereau est celle d'un autre militaire, Esterhazy, mais l'armée refuse de rouvrir l'affaire.",
+   "media": {
+    "video": "old documents paper desk",
+    "i": 2,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8870091/8870091-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — MART  PRODUCTION"
+    }
+   }
+  },
+  {
+   "texte": "Le 13 janvier 1898, l'écrivain Émile Zola publie J'accuse en première page, et la France se déchire entre dreyfusards et antidreyfusards.",
+   "gros": "1898",
+   "media": {
+    "wiki": "J'accuse...!",
+    "repli": "newspaper old reading",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/10057670/10057670-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 26,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Dreyfus sera réhabilité en 1906, et la question que tout le monde se pose reste la même, aurait-on osé défendre un innocent à contre-courant ?",
+   "gros": "1906",
+   "media": {
+    "video": "paris military parade old",
+    "i": 2,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/28593804/12428862_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Anya  Juárez Tenorio"
+    }
+   }
+  }
+ ]
+}

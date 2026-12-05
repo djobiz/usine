@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-05-snack-09",
+ "compte": "snack",
+ "titre": "Schopenhauer et les porcs-épics",
+ "format": "idée de philo",
+ "angle": "la bonne distance en amitié",
+ "mise": "plein",
+ "voix": "vivienne",
+ "etiquette": "Philosophie",
+ "legende": "Trop près, ça pique, trop loin, ça gèle : et vous, où est votre distance ? #philosophie #relations #culture",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Arthur_Schopenhauer"
+ ],
+ "scenes": [
+  {
+   "texte": "Par une nuit glaciale, des porcs-épics se serrent les uns contre les autres pour se réchauffer, mais leurs piquants les blessent.",
+   "media": {
+    "video": "hedgehog close up winter",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6318965/6318965-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — Ruslan Sikunov"
+    }
+   }
+  },
+  {
+   "texte": "Alors ils s'écartent, ils ont froid de nouveau, et ils recommencent, jusqu'à trouver la bonne distance, celle qui fait le moins mal.",
+   "media": {
+    "video": "snow forest night cold",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/29868624/12823725_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — liathyrax"
+    }
+   }
+  },
+  {
+   "texte": "C'est une image du philosophe allemand Arthur Schopenhauer, dans un texte publié en 1851, pour parler de nos relations avec les autres.",
+   "media": {
+    "wiki": "Arthur Schopenhauer",
+    "repli": "old man portrait philosopher",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/38530094/16364115_1080_1920_23fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Filip Aurel Vlček"
+    }
+   },
+   "gros": "1851"
+  },
+  {
+   "texte": "Pensez à la famille réunie à Noël : au bout de trois jours dans la même maison, la chaleur est là, mais les piques aussi.",
+   "media": {
+    "video": "family christmas dinner table",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/3198251/3198251-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Pour lui, la politesse est cette distance : elle ne réchauffe pas beaucoup, mais elle évite de se blesser.",
+   "media": {
+    "video": "people shaking hands polite",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8847730/8847730-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Mikhail Nilov"
+    }
+   }
+  },
+  {
+   "texte": "Avec qui avez-vous trouvé la bonne distance, et avec qui vous cherchez encore ?",
+   "media": {
+    "video": "hedgehog close up winter",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/10835573/10835573-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 62,
+     "credit": "Pexels — Dmitrii Romanov"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-05-nocturne-15",
+ "compte": "nocturne",
+ "titre": "La tour Eiffel grandit en été",
+ "format": "fait étonnant",
+ "angle": "invention ; cold open sur les 15 centimètres",
+ "mise": "cadre",
+ "voix": "remy",
+ "etiquette": "Le saviez-vous ?",
+ "legende": "La tour Eiffel est plus haute en été qu'en hiver. De combien, d'après vous ? #toureiffel #science #paris",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Tour_Eiffel"
+ ],
+ "scenes": [
+  {
+   "texte": "La tour Eiffel est plus haute en été qu'en hiver, et la différence peut atteindre une quinzaine de centimètres.",
+   "media": {
+    "wiki": "Eiffel Tower",
+    "repli": "eiffel tower paris summer",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/32495415/13856670_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Travel with  Lenses"
+    }
+   },
+   "gros": "15 cm"
+  },
+  {
+   "texte": "La raison est simple : le fer se dilate quand il chauffe, comme presque tous les matériaux, et se contracte quand il refroidit.",
+   "media": {
+    "video": "metal heated glowing",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5846318/5846318-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   }
+  },
+  {
+   "texte": "La tour est faite d'environ 7 300 tonnes de fer puddlé, et sa hauteur dépasse 330 mètres avec les antennes.",
+   "media": {
+    "video": "eiffel tower paris summer",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/31449922/13412112_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Aleksandr Fedorov"
+    }
+   }
+  },
+  {
+   "texte": "Le soleil ne chauffe pas les quatre côtés de la même façon, donc le sommet peut aussi se pencher légèrement, de quelques centimètres.",
+   "media": {
+    "video": "eiffel tower paris summer",
+    "i": 2,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/32017581/13646252_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — BAE  JUN"
+    }
+   }
+  },
+  {
+   "texte": "Les ingénieurs de 1889 le savaient, et ils ont prévu des joints et des assemblages qui laissent travailler la structure.",
+   "media": {
+    "wiki": "Gustave Eiffel",
+    "repli": "old paris construction 1889",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/36154963/15332714_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Melike"
+    }
+   }
+  },
+  {
+   "texte": "Quel monument avez-vous envie de voir de près, en hiver comme en été ?",
+   "media": {
+    "video": "paris skyline night",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34943731/14802076_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 54,
+     "credit": "Pexels — Justin Stretch"
+    }
+   }
+  }
+ ]
+}

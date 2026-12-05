@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-05-le-fil-13",
+ "compte": "le-fil",
+ "titre": "Why the House has 435 seats",
+ "format": "myth versus fact",
+ "angle": "myth versus fact",
+ "mise": "plein",
+ "voix": "andrew",
+ "etiquette": "Civics",
+ "legende": "Why does the House have exactly 435 members? It is not in the Constitution. Did you know? #civics #house #facts",
+ "sources": [
+  "https://en.wikipedia.org/wiki/United_States_House_of_Representatives",
+  "https://en.wikipedia.org/wiki/Reapportionment_Act_of_1929"
+ ],
+ "scenes": [
+  {
+   "texte": "The number of seats in the House of Representatives is 435, and the Constitution does not say that number anywhere.",
+   "media": {
+    "wiki": "United States House of Representatives",
+    "repli": "capitol building day",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/32258634/13757580_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 30,
+     "credit": "Pexels — KELLY LEONARD"
+    }
+   },
+   "gros": "435"
+  },
+  {
+   "texte": "Congress set it by law in 1911, and it became permanent with the Reapportionment Act of 1929.",
+   "media": {
+    "video": "old law book",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8731590/8731590-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Mikhail Nilov"
+    }
+   },
+   "gros": "1929"
+  },
+  {
+   "texte": "The Constitution only says that each state gets seats by population, and that there should be no more than 1 member for every 30,000 people.",
+   "media": {
+    "video": "us constitution document",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8847526/8847526-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 28,
+     "credit": "Pexels — Mikhail Nilov"
+    }
+   }
+  },
+  {
+   "texte": "After each census, held every 10 years, the 435 seats are divided among the states according to their populations.",
+   "media": {
+    "video": "census form paper",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7981920/7981920-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Kindel Media"
+    }
+   }
+  },
+  {
+   "texte": "That is why some states gain seats and others lose them, and why population shifts change political power.",
+   "media": {
+    "video": "map of united states",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7997636/7997636-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  },
+  {
+   "texte": "Do you think 435 is still the right number for a country this big?",
+   "media": {
+    "video": "congress chamber desks",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34535556/14632820_1080_1920_50fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — khezez  | خزاز"
+    }
+   }
+  }
+ ]
+}

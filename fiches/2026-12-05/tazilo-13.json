@@ -1,0 +1,66 @@
+{
+ "id": "2026-12-05-tazilo-13",
+ "compte": "tazilo",
+ "titre": "Hedy Lamarr's secret invention",
+ "format": "forgotten heroes",
+ "angle": "forgotten heroes",
+ "mise": "journal",
+ "voix": "ava",
+ "etiquette": "Inventions",
+ "legende": "A movie star helped invent the idea behind Wi-Fi, and nobody listened. Did you know? #history #hedylamarr #invention",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Hedy_Lamarr"
+ ],
+ "scenes": [
+  {
+   "texte": "In 1942, a Hollywood star named Hedy Lamarr received a patent for a system that jumped from one radio frequency to another.",
+   "media": {
+    "wiki": "Hedy Lamarr",
+    "repli": "classic hollywood actress portrait"
+   },
+   "gros": "1942"
+  },
+  {
+   "texte": "She and a composer named George Antheil wanted to help the Allies by making torpedoes impossible to jam.",
+   "media": {
+    "wiki": "George Antheil",
+    "repli": "vintage piano sheet music"
+   }
+  },
+  {
+   "texte": "The idea came from piano rolls, and they imagined a signal that changed channels like the keys on a piano.",
+   "media": {
+    "video": "piano keys playing",
+    "i": 1
+   }
+  },
+  {
+   "texte": "The Navy did not use it during the war, and Lamarr was mostly asked to sell war bonds instead.",
+   "media": {
+    "video": "world war 2 poster",
+    "i": 1
+   }
+  },
+  {
+   "texte": "Decades later, the same idea called frequency hopping became part of the technology behind Bluetooth and Wi-Fi.",
+   "media": {
+    "video": "wifi router glowing"
+   }
+  },
+  {
+   "texte": "In 1997, she and Antheil finally received an award for their work, and she was already 83 years old.",
+   "media": {
+    "wiki": "Frequency-hopping spread spectrum",
+    "repli": "radio waves antenna"
+   },
+   "gros": "1997"
+  },
+  {
+   "texte": "Which ideas do you think are being ignored today?",
+   "media": {
+    "video": "lightbulb idea dark",
+    "i": 1
+   }
+  }
+ ]
+}

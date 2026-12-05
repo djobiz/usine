@@ -1,0 +1,107 @@
+{
+ "id": "2026-12-05-tazilo-12",
+ "compte": "tazilo",
+ "titre": "The Vasa",
+ "format": "shipwreck story",
+ "angle": "shipwreck story",
+ "mise": "cadre",
+ "voix": "andrew",
+ "etiquette": "Disaster",
+ "legende": "The proudest warship in Sweden sank in minutes, in front of the whole city. What went wrong? #history #sweden #ships",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Vasa_(ship)"
+ ],
+ "scenes": [
+  {
+   "texte": "On August 10, 1628, the most powerful warship in Sweden set sail for the first time, and it sank before it left the harbor.",
+   "media": {
+    "wiki": "Vasa (ship)",
+    "repli": "old wooden warship sailing",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/33789615/14342113_720_1284_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Teju"
+    }
+   },
+   "gros": "1628"
+  },
+  {
+   "texte": "The Vasa was covered with carved lions and gold paint, and it carried 64 guns on two decks.",
+   "media": {
+    "video": "wooden ship carvings detail",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6790011/6790011-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   }
+  },
+  {
+   "texte": "But the ship was too narrow and too top heavy, and it had too little ballast to keep it steady.",
+   "media": {
+    "video": "ship hull wood close up",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/15860455/15860455-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Engin Akyurt"
+    }
+   }
+  },
+  {
+   "texte": "A light gust of wind hit the sails, the ship leaned over, and water poured in through the open gun ports.",
+   "media": {
+    "video": "waves hitting ship deck",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/30681506/13128821_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — Yuksel Ozkasap"
+    }
+   }
+  },
+  {
+   "texte": "It sank after sailing only about 1,300 meters, and around 30 people died, while thousands watched from shore.",
+   "media": {
+    "wiki": "Stockholm harbor",
+    "repli": "stockholm harbor water",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/33064447/14093022_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Efrem  Efre"
+    }
+   },
+   "gros": "1,300 m"
+  },
+  {
+   "texte": "In 1961, the ship was lifted from the mud, and it is now one of the best preserved ships in the world, in a museum in Stockholm.",
+   "media": {
+    "wiki": "Vasa Museum",
+    "repli": "museum ship hall",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/40999564/17538809_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — HÜSEYİN AVCI"
+    }
+   }
+  },
+  {
+   "texte": "Why do you think nobody dared to tell the king his ship was unsafe?",
+   "media": {
+    "video": "viking ship sea sunset",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/32115360/13691787_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Ne Hayaldesin"
+    }
+   }
+  }
+ ]
+}

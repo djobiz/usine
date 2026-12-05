@@ -1,0 +1,95 @@
+{
+ "id": "2026-12-05-mars-02",
+ "compte": "mars",
+ "titre": "La mutinerie du Bounty",
+ "format": "affaire racontée",
+ "angle": "cold open sur la chaloupe abandonnée en pleine mer",
+ "mise": "journal",
+ "voix": "vivienne",
+ "etiquette": "Histoire vraie",
+ "legende": "18 hommes dans une chaloupe, 6 700 kilomètres devant eux. Auriez-vous tenu ? #bounty #histoirevraie #mutinerie",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Mutinerie_du_Bounty"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 28 avril 1789, le capitaine William Bligh est jeté dans une petite chaloupe, au milieu du Pacifique, avec 18 hommes et très peu de vivres.",
+   "gros": "1789",
+   "media": {
+    "wiki": "HMS Bounty",
+    "repli": "old sailing ship ocean",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/38087063/16170427_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — K"
+    }
+   }
+  },
+  {
+   "texte": "Le chef des mutins s'appelle Fletcher Christian, et il a pris le contrôle du Bounty après des semaines de tension à bord.",
+   "media": {
+    "wiki": "Fletcher Christian",
+    "repli": "sailor portrait painting",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/35323409/14965979_1080_1920_120fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Lone Waheed"
+    }
+   }
+  },
+  {
+   "texte": "Bligh n'a ni carte précise ni boussole fiable, mais il décide de viser l'île de Timor, à plus de 6 000 kilomètres de là.",
+   "gros": "6 700 km",
+   "media": {
+    "video": "small boat open ocean",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/28689010/12453348_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Vinh Chế"
+    }
+   }
+  },
+  {
+   "texte": "Pendant 47 jours, ils rationnent chaque morceau de pain, et pourtant Bligh réussit à ramener presque tout le monde vivant.",
+   "gros": "47 jours",
+   "media": {
+    "video": "small boat open ocean",
+    "i": 2,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38172021/16205715_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Hữu Thịnh 79"
+    }
+   }
+  },
+  {
+   "texte": "Pendant ce temps, Christian et ses hommes cherchent un abri et finissent par s'installer sur l'île de Pitcairn, où ils brûlent le navire.",
+   "media": {
+    "video": "remote island cliffs ocean",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/31071158/13278121_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Atlantic Ambience"
+    }
+   }
+  },
+  {
+   "texte": "Si vous aviez été sur le Bounty ce matin-là, auriez-vous suivi le capitaine ou les mutins ?",
+   "media": {
+    "video": "old sailing ship ocean",
+    "i": 3,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/33789736/14342176_1080_1528_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Teju"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "id": "2026-12-05-tazilo-11",
+ "compte": "tazilo",
+ "titre": "Rosalind Franklin and Photo 51",
+ "format": "forgotten heroes",
+ "angle": "forgotten heroes",
+ "mise": "plein",
+ "voix": "ava",
+ "etiquette": "Forgotten",
+ "legende": "She took the picture that revealed the shape of DNA and never won the prize. Was that fair? #history #science #dna",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Rosalind_Franklin",
+  "https://en.wikipedia.org/wiki/Photo_51"
+ ],
+ "scenes": [
+  {
+   "texte": "In 1952, a British scientist named Rosalind Franklin helped capture an X-ray image that showed the shape of DNA.",
+   "media": {
+    "wiki": "Photo 51",
+    "repli": "x ray crystallography image",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/6502002/6502002-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 37,
+     "credit": "Pexels — cottonbro studio"
+    }
+   },
+   "gros": "Photo 51"
+  },
+  {
+   "texte": "It was called Photo 51, and it showed a clear X pattern, which pointed to a double helix.",
+   "media": {
+    "wiki": "Rosalind Franklin",
+    "repli": "scientist laboratory microscope",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8771142/8771142-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Gustavo Fring"
+    }
+   }
+  },
+  {
+   "texte": "Franklin's student, Raymond Gosling, took the image under her direction, and she carefully measured it.",
+   "media": {
+    "video": "lab notebook measuring",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8531316/8531316-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — olia danilevich"
+    }
+   }
+  },
+  {
+   "texte": "In 1953, without her knowledge, her colleague Maurice Wilkins showed the picture to James Watson.",
+   "media": {
+    "wiki": "James Watson",
+    "repli": "cambridge university building",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/41411958/17754131_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Nelia Lupa"
+    }
+   },
+   "gros": "1953"
+  },
+  {
+   "texte": "Watson and Francis Crick used it to build their famous model, and they published it in the journal Nature.",
+   "media": {
+    "wiki": "Francis Crick",
+    "repli": "dna model double helix",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34855098/14772136_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Nicola Narracci"
+    }
+   }
+  },
+  {
+   "texte": "Franklin died of cancer in 1958 at the age of 37, and the Nobel Prize in 1962 went to Watson, Crick, and Wilkins.",
+   "media": {
+    "video": "empty laboratory bench",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8852689/8852689-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Mikhail Nilov"
+    }
+   },
+   "gros": "1962"
+  },
+  {
+   "texte": "Should the Nobel committee find a way to honor people after they die?",
+   "media": {
+    "video": "nobel medal gold close up",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6532231/6532231-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Nataliya Vaitkevich"
+    }
+   }
+  }
+ ]
+}

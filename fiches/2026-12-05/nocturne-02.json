@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-05-nocturne-02",
+ "compte": "nocturne",
+ "titre": "Le cafard qui vit sans tête",
+ "format": "fait étonnant",
+ "angle": "animal improbable ; cold open sur la semaine sans tête",
+ "mise": "cadre",
+ "voix": "vivienne",
+ "etiquette": "Incroyable mais vrai",
+ "legende": "Il peut vivre une semaine sans tête, et c'est la faim qui l'achève. Vous le saviez ? #insectes #science #saviezvous",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Blattodea"
+ ],
+ "scenes": [
+  {
+   "texte": "Un cafard peut continuer à vivre environ une semaine après avoir perdu sa tête, et ce n'est pas une légende.",
+   "media": {
+    "video": "cockroach macro",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/12873429/12873429-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Shotify _"
+    }
+   },
+   "gros": "7 jours"
+  },
+  {
+   "texte": "Son corps n'a pas besoin de la tête pour respirer, car il respire par de petits trous sur les côtés, qu'on appelle des stigmates.",
+   "media": {
+    "video": "cockroach macro",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/10963337/10963337-hd_646_1366_30fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Mark Dominic Reyes"
+    }
+   }
+  },
+  {
+   "texte": "Son sang n'est pas non plus chargé de transporter l'oxygène, donc il n'y a pas d'hémorragie qui le vide comme chez nous.",
+   "media": {
+    "video": "insect closeup",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/11832740/11832740-hd_720_1280_30fps.mp4",
+     "type": "video",
+     "vdur": 22,
+     "credit": "Pexels — Justin  James"
+    }
+   }
+  },
+  {
+   "texte": "Une partie de ses commandes se trouve dans des petits centres nerveux répartis dans le corps, ce qui lui permet encore de bouger.",
+   "media": {
+    "video": "cockroach macro",
+    "i": 2,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/32450782/13840101_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — C1 Superstar"
+    }
+   }
+  },
+  {
+   "texte": "Ce qui finit par le tuer, c'est qu'il ne peut plus boire, et il meurt de soif au bout de quelques jours.",
+   "media": {
+    "video": "dry cracked earth",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7830152/7830152-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 30,
+     "credit": "Pexels — Monstera Production"
+    }
+   }
+  },
+  {
+   "texte": "Et vous, quel petit animal vous a le plus étonné par sa résistance ?",
+   "media": {
+    "video": "insect closeup",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34877570/14777870_1440_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Malabika Borah"
+    }
+   }
+  }
+ ]
+}
