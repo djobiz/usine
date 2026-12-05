@@ -17,6 +17,7 @@
    (Julien, 02/12/2026 : le maximum, le plafond TikTok par API). Écrire compte par compte, un fichier par fiche.
 5. `python3 usine/medias.py fiches/<jour>` (les images et vidéos Pexels et CasaGiga trouvées d'avance ; en arrière-plan
    si c'est long, délai 7 200 000 ms), puis
+   `python3 usine/voix_eleven.py fiches/<jour>` (la voix ElevenLabs du jour : voir « La voix ElevenLabs »), puis
    `python3 usine/verifier.py fiches/<jour>` jusqu'à zéro erreur.
 6. Une ligne dans `JOURNAL.md` (ce qui a été gardé, changé, essayé, et pourquoi), puis
    `git add -A && git commit -m "Fiches du <jour>" && git push` (réessayer 4 fois si le réseau coupe). Le push lance le
@@ -122,7 +123,8 @@ couchages) et le concept expliqué par un bonhomme jouet devant les vraies image
   `journal` (papier, photo sépia, l'`etiquette` en manchette : l'histoire, les grands destins, la littérature),
   `jouet` (la 3D jouet mêlée aux vrais médias ; voir « La mise jouet »).
 - **levier** et **appel** : voir « Le calibrage n° 2 » ; obligatoires.
-- **voix** : `vivienne` ou `remy` (français), `andrew` ou `ava` (anglais) ; jamais une autre.
+- **voix** : `vivienne` ou `remy` (français), `andrew` ou `ava` (anglais) ; jamais une autre. Seule exception :
+  `elevenlabs:<nom>`, posée par `usine/voix_eleven.py` lui-même (jamais à la main).
 - **Le jeu** (1 ou 2 par jour en tout, sur `3-secondes`) : ajouter
   `"quiz": {"question": "…", "choix": ["…", "…", "…"], "bonne": 1, "chrono": 5, "chrono_apres": 0}` ; la scène
   `chrono_apres` pose la question, puis 5 s de silence avec le compte à rebours, puis les scènes suivantes donnent la
@@ -188,6 +190,22 @@ Même voix Edge gratuite, même fiche, rien à coder.
   ]
 }
 ```
+
+## La voix ElevenLabs (Julien, 05/12/2026) — une vidéo jouet de Casa Giga par jour
+
+- Des 2 ou 3 vidéos `jouet` de Casa Giga, **une seule par jour** prend une voix ElevenLabs, **une voix différente
+  chaque jour** : les voix du compte qui parlent français, à tour de rôle, aucune ne revient avant que toutes aient
+  servi (le tour est noté dans `usine/voix_eleven.json`). Les fiches s'écrivent en voix Edge comme d'habitude ;
+  `python3 usine/voix_eleven.py fiches/<jour>` (étape 5, avant le contrôle et le push) choisit la première fiche jouet
+  de Casa Giga, fait dire ses scènes (eleven_multilingual_v2, « Casa Jiga » pour la voix), pose les mp3 et les mots
+  horodatés dans `fiches/<jour>/voix/<fiche>/` et écrit `"voix": "elevenlabs:<nom>"` dans la fiche : le bilan compare
+  les voix. Le rendu GitHub prend ces fichiers au lieu d'Edge (s'ils manquent : voix Edge, rien ne casse).
+- La clé (`ELEVEN_LABS_API_KEY`) n'existe que dans l'environnement de la tâche de nuit : jamais dans le dépôt, jamais
+  dans les secrets GitHub, jamais dans une fiche.
+- **Le crédit** : le script lit d'abord l'abonnement ; s'il reste moins de 1 500 caractères (ou moins que le texte), il
+  ne fait rien (la vidéo garde sa voix Edge) et écrit au `JOURNAL.md` « Crédit ElevenLabs épuisé… Julien : recharger ».
+  Le dire aussi à Julien dans le compte rendu de la nuit. Jamais rien qui débite une carte (pas de dépassement, pas
+  d'achat, pas de changement d'offre).
 
 ## Les pièges de la voix (Edge, gratuite)
 

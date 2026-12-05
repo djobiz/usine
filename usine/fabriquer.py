@@ -224,7 +224,16 @@ def fabriquer(fiche_path):
     eid, place = fi["id"], fi["compte"]
     c = COMPTES[place]
     nom_voix = fi.get("voix") or c["voix"][0]
-    voix, rate = VOIX[nom_voix]
+    # voix ElevenLabs : faite d'avance par la tâche de nuit (usine/voix_eleven.py), posée à côté de la fiche
+    eleven = Path(fiche_path).parent / (fi.get("eleven") or {}).get("dossier", "-") if nom_voix.startswith("elevenlabs:") else None
+    if eleven and not all((eleven / f"v{k}.{x}").exists() for k in range(len(fi["scenes"])) for x in ("mp3", "json")):
+        print("  voix ElevenLabs absente : voix Edge"); eleven = None
+    if nom_voix not in VOIX:
+        nom_voix_edge = fi.get("voix_edge") if fi.get("voix_edge") in VOIX else c["voix"][0]
+        if not eleven: nom_voix = nom_voix_edge
+    else:
+        nom_voix_edge = nom_voix
+    voix, rate = VOIX[nom_voix_edge]
     if any(x in voix for x in INTERDITES): raise RuntimeError("voix interdite")
     d = PUBLIC / eid
     d.mkdir(parents=True, exist_ok=True)
@@ -235,7 +244,11 @@ def fabriquer(fiche_path):
     q_info = None
     for k, s in enumerate(fi["scenes"]):
         mp3, wav = d / f"v{k}.mp3", d / f"v{k}.wav"
-        mots = recoller(tts(pour_la_voix(s["texte"]), voix, rate, mp3))
+        if eleven:
+            mp3.write_bytes((eleven / f"v{k}.mp3").read_bytes())
+            mots = recoller(json.loads((eleven / f"v{k}.json").read_text()))
+        else:
+            mots = recoller(tts(pour_la_voix(s["texte"]), voix, rate, mp3))
         en_wav(mp3, wav)
         dur = duree_wav(wav)
         sc = {"debut": round(t, 3), "mots": [{"t": m["t"], "d": round(t + m["d"], 3), "f": round(t + m["f"], 3)} for m in mots]}
@@ -279,7 +292,7 @@ def fabriquer(fiche_path):
     dst = OUT / f"{eid}.mp4"
     repli = None
     if voulue == "jouet" and not jouet_permis(place):
-        repli = f"plus de {JOUET_MAX} vidéos jouet pour {place} aujourd'hui"
+        repli = "interrupteur USINE_SANS_JOUET" if os.environ.get("USINE_SANS_JOUET") else f"plus de {JOUET_MAX} vidéos jouet pour {place} aujourd'hui"
     elif voulue == "jouet":
         for cle, defaut in (("marque", "Casa Giga" if place == "escalade" else None), ("slogan", None)):
             if fi.get(cle) or defaut: props[cle] = fi.get(cle) or defaut

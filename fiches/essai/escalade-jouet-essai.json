@@ -7,30 +7,105 @@
  "levier": "jeu : devine le prix (compte à rebours)",
  "appel": "commente ton chiffre",
  "mise": "jouet",
- "voix": "vivienne",
+ "voix": "elevenlabs:adrien",
  "etiquette": "Devine le prix !",
  "legende": "Un domaine entier en Toscane pour 14 potes : tu dirais combien par personne ? Ton chiffre en commentaire. #casagiga #devinelprix #maisonagroupe",
- "sources": ["https://casagiga.com"],
+ "sources": [
+  "https://casagiga.com"
+ ],
  "scenes": [
-  {"texte": "Une maison entière rien que pour votre bande, avec piscine, barbecue et ping-pong, près d'Arezzo en Toscane.",
-   "plan": "villa", "gros": "14", "sous": "couchages",
-   "media": {"casagiga": 3793, "i": 0, "resolu": {"url": "https://casagiga.com/storage/properties/p3793_a6efed201a85cf38.jpg", "type": "image", "credit": "CasaGiga 3793"}}},
-  {"texte": "Et elle existe en vrai : la voilà, c'est une vraie annonce qu'on a trouvée sur CasaGiga.",
-   "plan": "ecran", "etiquette": "La vraie maison",
-   "media": {"casagiga": 3793, "i": 4, "resolu": {"url": "https://casagiga.com/storage/properties/p3793_d6e29fd34ad70d29.jpg", "type": "image", "credit": "CasaGiga 3793"}}},
-  {"texte": "Alors combien ça coûte par personne et par nuit, si vous êtes quatorze ? Écris ton chiffre en commentaire.",
-   "plan": "bande", "gros": "? €", "sous": "par personne", "chrono": 3, "bulle": "Ton chiffre en commentaire"},
-  {"texte": "La réponse, c'est quarante euros chacun, pour toute la maison, la piscine comprise.",
-   "plan": "fete", "gros": "40 €", "sous": "par personne / nuit"},
-  {"texte": "À l'hôtel, pour le même prix, tu n'as même pas une chambre, et encore moins une piscine pour toi.",
-   "plan": "hotel", "comparer": ["Casa Giga", "40 €", "Hôtel", "100 € +"], "sous": "par personne / nuit"},
-  {"texte": "Le soir, tout le monde cuisine ensemble et mange à la même grande table, comme une vraie famille.",
-   "plan": "ecran", "etiquette": "Le soir",
-   "media": {"video": "friends dinner table italy", "resolu": {"url": "https://videos.pexels.com/video-files/6645817/6645817-hd_1080_1920_30fps.mp4", "type": "video", "vdur": 68, "credit": "Pexels"}}},
-  {"texte": "Et le matin, on ouvre les volets sur ce paysage-là, la Toscane rien que pour vous.",
+  {
+   "texte": "Une maison entière rien que pour votre bande, avec piscine, barbecue et ping-pong, près d'Arezzo en Toscane.",
+   "plan": "villa",
+   "gros": "14",
+   "sous": "couchages",
+   "media": {
+    "casagiga": 3793,
+    "i": 0,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3793_a6efed201a85cf38.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3793"
+    }
+   }
+  },
+  {
+   "texte": "Et elle existe en vrai : la voilà, c'est une vraie annonce qu'on a trouvée sur CasaGiga.",
+   "plan": "ecran",
+   "etiquette": "La vraie maison",
+   "media": {
+    "casagiga": 3793,
+    "i": 4,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3793_d6e29fd34ad70d29.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3793"
+    }
+   }
+  },
+  {
+   "texte": "Alors combien ça coûte par personne et par nuit, si vous êtes quatorze ? Écris ton chiffre en commentaire.",
+   "plan": "bande",
+   "gros": "? €",
+   "sous": "par personne",
+   "chrono": 3,
+   "bulle": "Ton chiffre en commentaire"
+  },
+  {
+   "texte": "La réponse, c'est quarante euros chacun, pour toute la maison, la piscine comprise.",
+   "plan": "fete",
+   "gros": "40 €",
+   "sous": "par personne / nuit"
+  },
+  {
+   "texte": "À l'hôtel, pour le même prix, tu n'as même pas une chambre, et encore moins une piscine pour toi.",
+   "plan": "hotel",
+   "comparer": [
+    "Casa Giga",
+    "40 €",
+    "Hôtel",
+    "100 € +"
+   ],
+   "sous": "par personne / nuit"
+  },
+  {
+   "texte": "Le soir, tout le monde cuisine ensemble et mange à la même grande table, comme une vraie famille.",
+   "plan": "ecran",
+   "etiquette": "Le soir",
+   "media": {
+    "video": "friends dinner table italy",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6645817/6645817-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 68,
+     "credit": "Pexels"
+    }
+   }
+  },
+  {
+   "texte": "Et le matin, on ouvre les volets sur ce paysage-là, la Toscane rien que pour vous.",
    "plan": "photo",
-   "media": {"casagiga": 3793, "i": 8, "resolu": {"url": "https://casagiga.com/storage/properties/p3793_0612353ce0a3b45f.jpg", "type": "image", "credit": "CasaGiga 3793"}}},
-  {"texte": "C'est ça, une CasaGiga : une grande maison louée en entier, à plusieurs, et la note partagée entre tous.",
-   "plan": "fin", "sous": "La maison entière, pour toute la bande"}
- ]
+   "media": {
+    "casagiga": 3793,
+    "i": 8,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3793_0612353ce0a3b45f.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3793"
+    }
+   }
+  },
+  {
+   "texte": "C'est ça, une CasaGiga : une grande maison louée en entier, à plusieurs, et la note partagée entre tous.",
+   "plan": "fin",
+   "sous": "La maison entière, pour toute la bande"
+  }
+ ],
+ "voix_edge": "vivienne",
+ "eleven": {
+  "voice_id": "TTtB1x9U8PF0Vgf20IAP",
+  "nom": "Adrien",
+  "modele": "eleven_multilingual_v2",
+  "dossier": "voix/escalade-jouet-essai"
+ }
 }

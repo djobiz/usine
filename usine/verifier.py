@@ -42,7 +42,7 @@ def main():
     j = RACINE / "journal" / "envois.jsonl"
     faits = {json.loads(l)["id"] for l in j.read_text().splitlines() if l.strip()} if j.exists() else set()
     ids, par_compte, jeux, total = set(), Counter(), 0, 0
-    jouets, appels = Counter(), Counter()
+    jouets, appels, eleven = Counter(), Counter(), 0
     for f in sorted(d.glob("*.json")):
         try: fi = json.loads(f.read_text())
         except Exception as e: erreurs.append(f"{f.name} : JSON illisible ({e})"); continue
@@ -54,7 +54,13 @@ def main():
         if c not in COMPTES: erreurs.append(f"{n} : compte inconnu {c}"); continue
         par_compte[c] += 1
         if fi.get("quiz"): jeux += 1
-        if fi.get("voix") and fi["voix"] not in VOIX: erreurs.append(f"{n} : voix {fi['voix']} inconnue")
+        vx = str(fi.get("voix") or "")
+        if vx.startswith("elevenlabs:"):   # posée par usine/voix_eleven.py (une par jour, Casa Giga en jouet)
+            eleven += 1
+            dos = d / (fi.get("eleven") or {}).get("dossier", "-")
+            if not all((dos / f"v{k}.mp3").exists() and (dos / f"v{k}.json").exists() for k in range(len(fi.get("scenes") or []))):
+                erreurs.append(f"{n} : voix {vx} sans ses fichiers (relancer usine/voix_eleven.py, ou remettre une voix Edge)")
+        elif vx and vx not in VOIX: erreurs.append(f"{n} : voix {vx} inconnue")
         manque = [k for k in ("voix", "format", "angle", "mise", "levier", "appel") if not fi.get(k)]
         if manque: erreurs.append(f"{n} : il manque {', '.join(manque)} (le calibrage : le bilan compare ces champs)")
         mise = fi.get("mise", "plein")
@@ -105,6 +111,7 @@ def main():
         if c != "escalade": alertes.append(f"{c} : {k} jouet hors Casa Giga (permis seulement si la 3D de Casa Giga fait mieux)")
     for (c, ap), k in appels.items():
         if k > 6 and ap != "aucun": alertes.append(f"{c} : l'appel « {ap} » sur {k} fiches ; les faire tourner")
+    if eleven > 1: erreurs.append(f"{eleven} fiches en voix ElevenLabs (une par jour : Julien, 05/12/2026)")
     if jeux > 2: erreurs.append(f"{jeux} jeux dans la journée (2 au plus : Julien, 02/12/2026)")
     if not 130 <= total <= 155: alertes.append(f"{total} fiches (150 visées : 15 par compte)")
     for a in alertes: print("alerte :", a)
