@@ -57,7 +57,12 @@ choque** (hôtel contre Casa Giga, le chiffre géant) ; le **classement** (les 3
 le **grossier/jeune** (argot, un gros mot assumé, l'enterrement de vie de garçon, le « ce qui se passe en Casa Giga reste
 en Casa Giga ») ; le **c'est quoi une Casa Giga** expliqué à quelqu'un qui n'en a jamais entendu parler. Les vidéos de fête
 (`{"video": "friends party dancing night"}`, « toast champagne friends », « pool party villa », « group dinner laughing »)
-donnent l'émotion, les photos de l'annonce la preuve : jamais une vidéo sans une vraie maison. Le nom s'écrit
+donnent l'émotion, les photos de l'annonce la preuve : jamais une vidéo sans une vraie maison. **Toujours le concept (Julien, 05/12/2026 : « il faut qu'on reste tout le temps sur l'explication de ce que c'est une Casa
+Giga »)** : quel que soit l'angle, chaque vidéo dit ce qu'est une Casa Giga (une grande maison louée entière, à plusieurs,
+pour faire la fête ou se retrouver) et **montre tout ce qu'on y fait** : foot dans le jardin, baby-foot, ping-pong,
+jacuzzi, piscine, barbecue, grande tablée, billard, soirée dansante (vidéos libres : « friends playing foosball »,
+« table tennis friends », « hot tub friends », « backyard football friends », « pool party », « barbecue friends »),
+mêlées aux vraies photos de l'annonce. On ne lâche pas ce compte : c'est celui qui marche. Le nom s'écrit
 « CasaGiga » dans le texte (la voix dit « Casa Jiga », le G de géant). Chaque nuit, noter au JOURNAL.md quel angle a fait
 le plus de vues sur Casa Giga, et en refaire le lendemain.
 `le-fil` et `tazilo` parlent **anglais** (public américain, voix `andrew` ou `ava`).
