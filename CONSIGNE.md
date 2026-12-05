@@ -43,7 +43,7 @@
 
 Un grand thème par compte ; à eux tous, tout est couvert : l'actu, les faits divers, l'histoire, les jeux, la
 littérature, la philosophie, la science, l'argent, CasaGiga. **@hiboofoo n'est jamais dans l'usine** (Julien le tourne
-dans Grok). **@lescalade2 = CasaGiga** : le concept expliqué (une grande maison qu'on loue entière, à plusieurs, pour une
+dans Grok). **kemora** (anglais, histoires vraies incroyables) : `par_jour` à 0 tant que son TikTok n'est pas relié à Upload-Post ; vérifier chaque nuit (`/api/uploadposts/users`, profil `kemora`) et le passer à 15 dès qu'il l'est (total 165). **@lescalade2 = CasaGiga** : le concept expliqué (une grande maison qu'on loue entière, à plusieurs, pour une
 fête, une famille, un groupe ; le prix par personne contre l'hôtel ; les vraies photos de l'annonce avec
 `{"casagiga": n°, "i": k}`), grossier et choc de temps en temps ; jamais la CasaGiga n° 1, jamais d'adresse.
 **Casa Giga, le cahier des angles (Julien, 05/12/2026 : le compte porte désormais le nom « Casa Giga » ; ce qui plaît, ce

@@ -129,5 +129,19 @@
   "couleur": "#FF8FAB",
   "fond": "#241018",
   "par_jour": 15
+ },
+ "kemora": {
+  "tiktok": "@kemora",
+  "theme": "Incredible true stories in English: real people, survival, love, revenge, crazy luck, told like a movie with the context first",
+  "langue": "en",
+  "voix": [
+   "ava",
+   "andrew"
+  ],
+  "fuseau": "America/New_York",
+  "couleur": "#C77DFF",
+  "fond": "#160A22",
+  "par_jour": 0,
+  "_attente": "0 tant que le TikTok kemora n'est pas relié à la place Upload-Post « kemora » (lien donné à Julien le 05/12/2026) ; passer à 15 dès que c'est relié."
  }
 }
