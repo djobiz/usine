@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-06-le-fil-01",
+ "compte": "le-fil",
+ "titre": "Mike Waltz becomes the White House press secretary",
+ "format": "cold open actu",
+ "angle": "from Signalgate to the podium",
+ "mise": "cadre",
+ "voix": "ava",
+ "levier": "cold open news",
+ "appel": "commente ton chiffre",
+ "etiquette": "News",
+ "legende": "Mike Waltz, the man behind Signalgate, is heading to the White House podium. Smart pick or risky one? #waltz #whitehouse #news",
+ "sources": [
+  "https://news.google.com/",
+  "https://en.wikipedia.org/wiki/Mike_Waltz"
+ ],
+ "scenes": [
+  {
+   "texte": "President Trump says U.N. Ambassador Mike Waltz will be the next White House press secretary, according to NBC News on December 5.",
+   "media": {
+    "wiki": "Mike Waltz",
+    "repli": "white house podium",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8777098/8777098-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Pavel Danilyuk"
+    }
+   },
+   "gros": "press secretary"
+  },
+  {
+   "texte": "You may remember Signalgate, when a journalist was added by mistake to a private Signal group chat of senior officials in March 2025.",
+   "media": {
+    "photo": "smartphone messaging app",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/9898392/pexels-photo-9898392.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Ron Lach"
+    }
+   }
+  },
+  {
+   "texte": "Waltz was at the center of that chat, and he later left his earlier job as national security adviser.",
+   "media": {
+    "video": "white house exterior",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35697110/15128889_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Tatianaa Co"
+    }
+   }
+  },
+  {
+   "texte": "He is also a former Green Beret officer, which is the Army's special forces, as Le Figaro points out.",
+   "media": {
+    "video": "soldier silhouette sunset",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35074249/14864362_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 25,
+     "credit": "Pexels — khezez  | خزاز"
+    }
+   }
+  },
+  {
+   "texte": "A press secretary stands at the podium most days and answers reporters on behalf of the president.",
+   "media": {
+    "video": "press conference microphones",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8246857/8246857-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Henri Mathieu-Saint-Laurent"
+    }
+   }
+  },
+  {
+   "texte": "So here is the question for you: is he the right person to face the press? Tell us in the comments.",
+   "media": {
+    "video": "friends talking cafe",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6243973/6243973-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Gary  Barnes"
+    }
+   }
+  }
+ ]
+}

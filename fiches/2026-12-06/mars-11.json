@@ -1,0 +1,97 @@
+{
+ "id": "2026-12-06-mars-11",
+ "compte": "mars",
+ "titre": "Pickles, le chien qui retrouve la Coupe du monde",
+ "format": "affaire racontée",
+ "angle": "cold open sur le trophée volé retrouvé sous un buisson par un chien",
+ "mise": "plein",
+ "voix": "vivienne",
+ "levier": "cold open enquête insolite",
+ "appel": "aucun",
+ "etiquette": "Affaire vraie",
+ "legende": "Une Coupe du monde volée en pleine exposition, et c'est un chien qui la retrouve. Vous connaissiez l'histoire ? #coupedumonde #affairevraie #foot",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Troph%C3%A9e_Jules-Rimet"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 27 mars 1966, un petit chien nommé Pickles renifle un paquet de papier journal au pied d'une haie, dans un jardin de Londres, et il découvre la Coupe du monde.",
+   "gros": "1966",
+   "media": {
+    "wiki": "Jules Rimet Trophy",
+    "repli": "golden football trophy",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/7005911/7005911-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  },
+  {
+   "texte": "Le trophée avait été volé une semaine plus tôt, le 20 mars, pendant une exposition de timbres, à quatre mois seulement du début du Mondial en Angleterre.",
+   "media": {
+    "video": "london street vintage",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/29219715/12613319_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Gül Işık"
+    }
+   }
+  },
+  {
+   "texte": "Les voleurs réclamaient 15 000 livres, une grosse somme, et ils avaient contacté un dirigeant du football anglais par téléphone.",
+   "media": {
+    "video": "old telephone",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/16657124/16657124-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Erik Mclean"
+    }
+   }
+  },
+  {
+   "texte": "Un policier se fait passer pour un intermédiaire, et il arrête un certain Edward Betchley au moment de remettre l'argent.",
+   "media": {
+    "video": "police detective street",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7232004/7232004-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — MART  PRODUCTION"
+    }
+   }
+  },
+  {
+   "texte": "Pickles, lui, sort à peine pour une promenade avec son maître, et il devient une star mondiale, invité à des dîners et à la télévision.",
+   "media": {
+    "video": "dog sniffing garden",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/11622178/11622178-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 29,
+     "credit": "Pexels — Nothing Ahead"
+    }
+   }
+  },
+  {
+   "texte": "En juillet 1966, l'Angleterre gagne la finale, et c'est donc grâce à un chien que le pays a pu soulever ce trophée devant ses supporters.",
+   "media": {
+    "wiki": "1966 FIFA World Cup final",
+    "repli": "football stadium crowd celebration",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/35898933/15226939_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 104,
+     "credit": "Pexels — ShotsBy Csongii"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-06-le-fil-12",
+ "compte": "le-fil",
+ "titre": "Americans giving up on polarized politics",
+ "format": "feature",
+ "angle": "why some people are tuning out",
+ "mise": "plein",
+ "voix": "andrew",
+ "levier": "human interest",
+ "appel": "commente ton chiffre",
+ "etiquette": "News",
+ "legende": "The New York Times writes about Americans who are giving up on polarized politics. Are you one of them? #politics #america #news",
+ "sources": [
+  "https://news.google.com/",
+  "https://en.wikipedia.org/wiki/Political_polarization_in_the_United_States"
+ ],
+ "scenes": [
+  {
+   "texte": "The New York Times describes a growing group of Americans who are giving up on polarized politics, in a piece published December 5.",
+   "media": {
+    "video": "crowd city street walking",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/10531835/10531835-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Yussuf Muradov"
+    }
+   },
+   "gros": "giving up"
+  },
+  {
+   "texte": "Political polarization means that people sit at two far-apart ends, with fewer voters left in the middle.",
+   "media": {
+    "photo": "two paths diverging",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/41108650/pexels-photo-41108650.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Mikhail Peace"
+    }
+   }
+  },
+  {
+   "texte": "For some Americans, the answer is to switch off the news, to stop arguing at family dinners, or to focus on local issues.",
+   "media": {
+    "video": "family dinner table",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5727553/5727553-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Any Lane"
+    }
+   }
+  },
+  {
+   "texte": "Others stay involved but say they are tired of how heated every debate has become.",
+   "media": {
+    "video": "friends talking cafe",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6024487/6024487-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Pavel Danilyuk"
+    }
+   }
+  },
+  {
+   "texte": "We cannot speak for every voter, only for the people the article describes.",
+   "media": {
+    "video": "newspaper reading coffee",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6625512/6625512-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Alex Green"
+    }
+   }
+  },
+  {
+   "texte": "What about you: do you follow politics closely, or have you stepped back? Tell us in the comments.",
+   "media": {
+    "video": "phone typing comment",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5075219/5075219-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 54,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  }
+ ]
+}

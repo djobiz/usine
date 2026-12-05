@@ -1,0 +1,80 @@
+{
+ "id": "2026-12-06-le-fil-15",
+ "compte": "le-fil",
+ "titre": "OpenAI will burn $45 billion in 2026",
+ "format": "money explainer",
+ "angle": "what burning cash means",
+ "mise": "plein",
+ "voix": "ava",
+ "levier": "cold open number",
+ "appel": "aucun",
+ "etiquette": "News",
+ "legende": "OpenAI is set to burn $45 billion of cash in 2026, BFM reports, and it is pushing staff to grow revenue. #openai #chatgpt #ai",
+ "sources": [
+  "https://news.google.com/",
+  "https://en.wikipedia.org/wiki/OpenAI"
+ ],
+ "scenes": [
+  {
+   "texte": "OpenAI is set to burn 45 billion dollars of cash in 2026, BFM reports, and the maker of ChatGPT is pushing employees to grow revenue.",
+   "media": {
+    "video": "server room data center",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7580287/7580287-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   },
+   "gros": "$45 billion"
+  },
+  {
+   "texte": "Burning cash simply means spending more money than you bring in, to pay for chips, electricity and engineers.",
+   "media": {
+    "photo": "money bills fire",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/4588675/pexels-photo-4588675.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — ArtHouse Studio"
+    }
+   }
+  },
+  {
+   "texte": "ChatGPT launched in November 2022 and reached hundreds of millions of users within a few months.",
+   "media": {
+    "wiki": "ChatGPT",
+    "repli": "chatbot phone screen",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/7362704/7362704-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  },
+  {
+   "texte": "The report says OpenAI has now been overtaken by Anthropic, which explains the pressure on revenue.",
+   "media": {
+    "video": "office employees laptops",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6781918/6781918-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Artem Podrez"
+    }
+   }
+  },
+  {
+   "texte": "It is a huge bet, and the open question is whether those billions will one day earn more than they cost.",
+   "media": {
+    "video": "stock market screen",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8348727/8348727-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Kampus Production"
+    }
+   }
+  }
+ ]
+}

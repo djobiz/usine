@@ -1,0 +1,97 @@
+{
+ "id": "2026-12-06-heritier-05",
+ "compte": "heritier",
+ "titre": "Nelson, le dernier jour à Trafalgar",
+ "format": "dernier jour",
+ "angle": "cold open sur la balle qui le touche sur le pont",
+ "mise": "plein",
+ "voix": "remy",
+ "levier": "cold open bataille",
+ "appel": "commente ton chiffre",
+ "etiquette": "Le dernier jour",
+ "legende": "Il savait qu'il serait la cible, et il a gardé ses décorations. Vous auriez fait pareil ? Dites-le en commentaire. #nelson #trafalgar #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Horatio_Nelson"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 21 octobre 1805, vers une heure et quart, une balle de mousquet frappe l'amiral Nelson en pleine épaule sur le pont du Victory.",
+   "gros": "1805",
+   "media": {
+    "wiki": "HMS Victory",
+    "repli": "old warship cannon deck",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/37694204/15982557_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Kubilay  Öztürk"
+    }
+   }
+  },
+  {
+   "texte": "Il est resté sur le pont avec son uniforme et ses décorations brillantes, alors qu'il savait que les tireurs ennemis le visaient.",
+   "media": {
+    "wiki": "Horatio Nelson",
+    "repli": "admiral uniform portrait",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/5778927/5778927-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  },
+  {
+   "texte": "Son bateau est en train de se battre contre le Redoutable, un navire français, si près qu'on peut presque se toucher.",
+   "media": {
+    "video": "old sailing ship battle",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/33789615/14342113_720_1284_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Teju"
+    }
+   }
+  },
+  {
+   "texte": "On l'emmène dans l'entrepont, où le chirurgien comprend vite que la balle a touché la colonne vertébrale et que rien ne peut le sauver.",
+   "media": {
+    "video": "old wooden ship interior candle",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/19193136/19193136-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Rafael Fernanz"
+    }
+   }
+  },
+  {
+   "texte": "Il reste lucide pendant plus de trois heures, apprend que la flotte britannique gagne, et ses derniers mots sont de remercier Dieu d'avoir fait son devoir.",
+   "media": {
+    "video": "sea sunset ship",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/26737538/11997404_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 24,
+     "credit": "Pexels — zeki subaşı"
+    }
+   }
+  },
+  {
+   "texte": "La victoire de Trafalgar met fin au rêve de Napoléon d'envahir l'Angleterre. Selon vous, un chef doit-il se mettre en danger ?",
+   "media": {
+    "wiki": "Battle of Trafalgar",
+    "repli": "stormy sea ship",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/14041722/14041722-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Ferhat  Kocakaya"
+    }
+   }
+  }
+ ]
+}

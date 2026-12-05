@@ -1,0 +1,58 @@
+{
+ "id": "2026-12-06-tazilo-15",
+ "compte": "tazilo",
+ "titre": "Earthrise",
+ "format": "photo story",
+ "angle": "cold open on the sunrise nobody planned",
+ "mise": "cadre",
+ "voix": "andrew",
+ "levier": "cold open image culte",
+ "appel": "partage",
+ "etiquette": "Apollo 8",
+ "legende": "On Christmas Eve 1968, three astronauts took the photo that changed how we see our planet. Share it with someone who loves space. #apollo8 #space #history",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Earthrise"
+ ],
+ "scenes": [
+  {
+   "texte": "On December 24, 1968, an astronaut looked out of his window and saw the Earth rising above the gray horizon of the moon, and said, Oh my God, look at that picture over there.",
+   "media": {
+    "wiki": "Earthrise",
+    "repli": "earth from moon space"
+   },
+   "gros": "1968"
+  },
+  {
+   "texte": "Frank Borman, Jim Lovell, and Bill Anders were the first humans ever to leave Earth's orbit, aboard Apollo 8, which had been launched on December 21.",
+   "media": {
+    "wiki": "Apollo 8",
+    "repli": "saturn v rocket launch"
+   }
+  },
+  {
+   "texte": "They were supposed to photograph the moon's surface, and nobody had planned to take a picture of their own planet.",
+   "media": {
+    "video": "moon surface craters close"
+   }
+  },
+  {
+   "texte": "Anders grabbed a color film roll and snapped the photograph, and Lovell quickly worked out the exposure while the spacecraft kept turning.",
+   "media": {
+    "video": "astronaut spacecraft window"
+   }
+  },
+  {
+   "texte": "That evening they read from the Book of Genesis in a broadcast that millions of people watched on television across the world.",
+   "media": {
+    "video": "old television set vintage",
+    "i": 1
+   }
+  },
+  {
+   "texte": "The photo of a small blue ball in black space helped to start the modern environmental movement. Send it to someone who loves space.",
+   "media": {
+    "video": "earth rotating space blue"
+   }
+  }
+ ]
+}

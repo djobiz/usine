@@ -1,0 +1,97 @@
+{
+ "id": "2026-12-06-escalade-04",
+ "compte": "escalade",
+ "titre": "Devine le prix par personne : le Gard pour 14",
+ "format": "jeu devine le prix",
+ "angle": "la maison en jouet, puis la vraie en preuve",
+ "mise": "jouet",
+ "voix": "elevenlabs:adrien",
+ "levier": "jeu devine le prix (compte à rebours)",
+ "appel": "commente ton chiffre",
+ "etiquette": "Devine le prix !",
+ "legende": "Une maison avec piscine pour 14 dans le Gard : tu dirais combien par personne et par nuit ? Ton chiffre en commentaire. #casagiga #devineleprix #maisonagroupe",
+ "sources": [
+  "https://casagiga.com"
+ ],
+ "scenes": [
+  {
+   "texte": "Une maison entière rien que pour votre bande, avec piscine, baby-foot et barbecue, quelque part dans le Gard.",
+   "media": {
+    "casagiga": 24,
+    "i": 0,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p24_b2b77361655ba750.jpg",
+     "type": "image",
+     "credit": "CasaGiga 24"
+    }
+   },
+   "plan": "villa",
+   "gros": "14",
+   "sous": "couchages"
+  },
+  {
+   "texte": "Et elle existe en vrai : la voilà, c'est une vraie annonce qu'on a trouvée sur CasaGiga.",
+   "media": {
+    "casagiga": 24,
+    "i": 3,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p24_87a07aec5fb08241.jpg",
+     "type": "image",
+     "credit": "CasaGiga 24"
+    }
+   },
+   "plan": "ecran",
+   "etiquette": "La vraie maison"
+  },
+  {
+   "texte": "Alors combien ça coûte par personne et par nuit, si vous êtes quatorze ? Écris ton chiffre en commentaire.",
+   "plan": "bande",
+   "gros": "? €",
+   "sous": "par personne",
+   "chrono": 3,
+   "bulle": "Ton chiffre en commentaire",
+   "media": {}
+  },
+  {
+   "texte": "La réponse, c'est 46 euros chacun, pour toute la maison, piscine comprise.",
+   "plan": "fete",
+   "gros": "46 €",
+   "sous": "par personne / nuit",
+   "media": {}
+  },
+  {
+   "texte": "Une CasaGiga, c'est ça : une grande maison louée en entier, à plusieurs, et la note partagée entre tous.",
+   "media": {
+    "video": "friends playing foosball",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5452712/5452712-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   },
+   "plan": "ecran",
+   "etiquette": "Le principe"
+  },
+  {
+   "texte": "Alors, tu avais trouvé le bon chiffre ? Dis-nous en commentaire de combien tu étais loin.",
+   "media": {
+    "casagiga": 24,
+    "i": 8,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p24_d97d58bf30d2665b.jpg",
+     "type": "image",
+     "credit": "CasaGiga 24"
+    }
+   },
+   "plan": "photo"
+  }
+ ],
+ "voix_edge": "vivienne",
+ "eleven": {
+  "voice_id": "TTtB1x9U8PF0Vgf20IAP",
+  "nom": "Adrien",
+  "modele": "eleven_multilingual_v2",
+  "dossier": "voix/escalade-04"
+ }
+}

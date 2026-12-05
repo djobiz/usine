@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-06-absurdistan-02",
+ "compte": "absurdistan",
+ "titre": "Braun-Pivet veut un « big bang démocratique »",
+ "format": "explication simple",
+ "angle": "trois mesures expliquées",
+ "mise": "cadre",
+ "voix": "remy",
+ "levier": "explication en 30 secondes",
+ "appel": "abonne-toi",
+ "etiquette": "Actu",
+ "legende": "Vote de confiance obligatoire, proportionnelle intégrale, fin du 49.3 : le projet de Yaël Braun-Pivet en clair. #politique #49.3 #actu",
+ "sources": [
+  "https://news.google.com/",
+  "https://fr.wikipedia.org/wiki/Article_49_de_la_Constitution_de_la_Cinqui%C3%A8me_R%C3%A9publique_fran%C3%A7aise"
+ ],
+ "scenes": [
+  {
+   "texte": "Yaël Braun-Pivet présente un projet de réforme institutionnelle qu'elle appelle un big bang démocratique, selon franceinfo, ce samedi 5 décembre.",
+   "media": {
+    "wiki": "Yaël Braun-Pivet",
+    "repli": "french parliament assembly",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/36951198/15654561_1080_1920_50fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Necip Duman"
+    }
+   },
+   "gros": "3 mesures"
+  },
+  {
+   "texte": "Première mesure : un vote de confiance obligatoire, pour que le gouvernement soit sûr d'avoir le soutien des députés dès son arrivée.",
+   "media": {
+    "video": "parliament chamber vote",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8847913/8847913-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 23,
+     "credit": "Pexels — Mikhail Nilov"
+    }
+   }
+  },
+  {
+   "texte": "Deuxième mesure : la proportionnelle intégrale, c'est-à-dire un nombre de sièges de députés proportionnel au nombre de voix obtenues par chaque parti.",
+   "media": {
+    "photo": "ballot box vote",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/5926278/pexels-photo-5926278.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Sora Shimazaki"
+    }
+   }
+  },
+  {
+   "texte": "Troisième mesure : la suppression du 49.3, cet article de la Constitution de 1958 qui permet d'adopter une loi sans vote.",
+   "media": {
+    "wiki": "Palais Bourbon",
+    "repli": "paris national assembly building",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/19368466/19368466-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Aniestla✨ ‎"
+    }
+   }
+  },
+  {
+   "texte": "Ce n'est pour l'instant qu'un projet présenté, et il faudrait encore un long chemin avant que ça devienne la loi.",
+   "media": {
+    "video": "documents desk pen signing",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8814707/8814707-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Kampus Production"
+    }
+   }
+  },
+  {
+   "texte": "Abonne-toi pour comprendre chaque jour l'actu en trente secondes, sans jargon et sans prise de parti.",
+   "media": {
+    "video": "phone news scrolling",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/17512949/17512949-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Nathan J Hilton"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-06-absurdistan-11",
+ "compte": "absurdistan",
+ "titre": "Grève des remorqueurs : « Plus rien qui rentre, plus rien qui sort »",
+ "format": "cold open actu",
+ "angle": "les ports bloqués expliqués",
+ "mise": "cadre",
+ "voix": "vivienne",
+ "levier": "cold open grève",
+ "appel": "tague un ami",
+ "etiquette": "Actu",
+ "legende": "Les marins remorqueurs reconduisent leur grève dans les principaux ports français. Pourquoi un bateau ne peut pas s'en passer ? #greve #ports #actu",
+ "sources": [
+  "https://news.google.com/",
+  "https://fr.wikipedia.org/wiki/Remorqueur"
+ ],
+ "scenes": [
+  {
+   "texte": "Plus rien qui rentre, plus rien qui sort : la grève des marins remorqueurs a été reconduite dans les principaux ports français, d'après Le Monde.",
+   "media": {
+    "video": "cargo ship port cranes",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34508126/14620744_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — David Saurik"
+    }
+   },
+   "gros": "grève reconduite"
+  },
+  {
+   "texte": "Un remorqueur, c'est le petit bateau puissant qui guide les énormes cargos dans les ports, car ces géants ne savent pas manœuvrer seuls.",
+   "media": {
+    "wiki": "Tugboat",
+    "repli": "tugboat pushing ship",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/30917307/13219655_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 29,
+     "credit": "Pexels — Sururi Ballıdağ Director"
+    }
+   }
+  },
+  {
+   "texte": "Sans eux, les navires ne peuvent ni accoster ni repartir en sécurité, et tout le trafic de marchandises s'arrête.",
+   "media": {
+    "video": "container ship harbor",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34419768/14581314_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Daniel McGreevy"
+    }
+   }
+  },
+  {
+   "texte": "Ce blocage tombe juste avant Noël, au moment où les magasins attendent leurs livraisons de jouets et de produits.",
+   "media": {
+    "video": "christmas gifts shop",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6099006/6099006-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Laura James"
+    }
+   }
+  },
+  {
+   "texte": "Les détails des revendications ne sont pas donnés ici, et nous nous en tenons à ce que rapporte Le Monde.",
+   "media": {
+    "video": "dock workers port",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36012648/15270735_1080_1920_50fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Memet Öz"
+    }
+   }
+  },
+  {
+   "texte": "Tague un ami qui travaille dans le transport ou la logistique, pour voir s'il est touché.",
+   "media": {
+    "video": "friends talking phone",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5381977/5381977-hd_720_1366_30fps.mp4",
+     "type": "video",
+     "vdur": 23,
+     "credit": "Pexels — Monstera Production"
+    }
+   }
+  }
+ ]
+}

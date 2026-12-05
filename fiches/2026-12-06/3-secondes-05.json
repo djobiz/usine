@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-06-3-secondes-05",
+ "compte": "3-secondes",
+ "titre": "Le premier tour du monde en bateau",
+ "format": "premier de l'histoire",
+ "angle": "cold open sur le nombre de survivants",
+ "mise": "cadre",
+ "voix": "remy",
+ "levier": "cold open survivants",
+ "appel": "partage",
+ "etiquette": "Premier",
+ "legende": "Cinq bateaux au départ, un seul à l'arrivée, et 18 hommes sur plus de 200. Partage à celui qui veut faire le tour du monde. #exploration #magellan #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Expédition_de_Magellan"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 6 septembre 1522, un seul bateau rentre en Espagne avec 18 hommes à bord, sur environ 240 partis trois ans plus tôt.",
+   "gros": "18",
+   "media": {
+    "video": "old sailing ship sea storm",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/19842311/19842311-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Ahmet Bolu"
+    }
+   }
+  },
+  {
+   "texte": "C'est le premier tour du monde de l'histoire, lancé en 1519 par le Portugais Fernand de Magellan, pour le roi d'Espagne.",
+   "media": {
+    "wiki": "Ferdinand Magellan",
+    "repli": "old map sailing ship",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/36575613/15507259_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 21,
+     "credit": "Pexels — Joolsmagools  ®️"
+    }
+   }
+  },
+  {
+   "texte": "Magellan n'a jamais fini le voyage : il est tué en avril 1521 aux Philippines, lors d'un combat contre des guerriers locaux.",
+   "media": {
+    "video": "tropical island beach palm",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/31387434/13392947_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Vincent Rivaud"
+    }
+   }
+  },
+  {
+   "texte": "C'est le Basque Juan Sebastián Elcano qui prend le commandement, et qui ramène la nao Victoria avec sa précieuse cargaison d'épices.",
+   "media": {
+    "wiki": "Juan Sebastián Elcano",
+    "repli": "old wooden ship deck",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39635051/16896210_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Joolsmagools  ®️"
+    }
+   }
+  },
+  {
+   "texte": "Les marins ont affronté la faim, le scorbut et les tempêtes, et ils ont découvert qu'on pouvait vraiment faire le tour de la planète.",
+   "media": {
+    "video": "ocean waves stormy sea",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/11140626/11140626-hd_664_1366_30fps.mp4",
+     "type": "video",
+     "vdur": 47,
+     "credit": "Pexels — NQPPresents"
+    }
+   }
+  },
+  {
+   "texte": "Partage cette vidéo à celui qui rêve de faire le tour du monde, lui au moins a un meilleur bateau.",
+   "media": {
+    "video": "sailboat ocean sunset",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/31945455/13609277_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 42,
+     "credit": "Pexels — Marcelo Verfe"
+    }
+   }
+  }
+ ]
+}

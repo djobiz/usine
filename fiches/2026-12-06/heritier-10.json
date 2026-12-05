@@ -1,0 +1,97 @@
+{
+ "id": "2026-12-06-heritier-10",
+ "compte": "heritier",
+ "titre": "Napoléon se couronne lui-même à Notre-Dame",
+ "format": "jour de gloire",
+ "angle": "cold open sur la couronne arrachée des mains du pape",
+ "mise": "journal",
+ "voix": "vivienne",
+ "levier": "cold open geste choc",
+ "appel": "commente ton chiffre",
+ "etiquette": "Le sacre",
+ "legende": "Le 2 décembre 1804, il a refusé que quelqu'un d'autre le couronne. Selon vous, geste de génie ou d'orgueil ? #napoleon #sacre #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Sacre_de_Napol%C3%A9on_Ier"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 2 décembre 1804, à Notre-Dame de Paris, Napoléon prend la couronne des mains du pape et se la pose lui-même sur la tête.",
+   "gros": "2 décembre 1804",
+   "media": {
+    "wiki": "Coronation of Napoleon",
+    "repli": "paris cathedral interior",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/32786342/13975440_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Tatiana Tzviatkova"
+    }
+   }
+  },
+  {
+   "texte": "Le pape Pie VII, qui avait fait le voyage depuis Rome pour la cérémonie, reste assis, sans un geste, devant toute l'assemblée.",
+   "media": {
+    "wiki": "Pope Pius VII",
+    "repli": "old pope portrait",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/32175559/13721004_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Alberto Escalona"
+    }
+   }
+  },
+  {
+   "texte": "Napoléon couronne ensuite Joséphine, à genoux devant lui, avec une lenteur et un soin que tous les témoins ont remarqués.",
+   "media": {
+    "wiki": "Joséphine de Beauharnais",
+    "repli": "empress portrait 1800s",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/6842410/6842410-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 26,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Le peintre Jacques-Louis David, qui a assisté à la scène, la peindra sur une toile géante de presque dix mètres de long, au Louvre.",
+   "media": {
+    "wiki": "The Coronation of Napoleon",
+    "repli": "louvre museum painting",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/26761204/12001720_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Samar Layek"
+    }
+   }
+  },
+  {
+   "texte": "Napoléon aurait dit à son frère Joseph que leur père aurait été fier de les voir là, et la chose est plausible, mais elle reste racontée.",
+   "media": {
+    "video": "paris notre dame aerial",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/27937694/12267343_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 32,
+     "credit": "Pexels — Aratoglu Muhittin"
+    }
+   }
+  },
+  {
+   "texte": "Il avait 35 ans, et il était déjà le maître de la France depuis cinq ans. Pour vous, c'était du génie ou de l'orgueil ?",
+   "media": {
+    "video": "paris night lights",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34943731/14802076_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 54,
+     "credit": "Pexels — Justin Stretch"
+    }
+   }
+  }
+ ]
+}

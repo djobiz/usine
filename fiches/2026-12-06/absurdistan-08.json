@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-06-absurdistan-08",
+ "compte": "absurdistan",
+ "titre": "Le BHV Marais rouvre pour Noël, en version fantôme",
+ "format": "reportage",
+ "angle": "le magasin entre deux vies",
+ "mise": "cadre",
+ "voix": "remy",
+ "levier": "cold open lieu connu",
+ "appel": "partage",
+ "etiquette": "Actu",
+ "legende": "Le BHV Marais rouvre pour Noël en version fantôme, en attendant son sort. Vous y alliez enfant ? #bhv #paris #noel",
+ "sources": [
+  "https://news.google.com/",
+  "https://fr.wikipedia.org/wiki/Bazar_de_l%27H%C3%B4tel_de_Ville"
+ ],
+ "scenes": [
+  {
+   "texte": "Une version fantôme du BHV Marais rouvre pour Noël, en attendant d'être fixée sur son sort, d'après Le Parisien.",
+   "media": {
+    "wiki": "BHV Marais",
+    "repli": "paris department store",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/35640358/15104247_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Alexandre Henry Alves"
+    }
+   },
+   "gros": "version fantôme"
+  },
+  {
+   "texte": "Le BHV, le Bazar de l'Hôtel de Ville, est un grand magasin parisien de la rue de Rivoli, ouvert depuis 1856.",
+   "media": {
+    "video": "paris rivoli street shops",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/18681586/18681586-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Osman Yildiz"
+    }
+   }
+  },
+  {
+   "texte": "Un client cité par le journal dit qu'il y a un petit côté magasin d'URSS, avec des rayons un peu clairsemés.",
+   "media": {
+    "video": "empty shop shelves",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6649434/6649434-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 30,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "On ne sait pas encore si le BHV survivra durablement, et c'est cette incertitude qui plane sur les fêtes.",
+   "media": {
+    "video": "christmas lights city night",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/11011706/11011706-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 25,
+     "credit": "Pexels — Vladimir  Gladkov"
+    }
+   }
+  },
+  {
+   "texte": "Pour beaucoup de Parisiens, c'est le magasin du bricolage et des décorations de Noël de leur enfance.",
+   "media": {
+    "video": "christmas decorations shop",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34585834/14656077_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Cagatay Kozan"
+    }
+   }
+  },
+  {
+   "texte": "Partage cette vidéo à quelqu'un qui allait au BHV quand il était petit.",
+   "media": {
+    "video": "friends talking phone",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5552308/5552308-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Armin  Rimoldi"
+    }
+   }
+  }
+ ]
+}

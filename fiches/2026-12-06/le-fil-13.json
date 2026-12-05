@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-06-le-fil-13",
+ "compte": "le-fil",
+ "titre": "Putin skips the G20 in Miami",
+ "format": "explainer",
+ "angle": "who is going and who is not",
+ "mise": "cadre",
+ "voix": "ava",
+ "levier": "explainer 30 seconds",
+ "appel": "abonne-toi",
+ "etiquette": "News",
+ "legende": "Despite Trump's invitation, Putin will not attend the G20 in Miami. What is the G20 anyway? #g20 #putin #news",
+ "sources": [
+  "https://news.google.com/",
+  "https://en.wikipedia.org/wiki/G20"
+ ],
+ "scenes": [
+  {
+   "texte": "Despite an invitation from Donald Trump, Vladimir Putin will not attend the G20 summit in Miami, Les Echos reports on December 5.",
+   "media": {
+    "wiki": "Vladimir Putin",
+    "repli": "kremlin moscow",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/20406993/20406993-hd_614_1366_30fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — Galiya Tenisheva"
+    }
+   },
+   "gros": "no Putin"
+  },
+  {
+   "texte": "The G20 is a group of 19 countries plus the European Union and the African Union, and together they hold most of the world's economy.",
+   "media": {
+    "photo": "world flags row",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/35767026/pexels-photo-35767026.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Павел  Хлыстунов"
+    }
+   }
+  },
+  {
+   "texte": "It meets once a year, and each year a different member country hosts the leaders.",
+   "media": {
+    "video": "summit leaders meeting",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7647793/7647793-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  },
+  {
+   "texte": "Miami is the host city this time, and President Trump was the one who sent the invitation.",
+   "media": {
+    "wiki": "Miami",
+    "repli": "miami skyline",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34593999/14659442_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 22,
+     "credit": "Pexels — Messiedo Xadinho"
+    }
+   }
+  },
+  {
+   "texte": "Why Putin is not coming was not spelled out in the headline we saw, so we will not guess.",
+   "media": {
+    "video": "empty chair conference room",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7223719/7223719-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — MART  PRODUCTION"
+    }
+   }
+  },
+  {
+   "texte": "Subscribe to follow the story as the summit gets closer.",
+   "media": {
+    "video": "phone news scrolling",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38410501/16310021_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 21,
+     "credit": "Pexels — Hamim Rony"
+    }
+   }
+  }
+ ]
+}

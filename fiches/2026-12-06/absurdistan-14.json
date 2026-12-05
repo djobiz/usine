@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-06-absurdistan-14",
+ "compte": "absurdistan",
+ "titre": "Les phoques dorment sous l'eau",
+ "format": "science insolite",
+ "angle": "le sommeil sans respirer",
+ "mise": "cadre",
+ "voix": "remy",
+ "levier": "cold open insolite",
+ "appel": "tague un ami",
+ "etiquette": "Actu",
+ "legende": "Les phoques peuvent dormir sous l'eau plusieurs minutes sans respirer. Et vous, combien de temps tiendriez-vous ? #phoque #animaux #science",
+ "sources": [
+  "https://news.google.com/",
+  "https://fr.wikipedia.org/wiki/Phocidae"
+ ],
+ "scenes": [
+  {
+   "texte": "Les phoques peuvent dormir sous l'eau pendant plusieurs minutes sans respirer, selon un article du Tribunal du Net publié le 5 décembre.",
+   "media": {
+    "video": "seal underwater swimming",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/17836410/17836410-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Entdecker Fuchs"
+    }
+   },
+   "gros": "plusieurs minutes"
+  },
+  {
+   "texte": "Ils ralentissent leur rythme cardiaque et gardent l'oxygène pour le cerveau et le cœur, comme beaucoup de mammifères marins.",
+   "media": {
+    "photo": "seal face closeup",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/32296516/pexels-photo-32296516.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Flávia Vicentini"
+    }
+   }
+  },
+  {
+   "texte": "Pendant ce temps, l'animal flotte ou dérive doucement, et il se réveille tout seul pour remonter prendre de l'air.",
+   "media": {
+    "video": "seal ocean surface",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/4434202/4434202-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 22,
+     "credit": "Pexels — Yaroslav Shuraev"
+    }
+   }
+  },
+  {
+   "texte": "Un humain, lui, tient rarement plus d'une minute ou deux sans respirer, sauf entraînement très poussé.",
+   "media": {
+    "video": "swimmer underwater",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38239059/16236830_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 23,
+     "credit": "Pexels — Josué Rodríguez"
+    }
+   }
+  },
+  {
+   "texte": "Dormir en apnée est une astuce de survie : sous l'eau, on est moins visible des prédateurs.",
+   "media": {
+    "wiki": "Harbor seal",
+    "repli": "seal on rocks",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/20501969/20501969-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 36,
+     "credit": "Pexels — Petra Nesti"
+    }
+   }
+  },
+  {
+   "texte": "Tague un ami qui dort la bouche ouverte, il saura de quel animal il s'inspire.",
+   "media": {
+    "video": "friends laughing",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/9187875/9187875-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Darina Belonogova"
+    }
+   }
+  }
+ ]
+}

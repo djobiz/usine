@@ -1,0 +1,104 @@
+{
+ "id": "2026-12-06-3-secondes-07",
+ "compte": "3-secondes",
+ "titre": "Quiz : l'animal qui dort le plus",
+ "format": "quiz",
+ "angle": "on pense au paresseux, c'est un autre",
+ "mise": "plein",
+ "voix": "remy",
+ "levier": "jeu quiz sommeil animal",
+ "appel": "tague un ami",
+ "etiquette": "Quiz",
+ "legende": "Quel animal dort jusqu'à 20 heures par jour ? Joue, puis tague l'ami qui dort le plus ! #quiz #koala #sommeil",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Koala"
+ ],
+ "quiz": {
+  "question": "Quel animal dort jusqu'à 20 heures par jour ?",
+  "choix": [
+   "L'éléphant",
+   "Le koala",
+   "Le cheval"
+  ],
+  "bonne": 1,
+  "chrono": 5,
+  "chrono_apres": 0
+ },
+ "scenes": [
+  {
+   "texte": "Petit jeu pour toi : quel animal dort jusqu'à 20 heures par jour, l'éléphant, le koala ou le cheval ?",
+   "gros": "?",
+   "media": {
+    "video": "sleeping animal zoo",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35364748/14983959_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Sanjay Sharma"
+    }
+   }
+  },
+  {
+   "texte": "C'est le koala, qui dort entre 18 et 20 heures chaque jour, accroché à une branche d'eucalyptus.",
+   "gros": "20 h",
+   "media": {
+    "wiki": "Koala",
+    "repli": "koala sleeping tree",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/37969030/16111395_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 26,
+     "credit": "Pexels — Joolsmagools  ®️"
+    }
+   }
+  },
+  {
+   "texte": "La raison, c'est son menu : les feuilles d'eucalyptus sont pauvres en énergie, et elles sont même légèrement toxiques.",
+   "media": {
+    "video": "koala eating eucalyptus leaves",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/33980561/14416351_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 34,
+     "credit": "Pexels — Joolsmagools  ®️"
+    }
+   }
+  },
+  {
+   "texte": "Pour digérer ça, le koala ralentit tout son corps, et il économise chaque calorie en restant immobile.",
+   "media": {
+    "video": "koala climbing tree australia",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36134032/15323544_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 52,
+     "credit": "Pexels — Joolsmagools  ®️"
+    }
+   }
+  },
+  {
+   "texte": "L'éléphant, lui, dort à peine deux à quatre heures par nuit, parfois debout, et le cheval environ trois heures.",
+   "media": {
+    "video": "elephant herd walking savanna",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/11760786/11760786-hd_720_1366_30fps.mp4",
+     "type": "video",
+     "vdur": 21,
+     "credit": "Pexels — ROMAN ODINTSOV"
+    }
+   }
+  },
+  {
+   "texte": "Tague l'ami qui fait la grasse matinée tous les week-ends, ce vrai koala du dimanche.",
+   "media": {
+    "video": "person sleeping bed morning",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/9615483/9615483-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 39,
+     "credit": "Pexels — Ron Lach"
+    }
+   }
+  }
+ ]
+}

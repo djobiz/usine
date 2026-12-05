@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-06-snack-04",
+  "compte": "snack",
+  "titre": "Spinoza, banni à 23 ans",
+  "format": "histoire vraie d'un philosophe",
+  "angle": "le bannissement d'un jeune homme libre qui taille des lentilles pour vivre",
+  "mise": "plein",
+  "voix": "vivienne",
+  "levier": "cold open bannissement",
+  "appel": "tague un ami",
+  "etiquette": "Grand destin",
+  "legende": "Chassé de sa communauté à 23 ans, il a préféré rester libre. Tague celui qui te fait penser à lui. #spinoza #philosophie #liberte #histoire",
+  "sources": ["https://fr.wikipedia.org/wiki/Baruch_Spinoza"],
+  "scenes": [
+    {"texte": "Le 27 juillet 1656, à Amsterdam, un jeune homme de 23 ans est chassé de sa communauté, et plus personne n'a le droit de lui parler.", "gros": "23 ans", "media": {"wiki": "Baruch Spinoza", "repli": "amsterdam canal old houses"}},
+    {"texte": "Il s'appelle Baruch Spinoza, et la communauté juive portugaise vient de prononcer contre lui l'une des malédictions les plus dures de son histoire.", "media": {"wiki": "Portuguese Synagogue Amsterdam", "repli": "amsterdam canal old houses"}},
+    {"texte": "Son crime, c'est de penser que Dieu et la nature ne font qu'un, et que les textes sacrés ont été écrits par des hommes.", "media": {"video": "old book pages candle"}},
+    {"texte": "Spinoza ne proteste pas, il quitte la ville et gagne sa vie en taillant des lentilles pour des lunettes et des microscopes.", "media": {"video": "glass lens polishing workshop"}},
+    {"texte": "Il refuse même une chaire de professeur à l'université de Heidelberg, parce qu'il veut rester libre de penser, et il meurt en 1677 à 44 ans.", "media": {"wiki": "Heidelberg University", "repli": "old university library"}},
+    {"texte": "Tague l'ami qui préfère rester libre plutôt que de plaire à tout le monde, il se reconnaîtra tout de suite.", "media": {"video": "friends laughing walking city"}}
+  ]
+}

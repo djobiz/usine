@@ -1,0 +1,94 @@
+{
+ "id": "2026-12-06-3-secondes-11",
+ "compte": "3-secondes",
+ "titre": "Les premiers Jeux olympiques modernes",
+ "format": "premier de l'histoire",
+ "angle": "Athènes 1896, un renouveau après 1500 ans",
+ "mise": "cadre",
+ "voix": "remy",
+ "levier": "premier de l'histoire",
+ "appel": "partage",
+ "etiquette": "Premier",
+ "legende": "En 1896, 14 nations ont relancé les Jeux après 1500 ans d'absence. Partage à un fan de sport. #jo #olympiques #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Jeux_olympiques_d'été_de_1896"
+ ],
+ "scenes": [
+  {
+   "texte": "En avril 1896, pour la première fois depuis plus de 1500 ans, des athlètes du monde entier se retrouvent pour de vrais Jeux olympiques.",
+   "gros": "1896",
+   "media": {
+    "wiki": "1896 Summer Olympics",
+    "repli": "olympic stadium athens",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/36690401/15552940_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — Marc Barcelona"
+    }
+   }
+  },
+  {
+   "texte": "Ils ont lieu à Athènes, dans le stade antique restauré, avec environ 240 athlètes venus de 14 nations, tous des hommes.",
+   "media": {
+    "video": "athens panathenaic stadium",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/27374638/12127475_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Aaron Hairston"
+    }
+   }
+  },
+  {
+   "texte": "L'idée vient d'un Français, le baron Pierre de Coubertin, qui rêvait de réunir les jeunes du monde par le sport.",
+   "media": {
+    "wiki": "Pierre de Coubertin",
+    "repli": "vintage portrait gentleman",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/7424095/7424095-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Gustavo Fring"
+    }
+   }
+  },
+  {
+   "texte": "Le marathon, créé pour l'occasion en souvenir de la course de Marathon, est remporté par un berger grec, Spyridon Louis.",
+   "media": {
+    "wiki": "Spyridon Louis",
+    "repli": "marathon runners road",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/37467577/15869796_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Semih Başaran"
+    }
+   }
+  },
+  {
+   "texte": "Toute la Grèce l'a acclamé, et il a reçu en cadeau des repas gratuits pendant un an, d'après la légende.",
+   "media": {
+    "video": "crowd cheering stadium",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34466875/14604722_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — Earth Photart"
+    }
+   }
+  },
+  {
+   "texte": "Partage cette vidéo à un fan de sport, les Jeux d'aujourd'hui descendent tous de cette semaine à Athènes.",
+   "media": {
+    "video": "runner finish line celebration",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/31229035/13338711_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 23,
+     "credit": "Pexels — Mharee Lynn Eulanda Guillena"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-06-nocturne-08",
+ "compte": "nocturne",
+ "titre": "La grenouille qui gèle tout l'hiver",
+ "format": "survie extrême",
+ "angle": "cold open sur le coeur qui s'arrête, puis le dégel",
+ "mise": "cadre",
+ "voix": "remy",
+ "levier": "cold open survie",
+ "appel": "abonne-toi",
+ "etiquette": "Survie",
+ "legende": "Son coeur s'arrête, son corps devient glace, et elle repart au printemps. Abonne-toi pour d'autres miracles de la nature. #grenouille #survie #science",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Grenouille_des_bois"
+ ],
+ "scenes": [
+  {
+   "texte": "Chaque hiver, une grenouille d'Amérique du Nord s'arrête de respirer, son coeur cesse de battre, et elle devient un bloc de glace.",
+   "media": {
+    "video": "frozen forest snow winter",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/15916106/15916106-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 35,
+     "credit": "Pexels — Matthias Groeneveld"
+    }
+   }
+  },
+  {
+   "texte": "C'est la grenouille des bois, qui vit jusqu'en Alaska, et dans le cercle polaire, où l'hiver dure près de huit mois.",
+   "media": {
+    "wiki": "Wood frog",
+    "repli": "small frog forest leaves",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/32880082/14013573_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Şahin Doğdu"
+    }
+   }
+  },
+  {
+   "texte": "Dès que le gel arrive, son foie transforme du glucose en une sorte d'antigel qui protège ses organes.",
+   "media": {
+    "video": "ice crystals macro frozen",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7127511/7127511-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Nadezhda Moryak"
+    }
+   }
+  },
+  {
+   "texte": "Environ 65 % de l'eau de son corps gèle, et elle reste immobile sous les feuilles mortes pendant des semaines.",
+   "media": {
+    "video": "leaf litter forest floor snow",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/14575649/14575649-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — I Am Sorin"
+    }
+   }
+  },
+  {
+   "texte": "Puis, quand le printemps revient, elle dégèle doucement, son coeur redémarre, et elle saute vers la mare pour se reproduire.",
+   "media": {
+    "video": "spring thaw melting snow stream",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/11362559/11362559-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 58,
+     "credit": "Pexels — I Am Sorin"
+    }
+   }
+  },
+  {
+   "texte": "Abonne-toi pour d'autres animaux capables de défier la mort.",
+   "media": {
+    "video": "frog jumping pond",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/32899870/14020935_1080_1920_50fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — TIVASEE ."
+    }
+   }
+  }
+ ]
+}

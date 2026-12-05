@@ -1,0 +1,99 @@
+{
+ "id": "2026-12-06-mars-01",
+ "compte": "mars",
+ "titre": "Louvre, 7 minutes pour 88 millions",
+ "format": "affaire racontée",
+ "angle": "cold open sur la nacelle devant la galerie d'Apollon",
+ "mise": "plein",
+ "voix": "remy",
+ "levier": "cold open casse",
+ "appel": "commente ton chiffre",
+ "etiquette": "Affaire vraie",
+ "legende": "Sept minutes, une nacelle de chantier et des bijoux de la Couronne envolés en plein jour. Comment ont-ils osé ? #louvre #casse #affairevraie",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Cambriolage_du_mus%C3%A9e_du_Louvre"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 19 octobre 2025, peu après neuf heures du matin, des voleurs montent par une nacelle jusqu'à la fenêtre de la galerie d'Apollon, au Louvre.",
+   "gros": "19 octobre 2025",
+   "media": {
+    "wiki": "Louvre",
+    "repli": "louvre museum paris morning",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/31638255/13479012_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Earth Photart"
+    }
+   }
+  },
+  {
+   "texte": "Ils découpent la vitre à la disqueuse, brisent les vitrines, et repartent à scooter avec des bijoux de la Couronne.",
+   "media": {
+    "video": "paris street scooter",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38876421/16527599_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Filip Aurel Vlček"
+    }
+   }
+  },
+  {
+   "texte": "Tout s'est joué en environ sept minutes, alors que le musée venait d'ouvrir et que les visiteurs entraient déjà.",
+   "gros": "7 minutes",
+   "media": {
+    "video": "museum visitors entrance paris",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35996114/15262748_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — BAE  JUN"
+    }
+   }
+  },
+  {
+   "texte": "Le butin est estimé à 88 millions d'euros, et pourtant les bijoux, eux, sont presque impossibles à revendre tels quels.",
+   "gros": "88 M€",
+   "media": {
+    "video": "jewels crown display",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/9463394/9463394-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Dans leur fuite, les voleurs ont laissé tomber une couronne, celle de l'impératrice Eugénie, qui a été retrouvée abîmée.",
+   "media": {
+    "wiki": "Eugénie de Montijo",
+    "repli": "imperial crown jewels",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/7056745/7056745-hd_1080_1872_30fps.mp4",
+     "type": "video",
+     "vdur": 45,
+     "credit": "Pexels — ROMAN ODINTSOV"
+    }
+   }
+  },
+  {
+   "texte": "Quelques semaines plus tard, plusieurs suspects ont été arrêtés. À votre avis, comment un tel casse a-t-il pu être possible en plein Paris ?",
+   "media": {
+    "video": "police cars paris night",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/10476429/10476429-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  }
+ ]
+}

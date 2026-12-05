@@ -1,0 +1,94 @@
+{
+ "id": "2026-12-06-absurdistan-15",
+ "compte": "absurdistan",
+ "titre": "Gambie : l'ombre de Jammeh sur la présidentielle",
+ "format": "contexte historique",
+ "angle": "un pays, un ancien dictateur",
+ "mise": "plein",
+ "voix": "vivienne",
+ "levier": "vous vous souvenez de",
+ "appel": "commente ton chiffre",
+ "etiquette": "Actu",
+ "legende": "La Gambie vote ce 5 décembre, avec l'ombre de l'ancien dictateur Yahya Jammeh. Pourquoi ce petit pays compte ? #gambie #election #afrique",
+ "sources": [
+  "https://news.google.com/",
+  "https://fr.wikipedia.org/wiki/Yahya_Jammeh"
+ ],
+ "scenes": [
+  {
+   "texte": "La Gambie vote pour son président ce 5 décembre, et l'ombre de l'ancien dictateur Yahya Jammeh plane sur le scrutin, d'après Le Monde.",
+   "media": {
+    "wiki": "Gambia",
+    "repli": "gambia river village",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/38885987/16534180_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Emrul Kausar Emon"
+    }
+   },
+   "gros": "5 décembre"
+  },
+  {
+   "texte": "Le président sortant, Adama Barrow, cherche un troisième mandat, selon l'agence Reuters.",
+   "media": {
+    "video": "voters queue polling station",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/1585622/1585622-hd_720_1280_30fps.mp4",
+     "type": "video",
+     "vdur": 21,
+     "credit": "Pexels — Salomé Renard"
+    }
+   }
+  },
+  {
+   "texte": "Yahya Jammeh a dirigé le pays de 1994 à 2017, avant de partir en exil après une défaite électorale qu'il avait d'abord refusé d'accepter.",
+   "media": {
+    "wiki": "Yahya Jammeh",
+    "repli": "african president portrait",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/7148154/7148154-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  },
+  {
+   "texte": "La Gambie est un très petit pays d'Afrique de l'Ouest, enclavé dans le Sénégal, de chaque côté du fleuve du même nom.",
+   "media": {
+    "video": "river africa boats",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35879466/15216595_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Mahmoud Amer"
+    }
+   }
+  },
+  {
+   "texte": "Les résultats ne sont pas encore connus, et nous les suivrons dès que les autorités les publieront.",
+   "media": {
+    "video": "election ballot counting",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5925174/5925174-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Sora Shimazaki"
+    }
+   }
+  },
+  {
+   "texte": "À votre avis, un président doit-il être limité à deux mandats partout dans le monde ? Dites-le en commentaire.",
+   "media": {
+    "video": "friends talking cafe",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/9047402/9047402-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Mike Jones"
+    }
+   }
+  }
+ ]
+}

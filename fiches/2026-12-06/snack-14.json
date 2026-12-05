@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-06-snack-14",
+  "compte": "snack",
+  "titre": "Le rasoir d'Ockham",
+  "format": "idée en une bouchée",
+  "angle": "la règle du plus simple, un exemple de cuisine la nuit, et l'histoire du moine en fuite",
+  "mise": "journal",
+  "voix": "vivienne",
+  "levier": "règle utile au quotidien + humour",
+  "appel": "tague un ami",
+  "etiquette": "Idée en une bouchée",
+  "legende": "Un bruit dans la cuisine la nuit : le chat ou le fantôme ? Le rasoir d'Ockham a la réponse. Tague celui qui complique tout. #ockham #philosophie #logique #astuce",
+  "sources": ["https://fr.wikipedia.org/wiki/Guillaume_d'Ockham", "https://fr.wikipedia.org/wiki/Rasoir_d'Ockham"],
+  "scenes": [
+    {"texte": "Au XIVe siècle, un moine franciscain a trouvé une règle de pensée si simple qu'on l'enseigne encore partout : la solution la plus simple est souvent la bonne.", "media": {"wiki": "William of Ockham", "repli": "medieval monk manuscript"}},
+    {"texte": "Il s'appelle Guillaume d'Ockham, il vient d'un village d'Angleterre, et il écrit qu'on ne doit pas multiplier les explications sans nécessité.", "media": {"wiki": "Ockham Surrey village", "repli": "english village countryside"}},
+    {"texte": "On appelle ça le rasoir d'Ockham, parce qu'il faut raser tout ce qui est inutile dans un raisonnement avant de conclure.", "gros": "Le rasoir d'Ockham", "media": {"video": "razor blade close up"}},
+    {"texte": "Si tu entends un bruit dans la cuisine la nuit, c'est plus probablement le chat que le fantôme d'un ancêtre, et voilà tout.", "media": {"video": "cat kitchen night"}},
+    {"texte": "Ockham a eu des ennuis avec le pape Jean XXII, convoqué à Avignon, et il s'est enfui en 1328 pour rejoindre l'empereur.", "gros": "1328", "media": {"wiki": "Palais des Papes Avignon", "repli": "medieval castle night"}},
+    {"texte": "Tague un ami qui complique tout, il a besoin de découvrir le rasoir d'Ockham, et toi aussi peut-être.", "media": {"video": "friends laughing phone"}}
+  ]
+}

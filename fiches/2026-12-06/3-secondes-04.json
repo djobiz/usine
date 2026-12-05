@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-06-3-secondes-04",
+ "compte": "3-secondes",
+ "titre": "Le plus grand désert du monde est blanc",
+ "format": "record piège",
+ "angle": "on attend du sable, c'est de la glace, chute sans appel",
+ "mise": "plein",
+ "voix": "vivienne",
+ "levier": "contre-intuitif",
+ "appel": "aucun",
+ "etiquette": "Record",
+ "legende": "Le plus grand désert du monde n'a pas une seule dune de sable. Tu le savais ? #desert #antarctique #record",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Antarctique"
+ ],
+ "scenes": [
+  {
+   "texte": "Le plus grand désert du monde n'est pas le Sahara, c'est un continent entier recouvert de glace, l'Antarctique.",
+   "media": {
+    "video": "antarctica white landscape aerial",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36453231/15457770_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Efrem  Efre"
+    }
+   }
+  },
+  {
+   "texte": "Il s'étend sur environ 14 millions de kilomètres carrés, soit plus que l'Europe, et il est presque deux fois plus grand que l'Australie.",
+   "gros": "14 M km²",
+   "media": {
+    "wiki": "Antarctica",
+    "repli": "antarctic ice shelf",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/10995717/10995717-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 34,
+     "credit": "Pexels — Nadezhda Moryak"
+    }
+   }
+  },
+  {
+   "texte": "On dit désert quand il tombe très peu de pluie, et à l'intérieur de l'Antarctique, il tombe moins de 50 millimètres d'eau par an.",
+   "media": {
+    "video": "snow falling white plain",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35392524/14995418_1440_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — dumitru bumbu"
+    }
+   }
+  },
+  {
+   "texte": "Le Sahara, lui, fait environ 9 millions de kilomètres carrés, et il ne vient donc qu'en troisième place, derrière l'Arctique.",
+   "media": {
+    "video": "sahara desert dunes aerial",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/12902301/12902301-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Mike Derkach"
+    }
+   }
+  },
+  {
+   "texte": "Et pourtant, cette glace contient près de 70 % de toute l'eau douce de la planète.",
+   "media": {
+    "video": "glacier ice blue close up",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7127619/7127619-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Nadezhda Moryak"
+    }
+   }
+  },
+  {
+   "texte": "Un désert qui cache le plus grand réservoir d'eau douce du monde : la planète adore les paradoxes.",
+   "media": {
+    "video": "iceberg ocean cold",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8678450/8678450-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Nadezhda Moryak"
+    }
+   }
+  }
+ ]
+}

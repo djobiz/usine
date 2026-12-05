@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-06-le-fil-09",
+ "compte": "le-fil",
+ "titre": "Trump's Reagan Library speech",
+ "format": "explainer",
+ "angle": "what a foreign policy speech is for",
+ "mise": "plein",
+ "voix": "ava",
+ "levier": "explainer 30 seconds",
+ "appel": "commente ton chiffre",
+ "etiquette": "News",
+ "legende": "Trump used a Reagan Library speech to defend a foreign policy that has caused him electoral headaches. #trump #reagan #news",
+ "sources": [
+  "https://news.google.com/",
+  "https://en.wikipedia.org/wiki/Ronald_Reagan_Presidential_Library"
+ ],
+ "scenes": [
+  {
+   "texte": "President Trump used a speech at the Reagan Library to defend a foreign policy that has caused him electoral headaches, AP News reports.",
+   "media": {
+    "wiki": "Ronald Reagan Presidential Library",
+    "repli": "simi valley library hill",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/18104204/18104204-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 28,
+     "credit": "Pexels — Natsuko Aoyama"
+    }
+   },
+   "gros": "Reagan Library"
+  },
+  {
+   "texte": "The Reagan Presidential Library sits on a hill in Simi Valley, California, and it holds the papers of the 40th president.",
+   "media": {
+    "video": "california hills library building",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/37012039/15680992_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 40,
+     "credit": "Pexels — Tri Hoang"
+    }
+   }
+  },
+  {
+   "texte": "Presidents often pick symbolic places like this one to make a big argument and tie it to a famous predecessor.",
+   "media": {
+    "video": "podium microphone speech",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/40122775/17132177_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Muslim Abbas"
+    }
+   }
+  },
+  {
+   "texte": "According to AP, the electoral headaches come from voters who are uneasy about how his foreign policy plays out.",
+   "media": {
+    "photo": "voters crowd election",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/8846071/pexels-photo-8846071.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Mikhail Nilov"
+    }
+   }
+  },
+  {
+   "texte": "We are simply describing what happened, without taking a side on his arguments.",
+   "media": {
+    "video": "newspaper reading coffee",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5834328/5834328-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Tim  Samuel"
+    }
+   }
+  },
+  {
+   "texte": "Do speeches in famous places change your opinion, or is it only the policy that counts? Tell us below.",
+   "media": {
+    "video": "friends talking cafe",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/4255449/4255449-hd_720_1366_50fps.mp4",
+     "type": "video",
+     "vdur": 55,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  }
+ ]
+}

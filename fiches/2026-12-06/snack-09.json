@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-06-snack-09",
+  "compte": "snack",
+  "titre": "Arendt et la banalité du mal",
+  "format": "idée en une bouchée",
+  "angle": "une philosophe face à Eichmann ; question ouverte sur l'obéissance",
+  "mise": "cadre",
+  "voix": "remy",
+  "levier": "cold open procès + question",
+  "appel": "commente ton chiffre",
+  "etiquette": "Idée en une bouchée",
+  "legende": "Elle s'attendait à un monstre, elle a vu un fonctionnaire. Qu'est-ce qui pousse à obéir sans réfléchir ? Dis-le en commentaire. #arendt #philosophie #histoire #eichmann",
+  "sources": ["https://fr.wikipedia.org/wiki/Hannah_Arendt", "https://fr.wikipedia.org/wiki/Banalité_du_mal"],
+  "scenes": [
+    {"texte": "En 1961, à Jérusalem, une philosophe qui a fui les nazis regarde l'un des organisateurs de la Shoah, et elle ne voit pas un monstre.", "gros": "1961", "media": {"wiki": "Hannah Arendt", "repli": "old courtroom trial"}},
+    {"texte": "Hannah Arendt couvre le procès d'Adolf Eichmann pour le magazine The New Yorker, et elle s'attend à rencontrer un homme habité par la haine.", "media": {"wiki": "Trial of Adolf Eichmann", "repli": "old courtroom trial"}},
+    {"texte": "Elle découvre un fonctionnaire banal, qui répète des phrases toutes faites et dit simplement qu'il a obéi aux ordres.", "media": {"wiki": "Adolf Eichmann", "repli": "office desk papers typewriter"}},
+    {"texte": "Elle en tire une idée dérangeante, la banalité du mal : on peut commettre l'horreur sans être un démon, simplement en cessant de penser.", "gros": "La banalité du mal", "media": {"video": "crowd commuters walking station"}},
+    {"texte": "Son livre sort en 1963 et déclenche une polémique violente, mais il reste l'un des textes les plus lus pour comprendre l'obéissance.", "media": {"wiki": "Eichmann in Jerusalem", "repli": "old book pages candle"}},
+    {"texte": "Alors, à ton avis, qu'est-ce qui pousse quelqu'un à obéir sans réfléchir ? Écris ta réponse en commentaire, ça m'intéresse vraiment.", "media": {"video": "person thinking window"}}
+  ]
+}

@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-06-absurdistan-06",
+ "compte": "absurdistan",
+ "titre": "26 morts dans un tunnel en Chine",
+ "format": "cold open actu",
+ "angle": "bilan et contexte",
+ "mise": "journal",
+ "voix": "remy",
+ "levier": "cold open catastrophe",
+ "appel": "aucun",
+ "etiquette": "Actu",
+ "legende": "Un incendie dans un tunnel routier en Chine fait 26 morts, selon les médias d'État. #chine #tunnel #actu",
+ "sources": [
+  "https://news.google.com/",
+  "https://fr.wikipedia.org/wiki/Incendie_du_tunnel_du_Mont-Blanc"
+ ],
+ "scenes": [
+  {
+   "texte": "Un incendie dans un tunnel routier a fait 26 morts en Chine, selon les médias d'État chinois cités par CBS News ce samedi 5 décembre.",
+   "media": {
+    "video": "road tunnel traffic lights",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36754646/15576934_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — Reyhan  🖤"
+    }
+   },
+   "gros": "26 morts"
+  },
+  {
+   "texte": "Il s'agirait de l'incendie de tunnel le plus meurtrier depuis des décennies dans le monde, d'après la même source.",
+   "media": {
+    "video": "fire smoke emergency night",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39265661/16709889_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Atahan Demir"
+    }
+   }
+  },
+  {
+   "texte": "Dans un tunnel, la fumée ne peut pas s'échapper facilement, et c'est elle, plus que les flammes, qui est le plus dangereux.",
+   "media": {
+    "photo": "tunnel interior lights",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/21559923/pexels-photo-21559923.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Lucas Klein"
+    }
+   }
+  },
+  {
+   "texte": "En 1999, l'incendie du tunnel du Mont-Blanc avait déjà fait 39 morts entre la France et l'Italie, et changé les règles de sécurité en Europe.",
+   "media": {
+    "wiki": "Mont Blanc Tunnel",
+    "repli": "mont blanc tunnel entrance",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/31967684/13622019_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 25,
+     "credit": "Pexels — ILOVESwitzerland"
+    }
+   }
+  },
+  {
+   "texte": "Les causes de cet accident chinois ne sont pas encore connues, et les enquêteurs vont devoir les établir.",
+   "media": {
+    "video": "emergency firefighters night",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5930435/5930435-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Anna Shvets"
+    }
+   }
+  },
+  {
+   "texte": "Un tunnel, ça paraît banal, jusqu'au jour où l'on comprend pourquoi les sorties de secours sont placées si près les unes des autres.",
+   "media": {
+    "video": "car driving tunnel",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/28346937/12364108_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 22,
+     "credit": "Pexels — fabian Phot"
+    }
+   }
+  }
+ ]
+}

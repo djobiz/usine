@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-06-escalade-14",
+ "compte": "escalade",
+ "titre": "Une CasaGiga, expliquée à quelqu'un qui n'en a jamais entendu parler",
+ "format": "c'est quoi une CasaGiga",
+ "angle": "le concept expliqué calmement avec une vraie annonce",
+ "mise": "cadre",
+ "voix": "remy",
+ "levier": "concept expliqué",
+ "appel": "commente ton chiffre",
+ "etiquette": "Le concept",
+ "legende": "Une grande maison louée en entier, à plusieurs : est-ce que tu l'aurais déjà fait ? Dis-nous combien vous seriez. #casagiga #concept #maisonagroupe",
+ "sources": [
+  "https://casagiga.com"
+ ],
+ "scenes": [
+  {
+   "texte": "Imagine une maison pour trente-six personnes, avec piscine, rien que pour ta bande, dans l'Oise : ça existe, et ça s'appelle une CasaGiga.",
+   "media": {
+    "casagiga": 10,
+    "i": 0,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p10_34798843d7b320e0.jpg",
+     "type": "image",
+     "credit": "CasaGiga 10"
+    }
+   },
+   "gros": "36"
+  },
+  {
+   "texte": "Le principe est très simple : on loue une grande maison en entier, à plusieurs, pour une fête, une famille ou un groupe.",
+   "media": {
+    "casagiga": 10,
+    "i": 12,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p10_0808559e43473d44.jpg",
+     "type": "image",
+     "credit": "CasaGiga 10"
+    }
+   }
+  },
+  {
+   "texte": "Tout le monde paie sa part, ce qui fait ici à partir de 96 euros par personne et par nuit.",
+   "media": {
+    "casagiga": 10,
+    "i": 25,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p10_f361079e9059b3d0.jpg",
+     "type": "image",
+     "credit": "CasaGiga 10"
+    }
+   },
+   "gros": "96 €"
+  },
+  {
+   "texte": "Là-bas, on joue au foot dans le jardin, on plonge dans la piscine, on mange à une immense tablée.",
+   "media": {
+    "video": "backyard football friends",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/37956238/16105691_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — NBSKILLS10"
+    }
+   }
+  },
+  {
+   "texte": "Et le soir, on danse, on trinque, on rigole jusque tard, sans personne pour vous demander de vous taire.",
+   "media": {
+    "video": "toast champagne friends",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7509444/7509444-hd_1066_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Antoni Shkraba"
+    }
+   }
+  },
+  {
+   "texte": "Maintenant que tu sais ce que c'est, vous seriez combien dans ta bande ? Écris ton chiffre en commentaire.",
+   "media": {
+    "casagiga": 10,
+    "i": 60,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p10_d0081dba11491bf4.jpg",
+     "type": "image",
+     "credit": "CasaGiga 10"
+    }
+   }
+  }
+ ]
+}

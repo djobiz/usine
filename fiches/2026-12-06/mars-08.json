@@ -1,0 +1,97 @@
+{
+ "id": "2026-12-06-mars-08",
+ "compte": "mars",
+ "titre": "Spiderman et les cinq tableaux du musée d'Art moderne",
+ "format": "casse racontée",
+ "angle": "cold open sur la nuit du 20 mai 2010 et l'alarme en panne",
+ "mise": "cadre",
+ "voix": "remy",
+ "levier": "cold open casse",
+ "appel": "tague un ami",
+ "etiquette": "Casse",
+ "legende": "Cinq chefs-d'œuvre disparus en une nuit, avec une alarme en panne depuis des semaines. Taguez celui qui adore les casses. #casse #musee #paris",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Vol_au_mus%C3%A9e_d%27Art_moderne_de_la_ville_de_Paris"
+ ],
+ "scenes": [
+  {
+   "texte": "Dans la nuit du 19 au 20 mai 2010, un homme brise une fenêtre du musée d'Art moderne de Paris, et il s'empare de cinq tableaux de maîtres.",
+   "gros": "5 tableaux",
+   "media": {
+    "wiki": "Musée d'Art Moderne de Paris",
+    "repli": "modern art museum paris",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/38816257/16499242_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Efrem  Efre"
+    }
+   }
+  },
+  {
+   "texte": "Parmi les œuvres emportées, il y a un Picasso, un Matisse, un Braque, un Modigliani et un Léger, valant des dizaines de millions d'euros.",
+   "media": {
+    "video": "museum paintings gallery",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/37273773/15790522_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Ludovic Delot"
+    }
+   }
+  },
+  {
+   "texte": "Le voleur n'a eu aucun mal, car l'alarme du musée était en panne depuis plus d'un mois, faute de réparation.",
+   "media": {
+    "video": "alarm panel security",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7830154/7830154-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Monstera Production"
+    }
+   }
+  },
+  {
+   "texte": "On l'a surnommé le Spiderman de Paris, parce qu'il escaladait les façades, et il s'appelle Vjeran Tomic, un cambrioleur de haut vol.",
+   "media": {
+    "video": "man climbing building night",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5465025/5465025-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Arrêté quelques mois plus tard, il a affirmé avoir remis les toiles à un receleur, qui les aurait détruites par peur d'être pris.",
+   "media": {
+    "video": "police arrest night",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/10476423/10476423-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Les tableaux n'ont jamais été retrouvés. Selon vous, ils dorment chez un collectionneur, ou ils ont vraiment été détruits ?",
+   "media": {
+    "video": "empty picture frame wall",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7317422/7317422-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Angela Roma"
+    }
+   }
+  }
+ ]
+}

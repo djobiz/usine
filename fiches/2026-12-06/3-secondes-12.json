@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-06-3-secondes-12",
+ "compte": "3-secondes",
+ "titre": "Le plus grand récif corallien du monde",
+ "format": "record",
+ "angle": "2300 kilomètres de vie, plus de 2900 récifs",
+ "mise": "journal",
+ "voix": "vivienne",
+ "levier": "record géant nature",
+ "appel": "commente ton chiffre",
+ "etiquette": "Record",
+ "legende": "Un récif plus long que la France et fait par des animaux minuscules. Tu y es déjà allé, ou tu rêves d'y plonger ? #recif #australie #record",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Grande_Barrière_de_corail"
+ ],
+ "scenes": [
+  {
+   "texte": "Le plus grand ensemble vivant de la planète s'étire sur plus de 2300 kilomètres, le long des côtes de l'Australie.",
+   "gros": "2300 km",
+   "media": {
+    "video": "great barrier reef aerial turquoise",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/29175566/12598586_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 4,
+     "credit": "Pexels — Lost Souls NV"
+    }
+   }
+  },
+  {
+   "texte": "C'est la Grande Barrière de corail, composée de près de 2900 récifs distincts et d'environ 900 îles.",
+   "media": {
+    "wiki": "Great Barrier Reef",
+    "repli": "coral reef underwater",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/36155360/15332779_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — JUN HO LEE"
+    }
+   }
+  },
+  {
+   "texte": "Elle a été construite par des milliards de minuscules animaux, les polypes de corail, pendant des milliers d'années.",
+   "media": {
+    "video": "coral polyps macro underwater",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/13320442/13320442-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 40,
+     "credit": "Pexels — Boyan Minchev"
+    }
+   }
+  },
+  {
+   "texte": "Elle abrite plus de 1500 espèces de poissons, des tortues, des requins et des baleines à bosse qui viennent y mettre bas.",
+   "media": {
+    "video": "tropical fish coral reef",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/37059649/15699792_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Uriel Pacheco"
+    }
+   }
+  },
+  {
+   "texte": "Classée au patrimoine mondial de l'UNESCO depuis 1981, elle est menacée par le réchauffement de l'eau, qui blanchit les coraux.",
+   "media": {
+    "video": "bleached coral reef",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34086297/14457353_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — JUN HO LEE"
+    }
+   }
+  },
+  {
+   "texte": "Combien de poissons différents peux-tu citer ? Écris ton chiffre en commentaire, et dis-nous si tu rêves d'y plonger.",
+   "media": {
+    "video": "scuba diver reef swimming",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38213684/16223329_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — JUN HO LEE"
+    }
+   }
+  }
+ ]
+}

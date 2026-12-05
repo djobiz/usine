@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-06-nocturne-15",
+ "compte": "nocturne",
+ "titre": "Les dauphins dorment avec la moitié du cerveau",
+ "format": "corps et sommeil",
+ "angle": "question de nuit : et toi, tu dors comment ?",
+ "mise": "journal",
+ "voix": "vivienne",
+ "levier": "question sommeil",
+ "appel": "commente ton chiffre",
+ "etiquette": "Sommeil",
+ "legende": "Un dauphin ne dort jamais complètement : la moitié de son cerveau reste éveillée. Toi, tu dors combien d'heures par nuit ? #dauphin #sommeil #science",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Sommeil_des_cétacés"
+ ],
+ "scenes": [
+  {
+   "texte": "Un dauphin ne s'endort jamais complètement, car seule la moitié de son cerveau dort pendant que l'autre veille.",
+   "media": {
+    "video": "dolphin swimming underwater night",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/10136766/10136766-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Niraj Shrestha"
+    }
+   }
+  },
+  {
+   "texte": "Il doit rester conscient pour remonter respirer à la surface, parce qu'il ne respire pas automatiquement comme nous.",
+   "media": {
+    "wiki": "Bottlenose dolphin",
+    "repli": "dolphin jumping ocean",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/38882575/16531444_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 25,
+     "credit": "Pexels — Soly Moses"
+    }
+   }
+  },
+  {
+   "texte": "Pendant son repos, un seul oeil est fermé : c'est celui qui est relié à la moitié du cerveau endormie.",
+   "media": {
+    "video": "dolphin eye close up",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/31290256/13360223_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 52,
+     "credit": "Pexels — Amiridin Bakari"
+    }
+   }
+  },
+  {
+   "texte": "Il nage lentement, souvent en groupe, et des chercheurs ont observé que certains dauphins restent actifs plusieurs jours après la naissance de leur petit.",
+   "media": {
+    "video": "dolphin mother calf swimming",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35610558/15091293_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 41,
+     "credit": "Pexels — claudio baroni"
+    }
+   }
+  },
+  {
+   "texte": "Les canards, les phoques et certains oiseaux migrateurs savent aussi dormir à moitié, ce qui les protège des prédateurs.",
+   "media": {
+    "video": "ducks sleeping pond",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/31576683/13456995_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Jimmy  Padilla"
+    }
+   }
+  },
+  {
+   "texte": "Et toi, tu dors combien d'heures par nuit, en vrai ? Écris ton chiffre en commentaire.",
+   "media": {
+    "video": "person sleeping bed night",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7593906/7593906-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Miriam Alonso"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-06-escalade-10",
+ "compte": "escalade",
+ "titre": "28 personnes : le chiffre qui fait mal à l'hôtel",
+ "format": "calcul qui choque",
+ "angle": "le chiffre géant, hôtel contre maison",
+ "mise": "plein",
+ "voix": "remy",
+ "levier": "calcul qui choque",
+ "appel": "partage",
+ "etiquette": "Le calcul",
+ "legende": "28 personnes, une nuit : 1 036 euros dans un gîte, contre bien plus à l'hôtel. Partage à ceux qui comptent. #casagiga #prix #hotel",
+ "sources": [
+  "https://casagiga.com"
+ ],
+ "scenes": [
+  {
+   "texte": "Mille trente-six euros, c'est ce que coûte une nuit dans un gîte pour vingt-huit personnes en Haute-Loire, sur CasaGiga.",
+   "media": {
+    "casagiga": 3866,
+    "i": 1,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3866_6b859db942afdc41.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3866"
+    }
+   },
+   "gros": "1 036 €"
+  },
+  {
+   "texte": "Ce gîte est une vraie annonce, à partir de 37 euros par personne et par nuit, avec 15 photos pour tout voir.",
+   "media": {
+    "casagiga": 3866,
+    "i": 5,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3866_24e6d7cfa8f8dd2d.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3866"
+    }
+   }
+  },
+  {
+   "texte": "À l'hôtel, il faut compter quatorze chambres doubles, et à 100 euros la chambre, par exemple, on arrive à 1 400 euros la nuit.",
+   "media": {
+    "video": "hotel corridor doors",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6429455/6429455-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Polina Tankilevitch"
+    }
+   },
+   "gros": "1 400 €"
+  },
+  {
+   "texte": "Une CasaGiga, c'est une grande maison louée en entier, à plusieurs, et c'est pour ça que le prix par personne tombe si bas.",
+   "media": {
+    "casagiga": 3866,
+    "i": 9,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3866_d59b1f1837cbdc5e.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3866"
+    }
+   }
+  },
+  {
+   "texte": "En plus, vous avez la cuisine, le salon et le jardin, pour le foot, le ping-pong ou le barbecue avec toute la bande.",
+   "media": {
+    "video": "backyard football friends",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8035242/8035242-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  },
+  {
+   "texte": "Partage cette vidéo à celui qui compte toujours chaque euro dans ta bande, il va adorer.",
+   "media": {
+    "casagiga": 3866,
+    "i": 13,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3866_237dac30e6235657.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3866"
+    }
+   }
+  }
+ ]
+}

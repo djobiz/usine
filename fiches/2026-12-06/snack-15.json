@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-06-snack-15",
+  "compte": "snack",
+  "titre": "La Peste, un rat mort sur le palier",
+  "format": "livre en une bouchée",
+  "angle": "la première page de Camus, l'allégorie, et une question sur ce qui nous fait tenir",
+  "mise": "cadre",
+  "voix": "remy",
+  "levier": "cold open première phrase + question perso",
+  "appel": "commente ton chiffre",
+  "etiquette": "Un classique",
+  "legende": "Tout commence par un rat mort sur un palier, à Oran. Et toi, à quoi tu tiens quand tout va mal ? Dis-le en commentaire. #camus #lapeste #litterature #classique",
+  "sources": ["https://fr.wikipedia.org/wiki/La_Peste_(roman)", "https://fr.wikipedia.org/wiki/Albert_Camus"],
+  "scenes": [
+    {"texte": "Le matin du 16 avril, le docteur Rieux tombe sur un rat mort au pied de l'escalier de son immeuble, à Oran.", "media": {"wiki": "Oran", "repli": "old mediterranean city street morning"}},
+    {"texte": "C'est la première page de La Peste, le roman d'Albert Camus publié en 1947, et le début d'une épidémie qui enferme toute une ville.", "gros": "1947", "media": {"wiki": "Albert Camus", "repli": "old book pages candle"}},
+    {"texte": "Les portes de la ville sont fermées, les familles sont séparées, et les habitants découvrent peu à peu que personne n'est épargné.", "media": {"video": "empty city street closed gate"}},
+    {"texte": "Camus ne raconte pas seulement une maladie : pour lui, la peste, c'est aussi l'occupation nazie, que les Français venaient de traverser.", "media": {"wiki": "German occupation of France", "repli": "old black white city war"}},
+    {"texte": "Son docteur ne sauve pas tout le monde, mais il continue de soigner, parce que c'est simplement son métier d'homme, dit-il.", "media": {"video": "doctor walking hospital corridor"}},
+    {"texte": "Et toi, à quoi tu continues de tenir quand tout va mal ? Dis-le-moi en commentaire, je lirai chaque réponse.", "media": {"video": "person looking sunrise window hope"}}
+  ]
+}

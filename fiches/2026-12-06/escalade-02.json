@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-06-escalade-02",
+ "compte": "escalade",
+ "titre": "36 personnes avec piscine dans l'Oise",
+ "format": "annonce CasaGiga",
+ "angle": "cold open sur 36 personnes et la piscine",
+ "mise": "cadre",
+ "voix": "remy",
+ "levier": "prix choc piscine",
+ "appel": "tague un ami",
+ "etiquette": "CasaGiga",
+ "legende": "Une maison avec piscine pour 36 personnes dans l'Oise, dès 96 euros par personne et par nuit. Tague l'ami qui organise toujours tout. #casagiga #piscine #maisonagroupe",
+ "sources": [
+  "https://casagiga.com"
+ ],
+ "scenes": [
+  {
+   "texte": "Une maison avec piscine pour trente-six personnes, dans l'Oise, à partir de 96 euros par personne et par nuit : oui, c'est une vraie annonce.",
+   "media": {
+    "casagiga": 10,
+    "i": 0,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p10_34798843d7b320e0.jpg",
+     "type": "image",
+     "credit": "CasaGiga 10"
+    }
+   },
+   "gros": "36"
+  },
+  {
+   "texte": "Sur CasaGiga, on loue de grandes maisons en entier, à plusieurs, pour faire la fête ou pour réunir toute une famille.",
+   "media": {
+    "casagiga": 10,
+    "i": 10,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p10_c930827c16d8dcac.jpg",
+     "type": "image",
+     "credit": "CasaGiga 10"
+    }
+   }
+  },
+  {
+   "texte": "Celle-ci a 97 photos sur l'annonce, alors on peut presque choisir son coin avant même d'arriver.",
+   "media": {
+    "casagiga": 10,
+    "i": 40,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p10_b3f154698a0cbc9c.jpg",
+     "type": "image",
+     "credit": "CasaGiga 10"
+    }
+   }
+  },
+  {
+   "texte": "Côté activités, il y a la piscine pour le plongeon du matin, et le jardin pour le foot ou le barbecue du soir.",
+   "media": {
+    "video": "pool party",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/30703756/13137168_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 28,
+     "credit": "Pexels — TBD Tuyên"
+    }
+   }
+  },
+  {
+   "texte": "Et quand la nuit tombe, on met la musique, on danse, on trinque, et personne ne vous demande de baisser le son à l'accueil.",
+   "media": {
+    "video": "friends party dancing night",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6174521/6174521-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  },
+  {
+   "texte": "Tague l'ami qui organise toujours tout dans ta bande, car c'est lui qui doit voir cette maison.",
+   "media": {
+    "casagiga": 10,
+    "i": 70,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p10_dfd320035660e8b3.jpg",
+     "type": "image",
+     "credit": "CasaGiga 10"
+    }
+   }
+  }
+ ]
+}

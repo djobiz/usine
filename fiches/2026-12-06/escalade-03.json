@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-06-escalade-03",
+ "compte": "escalade",
+ "titre": "24 personnes dans le Gard, avec piscine",
+ "format": "annonce CasaGiga",
+ "angle": "cold open sur les 27 photos",
+ "mise": "plein",
+ "voix": "vivienne",
+ "levier": "prix par personne",
+ "appel": "partage",
+ "etiquette": "CasaGiga",
+ "legende": "Une maison avec piscine pour 24 dans le Gard, dès 69 euros par personne et par nuit. Partage ça à ta bande. #casagiga #gard #maisonagroupe",
+ "sources": [
+  "https://casagiga.com"
+ ],
+ "scenes": [
+  {
+   "texte": "Vingt-quatre personnes, une piscine, le soleil du Gard, et 69 euros par personne et par nuit : voilà l'annonce que personne ne vous montre à l'hôtel.",
+   "media": {
+    "casagiga": 3050,
+    "i": 0,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3050_9a63ba4ac5a3cd0c.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3050"
+    }
+   },
+   "gros": "69 €"
+  },
+  {
+   "texte": "C'est ça, une CasaGiga : une grande maison louée en entier, à plusieurs, où toute la bande reste ensemble.",
+   "media": {
+    "casagiga": 3050,
+    "i": 6,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3050_8cf6f744601266af.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3050"
+    }
+   }
+  },
+  {
+   "texte": "Pour 24 personnes, la nuit revient à environ 1 656 euros pour toute la maison, ce qui fait bien 69 euros chacun.",
+   "media": {
+    "casagiga": 3050,
+    "i": 12,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3050_510a9634f382c15b.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3050"
+    }
+   },
+   "gros": "1 656 €"
+  },
+  {
+   "texte": "On se baigne, on joue au ping-pong, on prépare un grand barbecue, et personne ne court après les autres entre deux étages d'hôtel.",
+   "media": {
+    "video": "barbecue friends",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/17551142/17551142-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — K"
+    }
+   }
+  },
+  {
+   "texte": "L'annonce a 27 photos, alors vous pouvez voir les chambres, le jardin et la terrasse avant de réserver.",
+   "media": {
+    "casagiga": 3050,
+    "i": 20,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3050_7980e6f1febf113f.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3050"
+    }
+   }
+  },
+  {
+   "texte": "Partage cette vidéo à la bande avec qui tu partirais, et laisse-les décider qui réserve.",
+   "media": {
+    "casagiga": 3050,
+    "i": 24,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3050_144aa8787364fa07.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3050"
+    }
+   }
+  }
+ ]
+}

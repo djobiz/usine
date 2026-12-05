@@ -1,0 +1,98 @@
+{
+ "id": "2026-12-06-mars-02",
+ "compte": "mars",
+ "titre": "Le fantôme de Heilbronn, la tueuse qui n'existait pas",
+ "format": "enquête en pistes",
+ "angle": "cold open sur une tueuse introuvable dont l'ADN est partout",
+ "mise": "cadre",
+ "voix": "vivienne",
+ "levier": "cold open énigme",
+ "appel": "tague un ami",
+ "etiquette": "Enquête",
+ "legende": "Une criminelle sur quarante scènes de crime, et elle n'existait pas. Taguez l'ami qui adore les enquêtes. #faitdivers #adn #enquete",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Fant%C3%B4me_de_Heilbronn"
+ ],
+ "scenes": [
+  {
+   "texte": "Pendant presque seize ans, la police européenne a cherché une femme dont l'ADN a été retrouvé sur une quarantaine de scènes de crime.",
+   "gros": "40",
+   "media": {
+    "wiki": "Phantom of Heilbronn",
+    "repli": "police forensic dna lab",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/10482312/10482312-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Tout commence en 1993 en Allemagne, avec le meurtre d'une vieille dame, et l'on retrouve ce même ADN féminin inconnu sur le lieu du crime.",
+   "media": {
+    "video": "police tape night",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/10476418/10476418-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "La même trace apparaît ensuite sur des cambriolages, sur des vols de voiture, et même sur une seringue de drogue trouvée en France.",
+   "media": {
+    "video": "forensic evidence collecting",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/10464568/10464568-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 23,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "La police offre jusqu'à 300 000 euros de récompense, et on parle d'une tueuse en série, sans visage, sans nom et sans âge.",
+   "gros": "300 000 €",
+   "media": {
+    "video": "detective board evidence",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6100008/6100008-hd_720_1366_30fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — KATRIN  BOLOVTSOVA"
+    }
+   }
+  },
+  {
+   "texte": "En 2009, l'énigme se résout enfin : l'ADN venait des cotons-tiges stériles, contaminés par une ouvrière de l'usine qui les fabriquait en Bavière.",
+   "media": {
+    "video": "factory worker packaging",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5532769/5532769-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Il n'y a jamais eu de tueuse, seulement une erreur de fabrication. Est-ce que vous auriez cru à cette histoire à la place de la police ?",
+   "media": {
+    "video": "laboratory swab test",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/4260660/4260660-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Michelangelo Buonarroti"
+    }
+   }
+  }
+ ]
+}

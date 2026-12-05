@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-06-snack-05",
+  "compte": "snack",
+  "titre": "Stendhal et le malaise devant la beauté",
+  "format": "mot expliqué",
+  "angle": "un écrivain terrassé par l'art à Florence ; le syndrome qui porte son nom",
+  "mise": "journal",
+  "voix": "remy",
+  "levier": "cold open malaise + nom savant",
+  "appel": "partage",
+  "etiquette": "Le saviez-vous ?",
+  "legende": "En 1817, Stendhal manque de tomber devant des fresques. Aujourd'hui ça s'appelle le syndrome de Stendhal. Partage-le ! #stendhal #florence #art #litterature",
+  "sources": ["https://fr.wikipedia.org/wiki/Syndrome_de_Stendhal"],
+  "scenes": [
+    {"texte": "En 1817, à Florence, l'écrivain Stendhal sort de l'église Santa Croce, le cœur qui bat à tout rompre et les jambes qui flageolent.", "gros": "1817", "media": {"wiki": "Santa Croce Florence", "repli": "florence cathedral italy"}},
+    {"texte": "Il vient de voir les fresques de Giotto et les tombeaux de Michel-Ange, de Galilée et de Machiavel, et la beauté l'a presque terrassé.", "media": {"wiki": "Giotto Bardi Chapel frescoes", "repli": "renaissance fresco church"}},
+    {"texte": "Il le raconte dans son journal de voyage : il marchait en craignant de tomber, tant l'émotion lui avait coupé les forces.", "media": {"wiki": "Stendhal", "repli": "old book quill candle"}},
+    {"texte": "Plus d'un siècle et demi plus tard, en 1979, la psychiatre Graziella Magherini a donné son nom à ce malaise : le syndrome de Stendhal.", "gros": "1979", "media": {"video": "museum visitors paintings gallery"}},
+    {"texte": "Elle avait soigné une centaine de touristes pris de vertiges, de palpitations ou de larmes devant les chefs-d'œuvre de Florence.", "media": {"video": "tourists florence street italy"}},
+    {"texte": "Partage cette vidéo à quelqu'un qui pleure devant les tableaux, il saura enfin que ce qu'il ressent porte un nom.", "media": {"video": "woman looking painting museum"}}
+  ]
+}

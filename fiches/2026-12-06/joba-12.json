@@ -1,0 +1,98 @@
+{
+ "id": "2026-12-06-joba-12",
+ "compte": "joba",
+ "titre": "Walt Disney, ruiné à 21 ans",
+ "format": "destin de fortune",
+ "angle": "de la faillite de Kansas City au train pour Hollywood avec 40 dollars",
+ "mise": "plein",
+ "voix": "vivienne",
+ "levier": "cold open faillite + rebond",
+ "appel": "abonne-toi",
+ "etiquette": "Grand destin",
+ "legende": "Ruiné à 21 ans, il part à Hollywood avec 40 dollars. Il s'appelait Walt Disney. Abonne-toi pour d'autres histoires de rebond. #disney #waltdisney #entrepreneur #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Walt_Disney",
+  "https://fr.wikipedia.org/wiki/Laugh-O-Gram_Studio"
+ ],
+ "scenes": [
+  {
+   "texte": "En 1923, Walt Disney, 21 ans, ruiné, monte dans un train pour Hollywood avec environ 40 dollars en poche et un carton de dessins.",
+   "gros": "40 $",
+   "media": {
+    "wiki": "Walt Disney",
+    "repli": "old steam train station 1920s",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/11349182/11349182-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 51,
+     "credit": "Pexels — Åke Wall"
+    }
+   }
+  },
+  {
+   "texte": "Son premier studio, Laugh-O-Gram, à Kansas City, venait de faire faillite, et il dormait dans ses bureaux en mangeant des haricots en boîte.",
+   "media": {
+    "wiki": "Laugh-O-Gram Studio",
+    "repli": "old animation drawings desk",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/5096191/5096191-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 25,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "À Los Angeles, il rejoint son frère Roy, et il signe en octobre 1923 un contrat pour une série, les Alice Comedies.",
+   "gros": "1923",
+   "media": {
+    "wiki": "Roy O. Disney",
+    "repli": "los angeles vintage street",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/32286306/13769075_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 28,
+     "credit": "Pexels — Raul Luna"
+    }
+   }
+  },
+  {
+   "texte": "Ils fondent ensemble un petit studio, financé avec de l'argent emprunté à la famille, qui deviendra le studio Walt Disney.",
+   "media": {
+    "video": "animator drawing desk pencil",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7695768/7695768-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Ksenia Chernaya"
+    }
+   }
+  },
+  {
+   "texte": "En 1928, il invente Mickey Mouse, et en 1937 Blanche-Neige, l'un des tout premiers longs-métrages d'animation de l'histoire.",
+   "gros": "1928",
+   "media": {
+    "wiki": "Mickey Mouse",
+    "repli": "cartoon animation vintage film",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8085500/8085500-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Annushka  Ahuja"
+    }
+   }
+  },
+  {
+   "texte": "Un échec n'est pas la fin de l'histoire, c'est parfois le chapitre un. Abonne-toi pour d'autres histoires de rebond.",
+   "media": {
+    "video": "sunrise train window travel",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36546422/15496747_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Earth Photart"
+    }
+   }
+  }
+ ]
+}

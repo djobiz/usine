@@ -1,0 +1,70 @@
+{
+ "id": "2026-12-06-escalade-13",
+ "compte": "escalade",
+ "titre": "C'est quoi une CasaGiga ? Le bonhomme t'explique",
+ "format": "concept expliqué",
+ "angle": "un présentateur jouet explique, vraie annonce en preuve",
+ "mise": "jouet",
+ "voix": "vivienne",
+ "levier": "concept expliqué en jouet",
+ "appel": "abonne-toi",
+ "etiquette": "C'est quoi ?",
+ "legende": "Une CasaGiga, c'est une grande maison louée en entier, à plusieurs. Abonne-toi pour voir une nouvelle maison chaque jour. #casagiga #maisonagroupe #cestquoi",
+ "sources": [
+  "https://casagiga.com"
+ ],
+ "scenes": [
+  {
+   "texte": "Tu n'as jamais entendu parler d'une CasaGiga ? C'est une grande maison que l'on loue en entier, à plusieurs.",
+   "media": {
+    "casagiga": 4041,
+    "i": 0,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p4041_2d8bae0b5d839302.jpg",
+     "type": "image",
+     "credit": "CasaGiga 4041"
+    }
+   },
+   "plan": "maison",
+   "etiquette": "C'est quoi ?"
+  },
+  {
+   "texte": "On part en bande, pour une fête, une famille ou un week-end entre potes, et toute la maison est à vous.",
+   "plan": "bande",
+   "gros": "1",
+   "sous": "maison pour toute la bande",
+   "media": {}
+  },
+  {
+   "texte": "Dedans, on trouve parfois une piscine, un baby-foot, un ping-pong, ou un grand jardin pour le foot et le barbecue.",
+   "plan": "villa",
+   "media": {}
+  },
+  {
+   "texte": "Voilà une vraie annonce : un gîte pour huit personnes à Tolède, en Espagne, à partir de 58 euros par personne et par nuit.",
+   "media": {
+    "casagiga": 4041,
+    "i": 5,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p4041_6f98b959a59ce4ef.jpg",
+     "type": "image",
+     "credit": "CasaGiga 4041"
+    }
+   },
+   "plan": "ecran",
+   "etiquette": "La vraie maison"
+  },
+  {
+   "texte": "La note se partage entre tous, donc plus on est nombreux, moins ça coûte à chacun.",
+   "plan": "principe",
+   "gros": "58 €",
+   "sous": "par personne / nuit",
+   "media": {}
+  },
+  {
+   "texte": "Abonne-toi, parce qu'on te montre une nouvelle maison chaque jour, de plus en plus folle.",
+   "plan": "fin",
+   "media": {}
+  }
+ ]
+}

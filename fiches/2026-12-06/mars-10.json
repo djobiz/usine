@@ -1,0 +1,98 @@
+{
+ "id": "2026-12-06-mars-10",
+ "compte": "mars",
+ "titre": "Kerviel, 4,9 milliards de pertes",
+ "format": "arnaque démontée",
+ "angle": "cold open sur le trader qui engage plus que la banque entière",
+ "mise": "journal",
+ "voix": "remy",
+ "levier": "cold open chiffre choc",
+ "appel": "partage",
+ "etiquette": "Affaire vraie",
+ "legende": "Un seul trader, 50 milliards de positions cachées et une banque prise de court. Partagez avec quelqu'un qui joue en Bourse. #kerviel #bourse #affairevraie",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Affaire_J%C3%A9r%C3%B4me_Kerviel"
+ ],
+ "scenes": [
+  {
+   "texte": "En janvier 2008, la Société Générale découvre que l'un de ses traders a engagé plus de 49 milliards d'euros, soit plus que ses propres fonds.",
+   "gros": "49 Md€",
+   "media": {
+    "wiki": "Société Générale",
+    "repli": "bank tower paris la defense",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/4683497/4683497-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Lucas Dampeyrou"
+    }
+   }
+  },
+  {
+   "texte": "Il s'appelle Jérôme Kerviel, il a 31 ans, et il travaille depuis 2005 dans une salle de marchés de La Défense.",
+   "media": {
+    "wiki": "Jérôme Kerviel",
+    "repli": "trader screens trading floor",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39767734/16959039_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Jakub Zerdzicki"
+    }
+   }
+  },
+  {
+   "texte": "Pendant des mois, il a caché ses positions avec de fausses opérations, en profitant de sa connaissance des contrôles de la banque.",
+   "media": {
+    "video": "stock market screens",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7579576/7579576-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 26,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   }
+  },
+  {
+   "texte": "Quand la banque détruit ses positions, entre le 21 et le 23 janvier 2008, elle perd 4,9 milliards d'euros, un record à l'époque.",
+   "gros": "4,9 Md€",
+   "media": {
+    "video": "stock market falling red",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7578609/7578609-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 37,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   }
+  },
+  {
+   "texte": "Kerviel est condamné en 2010 à cinq ans de prison, dont trois ferme, mais la justice a ensuite jugé que la banque avait aussi sa part de responsabilité.",
+   "media": {
+    "video": "courthouse paris",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/18699645/18699645-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Ahmed ؜"
+    }
+   }
+  },
+  {
+   "texte": "En 2016, la cour d'appel reconnaît les failles de la banque, et réduit sa dette. Selon vous, qui est vraiment responsable ?",
+   "media": {
+    "video": "trader walking street",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35741928/15150128_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Ebahir"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-06-snack-12",
+  "compte": "snack",
+  "titre": "Fahrenheit 451, tapé pour dix cents",
+  "format": "livre en une bouchée",
+  "angle": "l'anecdote de la machine à écrire louée, puis le sens du titre et l'avertissement",
+  "mise": "cadre",
+  "voix": "vivienne",
+  "levier": "chiffre insolite (9 dollars 80) + livre culte",
+  "appel": "partage",
+  "etiquette": "Un classique",
+  "legende": "Un roman sur les livres brûlés, écrit en neuf jours dans la cave d'une bibliothèque. Partage-le à celui qui ne lit plus. #fahrenheit451 #bradbury #livres #litterature",
+  "sources": ["https://fr.wikipedia.org/wiki/Fahrenheit_451", "https://fr.wikipedia.org/wiki/Ray_Bradbury"],
+  "scenes": [
+    {"texte": "Ray Bradbury a écrit un roman sur un monde où les livres sont brûlés, et il l'a tapé dans la cave d'une bibliothèque, pour dix cents la demi-heure.", "gros": "10 cents", "media": {"wiki": "Ray Bradbury", "repli": "old typewriter keys"}},
+    {"texte": "Il n'avait pas d'argent pour louer un bureau, alors il payait une machine à écrire dans le sous-sol de la bibliothèque de l'université de Californie.", "media": {"wiki": "Powell Library UCLA", "repli": "old library basement books"}},
+    {"texte": "Il a terminé son livre en neuf jours, pour un total de 9 dollars et 80 cents de location de machine.", "gros": "9,80 $", "media": {"video": "typing on typewriter close up"}},
+    {"texte": "Le titre, Fahrenheit 451, désigne la température à laquelle, selon lui, le papier s'enflamme : environ 233 degrés Celsius.", "gros": "451 °F", "media": {"video": "paper burning flames close up"}},
+    {"texte": "Son héros est un pompier dont le métier est d'allumer le feu, jusqu'au jour où il se met à lire en cachette.", "media": {"video": "fireman silhouette fire night"}},
+    {"texte": "Le livre sort en 1953, et Bradbury y craignait déjà l'écran qui nous distrait. Partage cette vidéo à quelqu'un qui ne lit plus.", "media": {"video": "person scrolling phone dark room"}}
+  ]
+}

@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-06-3-secondes-15",
+ "compte": "3-secondes",
+ "titre": "La plus ancienne université du monde",
+ "format": "record",
+ "angle": "fondée par une femme en l'an 859, à Fès",
+ "mise": "journal",
+ "voix": "remy",
+ "levier": "record contre-intuitif",
+ "appel": "commente ton chiffre",
+ "etiquette": "Record",
+ "legende": "La plus vieille université du monde a été fondée par une femme, il y a plus de 1100 ans. Devine en quelle année ? #universite #maroc #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Université_Al-Quaraouiyine"
+ ],
+ "scenes": [
+  {
+   "texte": "La plus ancienne université encore en activité a été fondée en l'an 859 par une femme, au coeur de la ville de Fès, au Maroc.",
+   "gros": "859",
+   "media": {
+    "video": "fez morocco medina aerial",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39338981/16741186_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Iliya"
+    }
+   }
+  },
+  {
+   "texte": "Elle s'appelle Al Quaraouiyine, et sa fondatrice, Fatima al-Fihri, venait d'une riche famille de marchands originaire de Kairouan.",
+   "media": {
+    "wiki": "University of al-Qarawiyyin",
+    "repli": "moroccan mosque courtyard tiles",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34527220/14628540_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Earth Photart"
+    }
+   }
+  },
+  {
+   "texte": "Après la mort de son père, elle a utilisé son héritage pour construire une mosquée, qui est devenue peu à peu un lieu d'étude.",
+   "media": {
+    "video": "ancient mosque courtyard morocco",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/19995244/19995244-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Sutha Hasan"
+    }
+   }
+  },
+  {
+   "texte": "On y a enseigné le droit, l'astronomie, la médecine et les mathématiques, et on y a reçu des savants venus de toute l'Europe.",
+   "media": {
+    "video": "old manuscripts books library",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/11384843/11384843-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Sahil Sharma"
+    }
+   }
+  },
+  {
+   "texte": "Elle a été reconnue par le Guinness des records comme la plus ancienne université du monde encore en fonctionnement.",
+   "media": {
+    "video": "students walking university campus",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7683346/7683346-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  },
+  {
+   "texte": "Elle a plus de 1100 ans, alors devine : en quelle année la première université européenne, Bologne, est-elle née ? Écris ton chiffre en commentaire.",
+   "media": {
+    "video": "bologna italy old town",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36718323/15562056_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — HAMAYUN SHABIR"
+    }
+   }
+  }
+ ]
+}

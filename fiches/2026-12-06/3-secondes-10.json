@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-06-3-secondes-10",
+ "compte": "3-secondes",
+ "titre": "Le froid le plus extrême jamais mesuré",
+ "format": "record",
+ "angle": "-89,2 °C en Antarctique, un jour de juillet 1983",
+ "mise": "plein",
+ "voix": "vivienne",
+ "levier": "record extrême",
+ "appel": "aucun",
+ "etiquette": "Record",
+ "legende": "Moins 89,2 degrés, le jour le plus froid jamais mesuré sur Terre. Ton congélateur fait mieux ? #froid #record #antarctique",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Station_Vostok"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 21 juillet 1983, un thermomètre indique moins 89,2 degrés, la température la plus basse jamais mesurée sur la planète.",
+   "gros": "-89,2 °C",
+   "media": {
+    "video": "snow storm antarctica cold",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35532696/15053627_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Ebahir"
+    }
+   }
+  },
+  {
+   "texte": "C'était à la station russe Vostok, en Antarctique, plantée à plus de 3400 mètres d'altitude, au coeur du continent.",
+   "media": {
+    "wiki": "Vostok Station",
+    "repli": "antarctic research station",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/40064709/17101952_1440_1920_50fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Onur Kaya"
+    }
+   }
+  },
+  {
+   "texte": "À cette température, l'air est si sec et si froid que respirer brûle les poumons, et que le métal se fissure.",
+   "media": {
+    "video": "frost ice crystals close up",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6501454/6501454-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 21,
+     "credit": "Pexels — Nadezhda Moryak"
+    }
+   }
+  },
+  {
+   "texte": "Votre congélateur, lui, descend à moins 18 degrés, il est donc bien moins glacial que ce jour d'hiver polaire.",
+   "media": {
+    "video": "freezer ice cubes",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8676987/8676987-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Timur Weber"
+    }
+   }
+  },
+  {
+   "texte": "Les satellites ont depuis mesuré des températures encore plus basses sur les crêtes de l'Antarctique, mais ce n'est pas la même méthode.",
+   "media": {
+    "video": "satellite earth orbit view",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/20349219/20349219-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Iceberg San"
+    }
+   }
+  },
+  {
+   "texte": "Pendant l'hiver, les équipes de Vostok restent coupées du monde pendant des mois, sans aucun avion pour venir les chercher.",
+   "media": {
+    "video": "polar night aurora snow",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/40449011/17284648_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Muhammad Junaid"
+    }
+   }
+  }
+ ]
+}

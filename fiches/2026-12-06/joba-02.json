@@ -1,0 +1,96 @@
+{
+ "id": "2026-12-06-joba-02",
+ "compte": "joba",
+ "titre": "Ronald Wayne, le cofondateur d'Apple à 800 dollars",
+ "format": "regret célèbre",
+ "angle": "le troisième fondateur d'Apple qui vend sa part de 10 % douze jours après",
+ "mise": "journal",
+ "voix": "vivienne",
+ "levier": "cold open prix dérisoire + regret",
+ "appel": "aucun",
+ "etiquette": "Occasion ratée",
+ "legende": "Il a vendu 10 % d'Apple pour 800 dollars, douze jours après la création. Voici pourquoi. #apple #ronaldwayne #business #argent",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Ronald_Wayne",
+  "https://fr.wikipedia.org/wiki/Apple"
+ ],
+ "scenes": [
+  {
+   "texte": "En 1976, un homme de 41 ans a vendu sa part de 10 % d'Apple pour 800 dollars, douze jours seulement après avoir signé le contrat.",
+   "gros": "800 $",
+   "media": {
+    "wiki": "Ronald Wayne",
+    "repli": "old garage workshop computer",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34205839/14497454_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — İlyas İsiner"
+    }
+   }
+  },
+  {
+   "texte": "Il s'appelle Ronald Wayne, il travaillait avec Steve Jobs et Steve Wozniak chez Atari, et c'est lui qui a dessiné le tout premier logo d'Apple.",
+   "media": {
+    "wiki": "Steve Jobs",
+    "repli": "vintage computer circuit board",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/6755168/6755168-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 24,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   }
+  },
+  {
+   "texte": "Le 1er avril 1976, il est le troisième cofondateur, mais il a peur de perdre sa maison si l'entreprise fait faillite.",
+   "gros": "1er avril 1976",
+   "media": {
+    "wiki": "Steve Wozniak",
+    "repli": "old garage workshop",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39661543/16907535_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — kevin yung"
+    }
+   }
+  },
+  {
+   "texte": "Il retire donc son nom pour 800 dollars, puis il touche 1 500 dollars de plus pour renoncer à toute réclamation future.",
+   "media": {
+    "video": "signing contract pen close up",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7579664/7579664-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   }
+  },
+  {
+   "texte": "Sa part vaudrait aujourd'hui des centaines de milliards de dollars, mais il affirme avoir pris la meilleure décision avec ce qu'il savait alors.",
+   "media": {
+    "video": "apple store night glass",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5834618/5834618-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Tim  Samuel"
+    }
+   }
+  },
+  {
+   "texte": "Le risque, ce n'est pas seulement de perdre : c'est aussi parfois de partir trop tôt, sans jamais savoir ce qui venait ensuite.",
+   "media": {
+    "video": "man walking away empty road",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/32667247/13927716_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — GEN BEJA"
+    }
+   }
+  }
+ ]
+}

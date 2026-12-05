@@ -1,0 +1,58 @@
+{
+ "id": "2026-12-06-tazilo-08",
+ "compte": "tazilo",
+ "titre": "Miracle on the Hudson",
+ "format": "survival story",
+ "angle": "cold open on the engines dying at 2,800 feet",
+ "mise": "plein",
+ "voix": "ava",
+ "levier": "cold open survie",
+ "appel": "commente ton chiffre",
+ "etiquette": "Flight 1549",
+ "legende": "155 people survived a plane landing on a river in winter. How long do you think it took? Your number in the comments. #history #aviation #hero",
+ "sources": [
+  "https://en.wikipedia.org/wiki/US_Airways_Flight_1549"
+ ],
+ "scenes": [
+  {
+   "texte": "On January 15, 2009, about two minutes after takeoff from New York, both engines of an airliner went silent, and the plane was only 2,800 feet above the city.",
+   "media": {
+    "wiki": "US Airways Flight 1549",
+    "repli": "airplane over new york city sky"
+   },
+   "gros": "2,800 ft"
+  },
+  {
+   "texte": "Birds had flown into both engines, and Captain Chesley Sullenberger, called Sully, calmly told the control tower that he was going to land on the Hudson River.",
+   "media": {
+    "wiki": "Chesley Sullenberger",
+    "repli": "airplane cockpit pilot"
+   }
+  },
+  {
+   "texte": "There were 155 people on board, and the temperature of the water was just above freezing, so one mistake would have been the end of everyone.",
+   "media": {
+    "video": "hudson river new york winter"
+   }
+  },
+  {
+   "texte": "Sully glided the plane down and set it on the water, and his words to the passengers were just three, brace for impact.",
+   "media": {
+    "video": "airplane landing water",
+    "i": 1
+   }
+  },
+  {
+   "texte": "Ferry boats were there within minutes, passengers stood on the wings in the freezing air, and every single person was rescued.",
+   "media": {
+    "video": "ferry boat rescue river"
+   }
+  },
+  {
+   "texte": "From the first bird strike to the landing, it took only about three minutes. How long would you have needed to keep calm? Tell us in the comments.",
+   "media": {
+    "video": "stopwatch clock close up"
+   }
+  }
+ ]
+}

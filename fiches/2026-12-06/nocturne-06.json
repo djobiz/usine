@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-06-nocturne-06",
+ "compte": "nocturne",
+ "titre": "La méduse qui peut rajeunir",
+ "format": "vivant immortel",
+ "angle": "question sur l'immortalité, cold open sur le retour en enfance",
+ "mise": "journal",
+ "voix": "remy",
+ "levier": "question immortalité",
+ "appel": "commente ton chiffre",
+ "etiquette": "Vivant",
+ "legende": "Une méduse minuscule peut revenir à l'état de bébé et recommencer sa vie. À quel âge voudrais-tu revenir, toi ? #meduse #immortel #science",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Turritopsis_dohrnii"
+ ],
+ "scenes": [
+  {
+   "texte": "Il existe une méduse capable de redevenir un bébé après avoir atteint l'âge adulte, et de recommencer sa vie.",
+   "media": {
+    "video": "jellyfish glowing underwater",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/13320123/13320123-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 60,
+     "credit": "Pexels — Boyan Minchev"
+    }
+   }
+  },
+  {
+   "texte": "Elle s'appelle Turritopsis dohrnii, elle mesure à peine quatre millimètres, et on la trouve dans toutes les mers du globe.",
+   "media": {
+    "wiki": "Turritopsis dohrnii",
+    "repli": "tiny jellyfish macro",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/38049056/16150830_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Ronewa  Masindi"
+    }
+   }
+  },
+  {
+   "texte": "Quand elle est blessée, affamée ou vieille, ses cellules se transforment, et elle redevient un polype fixé au fond de l'eau.",
+   "media": {
+    "video": "sea floor polyp coral close up",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34227119/14505679_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — JUN HO LEE"
+    }
+   }
+  },
+  {
+   "texte": "Les chercheurs ont décrit ce retour en arrière dans les années 1990, après l'avoir observé en laboratoire en Italie.",
+   "media": {
+    "video": "marine biology laboratory microscope",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8852658/8852658-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Mikhail Nilov"
+    }
+   }
+  },
+  {
+   "texte": "On dit qu'elle est biologiquement immortelle, mais dans la nature, la plupart se font manger bien avant.",
+   "media": {
+    "video": "fish eating jellyfish ocean",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/28635601/12436947_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Alvin David"
+    }
+   }
+  },
+  {
+   "texte": "Si tu pouvais revenir à un âge de ta vie, tu choisirais lequel ? Écris ton chiffre en commentaire.",
+   "media": {
+    "video": "old photographs childhood nostalgia",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34393393/14569977_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — fish socks"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-06-snack-13",
+  "compte": "snack",
+  "titre": "Phileas Fogg gagne un jour sans le savoir",
+  "format": "livre en une bouchée",
+  "angle": "la chute du Tour du monde en 80 jours racontée en suspense",
+  "mise": "plein",
+  "voix": "remy",
+  "levier": "cold open pari perdu + twist",
+  "appel": "abonne-toi",
+  "etiquette": "Un classique",
+  "legende": "Il croit avoir perdu son pari de 20 000 livres, et pourtant il a gagné un jour. Le twist de Jules Verne. Abonne-toi ! #julesverne #litterature #80jours #classique",
+  "sources": ["https://fr.wikipedia.org/wiki/Le_Tour_du_monde_en_quatre-vingts_jours", "https://fr.wikipedia.org/wiki/Jules_Verne"],
+  "scenes": [
+    {"texte": "Phileas Fogg croit avoir perdu son pari de 20 000 livres, à cause de cinq minutes de retard sur ses 80 jours de voyage.", "gros": "20 000 livres", "media": {"video": "london old street evening fog"}},
+    {"texte": "C'est le héros de Jules Verne, qui a publié en 1872 Le Tour du monde en quatre-vingts jours en feuilleton dans le journal Le Temps.", "media": {"wiki": "Jules Verne", "repli": "old book pages candle"}},
+    {"texte": "Fogg avait parié avec ses amis du Reform Club de Londres qu'il ferait le tour de la Terre, en train, en bateau et même à dos d'éléphant.", "media": {"wiki": "Reform Club London", "repli": "old steam train station"}},
+    {"texte": "Il rentre à Londres persuadé d'avoir un jour de retard, et il se croit ruiné, alors que tout le monde l'attend au club.", "media": {"video": "steam train arriving station"}},
+    {"texte": "Mais son domestique découvre qu'en voyageant vers l'est, il avait gagné un jour entier, à cause du décalage des fuseaux horaires.", "media": {"video": "world map globe spinning"}},
+    {"texte": "Verne a imaginé ce détail douze ans avant que les fuseaux horaires soient adoptés partout, en 1884, alors abonne-toi pour une bouchée de culture par jour.", "media": {"video": "clock ticking close up"}}
+  ]
+}

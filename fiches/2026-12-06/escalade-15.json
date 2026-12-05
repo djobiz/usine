@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-06-escalade-15",
+ "compte": "escalade",
+ "titre": "Ce qui se passe en CasaGiga reste en CasaGiga",
+ "format": "grossier jeune",
+ "angle": "humour jeune, le gros mot assumé",
+ "mise": "plein",
+ "voix": "vivienne",
+ "levier": "grossier jeune slogan",
+ "appel": "partage",
+ "etiquette": "Les règles",
+ "legende": "Ce qui se passe en CasaGiga reste en CasaGiga. Partage à la bande qui sait pourquoi. #casagiga #potes #maisonagroupe",
+ "sources": [
+  "https://casagiga.com"
+ ],
+ "scenes": [
+  {
+   "texte": "Ce qui se passe en CasaGiga reste en CasaGiga, et c'est une règle que personne n'a jamais osé briser.",
+   "media": {
+    "video": "friends party dancing night",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38859737/16518858_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 31,
+     "credit": "Pexels — Guto Macedo"
+    }
+   },
+   "gros": "RÈGLE 1"
+  },
+  {
+   "texte": "Une CasaGiga, c'est une grande maison louée en entier, à plusieurs, et la règle numéro deux, c'est que le premier endormi se fait dessiner dessus.",
+   "media": {
+    "casagiga": 24,
+    "i": 1,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p24_d679a3a11b06eda5.jpg",
+     "type": "image",
+     "credit": "CasaGiga 24"
+    }
+   }
+  },
+  {
+   "texte": "La règle numéro trois, c'est que celui qui a oublié les courses fait la vaisselle, et il peut dire merde, ça ne change rien.",
+   "media": {
+    "video": "friends dinner table",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5842483/5842483-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — olia danilevich"
+    }
+   }
+  },
+  {
+   "texte": "Cette maison avec piscine, dans le Gard, accueille quatorze personnes, à partir de 46 euros par personne et par nuit.",
+   "media": {
+    "casagiga": 24,
+    "i": 6,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p24_5bfa72cf9f52353e.jpg",
+     "type": "image",
+     "credit": "CasaGiga 24"
+    }
+   },
+   "gros": "46 €"
+  },
+  {
+   "texte": "Le jour, on joue au ping-pong ou au foot dans le jardin, et le soir, on fait le barbecue en maillot de bain.",
+   "media": {
+    "video": "table tennis friends",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7648848/7648848-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Artem Podrez"
+    }
+   }
+  },
+  {
+   "texte": "Partage cette vidéo à la bande qui sait très bien de quoi on parle, et qui reconnaîtra les règles.",
+   "media": {
+    "casagiga": 24,
+    "i": 12,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p24_cbb8f553e70784d6.jpg",
+     "type": "image",
+     "credit": "CasaGiga 24"
+    }
+   }
+  }
+ ]
+}

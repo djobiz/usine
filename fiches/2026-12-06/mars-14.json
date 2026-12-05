@@ -1,0 +1,97 @@
+{
+ "id": "2026-12-06-mars-14",
+ "compte": "mars",
+ "titre": "Chowchilla, le car scolaire enterré",
+ "format": "affaire racontée",
+ "angle": "cold open sur les enfants qui s'évadent d'un camion enterré",
+ "mise": "plein",
+ "voix": "remy",
+ "levier": "cold open survie",
+ "appel": "aucun",
+ "etiquette": "Affaire vraie",
+ "legende": "Vingt-six enfants et un chauffeur, enterrés vivants dans une carrière, et tous sont sortis seuls. Qu'est-ce qui vous marque le plus ? #affairevraie #faitdivers #courage",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Enl%C3%A8vement_de_Chowchilla"
+ ],
+ "scenes": [
+  {
+   "texte": "Au bout d'environ seize heures sous terre, vingt-six enfants et leur chauffeur parviennent à soulever une plaque de métal, et sortent tous seuls.",
+   "gros": "26",
+   "media": {
+    "wiki": "Chowchilla kidnapping",
+    "repli": "california school bus road",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/41368156/17739847_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — JaredShots"
+    }
+   }
+  },
+  {
+   "texte": "Tout a commencé le 15 juillet 1976, à Chowchilla, en Californie, quand trois hommes masqués ont arrêté un car scolaire sur une petite route.",
+   "media": {
+    "video": "school bus road rural",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38750745/16463219_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Pritam Chhetri"
+    }
+   }
+  },
+  {
+   "texte": "Les ravisseurs ont déplacé les enfants dans deux camionnettes, puis les ont fait descendre dans une remorque enterrée dans une carrière.",
+   "media": {
+    "video": "quarry dirt trailer",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/28894824/12507360_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Prince Enos"
+    }
+   }
+  },
+  {
+   "texte": "Là, il faisait chaud et il y avait peu d'air, mais le chauffeur, Ed Ray, a empilé des matelas pour atteindre le toit.",
+   "media": {
+    "video": "mattress stack dark",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6961608/6961608-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — ArtHouse Studio"
+    }
+   }
+  },
+  {
+   "texte": "Les trois hommes, issus de familles aisées, voulaient réclamer cinq millions de dollars de rançon, mais ils se sont endormis avant de téléphoner.",
+   "media": {
+    "video": "old telephone booth",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/16657013/16657013-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Erik Mclean"
+    }
+   }
+  },
+  {
+   "texte": "Ils ont été arrêtés quelques mois plus tard, et condamnés à la prison à perpétuité, avant d'être libérés plus tard. Quel détail vous frappe le plus ?",
+   "media": {
+    "video": "courtroom gavel",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5637306/5637306-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Sora Shimazaki"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,98 @@
+{
+ "id": "2026-12-06-heritier-04",
+ "compte": "heritier",
+ "titre": "Lindbergh, trente-trois heures au-dessus de l'Atlantique",
+ "format": "jour de gloire",
+ "angle": "cold open sur l'atterrissage au Bourget",
+ "mise": "journal",
+ "voix": "vivienne",
+ "levier": "cold open exploit",
+ "appel": "abonne-toi",
+ "etiquette": "Le jour de gloire",
+ "legende": "Un jeune pilote seul, sans radio, sans sommeil, et la foule du Bourget qui l'attend. Abonnez-vous pour d'autres grands jours. #lindbergh #aviation #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Charles_Lindbergh"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 21 mai 1927 à 22 heures, un petit avion atterrit au Bourget, et une foule immense se jette sur la piste pour toucher le pilote.",
+   "gros": "1927",
+   "media": {
+    "wiki": "Spirit of St. Louis",
+    "repli": "vintage propeller plane",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/29386241/12657940_1080_1920_32fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — JA"
+    }
+   }
+  },
+  {
+   "texte": "Cet homme s'appelle Charles Lindbergh, il a 25 ans, et il vient de traverser l'Atlantique en solitaire, de New York à Paris.",
+   "media": {
+    "wiki": "Charles Lindbergh",
+    "repli": "1920s pilot goggles",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/20441126/20441126-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Israyosoy S."
+    }
+   }
+  },
+  {
+   "texte": "Il a volé pendant 33 heures et demie, sans radio, presque sans dormir, en s'aidant seulement d'un compas et de ses calculs.",
+   "gros": "33 h",
+   "media": {
+    "video": "airplane cockpit clouds",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38303725/16264434_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Mst Haspia  Akter"
+    }
+   }
+  },
+  {
+   "texte": "Son avion, le Spirit of St. Louis, avait un seul moteur, et un réservoir si gros qu'il ne voyait pas devant lui.",
+   "media": {
+    "video": "vintage propeller plane",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34613493/14669182_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 59,
+     "credit": "Pexels — Muddasir  Mahmood"
+    }
+   }
+  },
+  {
+   "texte": "Il est parti pour gagner le prix Orteig, 25 000 dollars, offert à celui qui relierait New York à Paris sans escale.",
+   "media": {
+    "video": "ocean waves aerial",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36159020/15334215_720_1312_24fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — sevda yıldız"
+    }
+   }
+  },
+  {
+   "texte": "Du jour au lendemain, il devient l'homme le plus célèbre du monde. Et vous, auriez-vous osé monter dans cet avion ?",
+   "media": {
+    "video": "crowd celebrating vintage",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/27822957/12234519_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 27,
+     "credit": "Pexels — Jose Cruz"
+    }
+   }
+  }
+ ]
+}

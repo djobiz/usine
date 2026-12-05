@@ -1,0 +1,95 @@
+{
+ "id": "2026-12-06-joba-15",
+ "compte": "joba",
+ "titre": "LTCM, deux prix Nobel et 4,6 milliards perdus",
+ "format": "affaire racontée",
+ "angle": "les génies de la finance sauvés in extremis par 14 banques ; le risque ignoré",
+ "mise": "plein",
+ "voix": "remy",
+ "levier": "cold open sauvetage de crise + prix Nobel",
+ "appel": "tague un ami",
+ "etiquette": "Affaire d'argent",
+ "legende": "Deux prix Nobel d'économie, un fonds géant, et 14 banques réunies d'urgence pour éviter la catastrophe. Tague celui qui croit que la bourse, c'est des maths. #ltcm #finance #bourse #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Long-Term_Capital_Management"
+ ],
+ "scenes": [
+  {
+   "texte": "En septembre 1998, la Réserve fédérale de New York a dû réunir 14 banques dans une salle pour sauver un fonds de Wall Street.",
+   "gros": "14 banques",
+   "media": {
+    "video": "new york financial district skyscrapers",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5828440/5828440-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Charles Parker"
+    }
+   }
+  },
+  {
+   "texte": "Ce fonds s'appelait Long-Term Capital Management, et il comptait dans son équipe deux prix Nobel d'économie, Myron Scholes et Robert Merton.",
+   "media": {
+    "wiki": "Long-Term Capital Management",
+    "repli": "economists blackboard formulas",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/6219899/6219899-hd_720_1366_30fps.mp4",
+     "type": "video",
+     "vdur": 26,
+     "credit": "Pexels — Monstera Production"
+    }
+   }
+  },
+  {
+   "texte": "Il empruntait des sommes énormes, environ 25 fois son capital, pour parier sur des écarts minuscules entre des obligations.",
+   "gros": "25 fois",
+   "media": {
+    "video": "financial charts screens trading",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38870320/16524140_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Jakub Zerdzicki"
+    }
+   }
+  },
+  {
+   "texte": "Quand la Russie a cessé de rembourser sa dette en août 1998, ses paris se sont retournés, et il a perdu 4,6 milliards de dollars en quelques mois.",
+   "gros": "4,6 milliards $",
+   "media": {
+    "wiki": "1998 Russian financial crisis",
+    "repli": "moscow red square winter",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/10942670/10942670-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Arseniy Kulik"
+    }
+   }
+  },
+  {
+   "texte": "La Fed a craint que la chute entraîne tout le système financier avec elle, et les banques ont mis 3,6 milliards de dollars pour le sauver.",
+   "media": {
+    "video": "bank vault door closing",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5801269/5801269-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Même les plus brillants peuvent se tromper sur un risque. Tague un ami qui croit que la bourse, c'est seulement des maths.",
+   "media": {
+    "video": "friends laughing coffee table",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/3694908/3694908-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 28,
+     "credit": "Pexels — RingTheBell.com Task Manager"
+    }
+   }
+  }
+ ]
+}

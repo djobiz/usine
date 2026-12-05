@@ -1,0 +1,95 @@
+{
+ "id": "2026-12-06-joba-09",
+ "compte": "joba",
+ "titre": "Le premier distributeur de billets, dans un bain",
+ "format": "invention qui a changé l'argent",
+ "angle": "l'idée venue dans le bain, le premier client, le code à 4 chiffres de l'épouse",
+ "mise": "cadre",
+ "voix": "remy",
+ "levier": "anecdote insolite + invention du quotidien",
+ "appel": "abonne-toi",
+ "etiquette": "Invention",
+ "legende": "L'idée du distributeur de billets est venue dans un bain, et le code à 4 chiffres, de sa femme. Abonne-toi pour d'autres histoires d'argent. #argent #invention #banque #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Distributeur_automatique_de_billets",
+  "https://fr.wikipedia.org/wiki/John_Shepherd-Barron"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 27 juin 1967, à Enfield, au nord de Londres, le premier distributeur de billets de l'histoire a craché ses premières livres.",
+   "gros": "27 juin 1967",
+   "media": {
+    "wiki": "Automated teller machine",
+    "repli": "atm machine cash street",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/5975280/5975280-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Ono  Kosuki"
+    }
+   }
+  },
+  {
+   "texte": "L'idée est venue à John Shepherd-Barron dans son bain, parce qu'il avait raté l'ouverture de sa banque un samedi et qu'il voulait retirer de l'argent.",
+   "media": {
+    "wiki": "John Shepherd-Barron",
+    "repli": "old bathtub vintage bathroom",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8086152/8086152-hd_720_1366_24fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Yaroslav Shuraev"
+    }
+   }
+  },
+  {
+   "texte": "Il s'est inspiré d'un distributeur de chocolat, et il a imaginé une machine qui donnerait des billets en échange d'un chèque spécial.",
+   "media": {
+    "video": "vending machine chocolate",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/4834845/4834845-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 39,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Le premier client était l'acteur Reg Varney, avec un plafond de 10 livres, et le code est passé de 6 à 4 chiffres, parce que son épouse n'arrivait pas à en retenir plus.",
+   "gros": "4 chiffres",
+   "media": {
+    "video": "typing pin code atm keypad",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8551021/8551021-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Liliana Drew"
+    }
+   }
+  },
+  {
+   "texte": "Aujourd'hui, il y a plusieurs millions de distributeurs dans le monde, et on en croise un à chaque coin de rue.",
+   "media": {
+    "video": "atm night city street",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/27844618/12240584_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Nam Phong Bùi"
+    }
+   }
+  },
+  {
+   "texte": "Abonne-toi pour d'autres histoires où une idée toute simple a changé nos habitudes avec l'argent.",
+   "media": {
+    "video": "hand withdrawing cash atm",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6282193/6282193-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Monstera Production"
+    }
+   }
+  }
+ ]
+}

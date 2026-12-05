@@ -1,0 +1,97 @@
+{
+ "id": "2026-12-06-mars-03",
+ "compte": "mars",
+ "titre": "Le colonel Blood vole les joyaux de la Couronne",
+ "format": "affaire racontée",
+ "angle": "cold open sur le marteau qui aplatit la couronne sous le manteau",
+ "mise": "journal",
+ "voix": "remy",
+ "levier": "cold open casse historique",
+ "appel": "abonne-toi",
+ "etiquette": "Affaire vraie",
+ "legende": "En 1671, un voleur a failli emporter les joyaux de la Couronne anglaise, puis le roi lui a pardonné. Abonnez-vous pour d'autres affaires. #histoirevraie #casse #londres",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Thomas_Blood"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 9 mai 1671, dans la Tour de Londres, un homme déguisé en pasteur écrase la couronne royale à coups de maillet pour la cacher sous son manteau.",
+   "gros": "1671",
+   "media": {
+    "wiki": "Tower of London",
+    "repli": "tower of london old",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/35585147/15079043_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Tatianaa Co"
+    }
+   }
+  },
+  {
+   "texte": "Il s'appelle Thomas Blood, il est irlandais, et c'est un ancien officier qui a déjà tenté d'enlever le duc d'Ormonde.",
+   "media": {
+    "wiki": "Thomas Blood",
+    "repli": "17th century man portrait",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/6842251/6842251-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 54,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Pendant des semaines, il s'est lié d'amitié avec le gardien des joyaux, Talbot Edwards, qui lui a même proposé d'épouser sa fille.",
+   "media": {
+    "video": "old candle castle corridor",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/37617037/15943698_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — HÜSEYİN AVCI"
+    }
+   }
+  },
+  {
+   "texte": "Le jour du vol, ses complices et lui assomment le vieux gardien, mais le fils de celui-ci revient de campagne au pire moment.",
+   "media": {
+    "video": "castle stone corridor",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36757424/15577977_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Yousaf Abbasi"
+    }
+   }
+  },
+  {
+   "texte": "Les voleurs s'enfuient en courant, mais ils sont rattrapés avant d'avoir atteint la porte, avec la couronne et le globe dans les mains.",
+   "media": {
+    "video": "castle gate guards",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/37471588/15872047_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Na"
+    }
+   }
+  },
+  {
+   "texte": "Au lieu de le pendre, le roi Charles II reçoit Blood, et le gracie, et lui donne même des terres en Irlande. Vous comprenez pourquoi ?",
+   "media": {
+    "wiki": "Charles II of England",
+    "repli": "king portrait 1600s",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/30263143/12973873_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 28,
+     "credit": "Pexels — Bharath Kumar  Venkatesh"
+    }
+   }
+  }
+ ]
+}

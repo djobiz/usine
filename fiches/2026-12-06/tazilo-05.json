@@ -1,0 +1,57 @@
+{
+ "id": "2026-12-06-tazilo-05",
+ "compte": "tazilo",
+ "titre": "Galloping Gertie",
+ "format": "engineering disaster",
+ "angle": "cold open on the bridge twisting in the wind",
+ "mise": "plein",
+ "voix": "andrew",
+ "levier": "cold open catastrophe",
+ "appel": "aucun",
+ "etiquette": "Caught on film",
+ "legende": "A brand new bridge danced in the wind for hours before it fell, and a man filmed all of it. #history #engineering #bridge",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Tacoma_Narrows_Bridge_(1940)"
+ ],
+ "scenes": [
+  {
+   "texte": "On November 7, 1940, a steel bridge in Washington State started twisting like a ribbon in a moderate wind, and a few hours later it fell into the water.",
+   "media": {
+    "wiki": "Tacoma Narrows Bridge (1940)",
+    "repli": "suspension bridge wind storm"
+   },
+   "gros": "1940"
+  },
+  {
+   "texte": "The Tacoma Narrows Bridge had opened only four months earlier, and drivers called it Galloping Gertie because the deck rolled up and down like a wave.",
+   "media": {
+    "video": "suspension bridge cars driving"
+   }
+  },
+  {
+   "texte": "Engineers had made it narrow and slim to save money, and nobody had really tested how such a light deck would behave in the wind.",
+   "media": {
+    "video": "bridge construction steel workers"
+   }
+  },
+  {
+   "texte": "That morning the wind reached about 40 miles an hour, and the deck began to twist so hard that one side rose twenty-eight feet above the other.",
+   "media": {
+    "video": "strong wind bridge sway",
+    "i": 1
+   }
+  },
+  {
+   "texte": "A professor named Frederick Farquharson was filming, and his footage of the collapse is still shown to every young engineer today.",
+   "media": {
+    "video": "old film camera vintage"
+   }
+  },
+  {
+   "texte": "The only victim was a dog left in a car, and the disaster changed the way every long bridge in the world is designed.",
+   "media": {
+    "video": "modern bridge sunset"
+   }
+  }
+ ]
+}

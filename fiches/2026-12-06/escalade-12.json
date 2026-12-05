@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-06-escalade-12",
+ "compte": "escalade",
+ "titre": "L'enterrement de vie de garçon qui ne finit pas à l'hôtel",
+ "format": "grossier jeune EVG",
+ "angle": "argot et gros mot assumé, la maison en preuve",
+ "mise": "plein",
+ "voix": "remy",
+ "levier": "grossier EVG",
+ "appel": "aucun",
+ "etiquette": "EVG",
+ "legende": "Un EVG dans un hôtel, c'est la meilleure façon de se faire virer à minuit. Une CasaGiga, c'est mieux. #casagiga #evg #potes",
+ "sources": [
+  "https://casagiga.com"
+ ],
+ "scenes": [
+  {
+   "texte": "Un enterrement de vie de garçon à l'hôtel, c'est le plus sûr moyen de se faire virer à minuit, parce que le gérant en a plein le cul.",
+   "media": {
+    "video": "friends party dancing night",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8688882/8688882-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — ANTONI SHKRABA production"
+    }
+   },
+   "gros": "EVG"
+  },
+  {
+   "texte": "En CasaGiga, une grande maison louée en entier, à plusieurs, personne ne vient frapper à la porte pour demander de baisser le son.",
+   "media": {
+    "video": "toast champagne friends",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6396009/6396009-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 28,
+     "credit": "Pexels — Pavel Danilyuk"
+    }
+   }
+  },
+  {
+   "texte": "Voilà une vraie maison avec piscine pour vingt personnes en Dordogne, dès 43 euros par personne et par nuit.",
+   "media": {
+    "casagiga": 2957,
+    "i": 1,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/2474/photo-02.webp",
+     "type": "image",
+     "credit": "CasaGiga 2957"
+    }
+   },
+   "gros": "43 €"
+  },
+  {
+   "texte": "On fait le barbecue, on finit tous à l'eau, et le futur marié se retrouve dans la piscine avec son costume.",
+   "media": {
+    "video": "pool party",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7293547/7293547-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Kindel Media"
+    }
+   }
+  },
+  {
+   "texte": "Ce qui se passe en CasaGiga reste en CasaGiga, et c'est exactement pour ça que les potes adorent ça.",
+   "media": {
+    "casagiga": 2957,
+    "i": 5,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/2474/photo-06.webp",
+     "type": "image",
+     "credit": "CasaGiga 2957"
+    }
+   }
+  },
+  {
+   "texte": "Les photos de l'annonce montrent le jardin, les chambres et le salon, assez grands pour accueillir toute la bande.",
+   "media": {
+    "casagiga": 2957,
+    "i": 7,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/2474/photo-08.webp",
+     "type": "image",
+     "credit": "CasaGiga 2957"
+    }
+   }
+  }
+ ]
+}

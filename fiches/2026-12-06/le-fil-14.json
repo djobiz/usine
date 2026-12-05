@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-06-le-fil-14",
+ "compte": "le-fil",
+ "titre": "The day 76 beavers were dropped by parachute",
+ "format": "history oddity",
+ "angle": "an Idaho rescue from 1948",
+ "mise": "journal",
+ "voix": "andrew",
+ "levier": "cold open oddity",
+ "appel": "tague un ami",
+ "etiquette": "News",
+ "legende": "In 1948, 76 beavers were parachuted into a hard-to-reach region of Idaho, and it worked. #beavers #history #nature",
+ "sources": [
+  "https://news.google.com/",
+  "https://en.wikipedia.org/wiki/North_American_beaver"
+ ],
+ "scenes": [
+  {
+   "texte": "In 1948, Americans dropped 76 beavers by parachute into a remote part of Idaho, Science et Vie wrote on December 5.",
+   "media": {
+    "video": "beaver swimming river",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/32267727/13762159_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Physical  Pixel"
+    }
+   },
+   "gros": "76 beavers"
+  },
+  {
+   "texte": "The beavers traveled in wooden crates, and small parachutes brought each box gently to the ground.",
+   "media": {
+    "video": "parachute box sky",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/32187305/13726002_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Muhammed siyad"
+    }
+   }
+  },
+  {
+   "texte": "The goal was to put them where their dams could hold water and help the land recover.",
+   "media": {
+    "photo": "beaver dam river",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/8525759/pexels-photo-8525759.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Tom Fisk"
+    }
+   }
+  },
+  {
+   "texte": "When teams came back the following year, they could see what the animals had built.",
+   "media": {
+    "video": "forest river wildlife",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35374921/14988458_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Engin Bolat"
+    }
+   }
+  },
+  {
+   "texte": "Beavers have orange teeth that never stop growing, so they have to keep chewing wood to keep them short.",
+   "media": {
+    "wiki": "North American beaver",
+    "repli": "beaver gnawing tree",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/40581234/17341474_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Richard Lathrop"
+    }
+   }
+  },
+  {
+   "texte": "Tag a friend who loves animal stories, and ask them to guess how this ended.",
+   "media": {
+    "video": "friends laughing",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8515094/8515094-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Yaroslav Shuraev"
+    }
+   }
+  }
+ ]
+}

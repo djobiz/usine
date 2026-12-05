@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-06-snack-11",
+  "compte": "snack",
+  "titre": "Rawls et le voile d'ignorance",
+  "format": "expérience de pensée",
+  "angle": "choisir les règles d'une société sans savoir quelle place on y aura",
+  "mise": "journal",
+  "voix": "remy",
+  "levier": "jeu de pensée + question",
+  "appel": "commente ton chiffre",
+  "etiquette": "Expérience de pensée",
+  "legende": "Choisir les règles d'un pays sans savoir si tu seras riche ou pauvre : tu garderais quelle règle ? Dis-le en commentaire. #rawls #justice #philosophie #experience",
+  "sources": ["https://fr.wikipedia.org/wiki/John_Rawls", "https://fr.wikipedia.org/wiki/Voile_d'ignorance"],
+  "scenes": [
+    {"texte": "Imagine que tu dois choisir les règles d'une société entière sans savoir si tu y seras riche, pauvre, malade ou en pleine forme.", "media": {"video": "city crowd people walking diverse"}},
+    {"texte": "C'est l'expérience que propose le philosophe américain John Rawls dans son livre Théorie de la justice, publié en 1971.", "gros": "1971", "media": {"wiki": "John Rawls", "repli": "old book pages candle"}},
+    {"texte": "Il l'appelle le voile d'ignorance : tu choisis les lois, mais tu ignores totalement la place qui sera la tienne ensuite.", "gros": "Le voile d'ignorance", "media": {"video": "white veil curtain wind"}},
+    {"texte": "Rawls pense que, dans cette situation, tout le monde choisirait des règles qui protègent les plus fragiles, par simple prudence.", "media": {"video": "hands helping elderly person street"}},
+    {"texte": "Car si tu peux naître en bas de l'échelle, tu veux que le bas de l'échelle soit supportable, et c'est tout le raisonnement.", "media": {"video": "ladder sky climbing"}},
+    {"texte": "Dis-moi en commentaire : avec le voile d'ignorance, quelle règle tu garderais absolument pour que la société soit juste ?", "media": {"video": "person writing notebook thinking"}}
+  ]
+}

@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-06-absurdistan-13",
+ "compte": "absurdistan",
+ "titre": "1948 : 76 castors parachutés dans l'Idaho",
+ "format": "histoire insolite",
+ "angle": "un sauvetage par les airs",
+ "mise": "plein",
+ "voix": "vivienne",
+ "levier": "cold open insolite",
+ "appel": "partage",
+ "etiquette": "Actu",
+ "legende": "En 1948, 76 castors ont été parachutés dans une région inaccessible, et ça a marché. #castor #histoire #insolite",
+ "sources": [
+  "https://news.google.com/",
+  "https://fr.wikipedia.org/wiki/Castor_d%27Am%C3%A9rique_du_Nord"
+ ],
+ "scenes": [
+  {
+   "texte": "En 1948, les Américains ont parachuté 76 castors dans une région isolée de l'Idaho, d'après Science et Vie, ce samedi 5 décembre.",
+   "media": {
+    "video": "beaver swimming river",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/15687208/15687208-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Gabriele Brancati"
+    }
+   },
+   "gros": "76 castors"
+  },
+  {
+   "texte": "Ces castors voyageaient dans des caisses en bois, déposées en douceur au sol par de petits parachutes.",
+   "media": {
+    "video": "parachute box sky",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36092472/15306667_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — khusnul huda"
+    }
+   }
+  },
+  {
+   "texte": "Le but était de les installer là où ils pouvaient réparer la nature : un castor construit des barrages qui retiennent l'eau.",
+   "media": {
+    "photo": "beaver dam river",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/8453774/pexels-photo-8453774.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Tom Fisk"
+    }
+   }
+  },
+  {
+   "texte": "À leur retour, l'année suivante, les équipes ont pu constater le résultat de cette opération pas comme les autres.",
+   "media": {
+    "video": "forest river wildlife",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38793514/16486318_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — 高 长华"
+    }
+   }
+  },
+  {
+   "texte": "Un castor adulte peut abattre un petit arbre en une nuit avec ses dents orange, qui ne cessent jamais de pousser.",
+   "media": {
+    "wiki": "Beaver",
+    "repli": "beaver gnawing tree",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/15689507/15689507-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 32,
+     "credit": "Pexels — Gabriele Brancati"
+    }
+   }
+  },
+  {
+   "texte": "Partage cette histoire à un ami qui adore les animaux, il va avoir du mal à y croire.",
+   "media": {
+    "video": "friends talking phone",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/10610204/10610204-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 79,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  }
+ ]
+}

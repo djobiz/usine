@@ -1,0 +1,57 @@
+{
+ "id": "2026-12-06-tazilo-12",
+ "compte": "tazilo",
+ "titre": "The Pantheon's dome",
+ "format": "engineering mystery",
+ "angle": "cold open on a 1,900 year old record",
+ "mise": "cadre",
+ "voix": "ava",
+ "levier": "cold open record",
+ "appel": "abonne-toi",
+ "etiquette": "Still standing",
+ "legende": "The biggest unreinforced concrete dome in the world is almost 2,000 years old. Follow for more history you can still visit. #rome #history #engineering",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Pantheon,_Rome"
+ ],
+ "scenes": [
+  {
+   "texte": "In Rome, there is a concrete dome more than 1,900 years old that is still the largest unreinforced concrete dome in the world.",
+   "media": {
+    "wiki": "Pantheon, Rome",
+    "repli": "rome pantheon interior dome"
+   },
+   "gros": "1,900"
+  },
+  {
+   "texte": "The Pantheon was completed around the year 125 under Emperor Hadrian, and its dome is 142 feet wide, which is exactly its height from the floor.",
+   "media": {
+    "wiki": "Hadrian",
+    "repli": "roman emperor bust marble"
+   }
+  },
+  {
+   "texte": "In the center is a round opening nine meters wide called the oculus, and the sun draws a moving circle of light across the walls all day.",
+   "media": {
+    "video": "light beam through dome ceiling"
+   }
+  },
+  {
+   "texte": "Roman builders poured heavier concrete with stone at the bottom and lighter volcanic stone near the top, so the dome gets lighter as it rises.",
+   "media": {
+    "video": "roman ruins stone columns"
+   }
+  },
+  {
+   "texte": "Rain falls through the opening and drains away through small holes in the floor, which are still working after nearly twenty centuries.",
+   "media": {
+    "video": "rain falling ancient building"
+   }
+  },
+  {
+   "texte": "If you enjoy stories of things that last, follow us, because more of them are coming every day.",
+   "media": {
+    "video": "rome city sunset aerial"
+   }
+  }
+ ]
+}

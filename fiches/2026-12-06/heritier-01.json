@@ -1,0 +1,97 @@
+{
+ "id": "2026-12-06-heritier-01",
+ "compte": "heritier",
+ "titre": "Darwin, 1250 exemplaires en un jour",
+ "format": "premier jour",
+ "angle": "cold open sur la vente éclair du livre qui change la science",
+ "mise": "journal",
+ "voix": "remy",
+ "levier": "cold open chiffre",
+ "appel": "commente ton chiffre",
+ "etiquette": "Le jour du livre",
+ "legende": "Un seul jour a suffi pour vendre tout le premier tirage de L'Origine des espèces. Quel livre de science vous a changé la vie ? #darwin #histoire #sciences",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/De_l%27origine_des_esp%C3%A8ces"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 24 novembre 1859, les 1250 exemplaires de L'Origine des espèces sont tous vendus aux libraires dès le premier jour.",
+   "gros": "1250",
+   "media": {
+    "wiki": "On the Origin of Species",
+    "repli": "old book pages candle",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/13096728/13096728-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — beytlik"
+    }
+   }
+  },
+  {
+   "texte": "Son auteur, Charles Darwin, a pourtant attendu plus de vingt ans avant d'oser publier, car il savait que son idée ferait scandale.",
+   "media": {
+    "wiki": "Charles Darwin",
+    "repli": "victorian man portrait study",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/6041447/6041447-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 27,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Tout a commencé par le voyage du Beagle, qui a duré presque cinq ans, de 1831 à 1836, autour du monde.",
+   "media": {
+    "video": "old sailing ship ocean",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38087063/16170427_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — K"
+    }
+   }
+  },
+  {
+   "texte": "Il se décide enfin en 1858, quand un jeune naturaliste, Alfred Russel Wallace, lui envoie un texte qui défend la même théorie que lui.",
+   "media": {
+    "wiki": "Alfred Russel Wallace",
+    "repli": "naturalist butterflies collection",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/33667622/14304033_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 55,
+     "credit": "Pexels — Sergei Starostin"
+    }
+   }
+  },
+  {
+   "texte": "Dans son livre, il explique que les espèces changent lentement au fil des générations, et que tous les êtres vivants ont des ancêtres communs.",
+   "media": {
+    "video": "galapagos tortoise",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38053029/16152979_720_1280_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Joolsmagools  ®️"
+    }
+   }
+  },
+  {
+   "texte": "Aujourd'hui, c'est l'un des livres les plus influents de l'histoire. Et vous, quel livre de science vous a le plus marqué ?",
+   "media": {
+    "video": "reading book library",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/32903391/14023188_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Halid Elosman"
+    }
+   }
+  }
+ ]
+}

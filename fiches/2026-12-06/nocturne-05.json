@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-06-nocturne-05",
+ "compte": "nocturne",
+ "titre": "Philae, le robot qui a rebondi sur une comète",
+ "format": "exploit spatial",
+ "angle": "suspense du rebond, voix qui raconte la nuit du 12 novembre 2014",
+ "mise": "cadre",
+ "voix": "vivienne",
+ "levier": "cold open spatial",
+ "appel": "partage",
+ "etiquette": "Espace",
+ "legende": "Un petit robot a rebondi deux fois sur une comète à 500 millions de kilomètres. Partage à quelqu'un qui aime l'espace. #espace #philae #science",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Philae_(sonde_spatiale)"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 12 novembre 2014, un robot de la taille d'une machine à laver a touché une comète, puis il a rebondi dans l'espace.",
+   "gros": "2014",
+   "media": {
+    "wiki": "Philae lander",
+    "repli": "comet space probe",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39272656/16711109_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Okan DEMİRCAN"
+    }
+   }
+  },
+  {
+   "texte": "Il s'appelle Philae, il voyageait depuis dix ans à bord de la sonde Rosetta, partie de Guyane en 2004.",
+   "media": {
+    "wiki": "Rosetta spacecraft",
+    "repli": "space probe earth orbit",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39431915/16792076_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — Nicola Narracci"
+    }
+   }
+  },
+  {
+   "texte": "Sa cible était la comète Tchourioumov-Guérassimenko, à plus de 500 millions de kilomètres de la Terre.",
+   "media": {
+    "video": "comet space stars",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/30054113/12891205_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — Dubang chang"
+    }
+   }
+  },
+  {
+   "texte": "À l'arrivée, les harpons censés l'accrocher n'ont pas fonctionné, et Philae a rebondi pendant près de deux heures.",
+   "media": {
+    "video": "space dust floating dark",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39513793/16833679_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Havvanur Akın"
+    }
+   }
+  },
+  {
+   "texte": "Il s'est finalement posé dans l'ombre d'une falaise, sans assez de lumière pour recharger ses batteries solaires.",
+   "media": {
+    "photo": "dark rocky cliff shadow",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/18876308/pexels-photo-18876308.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Moritz Feldmann"
+    }
+   }
+  },
+  {
+   "texte": "Pourtant, en 60 heures, il a envoyé ses mesures sur la Terre : première fois qu'on posait un engin sur une comète. Partage ça à un fan d'espace.",
+   "media": {
+    "video": "satellite dish night sky",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/28760952/12470279_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Alejandro De Roa"
+    }
+   }
+  }
+ ]
+}

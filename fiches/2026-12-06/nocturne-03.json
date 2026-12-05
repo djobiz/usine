@@ -1,0 +1,90 @@
+{
+ "id": "2026-12-06-nocturne-03",
+ "compte": "nocturne",
+ "titre": "Le crabe au sang bleu qui sauve des vies",
+ "format": "fait étrange utile",
+ "angle": "un animal ancien dans vos vaccins",
+ "mise": "journal",
+ "voix": "vivienne",
+ "levier": "fait surprenant utile",
+ "appel": "abonne-toi",
+ "etiquette": "Médecine",
+ "legende": "Ce crabe vieux de 450 millions d'années protège nos vaccins. Abonne-toi pour d'autres faits qui servent vraiment. #crabe #medecine #science",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Limule"
+ ],
+ "scenes": [
+  {
+   "texte": "Votre dernier vaccin a peut-être été vérifié grâce au sang bleu d'un animal plus vieux que les dinosaures.",
+   "media": {
+    "video": "horseshoe crab beach",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36852904/15614317_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Siarhei Nester"
+    }
+   }
+  },
+  {
+   "texte": "C'est le limule, ce crabe en forme de casque, qui vit sur les côtes américaines depuis environ 450 millions d'années.",
+   "media": {
+    "wiki": "Horseshoe crab",
+    "repli": "horseshoe crab sand",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/4770799/4770799-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 27,
+     "credit": "Pexels — Peggy Anke"
+    }
+   }
+  },
+  {
+   "texte": "Son sang contient du cuivre au lieu du fer, voilà pourquoi il est bleu au lieu d'être rouge.",
+   "media": {
+    "photo": "blue liquid laboratory vial",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/7722683/pexels-photo-7722683.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Tara Winstead"
+    }
+   }
+  },
+  {
+   "texte": "Dans les années 1960, un chercheur a découvert que ce sang se fige dès qu'il touche une toute petite bactérie.",
+   "media": {
+    "video": "scientist laboratory pipette",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8863362/8863362-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Mikhail Nilov"
+    }
+   }
+  },
+  {
+   "texte": "Depuis, les laboratoires s'en servent pour tester que les vaccins et les médicaments injectables ne contiennent aucun danger.",
+   "media": {
+    "video": "vaccine vial syringe laboratory",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8413662/8413662-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — SHVETS production"
+    }
+   }
+  },
+  {
+   "texte": "Chaque année, on prélève une partie du sang de centaines de milliers de limules, puis on les remet à la mer. Abonne-toi, on en a d'autres comme ça.",
+   "media": {
+    "video": "ocean waves shoreline night",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35071982/14856555_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — 정규송 Nui MALAMA"
+    }
+   }
+  }
+ ]
+}

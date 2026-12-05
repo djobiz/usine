@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-06-absurdistan-12",
+ "compte": "absurdistan",
+ "titre": "OpenAI va brûler 45 milliards de dollars",
+ "format": "décryptage argent",
+ "angle": "les chiffres de la fournaise",
+ "mise": "journal",
+ "voix": "remy",
+ "levier": "cold open chiffre",
+ "appel": "aucun",
+ "etiquette": "Actu",
+ "legende": "OpenAI va brûler 45 milliards de dollars de trésorerie en 2026, selon BFM. #openai #chatgpt #ia",
+ "sources": [
+  "https://news.google.com/",
+  "https://fr.wikipedia.org/wiki/OpenAI"
+ ],
+ "scenes": [
+  {
+   "texte": "OpenAI va brûler 45 milliards de dollars de trésorerie en 2026, d'après BFM, et le créateur de ChatGPT presse ses salariés d'augmenter les revenus.",
+   "media": {
+    "video": "server room data center",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/28709421/12457750_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 21,
+     "credit": "Pexels — Kuiyibo Campos"
+    }
+   },
+   "gros": "45 milliards $"
+  },
+  {
+   "texte": "Brûler de la trésorerie, cela veut dire dépenser plus d'argent qu'on n'en gagne, pour payer les puces, l'électricité et les ingénieurs.",
+   "media": {
+    "photo": "money bills fire",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/39463260/pexels-photo-39463260.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Sergei Starostin"
+    }
+   }
+  },
+  {
+   "texte": "ChatGPT a été lancé en novembre 2022 et a conquis en quelques mois des centaines de millions d'utilisateurs.",
+   "media": {
+    "wiki": "ChatGPT",
+    "repli": "chatbot phone screen",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/7362700/7362700-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  },
+  {
+   "texte": "Selon le journal, OpenAI serait désormais dépassé par Anthropic, ce qui explique cette pression sur les revenus.",
+   "media": {
+    "video": "office employees laptops",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6781920/6781920-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Artem Podrez"
+    }
+   }
+  },
+  {
+   "texte": "45 milliards, c'est à peu près le budget annuel de plusieurs ministères français, dépensé par une seule entreprise en un an.",
+   "media": {
+    "video": "bank vault cash",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6282146/6282146-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Monstera Production"
+    }
+   }
+  },
+  {
+   "texte": "Reste à savoir si ces milliards finiront un jour par rapporter plus qu'ils ne coûtent.",
+   "media": {
+    "video": "stock market screen",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38431825/16320066_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Zulfugar Karimov"
+    }
+   }
+  }
+ ]
+}

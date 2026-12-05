@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-06-nocturne-11",
+ "compte": "nocturne",
+ "titre": "La girafe a autant de vertèbres que toi",
+ "format": "comparaison étonnante",
+ "angle": "sept vertèbres au cou, une surprise anatomique",
+ "mise": "cadre",
+ "voix": "vivienne",
+ "levier": "fait contre-intuitif",
+ "appel": "partage",
+ "etiquette": "Corps",
+ "legende": "Un cou de deux mètres et seulement sept vertèbres, comme toi. Partage à celui qui ne le croira pas. #girafe #animaux #savaispas",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Girafe"
+ ],
+ "scenes": [
+  {
+   "texte": "Le cou d'une girafe mesure près de deux mètres, et pourtant il contient exactement sept vertèbres, comme le tien.",
+   "gros": "7",
+   "media": {
+    "video": "giraffe neck savanna",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/29211689/12611064_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — Joolsmagools  ®️"
+    }
+   }
+  },
+  {
+   "texte": "Presque tous les mammifères ont ce même nombre, de la souris jusqu'à la baleine, ce qui reste une règle étonnante.",
+   "media": {
+    "wiki": "Giraffe",
+    "repli": "giraffe close up face",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/38478942/16341745_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Joolsmagools  ®️"
+    }
+   }
+  },
+  {
+   "texte": "Chez la girafe, chaque vertèbre fait plus de vingt centimètres de long, bien plus grosse que celle d'un humain.",
+   "media": {
+    "video": "giraffe walking slow motion",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34448650/14596830_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 30,
+     "credit": "Pexels — Prins Prajapati"
+    }
+   }
+  },
+  {
+   "texte": "Son coeur doit pomper le sang jusqu'à la tête, à environ deux mètres plus haut, avec une tension presque double de la nôtre.",
+   "media": {
+    "video": "heart beating anatomy animation",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/15462802/15462802-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 60,
+     "credit": "Pexels — Pachon in Motion"
+    }
+   }
+  },
+  {
+   "texte": "Quand elle baisse la tête pour boire, des valves spéciales dans son cou empêchent le sang de lui monter au cerveau d'un coup.",
+   "media": {
+    "video": "giraffe drinking water lake",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/37711945/15992674_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Joolsmagools  ®️"
+    }
+   }
+  },
+  {
+   "texte": "Partage cette vidéo à celui qui pense que les girafes ont plus de vertèbres que nous, il sera surpris.",
+   "media": {
+    "photo": "two friends talking phone surprised",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/35867832/pexels-photo-35867832.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Sahil Miyani"
+    }
+   }
+  }
+ ]
+}

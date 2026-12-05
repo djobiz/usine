@@ -1,0 +1,97 @@
+{
+ "id": "2026-12-06-mars-09",
+ "compte": "mars",
+ "titre": "Le Carroll A. Deering, le navire sans équipage",
+ "format": "mystère jamais résolu",
+ "angle": "cold open sur le bateau échoué avec le repas encore sur la table",
+ "mise": "plein",
+ "voix": "vivienne",
+ "levier": "cold open mystère",
+ "appel": "commente ton chiffre",
+ "etiquette": "Mystère",
+ "legende": "Un grand voilier échoué, plus aucun marin, et jamais d'explication. Votre théorie en commentaire. #mystere #bateaufantome #histoirevraie",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Carroll_A._Deering"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 31 janvier 1921, un grand voilier à cinq mâts s'échoue sur les bancs de sable du cap Hatteras, en Caroline du Nord, sans personne à bord.",
+   "gros": "1921",
+   "media": {
+    "wiki": "Carroll A. Deering",
+    "repli": "old schooner shipwreck beach",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39928110/17036390_720_1282_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Diana Reyes"
+    }
+   }
+  },
+  {
+   "texte": "Les garde-côtes montent à bord et trouvent la cuisine en désordre, les cartes de navigation disparues, et les canots de sauvetage manquants.",
+   "media": {
+    "video": "shipwreck beach storm",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/30641844/13114843_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Tetyana Sadko"
+    }
+   }
+  },
+  {
+   "texte": "Le Carroll A. Deering était parti de Rio de Janeiro avec une dizaine d'hommes, et il rentrait vers le Maine avec sa cargaison de charbon.",
+   "media": {
+    "video": "old sailing ship ocean",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/33789736/14342176_1080_1528_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Teju"
+    }
+   }
+  },
+  {
+   "texte": "Quelques jours plus tôt, il avait croisé un autre navire au large, et un homme avait crié qu'ils avaient perdu leurs deux ancres.",
+   "media": {
+    "video": "ocean fog ship",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/20285560/20285560-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Sourav S"
+    }
+   }
+  },
+  {
+   "texte": "Les enquêteurs pensent à une mutinerie, à des pirates, ou à des contrebandiers de la Prohibition, mais aucune preuve n'est jamais venue.",
+   "media": {
+    "video": "sea storm waves night",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/20653446/20653446-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — Hakan Tongu"
+    }
+   }
+  },
+  {
+   "texte": "Aucun marin n'a jamais été retrouvé, et l'affaire reste l'une des grandes énigmes du cap Hatteras. Quelle est votre théorie ?",
+   "media": {
+    "video": "lighthouse cape coast",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34484068/14612387_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Earth Photart"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-06-nocturne-13",
+ "compte": "nocturne",
+ "titre": "Spoutnik, le bip qui a fait peur au monde",
+ "format": "moment d'histoire de la science",
+ "angle": "cold open sur le signal radio du 4 octobre 1957",
+ "mise": "plein",
+ "voix": "vivienne",
+ "levier": "cold open histoire",
+ "appel": "tague un ami",
+ "etiquette": "Espace",
+ "legende": "Un bip de 83 kilos a lancé la conquête spatiale en 1957. Tague un ami qui adore l'histoire de l'espace. #spoutnik #espace #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Spoutnik_1"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 4 octobre 1957, des radioamateurs du monde entier ont capté un petit bip régulier venu de l'espace.",
+   "gros": "1957",
+   "media": {
+    "video": "radio operator vintage headphones",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7599935/7599935-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 21,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "C'était Spoutnik 1, une sphère de métal de 58 centimètres et de 83 kilos, lancée par l'Union soviétique depuis le Kazakhstan.",
+   "media": {
+    "wiki": "Sputnik 1",
+    "repli": "vintage satellite sphere",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/6674152/6674152-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 23,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Elle faisait le tour de la Terre en environ 96 minutes, à 900 kilomètres d'altitude, et on pouvait la suivre dans le ciel.",
+   "media": {
+    "video": "night sky stars orbit",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/33413565/14222488_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Fatih Berat Örer"
+    }
+   }
+  },
+  {
+   "texte": "Aux États-Unis, la surprise a été totale : ils pensaient avoir de l'avance, et ils ont créé la NASA moins d'un an plus tard.",
+   "media": {
+    "wiki": "NASA",
+    "repli": "nasa rocket launch",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/7106683/7106683-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Kindel Media"
+    }
+   }
+  },
+  {
+   "texte": "Spoutnik a émis pendant trois semaines, jusqu'à la fin de ses batteries, puis il est retombé dans l'atmosphère en janvier 1958.",
+   "media": {
+    "video": "meteor burning atmosphere night",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34387688/14567471_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Ankit Rainloure"
+    }
+   }
+  },
+  {
+   "texte": "Tout ce que nous faisons aujourd'hui avec les satellites, le GPS ou la météo, a commencé avec ce petit bip. Tague un ami qui adore l'espace.",
+   "media": {
+    "video": "earth satellite orbit view",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39428970/16790477_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — Nicola Narracci"
+    }
+   }
+  }
+ ]
+}

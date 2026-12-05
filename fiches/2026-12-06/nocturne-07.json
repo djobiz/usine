@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-06-nocturne-07",
+ "compte": "nocturne",
+ "titre": "Le Soleil, 99,86 % de tout",
+ "format": "échelle cosmique",
+ "angle": "le reste du système solaire, c'est une miette",
+ "mise": "plein",
+ "voix": "vivienne",
+ "levier": "échelle qui écrase",
+ "appel": "tague un ami",
+ "etiquette": "Espace",
+ "legende": "Tout le reste du système solaire tient dans moins de 0,2 % de la masse. Tague un ami qui se croit important ! #soleil #espace #science",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Soleil"
+ ],
+ "scenes": [
+  {
+   "texte": "Le Soleil contient 99,86 % de toute la matière de notre système solaire, et les planètes se partagent le reste.",
+   "gros": "99,86 %",
+   "media": {
+    "video": "sun solar flare space",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/40247704/17190445_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Nicola Narracci"
+    }
+   }
+  },
+  {
+   "texte": "Jupiter, la géante qui pèse plus que toutes les autres planètes réunies, ne représente qu'un millième de cette masse.",
+   "media": {
+    "wiki": "Jupiter",
+    "repli": "jupiter planet space",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/18226789/18226789-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — ren lavsad"
+    }
+   }
+  },
+  {
+   "texte": "La Terre, elle, est si petite que plus d'un million de planètes comme la nôtre tiendraient dans le Soleil.",
+   "media": {
+    "wiki": "Earth",
+    "repli": "earth from space",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/38845657/16516363_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Beyza Emişen"
+    }
+   }
+  },
+  {
+   "texte": "Cette énorme masse fait que tout tourne autour de lui, de Mercure jusqu'à Neptune, à 4,5 milliards de kilomètres.",
+   "media": {
+    "video": "planets orbiting sun animation",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/14618955/14618955-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Zelch Csaba"
+    }
+   }
+  },
+  {
+   "texte": "Pourtant, le Soleil n'est qu'une étoile moyenne, et des milliards d'autres sont bien plus grosses dans la galaxie.",
+   "media": {
+    "video": "milky way stars timelapse",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/28315077/12358102_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 77,
+     "credit": "Pexels — Alexey Chudin"
+    }
+   }
+  },
+  {
+   "texte": "La prochaine fois que tu te sens petit, tague un ami qui se croit important, et envoie-lui cette vidéo.",
+   "media": {
+    "video": "man looking at stars night",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/9127873/9127873-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Pavel Danilyuk"
+    }
+   }
+  }
+ ]
+}

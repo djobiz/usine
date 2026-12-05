@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-06-snack-02",
+  "compte": "snack",
+  "titre": "Ulysse attaché au mât",
+  "format": "mythe expliqué",
+  "angle": "la stratégie d'Ulysse contre la tentation, appliquée à la vie de tous les jours",
+  "mise": "plein",
+  "voix": "vivienne",
+  "levier": "cold open mythe + question perso",
+  "appel": "commente ton chiffre",
+  "etiquette": "Mythe en une bouchée",
+  "legende": "Ulysse sait qu'il va craquer, alors il s'attache avant. Et toi, c'est quoi ta corde à toi ? #ulysse #odyssee #philosophie #mythologie",
+  "sources": ["https://fr.wikipedia.org/wiki/Sirène_(mythologie)", "https://fr.wikipedia.org/wiki/Odyssée"],
+  "scenes": [
+    {"texte": "Ulysse se fait attacher au mât de son navire, parce qu'il sait que dans quelques minutes il va supplier qu'on le détache.", "media": {"video": "sailing ship mast ocean storm"}},
+    {"texte": "Dans l'Odyssée d'Homère, la magicienne Circé l'avait prévenu : les sirènes chantent si bien que les marins se jettent à l'eau pour les rejoindre.", "media": {"wiki": "Sirens Greek mythology", "repli": "sea waves rocks fog"}},
+    {"texte": "Alors il bouche les oreilles de ses compagnons avec de la cire, mais il garde les siennes ouvertes, parce qu'il veut entendre ce chant.", "media": {"video": "sailor rope knot"}},
+    {"texte": "Quand la musique arrive, il hurle, il se débat, il ordonne qu'on le libère, et ses hommes, qui n'entendent rien, serrent les cordes encore plus fort.", "media": {"wiki": "Odysseus and the Sirens", "repli": "ship deck waves"}},
+    {"texte": "Les philosophes appellent ça se lier les mains à l'avance : on sait que la tentation sera plus forte que nous, alors on s'organise avant.", "gros": "Se lier les mains", "media": {"video": "phone locked in drawer"}},
+    {"texte": "Toi, quelle est ta corde à toi, celle qui t'empêche de céder à la tentation ? Dis-le-moi en commentaire, je lis tout.", "media": {"video": "person putting smartphone away table"}}
+  ]
+}

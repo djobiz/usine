@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-06-nocturne-01",
+ "compte": "nocturne",
+ "titre": "Le mille-pattes qui a 1306 pattes",
+ "format": "animal record",
+ "angle": "cold open sur le chiffre, puis la découverte sous terre",
+ "mise": "plein",
+ "voix": "vivienne",
+ "levier": "chiffre choc animal",
+ "appel": "commente ton chiffre",
+ "etiquette": "Animal",
+ "legende": "Un animal avec 1306 pattes, caché sous le désert australien. Toi, tu en aurais combien aux pieds si tu étais lui ? #animaux #science #savaispas",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Eumillipes_persephone"
+ ],
+ "scenes": [
+  {
+   "texte": "Un animal qui possède 1306 pattes existe vraiment, et il vit dans le noir, sous le sol de l'Australie.",
+   "gros": "1306",
+   "media": {
+    "video": "millipede crawling macro",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35644034/15105109_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Vikram Kumbhar"
+    }
+   }
+  },
+  {
+   "texte": "Il s'appelle Eumillipes persephone, un mille-pattes décrit par des chercheurs en 2020, après des années de recherches.",
+   "media": {
+    "wiki": "Eumillipes persephone",
+    "repli": "millipede macro soil",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/12873429/12873429-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Shotify _"
+    }
+   }
+  },
+  {
+   "texte": "Longtemps, le record appartenait à une espèce californienne qui n'avait que 750 pattes, donc celui-là l'a presque doublé.",
+   "media": {
+    "video": "california forest floor insects",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/12102337/12102337-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Rodrigo Garcin"
+    }
+   }
+  },
+  {
+   "texte": "On l'a trouvé dans l'ouest de l'Australie, dans des trous de forage, jusqu'à 60 mètres sous la surface du sol.",
+   "media": {
+    "video": "drilling rig desert australia",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/10551547/10551547-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Andy Arthur"
+    }
+   }
+  },
+  {
+   "texte": "Son corps fait à peine dix centimètres de long, il est fin comme un fil, et il n'a ni yeux ni couleurs.",
+   "media": {
+    "photo": "thin white worm like creature dark",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/7670144/pexels-photo-7670144.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Leni"
+    }
+   }
+  },
+  {
+   "texte": "Imagine devoir coordonner 1306 pattes dans l'obscurité totale : combien de pattes tu penses qu'on peut encore découvrir sous nos pieds ? Écris ton chiffre en commentaire.",
+   "media": {
+    "video": "walking on desert ground feet",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/17438806/17438806-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 32,
+     "credit": "Pexels — Boyan Minchev"
+    }
+   }
+  }
+ ]
+}

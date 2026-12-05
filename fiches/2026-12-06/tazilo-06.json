@@ -1,0 +1,58 @@
+{
+ "id": "2026-12-06-tazilo-06",
+ "compte": "tazilo",
+ "titre": "The Carrington Event",
+ "format": "science history",
+ "angle": "cold open on telegraphs shocking their operators",
+ "mise": "cadre",
+ "voix": "ava",
+ "levier": "cold open science choc",
+ "appel": "commente ton chiffre",
+ "etiquette": "The biggest solar storm",
+ "legende": "In 1859 the sky glowed so bright that people thought it was morning. What would a storm like that do to us today? #space #history #solarstorm",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Carrington_Event"
+ ],
+ "scenes": [
+  {
+   "texte": "In September 1859, telegraph machines around the world began shocking their operators and even sending messages with their batteries unplugged.",
+   "media": {
+    "wiki": "Carrington Event",
+    "repli": "telegraph operator old machine sparks"
+   },
+   "gros": "1859"
+  },
+  {
+   "texte": "On the morning of September 1, an English astronomer named Richard Carrington was sketching sunspots when he saw a flash of blinding white light burst from the sun.",
+   "media": {
+    "wiki": "Richard Carrington",
+    "repli": "sun flare solar close up"
+   }
+  },
+  {
+   "texte": "About eighteen hours later, the storm hit Earth, and red and green auroras were seen as far south as Cuba and Hawaii.",
+   "media": {
+    "video": "aurora borealis night sky"
+   }
+  },
+  {
+   "texte": "In the Rocky Mountains, gold miners woke up and began cooking breakfast because the northern lights were so bright they thought it was dawn.",
+   "media": {
+    "video": "night sky glowing mountains"
+   }
+  },
+  {
+   "texte": "The world then had only telegraph lines, and that was lucky, because today a storm of that size could damage satellites and power grids.",
+   "media": {
+    "video": "power lines transformer night"
+   }
+  },
+  {
+   "texte": "Scientists think another one could hit within the next hundred years or so. How many days could you live without electricity? Give us your number.",
+   "media": {
+    "video": "city lights blackout",
+    "i": 1
+   }
+  }
+ ]
+}

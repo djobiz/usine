@@ -1,0 +1,97 @@
+{
+ "id": "2026-12-06-heritier-09",
+ "compte": "heritier",
+ "titre": "Charlemagne couronné la nuit de Noël",
+ "format": "jour de gloire",
+ "angle": "cold open sur la couronne posée par surprise",
+ "mise": "plein",
+ "voix": "remy",
+ "levier": "cold open couronnement",
+ "appel": "partage",
+ "etiquette": "Noël 800",
+ "legende": "Il n'aurait pas voulu de cette couronne, disait-il, s'il avait su. Partagez cette histoire de Noël avec un ami. #charlemagne #noel #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Charlemagne"
+ ],
+ "scenes": [
+  {
+   "texte": "Le soir de Noël de l'an 800, dans la basilique Saint-Pierre de Rome, le pape pose soudain une couronne sur la tête de Charlemagne.",
+   "gros": "800",
+   "media": {
+    "wiki": "Charlemagne",
+    "repli": "medieval king crown",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/38631861/16408182_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 29,
+     "credit": "Pexels — Miguel Rodríguez"
+    }
+   }
+  },
+  {
+   "texte": "La foule présente se met à crier qu'il est empereur, et le pape s'agenouille devant lui, comme on le faisait pour les empereurs romains.",
+   "media": {
+    "video": "cathedral candles medieval",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/32173343/13720179_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Liana Tagvareliya"
+    }
+   }
+  },
+  {
+   "texte": "Il règne déjà sur un immense royaume, celui des Francs, qui couvre la France, l'Allemagne, l'Italie du Nord et une partie de l'Espagne.",
+   "media": {
+    "video": "medieval castle aerial",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/40936522/17501916_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 23,
+     "credit": "Pexels — Anton Lukin"
+    }
+   }
+  },
+  {
+   "texte": "Son biographe Éginhard raconte qu'il aurait préféré ne pas entrer à l'église ce jour-là, s'il avait su ce que le pape préparait.",
+   "media": {
+    "video": "old church interior light",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7568881/7568881-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Il règne ensuite encore treize ans, installe sa capitale à Aix-la-Chapelle, et fait ouvrir des écoles dans tout l'empire.",
+   "media": {
+    "wiki": "Aachen Cathedral",
+    "repli": "old cathedral europe",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/29976759/12863332_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Petra Mészáros"
+    }
+   }
+  },
+  {
+   "texte": "Il meurt le 28 janvier 814, et on le surnomme depuis le père de l'Europe. Connaissiez-vous cette histoire de Noël ?",
+   "media": {
+    "video": "snow cathedral christmas",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/11011710/11011710-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Vladimir  Gladkov"
+    }
+   }
+  }
+ ]
+}

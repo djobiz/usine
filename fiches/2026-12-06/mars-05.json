@@ -1,0 +1,97 @@
+{
+ "id": "2026-12-06-mars-05",
+ "compte": "mars",
+ "titre": "Kaspar Hauser, l'enfant venu de nulle part",
+ "format": "mystère jamais résolu",
+ "angle": "cold open sur le garçon qui sait écrire un seul nom",
+ "mise": "journal",
+ "voix": "remy",
+ "levier": "cold open mystère",
+ "appel": "commente ton chiffre",
+ "etiquette": "Mystère",
+ "legende": "Un adolescent apparaît à Nuremberg en 1828 et personne ne saura jamais d'où il vient. Votre théorie ? #mystere #histoirevraie #kasparhauser",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Kaspar_Hauser"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 26 mai 1828, sur une place de Nuremberg, un adolescent d'environ seize ans marche mal, parle à peine, et tient une lettre dans la main.",
+   "gros": "1828",
+   "media": {
+    "wiki": "Kaspar Hauser",
+    "repli": "old german town square",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34843370/14769734_720_1366_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Alyona Nagel"
+    }
+   }
+  },
+  {
+   "texte": "Il ne sait écrire qu'un seul nom, Kaspar Hauser, et il répète une phrase, qu'il voudrait devenir cavalier comme son père.",
+   "media": {
+    "video": "old street cobblestone fog",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38026771/16139838_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Adna Topalovic"
+    }
+   }
+  },
+  {
+   "texte": "Il raconte avoir vécu enfermé dans une petite pièce sombre, sans jamais voir personne, nourri de pain et d'eau par un homme.",
+   "media": {
+    "video": "dark room window light",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/19193293/19193293-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Rafael Fernanz"
+    }
+   }
+  },
+  {
+   "texte": "La ville entière s'intéresse à lui, et on dit qu'il est peut-être l'héritier du grand-duché de Bade, caché à la naissance.",
+   "media": {
+    "video": "old castle germany",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36651299/15537893_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Gaetan THURIN"
+    }
+   }
+  },
+  {
+   "texte": "En 1833, il est poignardé dans un jardin d'Ansbach, il meurt trois jours plus tard, et son agresseur n'a jamais été identifié.",
+   "media": {
+    "video": "park fog evening",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34679314/14699423_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Evgenij Mikhailov"
+    }
+   }
+  },
+  {
+   "texte": "Les tests ADN des années 1990 donnent des résultats contradictoires, et l'énigme reste donc entière. Et vous, vous croyez à quelle version ?",
+   "media": {
+    "video": "dna laboratory test",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7231996/7231996-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 26,
+     "credit": "Pexels — MART  PRODUCTION"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-06-absurdistan-07",
+ "compte": "absurdistan",
+ "titre": "Chez Mercedes, travailler plus sans gagner plus",
+ "format": "débat travail",
+ "angle": "l'accord expliqué",
+ "mise": "plein",
+ "voix": "vivienne",
+ "levier": "débat humour potes",
+ "appel": "commente ton chiffre",
+ "etiquette": "Actu",
+ "legende": "Chez Mercedes en Allemagne, on travaille davantage sans gagner plus, contre des milliards d'investissement. Vous signeriez ? #mercedes #travail #economie",
+ "sources": [
+  "https://news.google.com/",
+  "https://fr.wikipedia.org/wiki/Mercedes-Benz_Group"
+ ],
+ "scenes": [
+  {
+   "texte": "Les ouvriers de Mercedes-Benz en Allemagne vont devoir travailler davantage sans gagner plus, selon Sudinfo, ce samedi 5 décembre.",
+   "media": {
+    "video": "car factory assembly line",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34948758/14804681_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Emrul Kausar Emon"
+    }
+   },
+   "gros": "+ de travail"
+  },
+  {
+   "texte": "En échange, le constructeur s'engage à investir des milliards d'euros dans ses usines allemandes, ce qui doit garder des emplois sur place.",
+   "media": {
+    "wiki": "Mercedes-Benz Sindelfingen plant",
+    "repli": "car factory germany",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/35980845/15256845_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 30,
+     "credit": "Pexels — Aero Drone"
+    }
+   }
+  },
+  {
+   "texte": "C'est un compromis classique dans l'industrie : les salariés font un effort, l'entreprise promet de ne pas partir ailleurs.",
+   "media": {
+    "video": "workers factory meeting",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/40005828/17073850_1080_1920_50fps.mp4",
+     "type": "video",
+     "vdur": 52,
+     "credit": "Pexels — Daily  views"
+    }
+   }
+  },
+  {
+   "texte": "Mais pour un ouvrier, travailler plus pour le même salaire, c'est bel et bien une baisse de son pouvoir d'achat.",
+   "media": {
+    "photo": "coins euro table",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/6927353/pexels-photo-6927353.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Polina Tankilevitch"
+    }
+   }
+  },
+  {
+   "texte": "Les détails exacts de l'accord, comme le nombre d'heures, ne sont pas donnés dans la dépêche que nous avons vue.",
+   "media": {
+    "video": "factory worker closeup",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/40624875/17355718_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Motion Mirage Studios"
+    }
+   }
+  },
+  {
+   "texte": "Et vous, vous accepteriez de travailler plus pour le même salaire si l'on vous garantissait votre poste ? Répondez en commentaire.",
+   "media": {
+    "video": "friends talking cafe",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8522984/8522984-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 25,
+     "credit": "Pexels — Jeff Vinluan"
+    }
+   }
+  }
+ ]
+}

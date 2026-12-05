@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-06-nocturne-09",
+ "compte": "nocturne",
+ "titre": "Le colibri et son coeur de 1200 battements",
+ "format": "corps en chiffres",
+ "angle": "cold open sur le chiffre, puis le prix à payer pour tenir",
+ "mise": "journal",
+ "voix": "vivienne",
+ "levier": "chiffre choc animal",
+ "appel": "commente ton chiffre",
+ "etiquette": "Animal",
+ "legende": "Un coeur qui bat plus de 1200 fois par minute. Et le tien, tu sais à combien il bat en ce moment ? #colibri #coeur #science",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Colibri"
+ ],
+ "scenes": [
+  {
+   "texte": "Le coeur d'un colibri peut battre plus de 1200 fois par minute quand il vole, dix-sept fois plus vite que le tien.",
+   "gros": "1200",
+   "media": {
+    "video": "hummingbird hovering flower",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/13316160/13316160-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 31,
+     "credit": "Pexels — Viktoria B."
+    }
+   }
+  },
+  {
+   "texte": "Cet oiseau pèse à peine quelques grammes, et ses ailes battent jusqu'à 80 fois par seconde pour qu'il reste immobile en l'air.",
+   "media": {
+    "wiki": "Hummingbird",
+    "repli": "hummingbird slow motion",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/40983527/17531618_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 48,
+     "credit": "Pexels — Suarez Media"
+    }
+   }
+  },
+  {
+   "texte": "Pour tenir ce rythme, il doit boire du nectar toute la journée, parfois plus que le double de son poids.",
+   "media": {
+    "video": "hummingbird drinking nectar feeder",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/18761887/18761887-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 53,
+     "credit": "Pexels — Koushalya  Karthikeyan"
+    }
+   }
+  },
+  {
+   "texte": "Et la nuit, quand il fait froid, il entre dans une sorte de sommeil profond où son coeur tombe à environ 50 battements par minute.",
+   "media": {
+    "video": "night forest dark branch",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5391986/5391986-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 32,
+     "credit": "Pexels — Saidouni Sidi Med"
+    }
+   }
+  },
+  {
+   "texte": "Certains colibris traversent même le golfe du Mexique sans s'arrêter, sur plus de 800 kilomètres au-dessus de l'eau.",
+   "media": {
+    "video": "gulf ocean flying birds",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36208238/15354540_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — György Lakatos"
+    }
+   }
+  },
+  {
+   "texte": "Prends ton pouls maintenant, et écris ton chiffre en commentaire, on compare avec le colibri.",
+   "media": {
+    "video": "checking pulse wrist",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7475244/7475244-hd_1066_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Antoni Shkraba"
+    }
+   }
+  }
+ ]
+}

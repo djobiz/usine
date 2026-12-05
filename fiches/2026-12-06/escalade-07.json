@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-06-escalade-07",
+ "compte": "escalade",
+ "titre": "15 personnes dans l'Aisne à 55 euros",
+ "format": "annonce CasaGiga",
+ "angle": "cold open sur le prix par personne",
+ "mise": "cadre",
+ "voix": "remy",
+ "levier": "prix par personne",
+ "appel": "tague un ami",
+ "etiquette": "CasaGiga",
+ "legende": "Une maison pour 15 dans l'Aisne, dès 55 euros par personne et par nuit. Tague l'ami qui dit toujours « on fera ça un jour ». #casagiga #aisne #maisonagroupe",
+ "sources": [
+  "https://casagiga.com"
+ ],
+ "scenes": [
+  {
+   "texte": "Une maison entière pour quinze personnes dans l'Aisne, à partir de 55 euros par personne et par nuit, voilà notre trouvaille du jour sur CasaGiga.",
+   "media": {
+    "casagiga": 4047,
+    "i": 0,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p4047_eefca83bcea3a0c9.jpg",
+     "type": "image",
+     "credit": "CasaGiga 4047"
+    }
+   },
+   "gros": "55 €"
+  },
+  {
+   "texte": "Une CasaGiga, c'est simple : une grande maison louée en entier, à plusieurs, que tout le monde se partage.",
+   "media": {
+    "casagiga": 4047,
+    "i": 3,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p4047_666b062bfbed88bb.jpg",
+     "type": "image",
+     "credit": "CasaGiga 4047"
+    }
+   }
+  },
+  {
+   "texte": "Pour quinze personnes, la nuit complète fait environ 825 euros, et personne ne paie plus que sa part.",
+   "media": {
+    "casagiga": 4047,
+    "i": 6,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p4047_141321108d985e03.jpg",
+     "type": "image",
+     "credit": "CasaGiga 4047"
+    }
+   },
+   "gros": "825 €"
+  },
+  {
+   "texte": "Au programme, on trouve un billard ou un baby-foot, un grand repas et des fous rires jusqu'au bout de la nuit.",
+   "media": {
+    "video": "friends playing foosball",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6534936/6534936-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 21,
+     "credit": "Pexels — Alexander Suhorucov"
+    }
+   }
+  },
+  {
+   "texte": "Quinze photos de l'annonce montrent chaque pièce, et on peut vraiment imaginer sa soirée dedans.",
+   "media": {
+    "casagiga": 4047,
+    "i": 10,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p4047_3c7ac9c4c820165b.jpg",
+     "type": "image",
+     "credit": "CasaGiga 4047"
+    }
+   }
+  },
+  {
+   "texte": "Tague l'ami qui dit toujours qu'on fera ça un jour, parce que ce jour est peut-être arrivé.",
+   "media": {
+    "casagiga": 4047,
+    "i": 13,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p4047_2d785c3b58d2d922.jpg",
+     "type": "image",
+     "credit": "CasaGiga 4047"
+    }
+   }
+  }
+ ]
+}

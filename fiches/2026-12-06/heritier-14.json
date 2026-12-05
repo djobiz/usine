@@ -1,0 +1,99 @@
+{
+ "id": "2026-12-06-heritier-14",
+ "compte": "heritier",
+ "titre": "Zidane, deux têtes pour la France",
+ "format": "jour de gloire",
+ "angle": "cold open sur la tête qui ouvre le score en finale",
+ "mise": "plein",
+ "voix": "vivienne",
+ "levier": "cold open sport",
+ "appel": "commente ton chiffre",
+ "etiquette": "12 juillet 1998",
+ "legende": "Deux coups de tête, un stade qui explose et tout un pays dans la rue. Où étiez-vous ce soir-là ? #zidane #1998 #equipedefrance",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Finale_de_la_Coupe_du_monde_de_football_1998"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 12 juillet 1998, à la 27e minute de la finale, Zinédine Zidane monte plus haut que tout le monde et marque de la tête, au Stade de France.",
+   "gros": "1-0",
+   "media": {
+    "wiki": "Zinedine Zidane",
+    "repli": "football player header stadium",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/31326302/13372198_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Oğuzhan Çoban"
+    }
+   }
+  },
+  {
+   "texte": "Il remet ça juste avant la mi-temps, sur un autre corner, et il met la France à 2 buts à 0 contre le Brésil.",
+   "gros": "2-0",
+   "media": {
+    "video": "football stadium crowd",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/31343045/13377233_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Hasan Yılmaz"
+    }
+   }
+  },
+  {
+   "texte": "Ce soir-là, il avait pourtant échoué toute la Coupe du monde à marquer, et il avait été expulsé lors d'un match de groupe.",
+   "media": {
+    "video": "football player training",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6084028/6084028-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   }
+  },
+  {
+   "texte": "En face, le Brésil de Ronaldo, tenant du titre, ne reviendra jamais dans le match, et Emmanuel Petit ajoute un troisième but à la fin.",
+   "gros": "3-0",
+   "media": {
+    "wiki": "Emmanuel Petit",
+    "repli": "football goal celebration",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/9517666/9517666-hd_720_1366_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Anastasia  Shuraeva"
+    }
+   }
+  },
+  {
+   "texte": "Après le coup de sifflet, plus d'un million de personnes descendent sur les Champs-Élysées, où l'on projette le visage de Zidane sur l'Arc de Triomphe.",
+   "media": {
+    "video": "paris arc de triomphe crowd night",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/40246370/17190146_1080_1920_120fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — JMT 35"
+    }
+   }
+  },
+  {
+   "texte": "Un seul moment, pour beaucoup, a suffi à faire de lui une légende. Et vous, où étiez-vous ce soir-là ?",
+   "media": {
+    "video": "fans celebrating flags",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/32337290/13794953_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Sami  Abdullah"
+    }
+   }
+  }
+ ]
+}

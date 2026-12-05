@@ -1,0 +1,97 @@
+{
+ "id": "2026-12-06-mars-07",
+ "compte": "mars",
+ "titre": "Alves dos Reis, le faussaire qui imprime de vrais billets",
+ "format": "faux et faussaires",
+ "angle": "cold open sur des billets parfaits qui n'auraient jamais dû exister",
+ "mise": "plein",
+ "voix": "vivienne",
+ "levier": "cold open arnaque géniale",
+ "appel": "abonne-toi",
+ "etiquette": "Faux et faussaires",
+ "legende": "Il a fait imprimer des billets authentiques sans qu'aucun faussaire ne les touche. Abonnez-vous pour d'autres affaires. #arnaque #faussaire #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Alves_dos_Reis"
+ ],
+ "scenes": [
+  {
+   "texte": "En 1925, le Portugal se retrouve avec des milliers de billets de 500 escudos en trop, imprimés par la vraie imprimerie de la banque, et pourtant illégaux.",
+   "gros": "1925",
+   "media": {
+    "wiki": "Alves dos Reis",
+    "repli": "1920s banker portrait",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/5920608/5920608-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 35,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Tout vient d'un homme, Alves dos Reis, un employé sans fortune qui s'invente des diplômes d'ingénieur et se fait passer pour un grand financier.",
+   "media": {
+    "video": "old bank interior",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34818988/14762078_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Shuttercraftsman"
+    }
+   }
+  },
+  {
+   "texte": "Il fabrique un faux contrat, avec de fausses signatures, pour convaincre une imprimerie anglaise d'imprimer de vrais billets pour la colonie de l'Angola.",
+   "media": {
+    "video": "old printing press paper",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39134702/16653325_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Edwin Lopez"
+    }
+   }
+  },
+  {
+   "texte": "Il en fait imprimer pour l'équivalent de près de un pour cent de l'économie du pays, et il s'achète une banque avec cet argent.",
+   "media": {
+    "video": "banknotes counting",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34719386/14717145_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Jakub Zerdzicki"
+    }
+   }
+  },
+  {
+   "texte": "Il est démasqué en décembre 1925, quand un employé de banque remarque des numéros de série en double sur certains billets.",
+   "media": {
+    "video": "bank clerk magnifier",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5920600/5920600-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Il sera condamné à vingt ans de prison, et l'affaire déstabilise le Portugal, qui bascule en 1926 dans une dictature militaire. Incroyable, non ?",
+   "media": {
+    "wiki": "Lisbon",
+    "repli": "lisbon old street tram",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34155132/14481063_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Stephan Leuzinger"
+    }
+   }
+  }
+ ]
+}

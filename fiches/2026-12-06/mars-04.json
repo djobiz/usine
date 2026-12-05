@@ -1,0 +1,98 @@
+{
+ "id": "2026-12-06-mars-04",
+ "compte": "mars",
+ "titre": "El Chapo, le tunnel sous la douche",
+ "format": "évasion racontée",
+ "angle": "cold open sur la cellule vide et le trou dans la douche",
+ "mise": "plein",
+ "voix": "vivienne",
+ "levier": "cold open évasion",
+ "appel": "partage",
+ "etiquette": "Évasion",
+ "legende": "Un tunnel de 1,5 km, une moto sur rails et une prison de haute sécurité mise en échec. Partagez avec quelqu'un qui n'y croit pas. #evasion #faitdivers #mexique",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Joaqu%C3%ADn_Guzm%C3%A1n_Loera"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 11 juillet 2015, au Mexique, des gardiens découvrent que la cellule de Joaquín Guzmán, dit El Chapo, est vide, avec un trou dans la douche.",
+   "gros": "11 juillet 2015",
+   "media": {
+    "wiki": "Joaquín Guzmán",
+    "repli": "prison cell empty",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/10475372/10475372-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Ron Lach"
+    }
+   }
+  },
+  {
+   "texte": "Ce trou de cinquante centimètres de côté mène à un tunnel d'environ un kilomètre et demi, creusé jusqu'à une maison en construction.",
+   "gros": "1,5 km",
+   "media": {
+    "video": "underground tunnel light",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/31180156/13319584_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — liathyrax"
+    }
+   }
+  },
+  {
+   "texte": "Le tunnel était éclairé, aéré, et il contenait même une moto fixée sur des rails, qui servait à transporter les terres.",
+   "media": {
+    "video": "motorcycle tunnel",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/37075977/15706331_1080_1920_50fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Altaf Shah"
+    }
+   }
+  },
+  {
+   "texte": "La prison, appelée l'Altiplano, passait pour la plus sécurisée du pays, et c'était déjà la deuxième évasion de ce chef de cartel.",
+   "media": {
+    "video": "prison fence watchtower",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6125276/6125276-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  },
+  {
+   "texte": "Il sera repris en janvier 2016 à Los Mochis, puis extradé vers les États-Unis, où il a été condamné à la prison à vie en 2019.",
+   "media": {
+    "video": "police helicopter mexico",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/28581412/12426210_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Anya  Juárez Tenorio"
+    }
+   }
+  },
+  {
+   "texte": "Il a fallu des mois de travaux pour creuser un tel tunnel sans que personne ne l'entende. Selon vous, qui l'a laissé faire ?",
+   "media": {
+    "video": "construction workers digging",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6189613/6189613-hd_600_1366_30fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Rodrigo  Sanchez"
+    }
+   }
+  }
+ ]
+}

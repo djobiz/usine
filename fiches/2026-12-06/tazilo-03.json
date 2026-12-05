@@ -1,0 +1,59 @@
+{
+ "id": "2026-12-06-tazilo-03",
+ "compte": "tazilo",
+ "titre": "Kaputnik: the rocket that rose four feet",
+ "format": "failure story",
+ "angle": "cold open on the explosion on live television",
+ "mise": "cadre",
+ "voix": "andrew",
+ "levier": "cold open echec en direct",
+ "appel": "commente ton chiffre",
+ "etiquette": "Live on TV",
+ "legende": "America's answer to Sputnik rose four feet and blew up on live TV. What would you have called it? #history #spaceage #nasa",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Vanguard_TV3"
+ ],
+ "scenes": [
+  {
+   "texte": "On December 6, 1957, America's first attempt to launch a satellite lifted off its pad in Florida, rose about four feet, and then collapsed into a ball of fire, live on television.",
+   "media": {
+    "wiki": "Vanguard TV3",
+    "repli": "rocket launch explosion fire"
+   },
+   "gros": "4 feet"
+  },
+  {
+   "texte": "The Soviet Union had put Sputnik into orbit two months earlier, and Americans were afraid that they were losing the space race.",
+   "media": {
+    "wiki": "Sputnik 1",
+    "repli": "old satellite orbit earth"
+   }
+  },
+  {
+   "texte": "The Navy's Vanguard rocket was supposed to answer back, and reporters were invited to Cape Canaveral to watch it happen.",
+   "media": {
+    "video": "rocket launch pad countdown"
+   }
+  },
+  {
+   "texte": "Instead, the engine lost thrust a second after liftoff, and the tiny satellite on top was thrown clear and kept beeping on the ground.",
+   "media": {
+    "video": "rocket launch explosion fire",
+    "i": 1
+   }
+  },
+  {
+   "texte": "Newspapers mocked it with names like Flopnik, Kaputnik, and Stayputnik, and the Soviets joked about it at the United Nations.",
+   "media": {
+    "video": "old newspaper headlines printing"
+   }
+  },
+  {
+   "texte": "America finally reached orbit on January 31, 1958, with the Army's Explorer 1. If you had to name that failure, what would you have called it?",
+   "media": {
+    "wiki": "Explorer 1",
+    "repli": "satellite earth orbit"
+   }
+  }
+ ]
+}

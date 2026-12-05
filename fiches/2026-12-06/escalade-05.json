@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-06-escalade-05",
+ "compte": "escalade",
+ "titre": "20 personnes en Dordogne avec piscine",
+ "format": "annonce CasaGiga",
+ "angle": "cold open sur le prix 43 euros",
+ "mise": "plein",
+ "voix": "remy",
+ "levier": "prix choc 43 euros",
+ "appel": "abonne-toi",
+ "etiquette": "CasaGiga",
+ "legende": "Une maison avec piscine pour 20 en Dordogne, à partir de 43 euros par personne et par nuit. Abonne-toi pour voir les prochaines. #casagiga #dordogne #maisonagroupe",
+ "sources": [
+  "https://casagiga.com"
+ ],
+ "scenes": [
+  {
+   "texte": "Quarante-trois euros par personne et par nuit pour une maison avec piscine en Dordogne, et il y a de la place pour vingt.",
+   "media": {
+    "casagiga": 2957,
+    "i": 0,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/2474/photo-01.webp",
+     "type": "image",
+     "credit": "CasaGiga 2957"
+    }
+   },
+   "gros": "43 €"
+  },
+  {
+   "texte": "Sur CasaGiga, une grande maison se loue en entier, à plusieurs, et c'est exactement ce que fait cette annonce.",
+   "media": {
+    "casagiga": 2957,
+    "i": 2,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/2474/photo-03.webp",
+     "type": "image",
+     "credit": "CasaGiga 2957"
+    }
+   }
+  },
+  {
+   "texte": "Pour toute la bande, la nuit coûte environ 860 euros au total, ce qui fait moins qu'une seule chambre dans certains palaces.",
+   "media": {
+    "casagiga": 2957,
+    "i": 4,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/2474/photo-05.webp",
+     "type": "image",
+     "credit": "CasaGiga 2957"
+    }
+   },
+   "gros": "860 €"
+  },
+  {
+   "texte": "Le matin, on plonge dans la piscine, et l'après-midi, on joue au foot dans le jardin avec les cousins.",
+   "media": {
+    "video": "hot tub friends",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/3806684/3806684-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — RingTheBell.com Task Manager"
+    }
+   }
+  },
+  {
+   "texte": "Le soir, on sort une grande table, on allume le barbecue, et personne n'a envie de rentrer se coucher.",
+   "media": {
+    "video": "barbecue friends",
+    "i": 1,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8020486/8020486-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Thirdman"
+    }
+   }
+  },
+  {
+   "texte": "Abonne-toi, parce que chaque jour on cherche la maison la plus folle pour toi et ta bande.",
+   "media": {
+    "casagiga": 2957,
+    "i": 6,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/2474/photo-07.webp",
+     "type": "image",
+     "credit": "CasaGiga 2957"
+    }
+   }
+  }
+ ]
+}

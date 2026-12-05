@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-06-snack-08",
+  "compte": "snack",
+  "titre": "Dante, condamné à être brûlé vif",
+  "format": "livre en une bouchée",
+  "angle": "la porte de l'Enfer écrite par un exilé ; la Divine Comédie comme revanche",
+  "mise": "journal",
+  "voix": "vivienne",
+  "levier": "cold open phrase culte",
+  "appel": "abonne-toi",
+  "etiquette": "Un classique",
+  "legende": "Abandonnez toute espérance : la phrase la plus célèbre de l'Enfer a été écrite par un exilé. Abonne-toi pour un classique par jour. #dante #divinecomedie #litterature #classique",
+  "sources": ["https://fr.wikipedia.org/wiki/Dante_Alighieri", "https://fr.wikipedia.org/wiki/La_Divine_Comédie"],
+  "scenes": [
+    {"texte": "Au-dessus de la porte de l'Enfer, Dante a imaginé une inscription qui dit : vous qui entrez, abandonnez toute espérance.", "media": {"wiki": "Dante's Inferno Gate of Hell", "repli": "dark stone gate fire"}},
+    {"texte": "Quand il écrit ces mots, il est lui-même un condamné, chassé de Florence en 1302 sous peine d'être brûlé vif s'il revient.", "gros": "1302", "media": {"wiki": "Dante Alighieri", "repli": "florence old city italy"}},
+    {"texte": "Il ne reverra jamais sa ville, et il passe près de vingt ans à errer de cour en cour pour écrire La Divine Comédie.", "media": {"video": "old road tuscany hills"}},
+    {"texte": "Dans ce poème, il descend au fond de l'Enfer, monte la montagne du Purgatoire, puis traverse le Paradis, guidé par Virgile puis par Béatrice.", "media": {"wiki": "Divine Comedy Gustave Doré", "repli": "old engraving mountain clouds"}},
+    {"texte": "Il y met ses ennemis dans les cercles de l'Enfer, et même des papes, mais tout en haut du poème, il place l'amour.", "media": {"video": "clouds sky light"}},
+    {"texte": "Dante meurt à Ravenne en 1321, son œuvre à peine terminée, et abonne-toi si tu veux un grand classique raconté chaque jour.", "media": {"wiki": "Tomb of Dante Ravenna", "repli": "old book pages candle"}}
+  ]
+}

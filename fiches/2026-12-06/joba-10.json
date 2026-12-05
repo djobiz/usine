@@ -1,0 +1,95 @@
+{
+ "id": "2026-12-06-joba-10",
+ "compte": "joba",
+ "titre": "OpenAI brûle 45 milliards de dollars",
+ "format": "actu expliquée",
+ "angle": "l'actu du jour sur l'IA et son coût ; brûler de l'argent n'est pas forcément une faute",
+ "mise": "plein",
+ "voix": "vivienne",
+ "levier": "actu chiffre géant",
+ "appel": "tague un ami",
+ "etiquette": "Actu éco",
+ "legende": "45 milliards de dollars de trésorerie brûlés en 2026 pour OpenAI, d'après la presse. Tague un ami qui utilise ChatGPT tous les jours. #openai #chatgpt #ia #economie",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/OpenAI",
+  "https://fr.wikipedia.org/wiki/ChatGPT"
+ ],
+ "scenes": [
+  {
+   "texte": "OpenAI, l'entreprise derrière ChatGPT, va brûler environ 45 milliards de dollars de trésorerie en 2026, d'après la presse économique.",
+   "gros": "45 milliards $",
+   "media": {
+    "video": "data center servers blue lights",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34578211/14652363_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Nicola Narracci"
+    }
+   }
+  },
+  {
+   "texte": "ChatGPT a été lancé le 30 novembre 2022, et en cinq jours seulement il avait déjà un million d'utilisateurs.",
+   "gros": "5 jours",
+   "media": {
+    "wiki": "ChatGPT",
+    "repli": "chatbot laptop screen typing",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/10374892/10374892-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  },
+  {
+   "texte": "Mais faire tourner ces modèles coûte une fortune, parce qu'il faut des milliers de puces et des centres de données qui consomment énormément d'électricité.",
+   "media": {
+    "video": "server room cables chips",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39918565/17032444_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Nothing Ahead"
+    }
+   }
+  },
+  {
+   "texte": "Le patron Sam Altman a annoncé des centaines de milliards de dollars d'investissements dans de nouveaux centres de données.",
+   "media": {
+    "wiki": "Sam Altman",
+    "repli": "tech conference stage speaker",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/41312224/17705931_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Max Medyk"
+    }
+   }
+  },
+  {
+   "texte": "Brûler de l'argent n'est pas une faute en soi : Amazon a perdu de l'argent pendant des années avant de devenir rentable.",
+   "media": {
+    "video": "warehouse packages boxes conveyor",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6169086/6169086-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   }
+  },
+  {
+   "texte": "La vraie question, c'est si le pari tiendra. Tague un ami qui utilise ChatGPT tous les jours, il doit savoir combien ça coûte.",
+   "media": {
+    "video": "person typing laptop coffee shop",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6000648/6000648-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Sam Lion"
+    }
+   }
+  }
+ ]
+}

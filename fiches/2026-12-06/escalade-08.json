@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-06-escalade-08",
+ "compte": "escalade",
+ "titre": "Les 4 potes qu'on retrouve en CasaGiga",
+ "format": "types de potes",
+ "angle": "humour potes, les profils de la bande",
+ "mise": "cadre",
+ "voix": "vivienne",
+ "levier": "humour potes",
+ "appel": "tague un ami",
+ "etiquette": "Les potes",
+ "legende": "Celui qui ne dort jamais, celle qui fait les comptes, le relou de la playlist : tague ton pote. #casagiga #potes #humour",
+ "sources": [
+  "https://casagiga.com"
+ ],
+ "scenes": [
+  {
+   "texte": "Dans chaque bande qui loue une CasaGiga, il y a celui qui ne dort jamais, et à six heures du matin, il est encore devant la piscine.",
+   "media": {
+    "video": "friends party dancing night",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6174606/6174606-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   },
+   "gros": "1"
+  },
+  {
+   "texte": "Une CasaGiga, c'est une grande maison louée en entier, à plusieurs, et c'est là que ces profils se révèlent vraiment.",
+   "media": {
+    "casagiga": 3050,
+    "i": 2,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3050_c692325d7d991680.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3050"
+    }
+   }
+  },
+  {
+   "texte": "Il y a celle qui fait les comptes, qui sort son téléphone au moment de partager les courses et qui n'oublie aucun centime.",
+   "media": {
+    "video": "friends dinner table",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6645817/6645817-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 68,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  },
+  {
+   "texte": "Il y a le relou de la playlist, qui refuse que quelqu'un d'autre touche à l'enceinte pendant toute la soirée.",
+   "media": {
+    "video": "friends laughing music",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/19240483/19240483-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Gül Işık"
+    }
+   }
+  },
+  {
+   "texte": "Et il y a le roi du barbecue, qui personne n'ose contredire, même quand les saucisses sont complètement noires.",
+   "media": {
+    "video": "barbecue friends",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/37548967/15910605_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Messiedo Xadinho"
+    }
+   }
+  },
+  {
+   "texte": "Cette maison de 24 personnes dans le Gard pourrait tous les accueillir, avec piscine et dès 69 euros par personne. Tague ton pote qui se reconnaît.",
+   "media": {
+    "casagiga": 3050,
+    "i": 14,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3050_d8d790b9eefd5299.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3050"
+    }
+   }
+  }
+ ]
+}

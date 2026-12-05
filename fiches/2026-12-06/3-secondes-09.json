@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-06-3-secondes-09",
+ "compte": "3-secondes",
+ "titre": "La toute première séance de cinéma payante",
+ "format": "premier de l'histoire",
+ "angle": "cold open sur la peur des spectateurs devant le train",
+ "mise": "journal",
+ "voix": "remy",
+ "levier": "premier de l'histoire",
+ "appel": "commente ton chiffre",
+ "etiquette": "Premier",
+ "legende": "Le 28 décembre 1895, une trentaine de Parisiens ont payé pour voir bouger des images. Quel film aurais-tu voulu voir en premier ? #cinema #lumiere #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Frères_Lumière"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 28 décembre 1895, dans le sous-sol d'un café parisien, des spectateurs découvrent des images qui bougent sur un écran blanc.",
+   "gros": "1895",
+   "media": {
+    "wiki": "Auguste and Louis Lumière",
+    "repli": "vintage cinema projector",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8273654/8273654-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "C'est la première projection payante de l'histoire du cinéma, au Salon indien du Grand Café, boulevard des Capucines.",
+   "media": {
+    "video": "paris boulevard vintage street",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34298567/14530737_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 32,
+     "credit": "Pexels — SHOX ART"
+    }
+   }
+  },
+  {
+   "texte": "Les frères Auguste et Louis Lumière présentent une dizaine de films de 50 secondes, dont La Sortie de l'usine Lumière à Lyon.",
+   "media": {
+    "video": "old film reel projector",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8382686/8382686-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 21,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Il y avait environ trente-trois spectateurs, qui avaient payé un franc chacun pour assister à cette séance.",
+   "media": {
+    "video": "audience theater dark seats",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7985888/7985888-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 29,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   }
+  },
+  {
+   "texte": "Parmi les films, L'Arroseur arrosé, le premier film comique de l'histoire, où un jardinier se fait asperger par un petit garçon.",
+   "media": {
+    "video": "garden hose water funny",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7713688/7713688-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Greta Hoffman"
+    }
+   }
+  },
+  {
+   "texte": "Si tu avais été dans la salle ce soir-là, quel film aurais-tu voulu voir en premier ? Écris-le en commentaire.",
+   "media": {
+    "video": "movie theater popcorn friends",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8261603/8261603-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 25,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  }
+ ]
+}

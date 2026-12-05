@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-06-snack-10",
+  "compte": "snack",
+  "titre": "Le dilemme du tramway",
+  "format": "dilemme moral",
+  "angle": "deux versions du même dilemme, deux réponses opposées ; tague un ami pour tester",
+  "mise": "plein",
+  "voix": "vivienne",
+  "levier": "dilemme + test entre amis",
+  "appel": "tague un ami",
+  "etiquette": "Dilemme",
+  "legende": "Tirer le levier, oui. Pousser un inconnu, non. Pourquoi ? Tague un ami et demande-lui ce qu'il ferait. #dilemme #philosophie #tramway #morale",
+  "sources": ["https://fr.wikipedia.org/wiki/Dilemme_du_tramway"],
+  "scenes": [
+    {"texte": "Un tramway fonce sur cinq personnes attachées aux rails, et tu peux tirer un levier pour le détourner vers une voie où il n'y en a qu'une.", "media": {"video": "tram on rails city"}},
+    {"texte": "C'est le dilemme du tramway, imaginé en 1967 par la philosophe britannique Philippa Foot, et des millions de gens y ont répondu depuis.", "gros": "1967", "media": {"video": "railway switch tracks"}},
+    {"texte": "La plupart des gens tirent le levier, parce qu'un mort vaut mieux que cinq, et c'est l'idée de la philosophie utilitariste.", "media": {"video": "hand pulling lever"}},
+    {"texte": "Mais en 1976, la philosophe Judith Jarvis Thomson change la scène : cette fois, il faut pousser un inconnu du haut d'un pont pour arrêter le tramway.", "media": {"video": "footbridge over railway tracks"}},
+    {"texte": "Le calcul reste le même, un contre cinq, et pourtant presque personne n'accepte de pousser, et c'est cette différence qui fascine les chercheurs.", "gros": "1 contre 5", "media": {"video": "worried person looking down"}},
+    {"texte": "Tague un ami, demande-lui ce qu'il ferait dans les deux cas, et tu vas découvrir quelque chose sur lui.", "media": {"video": "friends talking coffee laughing"}}
+  ]
+}

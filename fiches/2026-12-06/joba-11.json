@@ -1,0 +1,95 @@
+{
+ "id": "2026-12-06-joba-11",
+ "compte": "joba",
+ "titre": "Le billet de 500 euros a disparu",
+ "format": "objet disparu",
+ "angle": "le billet que personne n'avait jamais vu ; pourquoi la BCE l'a arrêté",
+ "mise": "journal",
+ "voix": "remy",
+ "levier": "question concrète sur le billet",
+ "appel": "commente ton chiffre",
+ "etiquette": "Argent",
+ "legende": "Le billet Ben Laden : tout le monde en parlait, presque personne n'en avait vu. Toi, combien en as-tu déjà tenu ? #euro #billet #argent #bce",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Billet_de_500_euros"
+ ],
+ "scenes": [
+  {
+   "texte": "Le billet de 500 euros, qu'on appelait le billet Ben Laden, a disparu de nos poches sans qu'on s'en aperçoive vraiment.",
+   "gros": "500 €",
+   "media": {
+    "wiki": "500 euro note",
+    "repli": "euro banknotes close up",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/4836403/4836403-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Peggy Anke"
+    }
+   }
+  },
+  {
+   "texte": "Il a été mis en circulation en 2002, avec les premiers euros, et il valait 500 euros d'un seul bloc, plus que le prix d'un téléphone.",
+   "gros": "2002",
+   "media": {
+    "video": "euro banknotes stack hand",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/31402662/13398119_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 24,
+     "credit": "Pexels — Jakub Zerdzicki"
+    }
+   }
+  },
+  {
+   "texte": "Son surnom venait du fait que tout le monde en parlait, mais que presque personne n'en avait jamais vu un seul.",
+   "media": {
+    "video": "counting money cash hands",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34993441/14825523_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 26,
+     "credit": "Pexels — Jakub Zerdzicki"
+    }
+   }
+  },
+  {
+   "texte": "En 2016, la Banque centrale européenne décide d'arrêter de le produire, car il servait surtout aux trafics et à l'argent sale.",
+   "gros": "2016",
+   "media": {
+    "wiki": "European Central Bank Frankfurt",
+    "repli": "frankfurt skyline finance",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/36860197/15616072_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — Jasmin kaemmerer"
+    }
+   }
+  },
+  {
+   "texte": "Plus aucun nouveau billet n'est émis depuis 2019, mais ceux qui existent gardent leur valeur, et on peut toujours les utiliser.",
+   "media": {
+    "video": "shop cashier paying cash",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8657615/8657615-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Combien de billets de 500 euros as-tu déjà tenus dans la main ? Donne ton chiffre en commentaire, même si c'est zéro.",
+   "media": {
+    "video": "person holding banknote smiling",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5912038/5912038-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  }
+ ]
+}

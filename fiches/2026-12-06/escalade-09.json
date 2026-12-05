@@ -1,0 +1,86 @@
+{
+ "id": "2026-12-06-escalade-09",
+ "compte": "escalade",
+ "titre": "Hôtel contre CasaGiga pour 15 : le calcul",
+ "format": "calcul hôtel contre maison",
+ "angle": "le présentateur jouet compare, la vraie maison en preuve",
+ "mise": "jouet",
+ "voix": "remy",
+ "levier": "calcul hôtel contre CasaGiga",
+ "appel": "commente ton chiffre",
+ "etiquette": "Hôtel ou maison ?",
+ "legende": "Quinze amis, une nuit : l'hôtel ou une CasaGiga, qui coûte le moins ? Ton avis en commentaire. #casagiga #hotel #prixparpersonne",
+ "sources": [
+  "https://casagiga.com"
+ ],
+ "scenes": [
+  {
+   "texte": "Quinze potes qui veulent dormir ensemble, ça coûte combien à l'hôtel, et combien dans une grande maison louée en entier ?",
+   "media": {
+    "casagiga": 41,
+    "i": 0,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p41_3faeac6d6bca1318.jpg",
+     "type": "image",
+     "credit": "CasaGiga 41"
+    }
+   },
+   "plan": "hotel",
+   "gros": "15",
+   "sous": "amis"
+  },
+  {
+   "texte": "Voilà une vraie annonce trouvée sur CasaGiga : un gîte pour quinze dans la Marne, à partir de 76 euros par personne et par nuit.",
+   "media": {
+    "casagiga": 41,
+    "i": 4,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p41_307a69e8cc450e35.jpg",
+     "type": "image",
+     "credit": "CasaGiga 41"
+    }
+   },
+   "plan": "ecran",
+   "etiquette": "La vraie maison"
+  },
+  {
+   "texte": "Faites le calcul, ça fait environ 1 140 euros pour toute la bande, et tout le monde dort sous le même toit.",
+   "plan": "maison",
+   "gros": "1 140 €",
+   "sous": "la maison entière",
+   "media": {}
+  },
+  {
+   "texte": "À l'hôtel, il faudrait huit chambres doubles, et à 180 euros la chambre, par exemple, ça fait 1 440 euros, sans les petits déjeuners.",
+   "plan": "hotel",
+   "comparer": [
+    "Casa Giga",
+    "76 €",
+    "Hôtel",
+    "96 € +"
+   ],
+   "sous": "par personne / nuit",
+   "media": {}
+  },
+  {
+   "texte": "Mais à l'hôtel, pas de salon pour jouer ensemble, pas de cuisine, ni de grande tablée.",
+   "media": {
+    "video": "friends dinner table",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6555612/6555612-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — cottonbro studio"
+    }
+   },
+   "plan": "ecran",
+   "etiquette": "Le soir"
+  },
+  {
+   "texte": "Une CasaGiga, c'est une grande maison louée en entier, à plusieurs. Pour toi, l'hôtel ou la maison ? Réponds en commentaire.",
+   "plan": "fin",
+   "bulle": "Ton avis en commentaire",
+   "media": {}
+  }
+ ]
+}

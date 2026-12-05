@@ -1,0 +1,58 @@
+{
+ "id": "2026-12-06-tazilo-09",
+ "compte": "tazilo",
+ "titre": "The Wow! signal",
+ "format": "space mystery",
+ "angle": "cold open on a scribbled word on a printout",
+ "mise": "cadre",
+ "voix": "andrew",
+ "levier": "cold open mystere",
+ "appel": "commente ton chiffre",
+ "etiquette": "Never explained",
+ "legende": "A radio signal from deep space lasted 72 seconds and never came back. What do you think it was? #space #mystery #seti",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Wow!_signal"
+ ],
+ "scenes": [
+  {
+   "texte": "On August 15, 1977, an astronomer looked at a computer printout, circled a row of letters and numbers, and wrote one word beside it in red ink, Wow!",
+   "media": {
+    "wiki": "Wow! signal",
+    "repli": "radio telescope night sky"
+   },
+   "gros": "72 s"
+  },
+  {
+   "texte": "The signal was recorded by a radio telescope in Ohio called Big Ear, which had been built to listen for messages from other civilizations.",
+   "media": {
+    "wiki": "Big Ear",
+    "repli": "radio telescope dish field"
+   }
+  },
+  {
+   "texte": "It came from the direction of the constellation Sagittarius, and it lasted exactly 72 seconds, which is as long as the telescope could watch one patch of sky.",
+   "media": {
+    "video": "milky way stars night",
+    "i": 1
+   }
+  },
+  {
+   "texte": "Its frequency was close to the one hydrogen uses, a frequency many scientists said an alien message would choose.",
+   "media": {
+    "video": "hydrogen atom science animation"
+   }
+  },
+  {
+   "texte": "Astronomers pointed telescopes at the same spot for decades, and the signal has never been heard again.",
+   "media": {
+    "video": "astronomer telescope observatory"
+   }
+  },
+  {
+   "texte": "Some say it was a comet, others say it was a radio glitch, and some still hope it was a hello. What is your guess?",
+   "media": {
+    "video": "starry sky timelapse"
+   }
+  }
+ ]
+}

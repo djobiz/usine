@@ -1,0 +1,58 @@
+{
+ "id": "2026-12-06-tazilo-14",
+ "compte": "tazilo",
+ "titre": "The first sound ever recorded",
+ "format": "invention story",
+ "angle": "cold open on a voice from 1877 saying a nursery rhyme",
+ "mise": "journal",
+ "voix": "ava",
+ "levier": "cold open invention",
+ "appel": "commente ton chiffre",
+ "etiquette": "Edison, 1877",
+ "legende": "The first words ever recorded were a nursery rhyme shouted into a metal horn. What would you have said? #history #edison #inventions",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Phonograph"
+ ],
+ "scenes": [
+  {
+   "texte": "In the winter of 1877, in his laboratory in New Jersey, Thomas Edison shouted a nursery rhyme into a horn, and a machine played his voice back.",
+   "media": {
+    "wiki": "Thomas Edison",
+    "repli": "edison old laboratory"
+   },
+   "gros": "1877"
+  },
+  {
+   "texte": "The nursery rhyme was Mary Had a Little Lamb, and Edison later said he was amazed when the machine really spoke back to him.",
+   "media": {
+    "wiki": "Phonograph",
+    "repli": "old phonograph cylinder horn"
+   }
+  },
+  {
+   "texte": "His device was a cylinder wrapped in tinfoil, and a needle cut a groove into it that followed the shape of the sound waves.",
+   "media": {
+    "video": "vintage record player spinning"
+   }
+  },
+  {
+   "texte": "Edison had first imagined a machine for recording telephone messages, and only later did he understand that it could save music and voices for good.",
+   "media": {
+    "video": "old telephone vintage"
+   }
+  },
+  {
+   "texte": "In 1878 he brought the phonograph to Washington, and newspapers called him the Wizard of Menlo Park.",
+   "media": {
+    "wiki": "Menlo Park, New Jersey laboratory",
+    "repli": "old laboratory inventor"
+   }
+  },
+  {
+   "texte": "If you could record just one sentence for people living a hundred years from now, what would you say? Write it in the comments.",
+   "media": {
+    "video": "microphone recording studio old"
+   }
+  }
+ ]
+}

@@ -1,0 +1,98 @@
+{
+ "id": "2026-12-06-mars-13",
+ "compte": "mars",
+ "titre": "Oak Island, le trésor qui a coûté six vies",
+ "format": "mystère jamais résolu",
+ "angle": "cold open sur le puits sans fond de la Nouvelle-Écosse",
+ "mise": "journal",
+ "voix": "vivienne",
+ "levier": "cold open trésor",
+ "appel": "abonne-toi",
+ "etiquette": "Mystère",
+ "legende": "Depuis 1795, on creuse sur cette île sans avoir jamais rien trouvé. Abonnez-vous pour d'autres mystères. #oakisland #tresor #mystere",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/%C3%8Ele_Oak"
+ ],
+ "scenes": [
+  {
+   "texte": "Depuis plus de deux siècles, des chercheurs de trésor creusent un puits sur une petite île du Canada, sans avoir jamais rien trouvé de précieux.",
+   "gros": "1795",
+   "media": {
+    "wiki": "Oak Island (Nova Scotia)",
+    "repli": "small island forest canada coast",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34180237/14489571_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Navya  Manoj"
+    }
+   }
+  },
+  {
+   "texte": "Tout commence en 1795, quand un jeune homme nommé Daniel McGinnis découvre une dépression dans le sol, sur l'île d'Oak, en Nouvelle-Écosse.",
+   "media": {
+    "video": "forest island aerial",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/31288521/13359934_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — Aman Uttam"
+    }
+   }
+  },
+  {
+   "texte": "Il creuse avec des amis, et ils trouvent des plateformes de bois tous les trois mètres, ce qui laisse penser qu'on y a caché quelque chose.",
+   "media": {
+    "video": "digging hole wooden",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36906604/15634378_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Nothing Ahead"
+    }
+   }
+  },
+  {
+   "texte": "Mais à chaque fois, le puits se remplit d'eau de mer, grâce, dit-on, à un piège construit par ceux qui l'ont creusé en premier.",
+   "media": {
+    "video": "water flooding hole",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/29420097/12668022_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Doğan Alpaslan  Demir"
+    }
+   }
+  },
+  {
+   "texte": "En 1861, un accident coûte la vie à un ouvrier, et en 1965, quatre autres hommes meurent asphyxiés, ce qui fait six morts en tout.",
+   "gros": "6 morts",
+   "media": {
+    "video": "mine shaft dark",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/40476051/17296702_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Adem Albayrak"
+    }
+   }
+  },
+  {
+   "texte": "Pirates, Templiers, manuscrits de Shakespeare : on a tout imaginé, et pourtant aucune preuve sérieuse n'existe. Et vous, vous y croyez ?",
+   "media": {
+    "video": "treasure chest gold",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7080933/7080933-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "id": "2026-12-06-tazilo-10",
+ "compte": "tazilo",
+ "titre": "The Piltdown Man",
+ "format": "hoax story",
+ "angle": "cold open on the missing link that was a fake",
+ "mise": "journal",
+ "voix": "ava",
+ "levier": "cold open arnaque",
+ "appel": "partage",
+ "etiquette": "A science scandal",
+ "legende": "The missing link fooled the best scientists in England for 40 years. Share it with the friend who trusts everything. #history #science #hoax",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Piltdown_Man"
+ ],
+ "scenes": [
+  {
+   "texte": "In December 1912, a British lawyer and amateur geologist announced that he had found the missing link between apes and humans in a gravel pit in Sussex.",
+   "media": {
+    "wiki": "Piltdown Man",
+    "repli": "old skull fossil museum"
+   },
+   "gros": "1912"
+  },
+  {
+   "texte": "The skull looked human, the jaw looked like an ape's, and the British Museum proudly showed it as the oldest Englishman.",
+   "media": {
+    "wiki": "Natural History Museum, London",
+    "repli": "museum fossil hall"
+   }
+  },
+  {
+   "texte": "For about forty years, it appeared in textbooks, and scientists who doubted it were told to stop being difficult.",
+   "media": {
+    "video": "old textbook pages science"
+   }
+  },
+  {
+   "texte": "In 1953, new tests found that the skull was only a few hundred years old, and the jaw came from an orangutan, with the teeth filed down and stained brown.",
+   "media": {
+    "video": "microscope laboratory scientist"
+   }
+  },
+  {
+   "texte": "The man behind the fraud has never been proven, and many names have been suggested, including the discoverer Charles Dawson.",
+   "media": {
+    "wiki": "Charles Dawson",
+    "repli": "gravel pit digging old"
+   }
+  },
+  {
+   "texte": "It shows how hard it can be to doubt what we want to believe. Send it to a friend who trusts everything they read.",
+   "media": {
+    "video": "person reading newspaper surprised"
+   }
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "id": "2026-12-06-tazilo-07",
+ "compte": "tazilo",
+ "titre": "Operation Mincemeat",
+ "format": "wartime trick",
+ "angle": "cold open on a dead man carrying fake plans",
+ "mise": "journal",
+ "voix": "andrew",
+ "levier": "cold open espionnage",
+ "appel": "tague un ami",
+ "etiquette": "A true spy story",
+ "legende": "British spies dressed a dead man as an officer and floated him to Spain to fool Hitler. Tag a friend who loves spy stories. #history #ww2 #spy",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Operation_Mincemeat"
+ ],
+ "scenes": [
+  {
+   "texte": "In April 1943, a fisherman in Spain found the body of a British officer floating near the coast, with a briefcase chained to his wrist.",
+   "media": {
+    "wiki": "Operation Mincemeat",
+    "repli": "old fishing boat sea coast"
+   },
+   "gros": "1943"
+  },
+  {
+   "texte": "The officer, who was called Major William Martin, did not exist, and the body was really a homeless man who had died in London.",
+   "media": {
+    "video": "old london street fog"
+   }
+  },
+  {
+   "texte": "British intelligence had given him love letters, theater tickets, a photograph of a fiancée, and top secret papers saying that the Allies would invade Greece.",
+   "media": {
+    "wiki": "Ewen Montagu",
+    "repli": "vintage documents briefcase letters"
+   }
+  },
+  {
+   "texte": "In truth, the Allies were about to land in Sicily, and the plan was to make the Germans believe the opposite and move their troops away.",
+   "media": {
+    "wiki": "Allied invasion of Sicily",
+    "repli": "map world war two table"
+   }
+  },
+  {
+   "texte": "Spanish officials passed the papers to German agents, and Hitler sent defenders and tanks to Greece and Sardinia.",
+   "media": {
+    "video": "military map officers table"
+   }
+  },
+  {
+   "texte": "In July the Allies landed in Sicily and met far less resistance than expected, and a man who was dead had helped to save lives.",
+   "media": {
+    "video": "beach landing boats old"
+   }
+  }
+ ]
+}

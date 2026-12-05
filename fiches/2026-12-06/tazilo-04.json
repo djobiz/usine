@@ -1,0 +1,58 @@
+{
+ "id": "2026-12-06-tazilo-04",
+ "compte": "tazilo",
+ "titre": "The Cardiff Giant",
+ "format": "hoax story",
+ "angle": "cold open on the stone giant dug from a farm",
+ "mise": "journal",
+ "voix": "ava",
+ "levier": "cold open arnaque",
+ "appel": "tague un ami",
+ "etiquette": "A famous hoax",
+ "legende": "A ten-foot stone man dug up in a farmer's field fooled thousands of people. Tag a friend who would have paid to see it. #history #hoax #weirdhistory",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Cardiff_Giant"
+ ],
+ "scenes": [
+  {
+   "texte": "In October 1869, two workers digging a well on a farm in Cardiff, New York, hit something hard and found a stone man ten feet tall lying in the ground.",
+   "media": {
+    "wiki": "Cardiff Giant",
+    "repli": "old stone statue lying ground"
+   },
+   "gros": "10 feet"
+  },
+  {
+   "texte": "Within days, people were paying fifty cents each to look at the giant, and newspapers said it was a petrified human from the Bible.",
+   "media": {
+    "video": "crowd old fair tent"
+   }
+  },
+  {
+   "texte": "In truth, the giant was carved out of gypsum in Chicago, aged with acid and ink, and secretly buried a year earlier by a cigar maker named George Hull.",
+   "media": {
+    "wiki": "George Hull (hoaxer)",
+    "repli": "stone carving sculptor workshop"
+   }
+  },
+  {
+   "texte": "Hull had gotten the idea after an argument with a minister about giants in the Bible, and he wanted to make fools of the believers.",
+   "media": {
+    "video": "old book bible pages"
+   }
+  },
+  {
+   "texte": "He sold the giant for 37,500 dollars, and the famous showman Phineas Barnum then made his own fake copy and put it on display in New York.",
+   "media": {
+    "wiki": "Phineas Barnum",
+    "repli": "circus vintage poster"
+   }
+  },
+  {
+   "texte": "In 1870 a court heard that both giants were fakes, yet crowds kept lining up to see them. Tag the friend who would have bought a ticket.",
+   "media": {
+    "video": "people queue museum ticket"
+   }
+  }
+ ]
+}

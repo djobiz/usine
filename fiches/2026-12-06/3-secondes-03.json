@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-06-3-secondes-03",
+ "compte": "3-secondes",
+ "titre": "Le plus petit mammifère du monde",
+ "format": "record",
+ "angle": "plus léger qu'une pièce, cold open sur le poids",
+ "mise": "journal",
+ "voix": "remy",
+ "levier": "record minuscule",
+ "appel": "abonne-toi",
+ "etiquette": "Record",
+ "legende": "Un mammifère qui pèse moins qu'une pièce de 2 centimes. Abonne-toi pour d'autres records qui surprennent. #record #animaux #minuscule",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Crocidure_étrusque"
+ ],
+ "scenes": [
+  {
+   "texte": "Le plus petit mammifère du monde pèse environ deux grammes, moins qu'un trombone ou qu'une pièce de monnaie.",
+   "gros": "2 g",
+   "media": {
+    "video": "tiny shrew animal macro",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/37546818/15909679_720_1558_30fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Zarrina Khojimuratova"
+    }
+   }
+  },
+  {
+   "texte": "C'est la musaraigne étrusque, qui mesure à peine quatre centimètres sans la queue, et qui vit autour de la Méditerranée.",
+   "media": {
+    "wiki": "Etruscan shrew",
+    "repli": "tiny shrew hand",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/36098983/15308978_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Yılmaz Gürkan"
+    }
+   }
+  },
+  {
+   "texte": "Pour survivre, son coeur bat environ 1500 fois par minute, et elle doit manger toutes les deux ou trois heures.",
+   "media": {
+    "video": "insect eating small animal",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/31191137/13323780_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Steve  Noleto"
+    }
+   }
+  },
+  {
+   "texte": "Chaque jour, elle avale deux fois son propre poids en insectes, sinon elle meurt de faim en quelques heures.",
+   "media": {
+    "video": "night garden insects",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/33858165/14367532_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 48,
+     "credit": "Pexels — Hao Le"
+    }
+   }
+  },
+  {
+   "texte": "Un autre poids plume, la chauve-souris bourdon de Thaïlande, est plus petite en taille, mais elle pèse un peu plus.",
+   "media": {
+    "wiki": "Bumblebee bat",
+    "repli": "small bat flying night",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/40458174/17287764_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Havvanur Akın"
+    }
+   }
+  },
+  {
+   "texte": "Abonne-toi, on a plein d'autres records minuscules et géants à te montrer.",
+   "media": {
+    "video": "giant elephant walking",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/11760754/11760754-hd_720_1366_30fps.mp4",
+     "type": "video",
+     "vdur": 50,
+     "credit": "Pexels — ROMAN ODINTSOV"
+    }
+   }
+  }
+ ]
+}

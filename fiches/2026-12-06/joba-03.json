@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-06-joba-03",
+ "compte": "joba",
+ "titre": "Le jour où le pétrole valait moins zéro",
+ "format": "le jour où",
+ "angle": "un prix négatif expliqué simplement ; tague un ami qui n'y croit pas",
+ "mise": "cadre",
+ "voix": "remy",
+ "levier": "cold open prix négatif",
+ "appel": "tague un ami",
+ "etiquette": "Le jour où",
+ "legende": "Le 20 avril 2020, des vendeurs ont payé pour se débarrasser de leur pétrole. Tague un ami qui pense qu'un prix ne peut pas être négatif. #petrole #bourse #economie #2020",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Prix_du_pétrole"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 20 avril 2020, un baril de pétrole américain se vend à moins 37 dollars : les vendeurs payaient pour qu'on les en débarrasse.",
+   "gros": "-37 $",
+   "media": {
+    "video": "oil barrels storage tanks",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39009970/16599313_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — Okan DEMİRCAN"
+    }
+   }
+  },
+  {
+   "texte": "Pour la première fois de l'histoire, le prix du WTI passe sous zéro, et il termine la séance à moins 37,63 dollars le baril.",
+   "media": {
+    "video": "oil pump sunset field",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/10541240/10541240-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 25,
+     "credit": "Pexels — Andy Arthur"
+    }
+   }
+  },
+  {
+   "texte": "Le monde était confiné, plus personne ne roulait ni ne volait, et les réservoirs de stockage américains étaient presque tous pleins.",
+   "media": {
+    "video": "empty highway aerial lockdown",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35458839/15022759_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 25,
+     "credit": "Pexels — Toàn BDS"
+    }
+   }
+  },
+  {
+   "texte": "Celui qui détenait un contrat pour livrer du pétrole en mai devait le récupérer physiquement, mais il n'avait nulle part où le mettre.",
+   "media": {
+    "video": "oil refinery night storage tanks",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35664639/15113907_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Zenith"
+    }
+   }
+  },
+  {
+   "texte": "Alors il valait mieux payer quelqu'un pour s'en débarrasser, et c'est comme ça que le prix a plongé sous zéro, pendant une seule séance.",
+   "gros": "< 0 €",
+   "media": {
+    "video": "stock chart falling red",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/32536829/13875323_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Jakub Zerdzicki"
+    }
+   }
+  },
+  {
+   "texte": "Quelques jours plus tard, le prix était redevenu positif. Tague un ami qui pense qu'un prix ne peut jamais être négatif.",
+   "media": {
+    "video": "friends talking phone laughing",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/13929702/13929702-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Mizuno K"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-06-3-secondes-02",
+ "compte": "3-secondes",
+ "titre": "Le premier homme au pôle Sud",
+ "format": "premier de l'histoire",
+ "angle": "la course entre Amundsen et Scott, cold open sur le drapeau",
+ "mise": "cadre",
+ "voix": "vivienne",
+ "levier": "course historique",
+ "appel": "tague un ami",
+ "etiquette": "Premier",
+ "legende": "Il a planté son drapeau 34 jours avant son rival, qui n'est jamais rentré. Tague un ami qui aime les aventures vraies. #polesud #exploration #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Roald_Amundsen"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 14 décembre 1911, un Norvégien plante son drapeau sur le pôle Sud, et il est le premier humain à y arriver.",
+   "gros": "1911",
+   "media": {
+    "wiki": "Roald Amundsen",
+    "repli": "antarctica snow explorer",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/7026536/7026536-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 46,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Il s'appelait Roald Amundsen, il était parti avec quatre compagnons, 52 chiens et des traîneaux, sur plus de 1400 kilomètres de glace.",
+   "media": {
+    "video": "sled dogs snow antarctica",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35059522/14851453_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Travel with  Lenses"
+    }
+   }
+  },
+  {
+   "texte": "Son rival britannique, Robert Falcon Scott, avait choisi des poneys et des tracteurs, qui sont tombés en panne dans le froid.",
+   "media": {
+    "wiki": "Robert Falcon Scott",
+    "repli": "vintage explorers snow",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/35487476/15034144_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Ebahir"
+    }
+   }
+  },
+  {
+   "texte": "Scott est arrivé le 17 janvier 1912, il a trouvé la tente norvégienne, et il a écrit dans son journal que c'était terrible.",
+   "media": {
+    "video": "tent snow wind antarctica",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/32486462/13853189_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 21,
+     "credit": "Pexels — Ahmet Mert"
+    }
+   }
+  },
+  {
+   "texte": "Lui et ses quatre compagnons sont morts de froid et de faim sur le chemin du retour, à moins de 20 kilomètres d'un dépôt de vivres.",
+   "media": {
+    "video": "blizzard snow storm",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34677977/14698601_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Allen Boguslavsky"
+    }
+   }
+  },
+  {
+   "texte": "Tague un ami qui aime les aventures vraies, cette course est l'une des plus dingues de l'histoire.",
+   "media": {
+    "video": "friends hiking snow mountain",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/29949654/12852810_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Arvydas Laukutis"
+    }
+   }
+  }
+ ]
+}

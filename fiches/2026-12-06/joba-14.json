@@ -1,0 +1,95 @@
+{
+ "id": "2026-12-06-joba-14",
+ "compte": "joba",
+ "titre": "Franklin, 1 000 livres bloquées pendant 200 ans",
+ "format": "intérêts composés",
+ "angle": "un testament de 1790 qui prouve la force du temps ; question sur 1 000 euros dans 30 ans",
+ "mise": "cadre",
+ "voix": "vivienne",
+ "levier": "cold open testament + question chiffre",
+ "appel": "commente ton chiffre",
+ "etiquette": "Intérêts composés",
+ "legende": "Benjamin Franklin a bloqué 1 000 livres pendant 200 ans. Et toi, 1 000 euros dans 30 ans, ça donne combien ? Ton chiffre en commentaire. #franklin #interetscomposes #epargne #argent",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Benjamin_Franklin",
+  "https://fr.wikipedia.org/wiki/Intérêts_composés"
+ ],
+ "scenes": [
+  {
+   "texte": "En 1790, Benjamin Franklin a laissé 1 000 livres à deux villes, en leur interdisant d'y toucher pendant 200 ans.",
+   "gros": "200 ans",
+   "media": {
+    "wiki": "Benjamin Franklin",
+    "repli": "old colonial american portrait",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/41044296/17564322_1080_1920_38fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Ninety Seven Years"
+    }
+   }
+  },
+  {
+   "texte": "Il a légué cette somme à Boston et à Philadelphie, avec l'idée de la prêter à de jeunes artisans, à un taux très faible.",
+   "media": {
+    "wiki": "Philadelphia Independence Hall",
+    "repli": "old american city colonial street",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/31323820/13371838_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Teju"
+    }
+   }
+  },
+  {
+   "texte": "Au bout de 100 ans, les villes ont pu retirer une partie de l'argent, pour construire des écoles et des équipements utiles.",
+   "media": {
+    "video": "old school building bricks",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5886785/5886785-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Mary Taylor"
+    }
+   }
+  },
+  {
+   "texte": "En 1990, après 200 ans, il restait plusieurs millions de dollars dans chacun des deux fonds, à partir de 1 000 livres de départ.",
+   "gros": "1990",
+   "media": {
+    "video": "coins stacking growing pile",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/3943961/3943961-hd_720_1366_50fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "C'est la preuve que les intérêts composés sont puissants : une petite somme devient une fortune, simplement avec du temps.",
+   "media": {
+    "video": "plant growing time lapse",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/4503773/4503773-hd_720_1366_50fps.mp4",
+     "type": "video",
+     "vdur": 31,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Si tu plaçais 1 000 euros aujourd'hui sans y toucher, combien il y aurait dans 30 ans, à ton avis ? Écris ton chiffre.",
+   "media": {
+    "video": "calculator coins notebook",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6326935/6326935-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — kaboompics"
+    }
+   }
+  }
+ ]
+}

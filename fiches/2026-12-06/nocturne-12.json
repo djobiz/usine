@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-06-nocturne-12",
+ "compte": "nocturne",
+ "titre": "Le lac caché sous 4 kilomètres de glace",
+ "format": "mystère scientifique",
+ "angle": "cold open sur le lac enfoui, question ouverte sur la vie",
+ "mise": "journal",
+ "voix": "remy",
+ "levier": "mystère de la Terre",
+ "appel": "commente ton chiffre",
+ "etiquette": "Terre",
+ "legende": "Un lac vieux de millions d'années, caché sous la glace de l'Antarctique. Que crois-tu qu'on y trouvera ? #antarctique #vostok #science",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Lac_Vostok"
+ ],
+ "scenes": [
+  {
+   "texte": "Sous plus de quatre kilomètres de glace, en Antarctique, se cache un lac d'eau liquide, qui n'a pas vu le jour depuis des millions d'années.",
+   "media": {
+    "video": "antarctica ice sheet aerial",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35740664/15149819_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Sebastian Luna"
+    }
+   }
+  },
+  {
+   "texte": "On l'appelle le lac Vostok, il est à peu près aussi grand que le lac Ontario, et il est profond de plus de 800 mètres.",
+   "media": {
+    "wiki": "Lake Vostok",
+    "repli": "antarctic ice landscape",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/35809255/15181830_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Aibek Skakov"
+    }
+   }
+  },
+  {
+   "texte": "Des chercheurs russes ont foré la glace pendant des décennies, et ils ont atteint l'eau du lac en février 2012.",
+   "media": {
+    "video": "drilling ice core station",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6831198/6831198-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   }
+  },
+  {
+   "texte": "L'eau reste liquide malgré le froid parce que la pression de la glace est énorme, et que la chaleur de la Terre la réchauffe par en dessous.",
+   "media": {
+    "video": "ice crystals frozen water macro",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6529431/6529431-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 22,
+     "credit": "Pexels — Nadezhda Moryak"
+    }
+   }
+  },
+  {
+   "texte": "Des traces de vie microscopique ont été repérées dans la glace du dessus, et personne ne sait ce que l'eau cache vraiment.",
+   "media": {
+    "video": "microscope bacteria cells",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35460855/15023551_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Nicola Narracci"
+    }
+   }
+  },
+  {
+   "texte": "Alors, à ton avis, quelle sorte de vie pourrait survivre là, sans lumière, depuis des millions d'années ? Écris ton idée en commentaire.",
+   "media": {
+    "video": "dark deep water bubbles",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7565442/7565442-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 33,
+     "credit": "Pexels — MART  PRODUCTION"
+    }
+   }
+  }
+ ]
+}

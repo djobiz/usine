@@ -1,0 +1,97 @@
+{
+ "id": "2026-12-06-heritier-08",
+ "compte": "heritier",
+ "titre": "Alfred Nobel, le testament qui change tout",
+ "format": "dernier jour",
+ "angle": "cold open sur la signature qui prive la famille de sa fortune",
+ "mise": "journal",
+ "voix": "vivienne",
+ "levier": "cold open argent et destin",
+ "appel": "tague un ami",
+ "etiquette": "Le testament",
+ "legende": "Il pouvait laisser sa fortune à sa famille, il a choisi de récompenser le génie. Taguez quelqu'un qui mérite un prix. #nobel #histoire #sciences",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Alfred_Nobel"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 27 novembre 1895, dans un club suédois de Paris, Alfred Nobel signe un testament qui laisse presque toute sa fortune à des prix.",
+   "gros": "1895",
+   "media": {
+    "wiki": "Alfred Nobel",
+    "repli": "old man signing document",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8061195/8061195-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Pavel Danilyuk"
+    }
+   }
+  },
+  {
+   "texte": "Cet ingénieur suédois a inventé la dynamite en 1867, et il possède plus de 350 brevets, mais il n'a ni femme ni enfants.",
+   "media": {
+    "video": "old laboratory chemistry",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8447642/8447642-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 27,
+     "credit": "Pexels — MART  PRODUCTION"
+    }
+   }
+  },
+  {
+   "texte": "On raconte qu'en 1888, un journal français l'a cru mort et titré que le marchand de la mort était mort, ce qui l'aurait bouleversé.",
+   "media": {
+    "video": "old newspaper printing",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/41343979/17724553_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 40,
+     "credit": "Pexels — Tomy R.  Putra"
+    }
+   }
+  },
+  {
+   "texte": "Il demande alors que son argent serve à récompenser ceux qui rendent les plus grands services à l'humanité, en physique, en chimie, en médecine, en littérature et pour la paix.",
+   "media": {
+    "video": "scientist microscope",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8771135/8771135-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — Gustavo Fring"
+    }
+   }
+  },
+  {
+   "texte": "Il meurt le 10 décembre 1896, à San Remo, en Italie, et sa famille tente de contester le testament, sans succès.",
+   "media": {
+    "wiki": "Sanremo",
+    "repli": "italian coast town sea",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39426971/16789523_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Yuliya Duzhaya"
+    }
+   }
+  },
+  {
+   "texte": "Le premier prix Nobel est remis en 1901, et chaque année, la cérémonie a lieu le 10 décembre, jour de sa mort.",
+   "media": {
+    "wiki": "Nobel Prize",
+    "repli": "award ceremony stage gold medal",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/6532231/6532231-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Nataliya Vaitkevich"
+    }
+   }
+  }
+ ]
+}

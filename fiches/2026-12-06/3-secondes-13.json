@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-06-3-secondes-13",
+ "compte": "3-secondes",
+ "titre": "La première Coupe du monde de football",
+ "format": "premier de l'histoire",
+ "angle": "Uruguay 1930, certains sont venus en bateau pendant trois semaines",
+ "mise": "plein",
+ "voix": "remy",
+ "levier": "premier de l'histoire",
+ "appel": "tague un ami",
+ "etiquette": "Premier",
+ "legende": "En 1930, seules 13 équipes ont joué la première Coupe du monde, et certaines sont venues en bateau. Tague un ami fou de foot. #coupedumonde #football #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Coupe_du_monde_de_football_de_1930"
+ ],
+ "scenes": [
+  {
+   "texte": "En juillet 1930, des joueurs ont passé près de trois semaines en bateau pour disputer la toute première Coupe du monde de football.",
+   "gros": "1930",
+   "media": {
+    "video": "old ocean liner ship vintage",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/33005541/14066551_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Şeyhmus Kino"
+    }
+   }
+  },
+  {
+   "texte": "Elle a lieu en Uruguay, à Montevideo, parce que le pays célébrait ses cent ans d'indépendance, et il avait de l'argent pour tout payer.",
+   "media": {
+    "wiki": "Estadio Centenario",
+    "repli": "old football stadium",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/16265185/16265185-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 44,
+     "credit": "Pexels — KJeremy"
+    }
+   }
+  },
+  {
+   "texte": "Seulement 13 équipes participent, dont quatre venues d'Europe : la France, la Belgique, la Roumanie et la Yougoslavie.",
+   "media": {
+    "video": "vintage football match black and white",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36295300/15391405_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — RAHULKUMAR R"
+    }
+   }
+  },
+  {
+   "texte": "La France joue le tout premier match de l'histoire de la compétition, le 13 juillet 1930, contre le Mexique, et elle gagne 4 à 1.",
+   "media": {
+    "video": "football players stadium crowd",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34466883/14604731_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Earth Photart"
+    }
+   }
+  },
+  {
+   "texte": "En finale, l'Uruguay bat l'Argentine 4 buts à 2, devant plus de 60 000 spectateurs, et il devient le premier champion du monde.",
+   "gros": "4-2",
+   "media": {
+    "video": "football celebration trophy",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7005925/7005925-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  },
+  {
+   "texte": "Tague un ami fou de foot, il va se rendre compte que tout ça a commencé avec 13 équipes seulement.",
+   "media": {
+    "video": "friends watching football tv",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8758282/8758282-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Kevin  Malik"
+    }
+   }
+  }
+ ]
+}

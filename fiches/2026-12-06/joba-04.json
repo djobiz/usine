@@ -1,0 +1,96 @@
+{
+ "id": "2026-12-06-joba-04",
+ "compte": "joba",
+ "titre": "Kodak a inventé l'appareil numérique et l'a rangé",
+ "format": "invention ratée",
+ "angle": "l'ingénieur de 24 ans, le prototype de 3,6 kilos, puis la faillite de 2012",
+ "mise": "plein",
+ "voix": "vivienne",
+ "levier": "cold open invention ignorée",
+ "appel": "abonne-toi",
+ "etiquette": "Business",
+ "legende": "Kodak a inventé la photo numérique en 1975, puis l'a rangée dans un tiroir. Abonne-toi pour d'autres histoires d'argent. #kodak #business #innovation #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Kodak",
+  "https://fr.wikipedia.org/wiki/Steven_Sasson"
+ ],
+ "scenes": [
+  {
+   "texte": "En 1975, un ingénieur de Kodak a inventé l'appareil photo numérique, et son entreprise l'a rangé au fond d'un tiroir.",
+   "gros": "1975",
+   "media": {
+    "wiki": "Kodak",
+    "repli": "old film camera vintage",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34891750/14782197_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Edson Colibri Cardoso"
+    }
+   }
+  },
+  {
+   "texte": "Il s'appelle Steven Sasson, il a 24 ans, et son prototype pèse 3,6 kilos et met 23 secondes à enregistrer une image sur une cassette.",
+   "gros": "23 secondes",
+   "media": {
+    "wiki": "Steven Sasson",
+    "repli": "vintage electronics lab prototype",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/9244517/9244517-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Mikhail Nilov"
+    }
+   }
+  },
+  {
+   "texte": "L'image est en noir et blanc et ne fait que 0,01 mégapixel, et il faut un téléviseur pour la voir s'afficher.",
+   "media": {
+    "video": "old television static screen",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6976215/6976215-uhd_1440_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — KoolShooters"
+    }
+   }
+  },
+  {
+   "texte": "Les dirigeants de Kodak lui répondent que c'est mignon, mais que personne ne voudra regarder des photos sur un écran.",
+   "media": {
+    "video": "business meeting boardroom serious",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7812411/7812411-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Pavel Danilyuk"
+    }
+   }
+  },
+  {
+   "texte": "Kodak gagnait de l'argent avec la pellicule, alors elle a protégé son business et ignoré l'avenir, jusqu'à la faillite de janvier 2012.",
+   "gros": "2012",
+   "media": {
+    "video": "film roll camera close up",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/10276467/10276467-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Ron Lach"
+    }
+   }
+  },
+  {
+   "texte": "L'entreprise qui avait inventé la photo pour tous a été battue par sa propre invention. Abonne-toi pour d'autres histoires d'argent.",
+   "media": {
+    "video": "smartphone camera taking photo",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/40309924/17220967_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — fey wardhani"
+    }
+   }
+  }
+ ]
+}

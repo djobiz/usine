@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-06-le-fil-07",
+ "compte": "le-fil",
+ "titre": "Gambia votes with a third term on the ballot",
+ "format": "explainer",
+ "angle": "a tiny country with a big story",
+ "mise": "cadre",
+ "voix": "ava",
+ "levier": "vous vous souvenez",
+ "appel": "commente ton chiffre",
+ "etiquette": "News",
+ "legende": "Gambia votes today as President Barrow seeks a third term, and the shadow of ex-dictator Yahya Jammeh hangs over it. #gambia #election #news",
+ "sources": [
+  "https://news.google.com/",
+  "https://en.wikipedia.org/wiki/Gambia"
+ ],
+ "scenes": [
+  {
+   "texte": "Gambia is voting for president on December 5, and incumbent Adama Barrow is seeking a third term, according to Reuters.",
+   "media": {
+    "wiki": "Gambia",
+    "repli": "gambia river boats",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/40199371/17174249_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 21,
+     "credit": "Pexels — MELQUIZEDEQUE ALMEIDA"
+    }
+   },
+   "gros": "third term"
+  },
+  {
+   "texte": "The country is a thin strip of West Africa, almost completely surrounded by Senegal, and it follows the Gambia River inland.",
+   "media": {
+    "video": "river africa boats",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39526744/16840276_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Jenum"
+    }
+   }
+  },
+  {
+   "texte": "Yahya Jammeh ruled it from 1994 until 2017, and Le Monde says his shadow still hangs over this vote.",
+   "media": {
+    "wiki": "Yahya Jammeh",
+    "repli": "african president portrait",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8246863/8246863-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Henri Mathieu-Saint-Laurent"
+    }
+   }
+  },
+  {
+   "texte": "He left the country after losing the 2016 election, once other West African countries pressed him to step aside.",
+   "media": {
+    "video": "voters queue polling station",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8847861/8847861-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 23,
+     "credit": "Pexels — Mikhail Nilov"
+    }
+   }
+  },
+  {
+   "texte": "Results are not out yet, and official numbers should come from the electoral commission.",
+   "media": {
+    "photo": "ballot box vote",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/5926272/pexels-photo-5926272.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Sora Shimazaki"
+    }
+   }
+  },
+  {
+   "texte": "Do you think two terms should be the limit for every president? Answer in the comments.",
+   "media": {
+    "video": "friends talking cafe",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/13929624/13929624-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Mizuno K"
+    }
+   }
+  }
+ ]
+}

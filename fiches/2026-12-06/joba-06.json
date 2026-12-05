@@ -1,0 +1,96 @@
+{
+ "id": "2026-12-06-joba-06",
+ "compte": "joba",
+ "titre": "Les frères Hunt voulaient tout l'argent du monde",
+ "format": "affaire racontée",
+ "angle": "deux milliardaires texans qui accaparent l'argent-métal, puis le jeudi noir de 1980",
+ "mise": "cadre",
+ "voix": "vivienne",
+ "levier": "cold open ambition démesurée",
+ "appel": "partage",
+ "etiquette": "Affaire d'argent",
+ "legende": "Deux frères texans ont voulu acheter l'argent du monde, puis tout a explosé en un jeudi. Partage à celui qui rêve de tout miser. #argent #bourse #histoire #finance",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Nelson_Bunker_Hunt",
+  "https://en.wikipedia.org/wiki/Silver_Thursday"
+ ],
+ "scenes": [
+  {
+   "texte": "En 1980, deux frères texans ont essayé d'acheter tout l'argent du monde, et ils ont perdu des centaines de millions de dollars en quelques jours.",
+   "gros": "1980",
+   "media": {
+    "wiki": "Nelson Bunker Hunt",
+    "repli": "silver bars stack vault",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/33212388/14153622_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 32,
+     "credit": "Pexels — Tim Friedrich Weber"
+    }
+   }
+  },
+  {
+   "texte": "Nelson Bunker Hunt et William Herbert Hunt, fils d'un milliardaire du pétrole, avaient acheté des quantités gigantesques d'argent métal.",
+   "media": {
+    "video": "silver bars vault",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/15283163/15283163-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Pachon in Motion"
+    }
+   }
+  },
+  {
+   "texte": "Entre 1979 et janvier 1980, le prix de l'once passe de 6 dollars à près de 50 dollars, une hausse de plus de 700 %.",
+   "gros": "6 $ → 50 $",
+   "media": {
+    "video": "stock chart rising green",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39006630/16598106_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Jakub Zerdzicki"
+    }
+   }
+  },
+  {
+   "texte": "Puis la Bourse change les règles, les appels de marge s'accumulent, et il faut payer très cher pour garder ses positions.",
+   "media": {
+    "video": "trader worried phone screens",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7691557/7691557-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Yan Krukau"
+    }
+   }
+  },
+  {
+   "texte": "Le jeudi 27 mars 1980, qu'on appelle le jeudi de l'argent, le prix s'effondre autour de 11 dollars et les frères ne peuvent plus payer.",
+   "gros": "27 mars 1980",
+   "media": {
+    "wiki": "Silver Thursday",
+    "repli": "stock exchange panic traders",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/5716233/5716233-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Artem Podrez"
+    }
+   }
+  },
+  {
+   "texte": "Partage cette histoire à un ami qui rêve de tout miser sur une seule chose, ça lui évitera de finir comme eux.",
+   "media": {
+    "video": "friends talking cafe laughing",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6602066/6602066-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 28,
+     "credit": "Pexels — Pavel Danilyuk"
+    }
+   }
+  }
+ ]
+}

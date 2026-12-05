@@ -1,0 +1,97 @@
+{
+ "id": "2026-12-06-heritier-03",
+ "compte": "heritier",
+ "titre": "Pasteur et le petit Joseph Meister",
+ "format": "premier jour",
+ "angle": "cold open sur le garçon de neuf ans mordu par un chien enragé",
+ "mise": "cadre",
+ "voix": "remy",
+ "levier": "cold open fait historique",
+ "appel": "partage",
+ "etiquette": "Le premier vaccin",
+ "legende": "Le 6 juillet 1885, un savant prend le risque de sa vie de chercheur pour sauver un enfant. Partagez cette histoire. #pasteur #histoire #medecine",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Joseph_Meister"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 6 juillet 1885, un garçon de neuf ans, Joseph Meister, est mordu quatorze fois par un chien enragé en Alsace.",
+   "gros": "1885",
+   "media": {
+    "wiki": "Joseph Meister",
+    "repli": "old french village 1880",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39820251/16984559_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Andrey Denin"
+    }
+   }
+  },
+  {
+   "texte": "Sa mère l'emmène à Paris, chez Louis Pasteur, qui n'a jamais essayé son vaccin contre la rage sur un être humain.",
+   "media": {
+    "wiki": "Louis Pasteur",
+    "repli": "old laboratory microscope",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/6130312/6130312-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  },
+  {
+   "texte": "Pasteur n'est pas médecin, et il hésite longtemps, mais deux médecins lui disent que sans traitement, l'enfant mourra presque sûrement.",
+   "media": {
+    "video": "vintage laboratory glass",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8666764/8666764-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Alors on lui fait une première injection, puis treize autres en dix jours, avec une moelle de lapin de plus en plus virulente.",
+   "media": {
+    "video": "vaccine syringe",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8490706/8490706-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Ivan S"
+    }
+   }
+  },
+  {
+   "texte": "Joseph Meister survit, et il ne tombera jamais malade, ce qui fait de lui le premier être humain sauvé de la rage par un vaccin.",
+   "media": {
+    "video": "happy child smiling",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8088326/8088326-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Artem Podrez"
+    }
+   }
+  },
+  {
+   "texte": "Des années plus tard, il deviendra gardien de l'Institut Pasteur, à Paris. Connaissiez-vous cette histoire ? Partagez-la autour de vous.",
+   "media": {
+    "wiki": "Institut Pasteur",
+    "repli": "paris old building",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/29576694/12731112_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Karography"
+    }
+   }
+  }
+ ]
+}

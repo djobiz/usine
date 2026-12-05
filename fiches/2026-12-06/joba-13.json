@@ -1,0 +1,94 @@
+{
+ "id": "2026-12-06-joba-13",
+ "compte": "joba",
+ "titre": "1973, le pétrole multiplié par quatre",
+ "format": "le jour où",
+ "angle": "le premier choc pétrolier, dimanches sans voiture, naissance du nucléaire français",
+ "mise": "journal",
+ "voix": "remy",
+ "levier": "cold open chiffre + conséquences concrètes",
+ "appel": "partage",
+ "etiquette": "Histoire d'argent",
+ "legende": "En 1973, le pétrole a presque quadruplé et les autoroutes sont devenues désertes. Partage à celui qui croit que l'énergie ne touche pas son portefeuille. #petrole #1973 #energie #economie",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Premier_choc_pétrolier"
+ ],
+ "scenes": [
+  {
+   "texte": "En octobre 1973, le prix du pétrole a presque quadruplé en quelques mois, et le monde a découvert qu'il dépendait d'un liquide noir.",
+   "gros": "x 4",
+   "media": {
+    "video": "oil pump sunset field",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/19288811/19288811-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — LEONARDO DOURADO"
+    }
+   }
+  },
+  {
+   "texte": "Après la guerre du Kippour, les pays arabes de l'OPEP décident d'un embargo contre les pays qui soutiennent Israël, dont les États-Unis et les Pays-Bas.",
+   "media": {
+    "wiki": "1973 oil crisis",
+    "repli": "oil tanker ship sea",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34738183/14726374_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 62,
+     "credit": "Pexels — Logan Voss"
+    }
+   }
+  },
+  {
+   "texte": "Le baril passe d'environ 3 dollars à 12 dollars début 1974, et les files s'allongent devant les stations-service.",
+   "gros": "3 $ → 12 $",
+   "media": {
+    "video": "gas station cars waiting line",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/28501095/12400962_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Allen Boguslavsky"
+    }
+   }
+  },
+  {
+   "texte": "Aux Pays-Bas, en novembre 1973, il est interdit de rouler le dimanche, et on voit des familles se promener à pied sur des autoroutes vides.",
+   "media": {
+    "video": "empty highway aerial",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/37404976/15842261_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Piotr Wojnowski"
+    }
+   }
+  },
+  {
+   "texte": "En France, le gouvernement lance un grand programme nucléaire, parce que le pays n'a pas de pétrole mais veut garder de l'électricité.",
+   "media": {
+    "wiki": "Nuclear power in France",
+    "repli": "nuclear power plant cooling towers",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/15536876/15536876-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 21,
+     "credit": "Pexels — Yauheni Anhaliuk"
+    }
+   }
+  },
+  {
+   "texte": "Partage cette vidéo à quelqu'un qui pense que l'énergie n'a jamais d'influence sur son portefeuille, il va changer d'avis.",
+   "media": {
+    "video": "person filling gas tank car",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/31882884/13581073_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — setengah lima sore"
+    }
+   }
+  }
+ ]
+}

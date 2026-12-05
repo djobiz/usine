@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-06-escalade-01",
+ "compte": "escalade",
+ "titre": "Un gîte pour 28 à 37 euros",
+ "format": "annonce CasaGiga",
+ "angle": "cold open sur les 28 couchages",
+ "mise": "plein",
+ "voix": "vivienne",
+ "levier": "prix choc 28 couchages",
+ "appel": "commente ton chiffre",
+ "etiquette": "CasaGiga",
+ "legende": "28 personnes dans le même gîte, en Haute-Loire, à partir de 37 euros par personne et par nuit. Vous seriez combien dans votre bande ? Ton chiffre en commentaire. #casagiga #maisonagroupe #hauteloire",
+ "sources": [
+  "https://casagiga.com"
+ ],
+ "scenes": [
+  {
+   "texte": "Vingt-huit couchages dans un seul gîte en Haute-Loire, à partir de 37 euros par personne et par nuit, c'est l'annonce qu'on a trouvée sur CasaGiga.",
+   "media": {
+    "casagiga": 3866,
+    "i": 0,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3866_6027ab1927f01c4d.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3866"
+    }
+   },
+   "gros": "28"
+  },
+  {
+   "texte": "Une CasaGiga, c'est une grande maison qu'on loue en entier, à plusieurs, pour une fête, une famille ou une bande de potes.",
+   "media": {
+    "casagiga": 3866,
+    "i": 3,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3866_0564eaf381d6de56.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3866"
+    }
+   }
+  },
+  {
+   "texte": "Toute la bande dort sous le même toit, et la note est partagée entre tous, donc chacun paie sa part.",
+   "media": {
+    "video": "friends laughing together house",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/4783679/4783679-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 33,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Dans la journée, on joue au foot dans le jardin, au baby-foot ou au ping-pong, pendant que d'autres préparent le barbecue.",
+   "media": {
+    "video": "friends playing foosball",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7986558/7986558-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 26,
+     "credit": "Pexels — Mikhail Nilov"
+    }
+   }
+  },
+  {
+   "texte": "Le soir, tout le monde se retrouve autour d'une grande tablée, et personne n'est coincé seul dans une chambre d'hôtel.",
+   "media": {
+    "casagiga": 3866,
+    "i": 8,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3866_e2d9f86351730155.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3866"
+    }
+   }
+  },
+  {
+   "texte": "Combien de personnes seriez-vous dans votre bande pour partir ensemble ? Dis-nous ton chiffre en commentaire.",
+   "media": {
+    "casagiga": 3866,
+    "i": 12,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3866_a00723775628311d.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3866"
+    }
+   }
+  }
+ ]
+}

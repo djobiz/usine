@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-06-absurdistan-04",
+ "compte": "absurdistan",
+ "titre": "Les Açores sous des pluies torrentielles",
+ "format": "cold open actu",
+ "angle": "images d'inondation, cinq blessés",
+ "mise": "plein",
+ "voix": "remy",
+ "levier": "cold open catastrophe",
+ "appel": "partage",
+ "etiquette": "Actu",
+ "legende": "Des voitures emportées, des rues inondées : les Açores sous des pluies torrentielles. #acores #portugal #meteo",
+ "sources": [
+  "https://news.google.com/",
+  "https://fr.wikipedia.org/wiki/A%C3%A7ores"
+ ],
+ "scenes": [
+  {
+   "texte": "Des voitures emportées par l'eau et des rues transformées en rivières : les Açores ont connu des pluies torrentielles ce samedi 5 décembre.",
+   "media": {
+    "video": "flooded street cars water",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39347109/16747533_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Th2city Santana"
+    }
+   },
+   "gros": "5 blessés"
+  },
+  {
+   "texte": "D'après 20 Minutes, cinq personnes ont été blessées dans cet archipel portugais perdu au milieu de l'Atlantique.",
+   "media": {
+    "wiki": "Azores",
+    "repli": "azores island green coast",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/33050418/14086607_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — ed1toR ㅤ"
+    }
+   }
+  },
+  {
+   "texte": "Les Açores comptent neuf îles, à environ 1 400 kilomètres de Lisbonne, et elles reçoivent souvent des tempêtes venues de l'océan.",
+   "media": {
+    "photo": "atlantic ocean storm waves",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/28588328/pexels-photo-28588328.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Mathias Reding"
+    }
+   }
+  },
+  {
+   "texte": "Quand il pleut très fort sur un sol en pente, l'eau n'a nulle part où aller et dévale les rues en quelques minutes.",
+   "media": {
+    "video": "heavy rain street",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/28730771/12462131_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Israyosoy S."
+    }
+   }
+  },
+  {
+   "texte": "Aucun autre bilan n'est donné pour l'instant, et les secours restent mobilisés sur place.",
+   "media": {
+    "video": "rescue workers rain",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/9838520/9838520-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Mike Hongkong"
+    }
+   }
+  },
+  {
+   "texte": "Partage cette vidéo à quelqu'un qui a de la famille ou des amis au Portugal.",
+   "media": {
+    "video": "friends talking phone",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6948575/6948575-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — George Milton"
+    }
+   }
+  }
+ ]
+}

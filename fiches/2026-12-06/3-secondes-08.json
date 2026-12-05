@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-06-3-secondes-08",
+ "compte": "3-secondes",
+ "titre": "Le plus grand oiseau du monde",
+ "format": "record",
+ "angle": "un oiseau qui ne vole pas mais qui court plus vite qu'un cheval",
+ "mise": "cadre",
+ "voix": "vivienne",
+ "levier": "record animal",
+ "appel": "abonne-toi",
+ "etiquette": "Record",
+ "legende": "Il ne vole pas, mais il court à 70 km/h et il pèse 150 kilos. Abonne-toi pour d'autres records. #autruche #record #animaux",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Autruche_d'Afrique"
+ ],
+ "scenes": [
+  {
+   "texte": "Le plus grand oiseau du monde atteint 2,70 mètres de haut, et il pèse jusqu'à 150 kilos, mais il ne sait pas voler.",
+   "gros": "2,70 m",
+   "media": {
+    "video": "ostrich running savanna",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35900865/15227487_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — Joolsmagools  ®️"
+    }
+   }
+  },
+  {
+   "texte": "C'est l'autruche d'Afrique, qui vit dans les savanes et dans les déserts, de l'Éthiopie à l'Afrique du Sud.",
+   "media": {
+    "wiki": "Common ostrich",
+    "repli": "ostrich close up head",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/28288551/12351670_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Steven May"
+    }
+   }
+  },
+  {
+   "texte": "Elle court à environ 70 kilomètres par heure, plus vite que n'importe quel autre oiseau sur deux pattes, et elle tient des kilomètres.",
+   "media": {
+    "video": "ostrich running slow motion",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34642785/14683173_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Joolsmagools  ®️"
+    }
+   }
+  },
+  {
+   "texte": "Son oeuf pèse en moyenne 1,5 kilo, c'est le plus gros de tous les oiseaux vivants, l'équivalent d'environ vingt oeufs de poule.",
+   "media": {
+    "video": "eggs kitchen frying",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7929035/7929035-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Nicola Barts"
+    }
+   }
+  },
+  {
+   "texte": "Et non, elle ne met jamais la tête dans le sable : c'est un mythe, elle la baisse seulement pour manger ou pour surveiller son nid.",
+   "media": {
+    "video": "ostrich head down grass",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38873702/16526041_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — Magda Ehlers"
+    }
+   }
+  },
+  {
+   "texte": "Abonne-toi, il reste plein de records de ce genre à découvrir.",
+   "media": {
+    "video": "african savanna sunset animals",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/30393112/13025095_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — Bharath Kumar  Venkatesh"
+    }
+   }
+  }
+ ]
+}

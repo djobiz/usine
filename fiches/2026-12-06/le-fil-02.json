@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-06-le-fil-02",
+ "compte": "le-fil",
+ "titre": "A U.S. F-16 pilot is rescued near Iran",
+ "format": "explainer",
+ "angle": "what we know and what we don't",
+ "mise": "journal",
+ "voix": "andrew",
+ "levier": "explainer 30 seconds",
+ "appel": "abonne-toi",
+ "etiquette": "News",
+ "legende": "A U.S. F-16 went down near Iran and the pilot is in good condition. Here is what we know. #f16 #iran #news",
+ "sources": [
+  "https://news.google.com/",
+  "https://en.wikipedia.org/wiki/General_Dynamics_F-16_Fighting_Falcon"
+ ],
+ "scenes": [
+  {
+   "texte": "A U.S. F-16 pilot is in good condition after his fighter was downed near Iran, the U.S. military says, according to Reuters on December 5.",
+   "media": {
+    "video": "fighter jet takeoff",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/33800546/14346462_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Giannis Brakopoulos"
+    }
+   },
+   "gros": "pilot safe"
+  },
+  {
+   "texte": "The F-16 is a single-engine fighter jet that the U.S. Air Force has flown since the late 1970s.",
+   "media": {
+    "wiki": "General Dynamics F-16 Fighting Falcon",
+    "repli": "fighter jet sky",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/20562090/20562090-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Teju"
+    }
+   }
+  },
+  {
+   "texte": "France 24 reports that the pilot was rescued, though few details have been shared about how it happened.",
+   "media": {
+    "video": "rescue helicopter sea",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39872733/17004035_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 31,
+     "credit": "Pexels — Michal Petráš"
+    }
+   }
+  },
+  {
+   "texte": "The area sits close to the Strait of Hormuz, a narrow waterway where about a fifth of the world's oil passes.",
+   "media": {
+    "video": "oil tanker sea",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/14114363/14114363-uhd_1440_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Dogukan Bilgin"
+    }
+   }
+  },
+  {
+   "texte": "That is why any incident there gets watched so closely by governments and by oil markets.",
+   "media": {
+    "photo": "oil rig sunset",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/34389698/pexels-photo-34389698.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Anoop VS"
+    }
+   }
+  },
+  {
+   "texte": "Subscribe to get one clear explainer like this every day, with no spin and no panic.",
+   "media": {
+    "video": "phone news scrolling",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/10374888/10374888-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  }
+ ]
+}

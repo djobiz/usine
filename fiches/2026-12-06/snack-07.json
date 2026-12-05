@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-06-snack-07",
+  "compte": "snack",
+  "titre": "Cervantes, le manchot de Lépante",
+  "format": "histoire vraie d'un auteur",
+  "angle": "l'auteur de Don Quichotte a vécu pire que son héros ; chute sur le courage",
+  "mise": "plein",
+  "voix": "remy",
+  "levier": "cold open blessure de guerre",
+  "appel": "aucun",
+  "etiquette": "Histoire vraie",
+  "legende": "Blessé à la guerre, prisonnier cinq ans à Alger, fauché à 58 ans : l'auteur de Don Quichotte avait de quoi rêver. #donquichotte #cervantes #litterature #histoirevraie",
+  "sources": ["https://fr.wikipedia.org/wiki/Miguel_de_Cervantes", "https://fr.wikipedia.org/wiki/Don_Quichotte"],
+  "scenes": [
+    {"texte": "L'homme qui a écrit le plus célèbre roman espagnol avait perdu l'usage de sa main gauche à la bataille de Lépante, en 1571.", "gros": "1571", "media": {"wiki": "Battle of Lepanto", "repli": "old sailing ships battle sea"}},
+    {"texte": "Miguel de Cervantes avait reçu des tirs d'arquebuse en pleine poitrine, et ses camarades l'appelaient depuis le manchot de Lépante.", "media": {"wiki": "Miguel de Cervantes", "repli": "old spanish soldier portrait"}},
+    {"texte": "Il a ensuite été capturé par des pirates, il est resté cinq ans prisonnier à Alger, et il a tenté de s'évader à quatre reprises.", "media": {"video": "mediterranean sea old port"}},
+    {"texte": "Quand il publie Don Quichotte en 1605, il a 58 ans, il est fauché, et il invente un vieux fou qui se bat contre des moulins à vent.", "gros": "1605", "media": {"wiki": "Don Quixote windmills", "repli": "windmills spain countryside"}},
+    {"texte": "Le livre a eu tant de succès que son héros a donné un mot à toutes les langues : être quichottesque, c'est se battre pour un idéal.", "media": {"video": "windmills sunset field"}},
+    {"texte": "Cervantes est mort en 1616 sans savoir qu'il ferait rêver le monde pendant plus de quatre siècles, et c'est ça, le vrai courage.", "media": {"wiki": "Miguel de Cervantes", "repli": "old book pages candle"}}
+  ]
+}

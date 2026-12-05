@@ -1,0 +1,97 @@
+{
+ "id": "2026-12-06-heritier-11",
+ "compte": "heritier",
+ "titre": "Colomb, la nuit où la terre apparaît",
+ "format": "premier jour",
+ "angle": "cold open sur le cri du guetteur à deux heures du matin",
+ "mise": "plein",
+ "voix": "remy",
+ "levier": "cold open découverte",
+ "appel": "abonne-toi",
+ "etiquette": "Le premier jour",
+ "legende": "Après plus de deux mois de mer, un cri a tout changé. Abonnez-vous pour d'autres grandes premières. #colomb #1492 #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Christophe_Colomb"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 12 octobre 1492, vers deux heures du matin, un marin crie « Terre ! » depuis la Pinta, après plus de deux mois sans voir la côte.",
+   "gros": "1492",
+   "media": {
+    "wiki": "Pinta (ship)",
+    "repli": "old caravel night sea",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/35278163/14944377_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Beatriz Costa"
+    }
+   }
+  },
+  {
+   "texte": "Ce guetteur s'appelle Rodrigo de Triana, et on dit que Christophe Colomb a gardé pour lui la récompense promise par les rois d'Espagne.",
+   "media": {
+    "video": "sailor looking horizon night",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/4920771/4920771-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Les trois navires, la Santa Maria, la Pinta et la Niña, avaient quitté le port de Palos le 3 août, avec une quatre-vingtaine d'hommes en tout.",
+   "media": {
+    "video": "old sailing ship ocean",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39332558/16737896_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Teju"
+    }
+   }
+  },
+  {
+   "texte": "Pendant la traversée, l'équipage a cru plusieurs fois qu'ils n'arriveraient jamais, et les marins ont failli se mutiner, dit-on.",
+   "media": {
+    "video": "stormy sea ship night",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/28945883/12525263_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Rahime Gül"
+    }
+   }
+  },
+  {
+   "texte": "Le matin, Colomb débarque sur une petite île des Bahamas, que les habitants appellent Guanahani, et qu'il baptise San Salvador.",
+   "media": {
+    "video": "tropical beach island aerial",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/28615730/12437102_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 37,
+     "credit": "Pexels — Logan Voss"
+    }
+   }
+  },
+  {
+   "texte": "Il croit être arrivé aux Indes, et il ne saura jamais qu'il vient de toucher un continent inconnu des Européens.",
+   "media": {
+    "wiki": "Christopher Columbus",
+    "repli": "old explorer map globe",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/7431753/7431753-hd_720_1366_30fps.mp4",
+     "type": "video",
+     "vdur": 27,
+     "credit": "Pexels — Monstera Production"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "id": "2026-12-06-escalade-11",
+ "compte": "escalade",
+ "titre": "Le top 3 des maisons les plus folles de la semaine",
+ "format": "classement",
+ "angle": "trois annonces, du moins fou au plus fou",
+ "mise": "plein",
+ "voix": "vivienne",
+ "levier": "classement",
+ "appel": "commente ton chiffre",
+ "etiquette": "Le classement",
+ "legende": "Trois maisons, trois records : laquelle est ta préférée ? Ton numéro en commentaire. #casagiga #classement #maisonagroupe",
+ "sources": [
+  "https://casagiga.com"
+ ],
+ "scenes": [
+  {
+   "texte": "Voici les trois maisons les plus folles qu'on a trouvées cette semaine sur CasaGiga, des grandes maisons louées en entier, à plusieurs.",
+   "media": {
+    "video": "pool party",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/13177238/13177238-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Bùi Hoàng Long"
+    }
+   },
+   "gros": "TOP 3"
+  },
+  {
+   "texte": "Numéro trois : une maison avec piscine dans le Gard pour 24 personnes, à partir de 69 euros par personne et par nuit.",
+   "media": {
+    "casagiga": 3050,
+    "i": 1,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3050_c629c24d9f26a3d7.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3050"
+    }
+   },
+   "gros": "3"
+  },
+  {
+   "texte": "Numéro deux : un gîte en Haute-Loire avec vingt-huit couchages, à partir de 37 euros par personne et par nuit.",
+   "media": {
+    "casagiga": 3866,
+    "i": 2,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3866_925aed34961e06d7.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3866"
+    }
+   },
+   "gros": "2"
+  },
+  {
+   "texte": "Et numéro un : une maison avec piscine dans l'Oise pour trente-six personnes, dès 96 euros par personne et par nuit.",
+   "media": {
+    "casagiga": 10,
+    "i": 4,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p10_7c3a0a9e2d1a5931.jpg",
+     "type": "image",
+     "credit": "CasaGiga 10"
+    }
+   },
+   "gros": "1"
+  },
+  {
+   "texte": "Dans toutes ces maisons, on peut faire la fête, jouer au foot dans le jardin, se baigner ou cuisiner à vingt autour d'une table.",
+   "media": {
+    "video": "friends playing foosball",
+    "i": 2,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/19538309/19538309-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — K"
+    }
+   }
+  },
+  {
+   "texte": "Alors, laquelle choisirais-tu pour ta bande ? Dis-nous ton numéro en commentaire.",
+   "media": {
+    "casagiga": 10,
+    "i": 30,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p10_0c11db2efb8ebc13.jpg",
+     "type": "image",
+     "credit": "CasaGiga 10"
+    }
+   }
+  }
+ ]
+}

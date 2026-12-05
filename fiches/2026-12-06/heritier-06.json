@@ -1,0 +1,97 @@
+{
+ "id": "2026-12-06-heritier-06",
+ "compte": "heritier",
+ "titre": "Dickens, la dernière nuit à Gad's Hill",
+ "format": "dernière nuit",
+ "angle": "cold open sur le malaise à table, au milieu d'une phrase",
+ "mise": "journal",
+ "voix": "vivienne",
+ "levier": "cold open littérature",
+ "appel": "aucun",
+ "etiquette": "Les derniers instants",
+ "legende": "Il écrivait encore le matin même, et son dernier roman est resté inachevé. Quel est votre Dickens préféré ? #dickens #litterature #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Charles_Dickens"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 8 juin 1870, à Gad's Hill, dans le Kent, Charles Dickens se lève de table en plein dîner, il murmure qu'il se sent mal, et s'effondre.",
+   "gros": "1870",
+   "media": {
+    "wiki": "Charles Dickens",
+    "repli": "victorian writer desk",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/6981274/6981274-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — KoolShooters"
+    }
+   }
+  },
+  {
+   "texte": "Il avait travaillé toute la journée sur son dernier roman, Le Mystère d'Edwin Drood, qu'il écrivait dans le petit chalet de son jardin.",
+   "media": {
+    "video": "writing with quill candle",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7977563/7977563-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  },
+  {
+   "texte": "Il ne reprend jamais connaissance, et il meurt le lendemain soir, le 9 juin, à 58 ans, entouré de sa belle-sœur et de ses filles.",
+   "media": {
+    "video": "old english house window rain",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39918438/17032534_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 29,
+     "credit": "Pexels — Nothing Ahead"
+    }
+   }
+  },
+  {
+   "texte": "Il voulait des funérailles discrètes, mais la nation entière a insisté, et il repose dans le coin des poètes de l'abbaye de Westminster.",
+   "media": {
+    "wiki": "Westminster Abbey",
+    "repli": "gothic abbey interior",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/11048629/11048629-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Daniel Ponomarev"
+    }
+   }
+  },
+  {
+   "texte": "Pendant des jours, des gens ordinaires viennent jeter des fleurs sur sa tombe, au point de la recouvrir complètement.",
+   "media": {
+    "video": "flowers grave london",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/40745669/17402894_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Miftahul Miskat"
+    }
+   }
+  },
+  {
+   "texte": "Et le mystère d'Edwin Drood, lui, reste sans fin : nul ne saura jamais qui a vraiment tué le héros du livre.",
+   "media": {
+    "video": "old book closing",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36862846/15616757_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Canan İldeniz"
+    }
+   }
+  }
+ ]
+}

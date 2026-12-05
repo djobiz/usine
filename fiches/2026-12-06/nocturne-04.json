@@ -1,0 +1,90 @@
+{
+ "id": "2026-12-06-nocturne-04",
+ "compte": "nocturne",
+ "titre": "L'ornithorynque, le mammifère qui pond des oeufs",
+ "format": "animal improbable",
+ "angle": "cold open sur l'éperon venimeux, chute sans appel",
+ "mise": "plein",
+ "voix": "remy",
+ "levier": "cold open animal bizarre",
+ "appel": "aucun",
+ "etiquette": "Animal",
+ "legende": "Il pond des oeufs, allaite sans mamelles et son éperon est venimeux. La nature a-t-elle tout inventé sur lui ? #ornithorynque #animaux #science",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Ornithorynque"
+ ],
+ "scenes": [
+  {
+   "texte": "Le mâle ornithorynque cache sur ses pattes arrière un éperon venimeux, assez puissant pour faire hurler un chien.",
+   "media": {
+    "video": "platypus swimming water",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34614233/14669607_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 61,
+     "credit": "Pexels — MINEIA  MARTINS"
+    }
+   }
+  },
+  {
+   "texte": "C'est un mammifère, comme vous et moi, mais il pond des oeufs, ce que presque aucun mammifère ne fait.",
+   "media": {
+    "wiki": "Platypus",
+    "repli": "platypus river australia",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39010779/16600140_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Vivian Venhasque"
+    }
+   }
+  },
+  {
+   "texte": "Quand les premiers spécimens sont arrivés en Angleterre en 1799, les savants ont cru à un canular fait de morceaux cousus.",
+   "media": {
+    "photo": "old museum specimen taxidermy",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/34580364/pexels-photo-34580364.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Maya Ali"
+    }
+   }
+  },
+  {
+   "texte": "Les petits sont allaités, mais la mère n'a pas de mamelles : le lait sort directement par la peau de son ventre.",
+   "media": {
+    "video": "australian river wildlife",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36894391/15628567_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 23,
+     "credit": "Pexels — Joolsmagools  ®️"
+    }
+   }
+  },
+  {
+   "texte": "Dans l'eau, il ferme les yeux et les oreilles, et il repère ses proies grâce aux petits courants électriques qu'elles produisent.",
+   "media": {
+    "video": "underwater river stream fish",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/18625211/18625211-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Brandon Ramírez Betancourt"
+    }
+   }
+  },
+  {
+   "texte": "Un animal qui rassemble un bec de canard, une queue de castor et un venin de serpent, la nature avait vraiment de l'humour.",
+   "media": {
+    "video": "beaver tail water close up",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/16236649/16236649-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 41,
+     "credit": "Pexels — Kat Powell"
+    }
+   }
+  }
+ ]
+}

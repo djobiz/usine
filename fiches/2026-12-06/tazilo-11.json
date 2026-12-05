@@ -1,0 +1,59 @@
+{
+ "id": "2026-12-06-tazilo-11",
+ "compte": "tazilo",
+ "titre": "The Lascaux cave",
+ "format": "discovery story",
+ "angle": "cold open on a dog and four teenagers",
+ "mise": "plein",
+ "voix": "andrew",
+ "levier": "cold open decouverte",
+ "appel": "tague un ami",
+ "etiquette": "A lucky find",
+ "legende": "A dog chased a rabbit into a hole and led four boys to 17,000 year old paintings. Tag a friend who needs this story. #history #lascaux #discovery",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Lascaux"
+ ],
+ "scenes": [
+  {
+   "texte": "In September 1940, a dog named Robot ran into a hole in the ground in southwestern France, and his owner, an eighteen-year-old boy, went in after him.",
+   "media": {
+    "wiki": "Lascaux",
+    "repli": "cave entrance forest france"
+   },
+   "gros": "1940"
+  },
+  {
+   "texte": "The boy came back with three friends and a lamp, and they slid down into a cave whose walls were covered with painted animals.",
+   "media": {
+    "video": "cave exploration flashlight"
+   }
+  },
+  {
+   "texte": "There were bulls, horses, and deer, some of them more than sixteen feet long, painted by people who lived there about 17,000 years ago.",
+   "media": {
+    "wiki": "Lascaux paintings",
+    "repli": "cave painting bull horse"
+   }
+  },
+  {
+   "texte": "A teacher from the village came to look, and then the famous archaeologist Henri Breuil, who confirmed that the paintings were truly prehistoric.",
+   "media": {
+    "wiki": "Henri Breuil",
+    "repli": "archaeologist cave drawing"
+   }
+  },
+  {
+   "texte": "The cave opened to visitors in 1948, but the breath of crowds started to grow mold on the walls, so it was closed in 1963.",
+   "media": {
+    "video": "cave stalactites dark",
+    "i": 1
+   }
+  },
+  {
+   "texte": "Today people visit a perfect copy next door. Tag the friend who would have followed the dog into the hole.",
+   "media": {
+    "video": "dog running forest"
+   }
+  }
+ ]
+}

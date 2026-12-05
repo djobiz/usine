@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-06-le-fil-03",
+ "compte": "le-fil",
+ "titre": "Luigi Mangione writes an apology letter",
+ "format": "cold open actu",
+ "angle": "what the letter says and what comes next",
+ "mise": "plein",
+ "voix": "ava",
+ "levier": "cold open news",
+ "appel": "commente ton chiffre",
+ "etiquette": "News",
+ "legende": "Ahead of sentencing, Luigi Mangione has written an apology letter. What happens at a sentencing hearing? #mangione #court #news",
+ "sources": [
+  "https://news.google.com/",
+  "https://en.wikipedia.org/wiki/Luigi_Mangione"
+ ],
+ "scenes": [
+  {
+   "texte": "I am certainly not a hero, Luigi Mangione writes in an apology letter ahead of his sentencing, according to NPR on December 5.",
+   "media": {
+    "wiki": "Luigi Mangione",
+    "repli": "courthouse new york",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/29882774/12829089_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Chris"
+    }
+   },
+   "gros": "not a hero"
+  },
+  {
+   "texte": "Mangione is the man accused in the December 2024 killing of UnitedHealthcare chief executive Brian Thompson in Manhattan.",
+   "media": {
+    "video": "new york street night",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36741987/15570621_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Yura Forrat"
+    }
+   }
+  },
+  {
+   "texte": "A sentencing hearing is the stage where a judge, after a verdict or a guilty plea, decides the punishment.",
+   "media": {
+    "video": "courtroom judge gavel",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34535564/14632802_1080_1920_50fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — khezez  | خزاز"
+    }
+   }
+  },
+  {
+   "texte": "Judges listen to the prosecution, to the defense, and sometimes to the victim's family before they decide.",
+   "media": {
+    "video": "courtroom empty seats",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/1585620/1585620-hd_720_1280_30fps.mp4",
+     "type": "video",
+     "vdur": 26,
+     "credit": "Pexels — Salomé Renard"
+    }
+   }
+  },
+  {
+   "texte": "We are only reporting what the letter says, as NPR described it, and nothing beyond that.",
+   "media": {
+    "photo": "letter pen paper",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/6149055/pexels-photo-6149055.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — olia danilevich"
+    }
+   }
+  },
+  {
+   "texte": "What do you think a judge should weigh most at sentencing? Drop your answer in the comments.",
+   "media": {
+    "video": "friends talking cafe",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/13326108/13326108-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Mizuno K"
+    }
+   }
+  }
+ ]
+}

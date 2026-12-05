@@ -1,0 +1,60 @@
+{
+ "id": "2026-12-06-tazilo-01",
+ "compte": "tazilo",
+ "titre": "The Halifax Explosion",
+ "format": "disaster story",
+ "angle": "cold open on the blast; the telegraph operator who stayed",
+ "mise": "journal",
+ "voix": "andrew",
+ "levier": "cold open catastrophe",
+ "appel": "commente ton chiffre",
+ "etiquette": "December 6, 1917",
+ "legende": "On this day in 1917, a ship full of explosives blew up a city. Would you have stayed at your post like he did? #history #halifax #onthisday",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Halifax_Explosion"
+ ],
+ "scenes": [
+  {
+   "texte": "At 9:04 on the morning of December 6, 1917, a ship loaded with explosives blew up in the harbor of Halifax, Canada, and it flattened the north end of the city.",
+   "media": {
+    "wiki": "Halifax Explosion",
+    "repli": "burning city ruins black and white"
+   },
+   "gros": "1917"
+  },
+  {
+   "texte": "The French cargo ship Mont-Blanc had collided with a Norwegian vessel in a narrow channel, and the fire on board spread to tons of explosives.",
+   "media": {
+    "wiki": "SS Mont-Blanc",
+    "repli": "old cargo ship harbor"
+   }
+  },
+  {
+   "texte": "The blast killed about 2,000 people and injured about 9,000, and it was the biggest man-made explosion the world had ever seen before the atomic bomb.",
+   "media": {
+    "video": "ruined city aerial smoke"
+   },
+   "gros": "2,000"
+  },
+  {
+   "texte": "A railway dispatcher named Vince Coleman could have run for his life, but he stayed at his telegraph key to warn the incoming trains.",
+   "media": {
+    "wiki": "Vince Coleman (telegraph operator)",
+    "repli": "old telegraph key close up"
+   }
+  },
+  {
+   "texte": "His last message said that an ammunition ship was on fire and about to explode, and that everyone should get away, then he was killed in the blast.",
+   "media": {
+    "video": "vintage telegraph morse key",
+    "i": 1
+   }
+  },
+  {
+   "texte": "Because of his warning, a passenger train stopped outside the city, and hundreds of people on board were saved. Would you have stayed at your desk?",
+   "media": {
+    "video": "old steam train stopping station"
+   }
+  }
+ ]
+}

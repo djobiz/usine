@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-06-absurdistan-01",
+ "compte": "absurdistan",
+ "titre": "Tensions au banquet du Canon français, à Vannes",
+ "format": "cold open fait divers",
+ "angle": "trois gardes à vue, présomption d'innocence",
+ "mise": "plein",
+ "voix": "vivienne",
+ "levier": "cold open fait divers",
+ "appel": "commente ton chiffre",
+ "etiquette": "Actu",
+ "legende": "Trois personnes en garde à vue à Vannes après des tensions autour d'un banquet. Que doit-on attendre de la justice dans ce genre d'affaire ? #vannes #actu #franceinfo",
+ "sources": [
+  "https://news.google.com/",
+  "https://fr.wikipedia.org/wiki/Garde_%C3%A0_vue_en_France"
+ ],
+ "scenes": [
+  {
+   "texte": "Trois personnes ont été placées en garde à vue à Vannes, après des tensions autour du banquet du Canon français, ce samedi 5 décembre.",
+   "media": {
+    "wiki": "Vannes",
+    "repli": "brittany harbor town",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/40173733/17159471_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Stephan Leuzinger"
+    }
+   },
+   "gros": "3 gardes à vue"
+  },
+  {
+   "texte": "Cette information vient de franceinfo, et le détail exact des faits n'est pas encore établi à cette heure.",
+   "media": {
+    "video": "police car night lights",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/10476419/10476419-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Une garde à vue sert aux enquêteurs à interroger une personne, mais elle ne veut surtout pas dire qu'elle est coupable.",
+   "media": {
+    "video": "police station interview room",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6125277/6125277-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  },
+  {
+   "texte": "En France, elle dure 24 heures au maximum dans le droit commun, avec une prolongation possible de 24 heures de plus.",
+   "media": {
+    "photo": "clock wall hands",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/37620732/pexels-photo-37620732.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Kimy Moto"
+    }
+   }
+  },
+  {
+   "texte": "Tant qu'un tribunal n'a rien décidé, chacun reste présumé innocent, et c'est la règle pour tout le monde.",
+   "media": {
+    "video": "courtroom judge gavel",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34536748/14633437_1080_1920_50fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — khezez  | خزاز"
+    }
+   }
+  },
+  {
+   "texte": "Et vous, quand une affaire éclate si vite, vous attendez la décision de la justice ou vous vous faites déjà un avis ? Dites-le en commentaire.",
+   "media": {
+    "video": "crowd street talking",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/40145455/17146844_1080_1920_50fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Ali  Jafar"
+    }
+   }
+  }
+ ]
+}

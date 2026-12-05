@@ -1,0 +1,96 @@
+{
+ "id": "2026-12-06-joba-08",
+ "compte": "joba",
+ "titre": "Le colonel Sanders, 105 dollars de retraite",
+ "format": "destin de fortune",
+ "angle": "recommencer à 65 ans ; question sur l'âge",
+ "mise": "journal",
+ "voix": "vivienne",
+ "levier": "cold open âge + chiffre dérisoire",
+ "appel": "commente ton chiffre",
+ "etiquette": "Grand destin",
+ "legende": "À 65 ans, il n'avait que 105 dollars de retraite et une recette de poulet. Et toi, tu commencerais à quel âge ? #kfc #colonelsanders #entrepreneur #motivation",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Harland_Sanders",
+  "https://fr.wikipedia.org/wiki/Kentucky_Fried_Chicken"
+ ],
+ "scenes": [
+  {
+   "texte": "À 65 ans, avec un chèque de retraite de 105 dollars par mois, Harland Sanders a pris sa voiture pour vendre une recette de poulet.",
+   "gros": "105 $",
+   "media": {
+    "wiki": "Harland Sanders",
+    "repli": "old car road america 1950s",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/38119668/16184645_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — David Pickup |  Advertising & Marketing  🇬🇧"
+    }
+   }
+  },
+  {
+   "texte": "Le colonel Sanders vivait à Corbin, dans le Kentucky, et son restaurant venait de perdre ses clients après la construction d'une nouvelle autoroute.",
+   "media": {
+    "wiki": "Corbin Kentucky",
+    "repli": "old american diner road",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/38908824/16545379_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — fish socks"
+    }
+   }
+  },
+  {
+   "texte": "On raconte qu'il dormait dans sa voiture, qu'il cuisinait son poulet dans la cuisine des restaurateurs, et qu'il demandait une petite commission sur chaque plat vendu.",
+   "media": {
+    "video": "fried chicken kitchen cooking",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/37011353/15680761_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — setengah lima sore"
+    }
+   }
+  },
+  {
+   "texte": "On dit aussi qu'il a essuyé plus de mille refus avant que quelqu'un accepte sa recette.",
+   "media": {
+    "video": "man knocking restaurant door",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7362663/7362663-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  },
+  {
+   "texte": "En 1964, il a vendu Kentucky Fried Chicken pour 2 millions de dollars, après avoir ouvert des franchises dans tout le pays.",
+   "gros": "2 millions $",
+   "media": {
+    "wiki": "Kentucky Fried Chicken",
+    "repli": "fast food restaurant sign chicken",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/19193257/19193257-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Rafael Fernanz"
+    }
+   }
+  },
+  {
+   "texte": "À quel âge as-tu commencé, ou aimerais-tu commencer quelque chose de grand ? Écris ton âge en commentaire.",
+   "media": {
+    "video": "person starting new business laptop",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6962510/6962510-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Eva Bronzini"
+    }
+   }
+  }
+ ]
+}

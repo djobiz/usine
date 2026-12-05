@@ -1,0 +1,95 @@
+{
+ "id": "2026-12-06-snack-01",
+ "compte": "snack",
+ "titre": "Dostoïevski, face au peloton",
+ "format": "histoire vraie d'un auteur",
+ "angle": "cold open sur le poteau d'exécution, puis ce que ça change dans ses livres",
+ "mise": "journal",
+ "voix": "remy",
+ "levier": "cold open fait divers littéraire",
+ "appel": "aucun",
+ "etiquette": "Histoire vraie",
+ "legende": "Un écrivain de 28 ans attaché à un poteau, les fusils levés, et un cavalier qui arrive. #dostoievski #litterature #histoirevraie #philosophie",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Fiodor_Dostoïevski"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 22 décembre 1849, à Saint-Pétersbourg, un écrivain de 28 ans est attaché à un poteau, face à un peloton d'exécution.",
+   "gros": "1849",
+   "media": {
+    "wiki": "Fyodor Dostoevsky",
+    "repli": "old russian winter city snow",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/30988416/13248392_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Hanifi Sarıkaya"
+    }
+   }
+  },
+  {
+   "texte": "Il s'appelle Fiodor Dostoïevski, et il vient d'être condamné à mort pour avoir participé à des réunions d'amis qui lisaient une lettre interdite.",
+   "media": {
+    "wiki": "Petrashevsky Circle",
+    "repli": "old books candle desk",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/17542801/17542801-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Feyza Daştan"
+    }
+   }
+  },
+  {
+   "texte": "Les soldats lèvent leurs fusils, et il écrit plus tard à son frère qu'il pensait alors à tout le temps qu'il avait gaspillé dans sa vie.",
+   "media": {
+    "video": "russian winter square snow soldiers",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39399518/16774967_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Adit Syahfiar"
+    }
+   }
+  },
+  {
+   "texte": "Et puis un messager arrive au galop : le tsar Nicolas Ier vient de changer la peine, ce sera quatre ans de bagne en Sibérie.",
+   "media": {
+    "wiki": "Nicholas I of Russia",
+    "repli": "horse galloping snow winter",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/35715551/15136680_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 29,
+     "credit": "Pexels — Yuzarsifto"
+    }
+   }
+  },
+  {
+   "texte": "Ce matin-là l'a changé pour toujours, et chaque page de Crime et Châtiment ou des Frères Karamazov garde la trace de cette minute.",
+   "media": {
+    "wiki": "Crime and Punishment",
+    "repli": "old books candle desk",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/35101990/14870750_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — İrem Yılmaztürk"
+    }
+   }
+  },
+  {
+   "texte": "Voilà ce que la philosophie nous apprend : chaque jour qu'il nous reste est un cadeau, qu'on traite beaucoup trop souvent à la légère.",
+   "media": {
+    "video": "sunrise window morning coffee",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/19086477/19086477-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 59,
+     "credit": "Pexels — Abdullah | 4K"
+    }
+   }
+  }
+ ]
+}

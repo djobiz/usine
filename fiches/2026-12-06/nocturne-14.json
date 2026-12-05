@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-06-nocturne-14",
+ "compte": "nocturne",
+ "titre": "La tortue luth, championne des profondeurs",
+ "format": "animal record",
+ "angle": "plongée à plus d'un kilomètre, survivante des dinosaures",
+ "mise": "cadre",
+ "voix": "remy",
+ "levier": "record animal",
+ "appel": "abonne-toi",
+ "etiquette": "Océan",
+ "legende": "Elle plonge à plus d'un kilomètre et nage depuis l'époque des dinosaures. Abonne-toi pour d'autres champions de la nature. #tortue #ocean #science",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Tortue_luth"
+ ],
+ "scenes": [
+  {
+   "texte": "Une tortue de 400 kilos plonge jusqu'à plus de 1000 mètres sous la mer, là où la pression écraserait un sous-marin ordinaire.",
+   "gros": "1000 m",
+   "media": {
+    "video": "sea turtle swimming deep",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/27441711/12145652_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Was Mockups"
+    }
+   }
+  },
+  {
+   "texte": "C'est la tortue luth, la plus grande tortue marine du monde, qui peut mesurer plus de deux mètres de long.",
+   "media": {
+    "wiki": "Leatherback sea turtle",
+    "repli": "large sea turtle ocean",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/11358452/11358452-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 28,
+     "credit": "Pexels — Juliana Finamore"
+    }
+   }
+  },
+  {
+   "texte": "Contrairement aux autres, elle n'a pas de carapace dure : son dos est couvert d'une peau épaisse, comme du cuir.",
+   "media": {
+    "video": "turtle shell skin close up",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/31985647/13630475_720_1280_50fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — Shuttercraftsman"
+    }
+   }
+  },
+  {
+   "texte": "Elle se nourrit surtout de méduses, et elle traverse parfois tout l'océan Pacifique, plus de 10 000 kilomètres, pour pondre.",
+   "media": {
+    "video": "jellyfish swarm ocean blue",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35611371/15091462_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Konstantina  Lazi"
+    }
+   }
+  },
+  {
+   "texte": "Les tortues luths existent depuis plus de 100 millions d'années, elles ont donc vu passer les dinosaures.",
+   "media": {
+    "video": "dinosaur skeleton museum",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35455823/15021278_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Allen Boguslavsky"
+    }
+   }
+  },
+  {
+   "texte": "Aujourd'hui elles sont menacées, notamment par les sacs plastiques qu'elles prennent pour des méduses. Abonne-toi pour d'autres animaux fascinants.",
+   "media": {
+    "video": "plastic bag underwater ocean",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8544197/8544197-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Mikhail Nilov"
+    }
+   }
+  }
+ ]
+}

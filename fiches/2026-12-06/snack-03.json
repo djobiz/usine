@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-06-snack-03",
+  "compte": "snack",
+  "titre": "Machiavel, du cachot au Prince",
+  "format": "idée en une bouchée",
+  "angle": "l'auteur torturé qui écrit le livre le plus cynique ; être craint ou être aimé",
+  "mise": "cadre",
+  "voix": "remy",
+  "levier": "cold open torture + idée choc",
+  "appel": "abonne-toi",
+  "etiquette": "Idée en une bouchée",
+  "legende": "Mieux vaut être craint qu'aimé ? Machiavel l'a écrit après avoir été torturé. Une idée par jour, abonne-toi. #machiavel #lePrince #philosophie #histoire",
+  "sources": ["https://fr.wikipedia.org/wiki/Nicolas_Machiavel", "https://fr.wikipedia.org/wiki/Le_Prince_(Machiavel)"],
+  "scenes": [
+    {"texte": "En 1513, Machiavel sort de prison, le corps brisé par la torture, et il se met à écrire le livre le plus cynique de la Renaissance.", "gros": "1513", "media": {"wiki": "Niccolò Machiavelli", "repli": "old book quill candle"}},
+    {"texte": "Il vient d'être arrêté à Florence, soupçonné d'avoir comploté contre les Médicis, et on l'a suspendu par les poignets pour lui faire avouer.", "media": {"wiki": "Palazzo Vecchio Florence", "repli": "florence old city italy"}},
+    {"texte": "Dans Le Prince, il se demande s'il vaut mieux être aimé ou craint, et il répond que l'idéal serait d'être les deux à la fois.", "media": {"wiki": "The Prince Machiavelli book", "repli": "old book pages candle"}},
+    {"texte": "Mais comme c'est rare, il conseille d'être plutôt craint, parce que les gens oublient vite les services rendus et changent d'avis quand tout va mal.", "media": {"video": "crowd walking city street"}},
+    {"texte": "Le livre n'a été publié qu'en 1532, cinq ans après sa mort, et son nom est devenu un adjectif pour dire que quelqu'un est manipulateur.", "gros": "machiavélique", "media": {"wiki": "Niccolò Machiavelli", "repli": "old book quill candle"}},
+    {"texte": "Si tu veux d'autres grandes idées racontées simplement, abonne-toi, parce qu'il y en a une nouvelle chaque jour sur ce compte.", "media": {"video": "reading book cafe window"}}
+  ]
+}

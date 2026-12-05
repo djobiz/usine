@@ -1,0 +1,97 @@
+{
+ "id": "2026-12-06-heritier-12",
+ "compte": "heritier",
+ "titre": "Jaurès, le dernier soir au café du Croissant",
+ "format": "dernière nuit",
+ "angle": "cold open sur la fenêtre ouverte et le coup de feu",
+ "mise": "journal",
+ "voix": "vivienne",
+ "levier": "cold open fait historique",
+ "appel": "commente ton chiffre",
+ "etiquette": "Les derniers instants",
+ "legende": "Il parlait de paix, et trois jours plus tard la guerre éclatait. Qui d'autre aurait pu l'éviter selon vous ? #jaures #1914 #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Jean_Jaur%C3%A8s"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 31 juillet 1914, vers 21 h 40, Jean Jaurès dîne au café du Croissant, rue Montmartre à Paris, quand deux coups de feu partent par la fenêtre.",
+   "gros": "1914",
+   "media": {
+    "wiki": "Jean Jaurès",
+    "repli": "1910s paris cafe street",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34955371/14807126_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Mar Posadas"
+    }
+   }
+  },
+  {
+   "texte": "Il s'effondre sur la banquette, et il meurt presque aussitôt, à 54 ans, sous les yeux de ses amis de journal.",
+   "media": {
+    "video": "old paris cafe night",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35221469/14921240_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Samar Layek"
+    }
+   }
+  },
+  {
+   "texte": "Depuis des jours, il se bat pour la paix, car l'Europe s'enfonce dans la crise, après l'attentat de Sarajevo du 28 juin.",
+   "media": {
+    "video": "newspaper headlines old",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38071228/16162328_1080_1920_59fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Tawseef Ahmad"
+    }
+   }
+  },
+  {
+   "texte": "Il devait publier le lendemain un article pour demander que la France reste calme, et il venait de rencontrer le gouvernement.",
+   "media": {
+    "video": "typewriter paper",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/3945445/3945445-hd_720_1366_50fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Son assassin, un jeune nationaliste nommé Raoul Villain, est arrêté sur place, et il ne sera jugé qu'en 1919.",
+   "media": {
+    "video": "old police 1910 street",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/31219752/13334879_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Enam  Sape"
+    }
+   }
+  },
+  {
+   "texte": "Le 1er août, la France mobilise, et le 3 août, l'Allemagne lui déclare la guerre. Quel mot de Jaurès connaissez-vous ?",
+   "media": {
+    "video": "soldiers train station vintage",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38860701/16519142_1080_1920_50fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Ahmed ؜"
+    }
+   }
+  }
+ ]
+}

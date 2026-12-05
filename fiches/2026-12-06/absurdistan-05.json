@@ -1,0 +1,94 @@
+{
+ "id": "2026-12-06-absurdistan-05",
+ "compte": "absurdistan",
+ "titre": "Un pilote américain secouru près d'Ormuz",
+ "format": "explication simple",
+ "angle": "le détroit en un schéma",
+ "mise": "journal",
+ "voix": "vivienne",
+ "levier": "pourquoi ça compte",
+ "appel": "commente ton chiffre",
+ "etiquette": "Actu",
+ "legende": "Un F-16 américain tombe près du détroit d'Ormuz, son pilote est sauf. Pourquoi cet endroit inquiète tout le monde ? #ormuz #f16 #actu",
+ "sources": [
+  "https://news.google.com/",
+  "https://fr.wikipedia.org/wiki/D%C3%A9troit_d%27Ormuz"
+ ],
+ "scenes": [
+  {
+   "texte": "Un pilote américain a été secouru après le crash de son F-16 près du détroit d'Ormuz, selon France 24, et l'armée le dit en bon état.",
+   "media": {
+    "video": "fighter jet takeoff",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/33983177/14417337_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Shafiq 🇺🇸"
+    }
+   },
+   "gros": "1 pilote sauf"
+  },
+  {
+   "texte": "Le F-16 est un avion de chasse américain, et l'armée parle d'un appareil abattu près de l'Iran, sans plus de détail pour l'instant.",
+   "media": {
+    "wiki": "F-16 Fighting Falcon",
+    "repli": "fighter jet sky",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/12954782/12954782-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Rachel Lustiva"
+    }
+   }
+  },
+  {
+   "texte": "Le détroit d'Ormuz est un passage étroit entre l'Iran et Oman, par lequel passe environ un cinquième du pétrole mondial.",
+   "media": {
+    "wiki": "Strait of Hormuz",
+    "repli": "oil tanker sea",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/20489097/20489097-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 24,
+     "credit": "Pexels — David Lomax"
+    }
+   }
+  },
+  {
+   "texte": "Dès qu'il s'y passe quelque chose, les marchés et les pays qui importent du pétrole retiennent leur souffle.",
+   "media": {
+    "video": "oil tanker ship sea",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/26329253/11948323_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Thiago  Matos"
+    }
+   }
+  },
+  {
+   "texte": "Le pilote est vivant, et c'est la bonne nouvelle de la journée, même si le contexte reste très tendu.",
+   "media": {
+    "video": "rescue helicopter sea",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34342559/14549194_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Eyüp Can Çağlar"
+    }
+   }
+  },
+  {
+   "texte": "À votre avis, cette tension peut-elle faire monter le prix de l'essence chez nous ? Donnez votre avis en commentaire.",
+   "media": {
+    "video": "gas station fuel pump",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35560146/15067422_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Luca Dross"
+    }
+   }
+  }
+ ]
+}

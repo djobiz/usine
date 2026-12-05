@@ -1,0 +1,98 @@
+{
+ "id": "2026-12-06-mars-12",
+ "compte": "mars",
+ "titre": "Brink's Boston, le casse parfait de 1950",
+ "format": "casse racontée",
+ "angle": "cold open sur les onze hommes masqués et le sac de 2,7 millions",
+ "mise": "cadre",
+ "voix": "remy",
+ "levier": "cold open casse",
+ "appel": "commente ton chiffre",
+ "etiquette": "Casse",
+ "legende": "Onze hommes, des masques de Halloween et un butin de 2,7 millions de dollars. Selon vous, qu'est-ce qui les a trahis ? #casse #affairevraie #boston",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Cambriolage_de_la_Brink%27s_%C3%A0_Boston"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 17 janvier 1950, vers 19 h 30, sept hommes masqués, portant des cirés et des casquettes de marin, entrent dans le dépôt Brink's de Boston.",
+   "gros": "17 janvier 1950",
+   "media": {
+    "wiki": "Brink's robbery 1950",
+    "repli": "1950s armored truck night",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/28698336/12454416_1080_1920_50fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — Furkan Özavcı"
+    }
+   }
+  },
+  {
+   "texte": "En une vingtaine de minutes, ils ligotent cinq employés et repartent avec environ 2,7 millions de dollars, une somme gigantesque pour l'époque.",
+   "gros": "2,7 M$",
+   "media": {
+    "video": "money bags cash",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6266922/6266922-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 22,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   }
+  },
+  {
+   "texte": "Les voleurs avaient préparé le casse pendant plus d'un an, en observant le dépôt et en copiant des clés, qu'ils avaient fait faire une à une.",
+   "media": {
+    "video": "keys lock close up",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7646797/7646797-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Alena Darmel"
+    }
+   }
+  },
+  {
+   "texte": "Ils portaient des masques de Halloween, et ils ont laissé un petit nombre d'indices, comme une casquette et un bout de corde.",
+   "media": {
+    "video": "halloween mask dark",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5541232/5541232-hd_1080_1350_25fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — lil artsy"
+    }
+   }
+  },
+  {
+   "texte": "Pendant six ans, ils n'ont pas osé dépenser leur butin, car la loi prescrivait le vol au bout de ce délai, et ils attendaient leur chance.",
+   "media": {
+    "video": "calendar pages flipping",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35332817/14970411_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Cis14_04 09"
+    }
+   }
+  },
+  {
+   "texte": "Mais à moins de dix jours de la fin du délai, en janvier 1956, l'un d'eux parle à la police, et tous les autres sont arrêtés.",
+   "media": {
+    "video": "police handcuffs",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7714317/7714317-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Kindel Media"
+    }
+   }
+  }
+ ]
+}

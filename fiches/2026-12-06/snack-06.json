@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-06-snack-06",
+  "compte": "snack",
+  "titre": "J'accuse, la lettre qui a fait trembler la République",
+  "format": "livre en une bouchée",
+  "angle": "un article de journal qui change un pays ; la une du 13 janvier 1898",
+  "mise": "cadre",
+  "voix": "vivienne",
+  "levier": "cold open une de journal + question",
+  "appel": "commente ton chiffre",
+  "etiquette": "Un texte, une histoire",
+  "legende": "Un seul article, et la France entière a basculé. Et toi, quel est le dernier texte qui t'a fait réagir ? #zola #jaccuse #affairedreyfus #litterature",
+  "sources": ["https://fr.wikipedia.org/wiki/J'accuse…!"],
+  "scenes": [
+    {"texte": "Le 13 janvier 1898, à la une du journal L'Aurore, un titre en gros caractères fait trembler la République : J'accuse.", "gros": "13 janvier 1898", "media": {"wiki": "J'accuse L'Aurore front page", "repli": "old newspaper printing press"}},
+    {"texte": "L'auteur, c'est Émile Zola, le romancier le plus célèbre de France, et il s'adresse directement au président de la République, Félix Faure.", "media": {"wiki": "Émile Zola", "repli": "old writer desk portrait"}},
+    {"texte": "Il accuse l'armée d'avoir condamné un innocent, le capitaine Alfred Dreyfus, et d'avoir protégé le véritable coupable.", "media": {"wiki": "Alfred Dreyfus", "repli": "old military officer portrait"}},
+    {"texte": "Le journal se vend à des centaines de milliers d'exemplaires, et dans les cafés, dans les familles, tout le monde prend parti.", "media": {"video": "newspaper reading paris cafe"}},
+    {"texte": "Zola est condamné à un an de prison, alors il s'enfuit à Londres, et il ne revient qu'en 1899, quand la révision du procès est lancée.", "media": {"wiki": "Émile Zola", "repli": "london old street fog"}},
+    {"texte": "Un seul article a changé l'histoire d'un pays. Alors dis-moi en commentaire : quel est le dernier texte qui t'a fait réagir ?", "media": {"video": "person reading newspaper morning"}}
+  ]
+}

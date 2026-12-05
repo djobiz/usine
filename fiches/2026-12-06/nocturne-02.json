@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-06-nocturne-02",
+ "compte": "nocturne",
+ "titre": "Le coeur de la baleine bleue",
+ "format": "gigantisme",
+ "angle": "comparaison avec une voiture, cold open sur le coeur",
+ "mise": "cadre",
+ "voix": "remy",
+ "levier": "comparaison visuelle",
+ "appel": "tague un ami",
+ "etiquette": "Océan",
+ "legende": "Un coeur aussi lourd qu'une petite voiture, et on l'entend à des kilomètres. Tague l'ami qui a le plus gros coeur ! #baleine #ocean #science",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Baleine_bleue"
+ ],
+ "scenes": [
+  {
+   "texte": "Le coeur de la baleine bleue pèse à peu près 180 kilos, autant qu'un scooter bien chargé, et il bat dans sa poitrine.",
+   "gros": "180 kg",
+   "media": {
+    "video": "blue whale underwater",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/26202778/11938847_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 22,
+     "credit": "Pexels — Anastasia Shmeleva"
+    }
+   }
+  },
+  {
+   "texte": "C'est le plus gros animal qui ait jamais vécu sur Terre, avec trente mètres de long et plus de cent tonnes.",
+   "media": {
+    "wiki": "Blue whale",
+    "repli": "huge whale ocean",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/14146693/14146693-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 25,
+     "credit": "Pexels — Ivan Stecko"
+    }
+   }
+  },
+  {
+   "texte": "Quand elle plonge pour chercher sa nourriture, son coeur ralentit jusqu'à quatre ou cinq battements par minute seulement.",
+   "media": {
+    "video": "whale diving deep blue water",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/17702342/17702342-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Hamza Ismail"
+    }
+   }
+  },
+  {
+   "texte": "Les scientifiques l'ont mesuré en 2019, grâce à des capteurs fixés sur le dos d'une baleine au large de la Californie.",
+   "media": {
+    "video": "researchers boat ocean tag whale",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/14146660/14146660-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Ivan Stecko"
+    }
+   }
+  },
+  {
+   "texte": "À la surface, il repart à toute vitesse pour remplir le corps d'oxygène, jusqu'à 25 battements par minute.",
+   "media": {
+    "video": "whale surfacing breathing spout",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/32800188/13982445_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 59,
+     "credit": "Pexels — Raymundo Guerrero"
+    }
+   }
+  },
+  {
+   "texte": "Tague l'ami qui a le plus gros coeur que tu connaisses, il va adorer ce record.",
+   "media": {
+    "photo": "friends laughing together beach",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/9974379/pexels-photo-9974379.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Ron Lach"
+    }
+   }
+  }
+ ]
+}

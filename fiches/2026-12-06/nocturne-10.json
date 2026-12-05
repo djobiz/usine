@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-06-nocturne-10",
+ "compte": "nocturne",
+ "titre": "La pénicilline, née d'une boîte oubliée",
+ "format": "invention par accident",
+ "angle": "un oubli de vacances qui a sauvé des millions de vies",
+ "mise": "plein",
+ "voix": "remy",
+ "levier": "accident génial",
+ "appel": "aucun",
+ "etiquette": "Invention",
+ "legende": "Parti en vacances sans nettoyer sa paillasse, il a changé la médecine. Le hasard fait parfois bien les choses. #penicilline #fleming #science",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Alexander_Fleming"
+ ],
+ "scenes": [
+  {
+   "texte": "En septembre 1928, un médecin écossais est rentré de vacances et il a trouvé une boîte de culture envahie par de la moisissure.",
+   "gros": "1928",
+   "media": {
+    "wiki": "Alexander Fleming",
+    "repli": "vintage scientist laboratory",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8666757/8666757-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 45,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Il s'appelait Alexander Fleming, il travaillait à l'hôpital Saint Mary à Londres, et il avait laissé ses bactéries sans surveillance.",
+   "media": {
+    "video": "old laboratory glassware",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8447700/8447700-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 23,
+     "credit": "Pexels — MART  PRODUCTION"
+    }
+   }
+  },
+  {
+   "texte": "Autour de la moisissure, il a remarqué un cercle vide : les bactéries y avaient été détruites par quelque chose.",
+   "media": {
+    "video": "petri dish bacteria mold close up",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8392769/8392769-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Anna Tarazevich"
+    }
+   }
+  },
+  {
+   "texte": "Ce champignon, le Penicillium, produisait une substance qu'il a nommée pénicilline, le premier antibiotique de l'histoire.",
+   "media": {
+    "video": "mold growing time lapse",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/15168362/15168362-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 36,
+     "credit": "Pexels — Dan Cristian Pădureț"
+    }
+   }
+  },
+  {
+   "texte": "Il a fallu attendre les années 1940 pour que d'autres chercheurs la produisent en grande quantité, et Fleming a reçu le Nobel en 1945.",
+   "media": {
+    "video": "1940s hospital nurse vintage",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6130561/6130561-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  },
+  {
+   "texte": "Depuis, les antibiotiques ont sauvé des centaines de millions de vies, tout ça parce qu'une paillasse n'avait pas été nettoyée.",
+   "media": {
+    "video": "pharmacy pills medicine",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7033622/7033622-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   }
+  }
+ ]
+}

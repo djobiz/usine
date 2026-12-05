@@ -1,0 +1,81 @@
+{
+ "id": "2026-12-06-le-fil-04",
+ "compte": "le-fil",
+ "titre": "A road tunnel fire in China kills 26 people",
+ "format": "cold open actu",
+ "angle": "the deadliest tunnel fire in decades",
+ "mise": "cadre",
+ "voix": "andrew",
+ "levier": "cold open disaster",
+ "appel": "aucun",
+ "etiquette": "News",
+ "legende": "A fire in a road tunnel in China killed 26 people, state media says. #china #tunnel #news",
+ "sources": [
+  "https://news.google.com/",
+  "https://en.wikipedia.org/wiki/Mont_Blanc_Tunnel"
+ ],
+ "scenes": [
+  {
+   "texte": "A road tunnel fire killed 26 people in China, state media reports, and CBS News calls it the world's deadliest in decades.",
+   "media": {
+    "video": "road tunnel traffic lights",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/15688900/15688900-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — Yunus KARA"
+    }
+   },
+   "gros": "26 killed"
+  },
+  {
+   "texte": "Tunnel fires are so dangerous because smoke cannot escape, and smoke often hurts people long before the flames do.",
+   "media": {
+    "video": "smoke emergency night",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/37552904/15912191_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Mozzapics ."
+    }
+   }
+  },
+  {
+   "texte": "In March 1999, a fire in the Mont Blanc Tunnel between France and Italy killed 39 people and changed safety rules across Europe.",
+   "media": {
+    "wiki": "Mont Blanc Tunnel",
+    "repli": "mont blanc tunnel entrance",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/19948839/19948839-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 21,
+     "credit": "Pexels — Mike Dantzer"
+    }
+   }
+  },
+  {
+   "texte": "The cause of this latest fire has not been announced, and investigators still have to establish what happened.",
+   "media": {
+    "video": "firefighters night emergency",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5930433/5930433-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Anna Shvets"
+    }
+   }
+  },
+  {
+   "texte": "Next time you drive through a tunnel, look at how close together the emergency exits are, and you will see why.",
+   "media": {
+    "video": "car driving tunnel",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/30028386/12882749_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Yağmur Berberoğlu"
+    }
+   }
+  }
+ ]
+}

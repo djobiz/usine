@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-06-3-secondes-14",
+ "compte": "3-secondes",
+ "titre": "Le match de tennis le plus long de l'histoire",
+ "format": "record",
+ "angle": "11 heures, 3 jours, un score de 70-68",
+ "mise": "cadre",
+ "voix": "vivienne",
+ "levier": "record absurde sport",
+ "appel": "abonne-toi",
+ "etiquette": "Record",
+ "legende": "Un match de tennis qui a duré 11 heures et 5 minutes, sur trois jours. Abonne-toi pour d'autres records de fous. #tennis #wimbledon #record",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Match_Isner-Mahut_à_Wimbledon_2010"
+ ],
+ "scenes": [
+  {
+   "texte": "Du 22 au 24 juin 2010, deux joueurs de tennis se sont affrontés pendant onze heures et cinq minutes, répartis sur trois jours.",
+   "gros": "11 h 05",
+   "media": {
+    "wiki": "Isner–Mahut match at the 2010 Wimbledon Championships",
+    "repli": "tennis match grass court",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/20698829/20698829-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Eric Skaggs"
+    }
+   }
+  },
+  {
+   "texte": "C'était à Wimbledon, au premier tour, entre l'Américain John Isner et le Français Nicolas Mahut, deux joueurs ordinaires.",
+   "media": {
+    "video": "wimbledon tennis court crowd",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35538976/15056050_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Raaj Ugar"
+    }
+   }
+  },
+  {
+   "texte": "Le cinquième set, qui n'a pas de tie-break à Wimbledon, a duré à lui seul plus de huit heures, soit plus qu'un match entier.",
+   "media": {
+    "video": "tennis ball serve slow motion",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/10340703/10340703-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Le score final de ce set a été de 70 jeux à 68 pour Isner, un chiffre qu'aucun autre match n'a jamais approché.",
+   "gros": "70-68",
+   "media": {
+    "video": "scoreboard tennis score",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/9643525/9643525-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 22,
+     "credit": "Pexels — Ron Lach"
+    }
+   }
+  },
+  {
+   "texte": "Le tableau d'affichage est même tombé en panne, car il n'avait pas été prévu pour des scores aussi élevés.",
+   "media": {
+    "video": "broken electronic scoreboard",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6755152/6755152-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   }
+  },
+  {
+   "texte": "Abonne-toi, on a d'autres records de sport complètement fous qui t'attendent.",
+   "media": {
+    "video": "tennis players handshake net",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34449206/14597429_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — khezez  | خزاز"
+    }
+   }
+  }
+ ]
+}

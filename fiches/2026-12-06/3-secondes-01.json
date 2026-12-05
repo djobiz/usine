@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-06-3-secondes-01",
+ "compte": "3-secondes",
+ "titre": "Le plus grand arbre du monde",
+ "format": "record",
+ "angle": "cold open sur la hauteur, comparaison avec la statue de la Liberté",
+ "mise": "plein",
+ "voix": "remy",
+ "levier": "record géant comparé",
+ "appel": "commente ton chiffre",
+ "etiquette": "Record",
+ "legende": "Un arbre plus haut que la statue de la Liberté, caché dans une forêt de Californie. Il fait combien de mètres, d'après toi ? #record #arbre #nature",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Hyperion_(arbre)"
+ ],
+ "scenes": [
+  {
+   "texte": "Dans une forêt de Californie pousse un arbre de près de 116 mètres, plus haut que la statue de la Liberté.",
+   "gros": "116 m",
+   "media": {
+    "video": "giant redwood forest tall trees",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8552787/8552787-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  },
+  {
+   "texte": "Il s'appelle Hyperion, c'est un séquoia à feuilles d'if, et il a été découvert en 2006 par deux naturalistes.",
+   "media": {
+    "wiki": "Hyperion (tree)",
+    "repli": "redwood tree looking up",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8552280/8552280-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  },
+  {
+   "texte": "Il mesure exactement 115,92 mètres, ce qui en fait le plus grand arbre vivant connu sur la planète.",
+   "media": {
+    "video": "looking up redwood canopy",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38600019/16393668_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Wal Saravia"
+    }
+   }
+  },
+  {
+   "texte": "Son emplacement exact est tenu secret, car des visiteurs imprudents risquaient d'abîmer ses racines fragiles.",
+   "media": {
+    "video": "forest path hiking sign",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8552243/8552243-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  },
+  {
+   "texte": "Il a probablement entre 600 et 800 ans, il était donc déjà debout bien avant la découverte de l'Amérique.",
+   "media": {
+    "video": "ancient forest fog sunlight",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/27100094/12071907_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 59,
+     "credit": "Pexels — Matthias Groeneveld"
+    }
+   }
+  },
+  {
+   "texte": "Devine combien de camions il faudrait empiler pour l'atteindre, et écris ton chiffre en commentaire.",
+   "media": {
+    "video": "trucks highway stack road",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/26093530/11931166_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Eduardo  Vite"
+    }
+   }
+  }
+ ]
+}

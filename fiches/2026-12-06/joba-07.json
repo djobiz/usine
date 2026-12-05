@@ -1,0 +1,96 @@
+{
+ "id": "2026-12-06-joba-07",
+ "compte": "joba",
+ "titre": "FTX, 32 milliards évaporés en dix jours",
+ "format": "faillite racontée",
+ "angle": "la chute fulgurante d'une star de la crypto ; chute sur la confiance",
+ "mise": "plein",
+ "voix": "remy",
+ "levier": "cold open chiffre + chute rapide",
+ "appel": "aucun",
+ "etiquette": "Faillite",
+ "legende": "32 milliards de dollars, en short et t-shirt, puis plus rien en dix jours : l'histoire de FTX. #ftx #crypto #bitcoin #finance",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/FTX",
+  "https://fr.wikipedia.org/wiki/Sam_Bankman-Fried"
+ ],
+ "scenes": [
+  {
+   "texte": "En novembre 2022, une entreprise valorisée 32 milliards de dollars a fait faillite en moins de dix jours.",
+   "gros": "32 milliards $",
+   "media": {
+    "video": "bitcoin coin falling chart red",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8817001/8817001-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — cottonbro CG studio"
+    }
+   }
+  },
+  {
+   "texte": "Elle s'appelait FTX, c'était une plateforme de crypto-monnaies fondée par Sam Bankman-Fried, un jeune homme de 30 ans en short et en t-shirt.",
+   "media": {
+    "wiki": "Sam Bankman-Fried",
+    "repli": "young entrepreneur laptop casual",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/12692035/12692035-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Anna Shvets"
+    }
+   }
+  },
+  {
+   "texte": "Le 2 novembre, un article révèle que l'argent de ses clients a servi à soutenir sa société sœur, Alameda Research.",
+   "gros": "2 novembre",
+   "media": {
+    "video": "crypto trading screen charts",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35417493/15005769_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 22,
+     "credit": "Pexels — Jakub Zerdzicki"
+    }
+   }
+  },
+  {
+   "texte": "Les clients se précipitent pour retirer leurs fonds, mais la caisse est vide, et le 11 novembre FTX demande la protection de la faillite.",
+   "gros": "11 novembre",
+   "media": {
+    "video": "worried man phone crypto app",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34453413/14599279_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Jakub Zerdzicki"
+    }
+   }
+  },
+  {
+   "texte": "En mars 2024, Sam Bankman-Fried a été condamné à 25 ans de prison pour fraude par un tribunal de New York.",
+   "gros": "25 ans",
+   "media": {
+    "video": "courthouse columns new york",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7065827/7065827-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Laura Tancredi"
+    }
+   }
+  },
+  {
+   "texte": "Quand tout le monde te dit que c'est sûr, c'est souvent le moment de poser des questions, de vérifier, et de ne pas tout confier à un seul endroit.",
+   "media": {
+    "video": "person reading contract careful",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8731566/8731566-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Mikhail Nilov"
+    }
+   }
+  }
+ ]
+}

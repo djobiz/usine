@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-06-le-fil-08",
+ "compte": "le-fil",
+ "titre": "The UK spy chief warns about AI",
+ "format": "explainer",
+ "angle": "three things to know",
+ "mise": "journal",
+ "voix": "andrew",
+ "levier": "explainer 30 seconds",
+ "appel": "abonne-toi",
+ "etiquette": "News",
+ "legende": "The UK's spy chief says leaders must act now on the risks of AI. What does that mean for you? #ai #spies #news",
+ "sources": [
+  "https://news.google.com/",
+  "https://en.wikipedia.org/wiki/Secret_Intelligence_Service"
+ ],
+ "scenes": [
+  {
+   "texte": "The head of Britain's foreign spy service urges world leaders to act now to contain the risks posed by artificial intelligence, Al Jazeera reports.",
+   "media": {
+    "video": "london big ben",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/13986779/13986779-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 32,
+     "credit": "Pexels — Boyan Minchev"
+    }
+   },
+   "gros": "act now"
+  },
+  {
+   "texte": "That service is MI6, created in 1909 and known around the world partly thanks to James Bond.",
+   "media": {
+    "wiki": "Secret Intelligence Service",
+    "repli": "london thames building",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/35742093/15150288_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Tatianaa Co"
+    }
+   }
+  },
+  {
+   "texte": "La Libre quotes her as saying we must expect a period of disruption, which is an unusual warning from a spy chief.",
+   "media": {
+    "video": "computer code dark",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/33315117/14188163_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Jakub Zerdzicki"
+    }
+   }
+  },
+  {
+   "texte": "Governments worry about cyberattacks, fake videos and automated hacking tools that cost almost nothing to run.",
+   "media": {
+    "photo": "hacker laptop dark",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/5935786/pexels-photo-5935786.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Sora Shimazaki"
+    }
+   }
+  },
+  {
+   "texte": "No specific new rules have been described in the reports we saw, so that is the part to watch.",
+   "media": {
+    "video": "parliament meeting",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34732220/14723416_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Airam Dato-on"
+    }
+   }
+  },
+  {
+   "texte": "Subscribe for a daily briefing that explains the news in plain English.",
+   "media": {
+    "video": "phone news scrolling",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5075207/5075207-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  }
+ ]
+}

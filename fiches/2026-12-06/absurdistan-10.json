@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-06-absurdistan-10",
+ "compte": "absurdistan",
+ "titre": "Stellantis s'effondre en Bourse, ses actionnaires restent",
+ "format": "décryptage argent",
+ "angle": "le soutien des grands actionnaires",
+ "mise": "cadre",
+ "voix": "remy",
+ "levier": "cold open chiffre",
+ "appel": "commente ton chiffre",
+ "etiquette": "Actu",
+ "legende": "Stellantis s'effondre en Bourse, mais Bpifrance et la famille Peugeot soutiennent leur directeur général. Bonne idée ? #stellantis #bourse #auto",
+ "sources": [
+  "https://news.google.com/",
+  "https://fr.wikipedia.org/wiki/Stellantis"
+ ],
+ "scenes": [
+  {
+   "texte": "Malgré l'effondrement de Stellantis en Bourse, Bpifrance, la famille Peugeot et les grands actionnaires soutiennent le directeur général Antonio Filosa, selon BFM.",
+   "media": {
+    "video": "stock market screen red",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6120121/6120121-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Nataliya Vaitkevich"
+    }
+   },
+   "gros": "effondrement"
+  },
+  {
+   "texte": "Stellantis est né en 2021 de la fusion de PSA, la maison de Peugeot et Citroën, avec Fiat Chrysler.",
+   "media": {
+    "wiki": "Stellantis",
+    "repli": "car factory logo",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/40455419/17286619_1080_1920_50fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Mirlind Krasniqi"
+    }
+   }
+  },
+  {
+   "texte": "Le groupe réunit aujourd'hui des marques comme Peugeot, Citroën, Fiat, Jeep et Opel, ce qui en fait un géant de l'auto.",
+   "media": {
+    "video": "cars parking lot row",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39445420/16798915_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Mahmut Yılmaz"
+    }
+   }
+  },
+  {
+   "texte": "Quand une action chute, les actionnaires doivent choisir entre rester fidèles à la stratégie ou changer de patron.",
+   "media": {
+    "photo": "stock chart falling",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/7567223/pexels-photo-7567223.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   }
+  },
+  {
+   "texte": "Ici, ils ont choisi de rester derrière Antonio Filosa, qui répète que le plan est le bon.",
+   "media": {
+    "video": "businessman suit meeting",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5520047/5520047-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Pavel Danilyuk"
+    }
+   }
+  },
+  {
+   "texte": "À votre avis, un patron doit-il être remplacé quand l'action s'effondre ? Votre avis en commentaire.",
+   "media": {
+    "video": "friends talking cafe",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/13929626/13929626-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Mizuno K"
+    }
+   }
+  }
+ ]
+}

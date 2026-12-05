@@ -1,0 +1,94 @@
+{
+ "id": "2026-12-06-le-fil-11",
+ "compte": "le-fil",
+ "titre": "Nvidia's CEO under Senate questioning",
+ "format": "explainer",
+ "angle": "why lawyers call it a gold mine",
+ "mise": "journal",
+ "voix": "ava",
+ "levier": "cold open money",
+ "appel": "partage",
+ "etiquette": "News",
+ "legende": "Lawyers suing Nvidia see a gold mine in Jensen Huang's Senate testimony, Bloomberg reports. #nvidia #senate #news",
+ "sources": [
+  "https://news.google.com/",
+  "https://en.wikipedia.org/wiki/Nvidia"
+ ],
+ "scenes": [
+  {
+   "texte": "Lawyers suing Nvidia are seizing on what Bloomberg calls a gold mine: the Senate testimony of the company's CEO, Jensen Huang.",
+   "media": {
+    "wiki": "Jensen Huang",
+    "repli": "nvidia ceo stage",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/7643854/7643854-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — MART  PRODUCTION"
+    }
+   },
+   "gros": "gold mine"
+  },
+  {
+   "texte": "Nvidia makes the chips that power most of today's artificial intelligence, which turned it into one of the most valuable companies in the world.",
+   "media": {
+    "wiki": "Nvidia",
+    "repli": "computer chip closeup",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/4708340/4708340-hd_720_1366_50fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "When an executive speaks to Congress, the words go on the public record, and opposing lawyers can use them in court.",
+   "media": {
+    "video": "senate hearing room",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34550101/14640398_1080_1920_50fps.mp4",
+     "type": "video",
+     "vdur": 56,
+     "credit": "Pexels — khezez  | خزاز"
+    }
+   }
+  },
+  {
+   "texte": "Orange Actualités also reports that the CEO's troubles could become President Trump's, though the details are still unfolding.",
+   "media": {
+    "video": "white house exterior",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/40807361/17436014_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Alef Morais"
+    }
+   }
+  },
+  {
+   "texte": "Nothing has been proven, and a lawsuit is only a claim until a court decides.",
+   "media": {
+    "video": "courtroom judge gavel",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6101349/6101349-hd_720_1366_30fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — KATRIN  BOLOVTSOVA"
+    }
+   }
+  },
+  {
+   "texte": "Share this with someone who follows tech stocks and ask what they think.",
+   "media": {
+    "video": "friends talking phone",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6327106/6327106-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   }
+  }
+ ]
+}

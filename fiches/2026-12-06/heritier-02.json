@@ -1,0 +1,97 @@
+{
+ "id": "2026-12-06-heritier-02",
+ "compte": "heritier",
+ "titre": "Galilée, la dernière nuit à Arcetri",
+ "format": "dernier jour",
+ "angle": "cold open sur l'astronome aveugle et assigné à résidence",
+ "mise": "plein",
+ "voix": "vivienne",
+ "levier": "cold open destin",
+ "appel": "tague un ami",
+ "etiquette": "Le dernier jour",
+ "legende": "Aveugle, surveillé, il regardait encore le ciel par la pensée. Taguez l'ami qui regarde toujours les étoiles. #galilee #histoire #astronomie",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Galil%C3%A9e_(savant)"
+ ],
+ "scenes": [
+  {
+   "texte": "Dans la nuit du 8 janvier 1642, Galilée s'éteint à 77 ans, aveugle, dans sa petite maison d'Arcetri, près de Florence.",
+   "gros": "1642",
+   "media": {
+    "wiki": "Galileo Galilei",
+    "repli": "old telescope night sky",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/37723924/15999003_1080_1920_29fps.mp4",
+     "type": "video",
+     "vdur": 23,
+     "credit": "Pexels — Earth Photart"
+    }
+   }
+  },
+  {
+   "texte": "Il vivait là depuis neuf ans, assigné à résidence, car l'Inquisition l'avait condamné en 1633 pour avoir défendu que la Terre tourne autour du Soleil.",
+   "media": {
+    "video": "old stone house tuscany",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/31424971/13404938_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Katerina"
+    }
+   }
+  },
+  {
+   "texte": "Il avait pourtant tout vu avant les autres : les montagnes de la Lune, les quatre grandes lunes de Jupiter, les phases de Vénus.",
+   "media": {
+    "video": "moon telescope night",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/20730415/20730415-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Barlas  Gümüş"
+    }
+   }
+  },
+  {
+   "texte": "Devenu aveugle en 1638, il continuait à dicter ses idées à ses élèves, dont le jeune Vincenzo Viviani, qui vivait chez lui.",
+   "media": {
+    "video": "candle writing old letter",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6752409/6752409-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 47,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "On raconte qu'il aurait murmuré que la Terre tourne malgré tout, mais cette phrase n'a sans doute jamais été prononcée.",
+   "media": {
+    "video": "earth rotating space",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/20349276/20349276-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 4,
+     "credit": "Pexels — Iceberg San"
+    }
+   }
+  },
+  {
+   "texte": "Il faudra attendre 1992 pour que l'Église reconnaisse officiellement son erreur. Pour vous, il faut toujours croire ce que l'on voit ?",
+   "media": {
+    "video": "stars milky way timelapse",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/32349013/13800911_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Ali Marwan"
+    }
+   }
+  }
+ ]
+}

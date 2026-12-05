@@ -1,0 +1,97 @@
+{
+ "id": "2026-12-06-heritier-13",
+ "compte": "heritier",
+ "titre": "Mohamed Ali, la nuit de Kinshasa",
+ "format": "jour de gloire",
+ "angle": "cold open sur le huitième round où Foreman tombe",
+ "mise": "cadre",
+ "voix": "remy",
+ "levier": "cold open sport",
+ "appel": "tague un ami",
+ "etiquette": "Le combat du siècle",
+ "legende": "Tout le monde le disait fini, et il a mis le plus fort d'entre tous au tapis. Taguez un ami qui ne lâche jamais. #muhammadali #boxe #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Rumble_in_the_Jungle"
+ ],
+ "scenes": [
+  {
+   "texte": "Au huitième round, le 30 octobre 1974, à Kinshasa, George Foreman, invaincu et réputé le plus dur cogneur du monde, s'écroule sur le ring.",
+   "gros": "1974",
+   "media": {
+    "wiki": "Rumble in the Jungle",
+    "repli": "boxing ring night",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/6296160/6296160-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 28,
+     "credit": "Pexels — Pavel Danilyuk"
+    }
+   }
+  },
+  {
+   "texte": "Celui qui vient de le battre est Mohamed Ali, âgé de 32 ans, que presque tous les experts voyaient perdant avant le combat.",
+   "media": {
+    "wiki": "Muhammad Ali",
+    "repli": "boxer portrait vintage",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/9945103/9945103-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — KoolShooters"
+    }
+   }
+  },
+  {
+   "texte": "Le combat se déroule à quatre heures du matin, pour passer à la télévision américaine, et il fait très chaud et très humide.",
+   "media": {
+    "video": "boxing gloves ring",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7986031/7986031-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Annushka  Ahuja"
+    }
+   }
+  },
+  {
+   "texte": "Pendant sept rounds, Ali reste adossé aux cordes en protégeant son visage, pour laisser Foreman s'épuiser à force de frapper.",
+   "media": {
+    "video": "boxing training punching",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7314350/7314350-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — kaboompics"
+    }
+   }
+  },
+  {
+   "texte": "Les Zaïrois scandent « Ali, bomaye », qui veut dire « Ali, tue-le » en lingala, et la foule est avec lui du début à la fin.",
+   "media": {
+    "video": "crowd cheering africa stadium",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34466878/14604700_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Earth Photart"
+    }
+   }
+  },
+  {
+   "texte": "On a appelé cette tactique le rope-a-dope, et elle reste l'une des plus grandes de toute l'histoire de la boxe. Votre plus beau match ?",
+   "media": {
+    "video": "boxing champion celebrating",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/4752962/4752962-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 33,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  }
+ ]
+}

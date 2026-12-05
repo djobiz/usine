@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-06-le-fil-05",
+ "compte": "le-fil",
+ "titre": "The John Wayne forest and the airport that lost his name",
+ "format": "explainer",
+ "angle": "what the renaming means",
+ "mise": "journal",
+ "voix": "ava",
+ "levier": "explainer 30 seconds",
+ "appel": "partage",
+ "etiquette": "News",
+ "legende": "Trump renames a California national forest after John Wayne, days after an airport removal. Here is the background. #johnwayne #trump #news",
+ "sources": [
+  "https://news.google.com/",
+  "https://en.wikipedia.org/wiki/John_Wayne"
+ ],
+ "scenes": [
+  {
+   "texte": "President Trump has renamed a California national forest after John Wayne, only days after the actor's name came off an airport, PBS reports.",
+   "media": {
+    "wiki": "John Wayne",
+    "repli": "california forest mountains",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/30762064/13158342_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 33,
+     "credit": "Pexels — Logan Voss"
+    }
+   },
+   "gros": "John Wayne"
+  },
+  {
+   "texte": "John Wayne was a Hollywood star born in Iowa in 1907, famous for westerns, and he died in 1979.",
+   "media": {
+    "wiki": "John Wayne",
+    "repli": "western movie cowboy",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/35054900/14849658_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — AMG Eaden"
+    }
+   }
+  },
+  {
+   "texte": "The airport in Orange County, California, carried his name for years, and its removal sparked an argument over his legacy.",
+   "media": {
+    "video": "airport terminal planes",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/11992932/11992932-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Altaf Shah"
+    }
+   }
+  },
+  {
+   "texte": "National forests are public land managed by the U.S. Forest Service, which is part of the Department of Agriculture.",
+   "media": {
+    "video": "forest pine trees california",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39936026/17042310_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Nicolas Postiglioni"
+    }
+   }
+  },
+  {
+   "texte": "We are not taking sides here, only laying out what changed and what it means on the map.",
+   "media": {
+    "photo": "map california",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/7634701/pexels-photo-7634701.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Marina Leonova"
+    }
+   }
+  },
+  {
+   "texte": "Share this with someone who loves old westerns, and ask which John Wayne film they would pick.",
+   "media": {
+    "video": "friends talking phone",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5974617/5974617-hd_720_1366_30fps.mp4",
+     "type": "video",
+     "vdur": 30,
+     "credit": "Pexels — KATRIN  BOLOVTSOVA"
+    }
+   }
+  }
+ ]
+}

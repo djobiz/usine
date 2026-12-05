@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-06-absurdistan-03",
+ "compte": "absurdistan",
+ "titre": "Mike Waltz, le nouveau visage de la Maison-Blanche",
+ "format": "vous vous souvenez de",
+ "angle": "le Signalgate rappelé",
+ "mise": "journal",
+ "voix": "vivienne",
+ "levier": "rappel d'une affaire connue",
+ "appel": "tague un ami",
+ "etiquette": "Actu",
+ "legende": "Le Signalgate, vous vous souvenez ? Son héros devient porte-parole de la Maison-Blanche. #waltz #signalgate #maisonblanche",
+ "sources": [
+  "https://news.google.com/",
+  "https://fr.wikipedia.org/wiki/Mike_Waltz"
+ ],
+ "scenes": [
+  {
+   "texte": "Donald Trump annonce que Mike Waltz, jusqu'ici ambassadeur américain à l'ONU, va devenir le nouveau porte-parole de la Maison-Blanche.",
+   "media": {
+    "wiki": "Mike Waltz",
+    "repli": "white house washington",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/40228220/17181733_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — nguyen"
+    }
+   },
+   "gros": "porte-parole"
+  },
+  {
+   "texte": "Vous vous souvenez du Signalgate ? En mars 2025, un journaliste avait été ajouté par erreur à une discussion privée sur la messagerie Signal.",
+   "media": {
+    "photo": "smartphone messaging app",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/9902413/pexels-photo-9902413.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Ron Lach"
+    }
+   }
+  },
+  {
+   "texte": "Dans cette discussion, des responsables américains parlaient d'une opération militaire, et Mike Waltz en était à l'origine.",
+   "media": {
+    "video": "white house exterior",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39968234/17054309_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 22,
+     "credit": "Pexels — Altaf Shah"
+    }
+   }
+  },
+  {
+   "texte": "Le Figaro rappelle aussi qu'il est un ancien officier des Bérets verts, les forces spéciales de l'armée américaine.",
+   "media": {
+    "video": "soldier silhouette sunset",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35074273/14864375_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — khezez  | خزاز"
+    }
+   }
+  },
+  {
+   "texte": "Un porte-parole parle chaque jour aux journalistes au nom du président, et c'est un poste très exposé.",
+   "media": {
+    "video": "press conference microphones",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34793915/14751800_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 21,
+     "credit": "Pexels — ash  iraq"
+    }
+   }
+  },
+  {
+   "texte": "Tague un ami qui suit l'actu américaine, pour savoir ce qu'il pense de ce choix.",
+   "media": {
+    "video": "friends talking phone",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6279745/6279745-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Uriel Mont"
+    }
+   }
+  }
+ ]
+}

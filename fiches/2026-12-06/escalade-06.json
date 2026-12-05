@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-06-escalade-06",
+ "compte": "escalade",
+ "titre": "On était quinze, il était trois heures du matin",
+ "format": "soirée racontée",
+ "angle": "récit à la première personne, puis la vraie maison",
+ "mise": "plein",
+ "voix": "vivienne",
+ "levier": "récit soirée première personne",
+ "appel": "aucun",
+ "etiquette": "La soirée",
+ "legende": "On était quinze, il était trois heures du matin, et personne ne voulait dormir. Une soirée en CasaGiga, ça ressemble à ça. #casagiga #soiree #potes",
+ "sources": [
+  "https://casagiga.com"
+ ],
+ "scenes": [
+  {
+   "texte": "On était quinze dans le salon, il était trois heures du matin, et quelqu'un venait de monter la musique à fond.",
+   "media": {
+    "video": "friends party dancing night",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7271824/7271824-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — MART  PRODUCTION"
+    }
+   },
+   "gros": "3 h"
+  },
+  {
+   "texte": "Personne ne s'est plaint, parce qu'on avait loué toute la maison, et il n'y avait aucun voisin de chambre à réveiller.",
+   "media": {
+    "video": "toast champagne friends",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39323987/16733554_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Alef Morais"
+    }
+   }
+  },
+  {
+   "texte": "C'est ça, une CasaGiga : une grande maison qu'on loue en entier, à plusieurs, pour faire la fête ou se retrouver.",
+   "media": {
+    "casagiga": 41,
+    "i": 0,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p41_3faeac6d6bca1318.jpg",
+     "type": "image",
+     "credit": "CasaGiga 41"
+    }
+   }
+  },
+  {
+   "texte": "Dans le jardin, deux copains jouaient au ping-pong, et trois autres refaisaient le monde autour d'une table.",
+   "media": {
+    "video": "table tennis friends",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/37909124/16085404_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Mhajr Invincible"
+    }
+   }
+  },
+  {
+   "texte": "Celle de cette histoire, c'est une vraie annonce, un gîte pour 15 personnes dans la Marne, dès 76 euros par personne et par nuit.",
+   "media": {
+    "casagiga": 41,
+    "i": 5,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p41_08f6e45a8e2a4acb.jpg",
+     "type": "image",
+     "credit": "CasaGiga 41"
+    }
+   },
+   "gros": "15"
+  },
+  {
+   "texte": "Au matin, on a mangé les restes du barbecue tous ensemble, et personne n'a regretté d'être resté éveillé.",
+   "media": {
+    "casagiga": 41,
+    "i": 12,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p41_31167b3c393aff81.jpg",
+     "type": "image",
+     "credit": "CasaGiga 41"
+    }
+   }
+  }
+ ]
+}

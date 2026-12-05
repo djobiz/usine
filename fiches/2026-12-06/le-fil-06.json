@@ -1,0 +1,79 @@
+{
+ "id": "2026-12-06-le-fil-06",
+ "compte": "le-fil",
+ "titre": "Pakistan: the mining camp attack",
+ "format": "explainer",
+ "angle": "a careful recap of the facts",
+ "mise": "plein",
+ "voix": "andrew",
+ "levier": "explainer 30 seconds",
+ "appel": "aucun",
+ "etiquette": "News",
+ "legende": "Pakistan says all attackers are dead after an attack on a mining camp in which 8 hostages died. #pakistan #news",
+ "sources": [
+  "https://news.google.com/",
+  "https://en.wikipedia.org/wiki/Balochistan,_Pakistan"
+ ],
+ "scenes": [
+  {
+   "texte": "Pakistan says all the attackers are dead after an assault on a mining camp in which 8 hostages died, according to AP News on December 5.",
+   "media": {
+    "video": "desert mountains pakistan",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/19400742/19400742-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Asif  khan"
+    }
+   },
+   "gros": "8 hostages"
+  },
+  {
+   "texte": "Earlier reports said about 30 people were held hostage, among them several foreign nationals, according to BFM.",
+   "media": {
+    "video": "mining site trucks",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36052050/15289476_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — vision capture"
+    }
+   }
+  },
+  {
+   "texte": "The attack was blamed on separatists, according to those same early reports, and officials have not yet shared a full account.",
+   "media": {
+    "video": "soldiers road checkpoint",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39944815/17044360_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Baraa Obied"
+    }
+   }
+  },
+  {
+   "texte": "Mining sites are often in remote areas, where help takes hours to arrive and communications are limited.",
+   "media": {
+    "photo": "desert road remote",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/36540382/pexels-photo-36540382.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Raymond Petrik"
+    }
+   }
+  },
+  {
+   "texte": "This is a developing story, and we will only repeat what verified outlets have confirmed.",
+   "media": {
+    "video": "news studio desk",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38868674/16523089_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Yusuf Çelik"
+    }
+   }
+  }
+ ]
+}

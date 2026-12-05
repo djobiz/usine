@@ -1,0 +1,104 @@
+{
+ "id": "2026-12-06-3-secondes-06",
+ "compte": "3-secondes",
+ "titre": "Quiz : le pays aux plus de fuseaux horaires",
+ "format": "quiz",
+ "angle": "on pense Russie ou États-Unis, c'est la France",
+ "mise": "journal",
+ "voix": "vivienne",
+ "levier": "jeu quiz fuseaux horaires",
+ "appel": "commente ton chiffre",
+ "etiquette": "Quiz",
+ "legende": "Quel pays a le plus de fuseaux horaires ? Réponds avant la fin du chrono, et écris ton score en commentaire. #quiz #fuseauxhoraires #culturegenerale",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Fuseau_horaire"
+ ],
+ "quiz": {
+  "question": "Quel pays possède le plus de fuseaux horaires ?",
+  "choix": [
+   "La Russie",
+   "Les États-Unis",
+   "La France"
+  ],
+  "bonne": 2,
+  "chrono": 5,
+  "chrono_apres": 0
+ },
+ "scenes": [
+  {
+   "texte": "Petit jeu pour toi : quel pays possède le plus de fuseaux horaires, la Russie, les États-Unis ou la France ?",
+   "gros": "?",
+   "media": {
+    "video": "world map globe spinning",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7602132/7602132-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Marina Leonova"
+    }
+   }
+  },
+  {
+   "texte": "La réponse, c'est la France, avec 12 fuseaux horaires différents, et même 13 si on compte l'Antarctique.",
+   "gros": "12",
+   "media": {
+    "wiki": "France",
+    "repli": "eiffel tower paris",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/36154964/15332717_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 26,
+     "credit": "Pexels — Melike"
+    }
+   }
+  },
+  {
+   "texte": "Ça paraît fou, mais c'est grâce à ses territoires d'outre-mer, de la Polynésie française jusqu'à Wallis et Futuna.",
+   "media": {
+    "video": "tropical island polynesia aerial",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39632555/16895003_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 21,
+     "credit": "Pexels — Peggy Anke"
+    }
+   }
+  },
+  {
+   "texte": "La Russie arrive juste derrière avec 11 fuseaux horaires, c'est le pays le plus grand du monde mais il ne prend que la deuxième place.",
+   "media": {
+    "video": "russia train siberia winter",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7127949/7127949-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Nadezhda Moryak"
+    }
+   }
+  },
+  {
+   "texte": "Les États-Unis en comptent onze aussi, en incluant les îles du Pacifique et l'Alaska.",
+   "media": {
+    "video": "new york city skyline",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35419124/15006308_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — CAPTKHO kho"
+    }
+   }
+  },
+  {
+   "texte": "Tu avais bon, ou tu t'es fait piéger ? Écris ton score en commentaire.",
+   "media": {
+    "video": "friends reacting phone laughing",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7821803/7821803-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 35,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  }
+ ]
+}

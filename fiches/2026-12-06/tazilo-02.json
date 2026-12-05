@@ -1,0 +1,59 @@
+{
+ "id": "2026-12-06-tazilo-02",
+ "compte": "tazilo",
+ "titre": "The 13th Amendment is ratified",
+ "format": "anniversary story",
+ "angle": "cold open on the vote that ended slavery in law",
+ "mise": "plein",
+ "voix": "ava",
+ "levier": "cold open date choc",
+ "appel": "partage",
+ "etiquette": "On this day",
+ "legende": "On December 6, 1865, slavery was abolished across the United States. Share this with someone who should know the date. #history #13thamendment #onthisday",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Thirteenth_Amendment_to_the_United_States_Constitution"
+ ],
+ "scenes": [
+  {
+   "texte": "On December 6, 1865, Georgia became the 27th state to say yes, and with that vote slavery became illegal everywhere in the United States.",
+   "media": {
+    "wiki": "Thirteenth Amendment to the United States Constitution",
+    "repli": "american capitol building"
+   },
+   "gros": "1865"
+  },
+  {
+   "texte": "The amendment needed three quarters of the states, which meant 27 of the 36 that existed at the time, and Georgia's vote was the one that crossed the line.",
+   "media": {
+    "video": "american flag waving"
+   }
+  },
+  {
+   "texte": "Congress had passed the amendment in January 1865, after a hard fight in the House of Representatives that came down to just a few votes.",
+   "media": {
+    "wiki": "United States House of Representatives 1865",
+    "repli": "old government chamber"
+   }
+  },
+  {
+   "texte": "President Abraham Lincoln had pushed hard for it, but he was assassinated in April 1865 and never saw the final ratification.",
+   "media": {
+    "wiki": "Abraham Lincoln",
+    "repli": "old portrait statue lincoln memorial"
+   }
+  },
+  {
+   "texte": "Most of the four million people who had been enslaved had already been freed in practice by the war, yet now the law itself said it could never come back, except as punishment for a crime.",
+   "media": {
+    "video": "lincoln memorial washington",
+    "i": 1
+   }
+  },
+  {
+   "texte": "If you know someone who loves history, send them this story, because this date deserves to be remembered.",
+   "media": {
+    "photo": "lincoln memorial night"
+   }
+  }
+ ]
+}

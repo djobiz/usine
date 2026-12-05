@@ -1,0 +1,98 @@
+{
+ "id": "2026-12-06-mars-06",
+ "compte": "mars",
+ "titre": "Stavisky, l'escroc qui fait trembler la République",
+ "format": "affaire racontée",
+ "angle": "cold open sur l'homme retrouvé mourant dans un chalet de Chamonix",
+ "mise": "journal",
+ "voix": "remy",
+ "levier": "cold open scandale",
+ "appel": "commente ton chiffre",
+ "etiquette": "Affaire vraie",
+ "legende": "Un escroc, une mort suspecte et une émeute dans Paris. Suicide ou meurtre selon vous ? #stavisky #affairevraie #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Affaire_Stavisky"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 8 janvier 1934, à Chamonix, la police entre dans une villa où Serge Alexandre Stavisky gît, blessé d'une balle dans la tête, et il meurt peu après.",
+   "gros": "1934",
+   "media": {
+    "wiki": "Serge Alexandre Stavisky",
+    "repli": "1930s man portrait suit",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/26083681/11930433_1080_1920_50fps.mp4",
+     "type": "video",
+     "vdur": 4,
+     "credit": "Pexels — Orhan Pergel"
+    }
+   }
+  },
+  {
+   "texte": "Il était recherché depuis des semaines, car ce séducteur avait vendu de faux bons du Crédit municipal de Bayonne pour des dizaines de millions de francs.",
+   "media": {
+    "video": "old bank documents",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8348901/8348901-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Kampus Production"
+    }
+   }
+  },
+  {
+   "texte": "La version officielle parle de suicide, mais beaucoup ne la croient pas, car il avait de nombreux amis haut placés qui auraient pu le protéger.",
+   "media": {
+    "video": "mountain chalet snow",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35523159/15049355_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Image Hunter"
+    }
+   }
+  },
+  {
+   "texte": "Les journaux de droite s'emparent de l'affaire, et accusent des ministres et des députés d'avoir fermé les yeux sur ses escroqueries.",
+   "media": {
+    "video": "old newspaper presses",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/41343980/17724621_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 48,
+     "credit": "Pexels — Tomy R.  Putra"
+    }
+   }
+  },
+  {
+   "texte": "Le 6 février 1934, une grande manifestation devant la Chambre des députés tourne à l'émeute, et il y a quinze morts sur la place de la Concorde.",
+   "gros": "6 février 1934",
+   "media": {
+    "wiki": "Place de la Concorde",
+    "repli": "paris place concorde old",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/32382194/13812173_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Nelemson G"
+    }
+   }
+  },
+  {
+   "texte": "Le chef du gouvernement, Camille Chautemps, avait déjà démissionné le 27 janvier, et la République vacille. Un seul escroc peut-il vraiment faire cela ?",
+   "media": {
+    "video": "paris riot vintage",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35206470/14915303_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Samar Layek"
+    }
+   }
+  }
+ ]
+}

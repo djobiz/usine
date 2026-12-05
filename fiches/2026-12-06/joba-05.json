@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-06-joba-05",
+ "compte": "joba",
+ "titre": "Lehman Brothers, les cartons du 15 septembre",
+ "format": "faillite racontée",
+ "angle": "la plus grosse faillite de l'histoire ; question : sauver ou laisser tomber ?",
+ "mise": "journal",
+ "voix": "remy",
+ "levier": "cold open image des cartons + question",
+ "appel": "commente ton chiffre",
+ "etiquette": "Faillite",
+ "legende": "La plus grosse faillite de l'histoire : tu l'aurais sauvée, toi ? Dis-le en commentaire. #lehman #crise2008 #finance #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Lehman_Brothers"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 15 septembre 2008, des employés sortent de la tour Lehman Brothers à New York avec leurs affaires dans des cartons.",
+   "gros": "15 septembre 2008",
+   "media": {
+    "wiki": "Lehman Brothers",
+    "repli": "new york skyscraper office workers",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/7065829/7065829-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Laura Tancredi"
+    }
+   }
+  },
+  {
+   "texte": "La banque, fondée en 1850, vient de déposer le bilan avec plus de 600 milliards de dollars de dettes, la plus grosse faillite de l'histoire.",
+   "gros": "600 milliards $",
+   "media": {
+    "video": "wall street sign new york",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/13801266/13801266-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Mizuno K"
+    }
+   }
+  },
+  {
+   "texte": "Pendant des années, elle avait prêté de l'argent à des ménages américains pour acheter leur maison, souvent sans vérifier s'ils pouvaient rembourser.",
+   "media": {
+    "video": "suburban houses for sale usa",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7578279/7578279-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Kindel Media"
+    }
+   }
+  },
+  {
+   "texte": "Quand les prix de l'immobilier ont baissé, ces crédits sont devenus presque sans valeur, et plus aucune banque ne voulait lui prêter.",
+   "media": {
+    "video": "for sale sign house",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8293132/8293132-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  },
+  {
+   "texte": "Le gouvernement a refusé de la sauver, et la panique a gagné le monde entier, jusqu'à une crise qui a coûté des millions d'emplois.",
+   "media": {
+    "video": "stock market crash red numbers",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7579561/7579561-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 22,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   }
+  },
+  {
+   "texte": "Si tu avais dirigé les finances du pays ce jour-là, tu l'aurais sauvée ? Réponds en commentaire, oui ou non.",
+   "media": {
+    "video": "man thinking office window city",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6930967/6930967-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Mikhail Nilov"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,98 @@
+{
+ "id": "2026-12-06-heritier-15",
+ "compte": "heritier",
+ "titre": "Rosa Parks, le 1er décembre 1955",
+ "format": "dernier jour",
+ "angle": "cold open sur le refus de céder sa place",
+ "mise": "journal",
+ "voix": "remy",
+ "levier": "cold open geste choc",
+ "appel": "aucun",
+ "etiquette": "Le jour du refus",
+ "legende": "Un siège, une femme fatiguée de céder et une ville qui change l'Amérique. Quel geste vous a le plus marqué dans l'histoire ? #rosaparks #histoire #droitsciviques",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Rosa_Parks"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 1er décembre 1955, à Montgomery, dans l'Alabama, Rosa Parks refuse de céder sa place à un passager blanc dans un autobus.",
+   "gros": "1955",
+   "media": {
+    "wiki": "Rosa Parks",
+    "repli": "vintage bus 1950s",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/29478559/12689467_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — beyzahzah"
+    }
+   }
+  },
+  {
+   "texte": "La loi de la ville exigeait que les Noirs se lèvent pour laisser leur siège aux Blancs, et elle est arrêtée par la police.",
+   "media": {
+    "video": "vintage bus street",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/13964945/13964945-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — Julio Lopez"
+    }
+   }
+  },
+  {
+   "texte": "Elle avait 42 ans, elle travaillait comme couturière, et elle était déjà une militante de l'association pour les droits des Noirs.",
+   "media": {
+    "video": "sewing machine vintage",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39761233/16957031_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Kowsar  Ahmed"
+    }
+   }
+  },
+  {
+   "texte": "Quatre jours plus tard, les habitants noirs de Montgomery décident de boycotter les bus, et ils le font pendant 381 jours.",
+   "gros": "381 jours",
+   "media": {
+    "video": "people walking street vintage",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35958383/15246928_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Airam Dato-on"
+    }
+   }
+  },
+  {
+   "texte": "Ils vont à pied, ou en voiture partagée, et un jeune pasteur de 26 ans, Martin Luther King, prend la tête du mouvement.",
+   "media": {
+    "wiki": "Martin Luther King Jr.",
+    "repli": "civil rights march crowd",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/15952136/15952136-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Nastya Mind"
+    }
+   }
+  },
+  {
+   "texte": "En décembre 1956, la Cour suprême déclare la ségrégation dans les bus contraire à la Constitution. Quel geste vous a le plus marqué ?",
+   "media": {
+    "wiki": "Montgomery bus boycott",
+    "repli": "supreme court building",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/6101348/6101348-hd_720_1366_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — KATRIN  BOLOVTSOVA"
+    }
+   }
+  }
+ ]
+}

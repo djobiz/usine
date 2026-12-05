@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-06-absurdistan-09",
+ "compte": "absurdistan",
+ "titre": "La cheffe du MI6 alerte sur l'IA",
+ "format": "explication simple",
+ "angle": "trois phrases à retenir",
+ "mise": "journal",
+ "voix": "vivienne",
+ "levier": "pourquoi ça compte",
+ "appel": "abonne-toi",
+ "etiquette": "Actu",
+ "legende": "La cheffe du MI6 appelle à agir face au danger réel de l'IA. Qu'a-t-elle dit exactement ? #ia #mi6 #actu",
+ "sources": [
+  "https://news.google.com/",
+  "https://fr.wikipedia.org/wiki/Secret_Intelligence_Service"
+ ],
+ "scenes": [
+  {
+   "texte": "La cheffe du MI6 appelle à l'action face au danger réel de l'intelligence artificielle, selon La Libre, ce samedi 5 décembre.",
+   "media": {
+    "video": "london big ben",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/29808462/12805762_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — Nature&Travel"
+    }
+   },
+   "gros": "danger réel de l'IA"
+  },
+  {
+   "texte": "Le MI6, c'est le service de renseignement extérieur du Royaume-Uni, créé en 1909 et connu dans le monde entier grâce à James Bond.",
+   "media": {
+    "wiki": "Secret Intelligence Service",
+    "repli": "london thames building",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34466636/14604594_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 25,
+     "credit": "Pexels — Steven Duque"
+    }
+   }
+  },
+  {
+   "texte": "Selon elle, nous devons nous attendre à une période de perturbations, ce qui est une phrase assez rare dans la bouche d'un service secret.",
+   "media": {
+    "video": "computer code dark",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34459460/14601224_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Jakub Zerdzicki"
+    }
+   }
+  },
+  {
+   "texte": "Al Jazeera résume son message ainsi : les dirigeants doivent agir maintenant pour contenir ces risques.",
+   "media": {
+    "video": "world leaders meeting",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35062999/14852695_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 23,
+     "credit": "Pexels — Max Medyk"
+    }
+   }
+  },
+  {
+   "texte": "On ne sait pas encore quelles mesures concrètes elle réclame, et c'est le point à suivre dans les prochains jours.",
+   "media": {
+    "photo": "artificial intelligence robot",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/8566521/pexels-photo-8566521.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Kindel Media"
+    }
+   }
+  },
+  {
+   "texte": "Abonne-toi pour suivre ces sujets expliqués simplement, chaque jour, sans panique.",
+   "media": {
+    "video": "phone news scrolling",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7279035/7279035-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 26,
+     "credit": "Pexels — MART  PRODUCTION"
+    }
+   }
+  }
+ ]
+}

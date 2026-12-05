@@ -1,0 +1,58 @@
+{
+ "id": "2026-12-06-tazilo-13",
+ "compte": "tazilo",
+ "titre": "Mount St. Helens",
+ "format": "disaster story",
+ "angle": "cold open on the side of a mountain collapsing",
+ "mise": "plein",
+ "voix": "andrew",
+ "levier": "cold open catastrophe",
+ "appel": "aucun",
+ "etiquette": "May 18, 1980",
+ "legende": "At 8:32 on a Sunday morning, a whole mountainside slid away in seconds. #history #volcano #stHelens",
+ "sources": [
+  "https://en.wikipedia.org/wiki/1980_eruption_of_Mount_St._Helens"
+ ],
+ "scenes": [
+  {
+   "texte": "At 8:32 on the morning of Sunday, May 18, 1980, an earthquake shook Mount St. Helens in Washington State, and the whole north side of the mountain slid away.",
+   "media": {
+    "wiki": "1980 eruption of Mount St. Helens",
+    "repli": "volcano eruption ash cloud"
+   },
+   "gros": "8:32"
+  },
+  {
+   "texte": "It was the largest landslide ever recorded in history, and it released the pressure on the magma inside, which blasted out sideways at hundreds of miles an hour.",
+   "media": {
+    "video": "volcano eruption smoke",
+    "i": 1
+   }
+  },
+  {
+   "texte": "The ash cloud rose 15 miles into the sky in about fifteen minutes, and by afternoon it had turned day into night in towns far away.",
+   "media": {
+    "video": "ash cloud dark sky town"
+   }
+  },
+  {
+   "texte": "Fifty-seven people died, among them a geologist named David Johnston, whose last words on the radio were, Vancouver, Vancouver, this is it.",
+   "media": {
+    "wiki": "David A. Johnston",
+    "repli": "volcanologist field radio"
+   }
+  },
+  {
+   "texte": "The mountain lost about 1,300 feet of its height, and the forests for miles around were laid flat like matchsticks.",
+   "media": {
+    "video": "burned forest fallen trees"
+   }
+  },
+  {
+   "texte": "Today life has returned to the slopes, and scientists keep studying the volcano to learn when the next one will wake.",
+   "media": {
+    "video": "green hills volcano crater wildflowers"
+   }
+  }
+ ]
+}

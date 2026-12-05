@@ -1,0 +1,97 @@
+{
+ "id": "2026-12-06-mars-15",
+ "compte": "mars",
+ "titre": "Bonnie et Clyde, l'embuscade du 23 mai 1934",
+ "format": "affaire racontée",
+ "angle": "cold open sur les 130 balles tirées en quelques secondes",
+ "mise": "journal",
+ "voix": "vivienne",
+ "levier": "cold open chiffre choc",
+ "appel": "tague un ami",
+ "etiquette": "Affaire vraie",
+ "legende": "Le couple le plus célèbre du crime américain a fini sur une petite route de Louisiane. Taguez quelqu'un qui connaît le film. #bonnieandclyde #affairevraie #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Bonnie_et_Clyde"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 23 mai 1934, sur une route de Louisiane, six hommes tirent environ cent trente balles sur une voiture, en quelques secondes seulement.",
+   "gros": "130",
+   "media": {
+    "wiki": "Bonnie and Clyde",
+    "repli": "1930s car country road",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/18280547/18280547-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Linu George"
+    }
+   }
+  },
+  {
+   "texte": "Dedans, il y a Clyde Barrow, 25 ans, et Bonnie Parker, 23 ans, que la police traquait depuis deux ans à travers le sud des États-Unis.",
+   "media": {
+    "video": "vintage car dust road",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35251358/14934022_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Çiğdem Bilgin"
+    }
+   }
+  },
+  {
+   "texte": "Leur bande était liée à une dizaine de morts, à des vols de banques, de stations-service et de petites épiceries, dans toute la région.",
+   "media": {
+    "video": "old bank robbery",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6266656/6266656-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   }
+  },
+  {
+   "texte": "Les journaux les rendaient célèbres, car Bonnie envoyait des poèmes à la presse, et des photos d'elle avec un cigare et un revolver circulaient partout.",
+   "media": {
+    "video": "old newspaper headline",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5905281/5905281-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Dziana Hasanbekava"
+    }
+   }
+  },
+  {
+   "texte": "Un ancien policier du Texas, Frank Hamer, avait été chargé de les retrouver, et il s'est posté dans les buissons, avec cinq autres hommes.",
+   "media": {
+    "video": "forest road ambush",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/31916215/13595149_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Arnaud Montero"
+    }
+   }
+  },
+  {
+   "texte": "Des milliers de curieux sont venus voir la voiture criblée de balles, et un film en a fait des légendes en 1967. Les auriez-vous suivis ?",
+   "media": {
+    "video": "crowd vintage 1930s",
+    "i": 0,
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/33976025/14414246_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — Burak Bahadır  Büyükkılınç"
+    }
+   }
+  }
+ ]
+}
