@@ -1,0 +1,79 @@
+{
+ "id": "2026-12-07-snack-02",
+ "compte": "snack",
+ "titre": "Descartes : je pense, donc je suis",
+ "format": "philosophie en une bouchée",
+ "angle": "le doute comme point de départ",
+ "mise": "cadre",
+ "voix": "remy",
+ "levier": "exemple du quotidien",
+ "appel": "aucun",
+ "etiquette": "Philo",
+ "legende": "Tout peut être faux, sauf une chose : le fait que tu doutes. #descartes #philosophie #cogito",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Cogito_ergo_sum"
+ ],
+ "scenes": [
+  {
+   "texte": "En 1637, Descartes se pose une question vertigineuse : et si tout ce que je crois savoir n'était qu'une illusion ?",
+   "media": {
+    "wiki": "René Descartes",
+    "repli": "old philosopher study 1600s",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/38530094/16364115_1080_1920_23fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Filip Aurel Vlček"
+    }
+   }
+  },
+  {
+   "texte": "Il imagine que ses sens le trompent, comme dans un rêve où tout paraît réel, alors qu'on dort tranquillement.",
+   "media": {
+    "video": "dreaming sleeping person",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/9035661/9035661-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Kevin  Malik"
+    }
+   }
+  },
+  {
+   "texte": "Il essaie de douter de tout, des couleurs, du monde, des autres, et même des mathématiques.",
+   "media": {
+    "video": "foggy forest path",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/31496926/13429199_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — Thanzeena Husain"
+    }
+   }
+  },
+  {
+   "texte": "Mais il y a une chose dont il ne peut pas douter : le fait qu'il est en train de douter, et donc de penser.",
+   "media": {
+    "video": "thinking person window",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6382073/6382073-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Liza Summer"
+    }
+   }
+  },
+  {
+   "texte": "D'où sa formule célèbre : je pense, donc je suis, le premier point solide pour reconstruire tout le reste.",
+   "media": {
+    "video": "old books quill",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7977563/7977563-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  }
+ ]
+}

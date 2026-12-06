@@ -1,0 +1,80 @@
+{
+ "id": "2026-12-07-joba-01",
+ "compte": "joba",
+ "titre": "Kodak a inventé l'appareil photo numérique… puis l'a enterré",
+ "format": "business raconté",
+ "angle": "cold open sur l'ironie",
+ "mise": "plein",
+ "voix": "remy",
+ "levier": "cold open ironie business",
+ "appel": "commente ton chiffre",
+ "etiquette": "Business",
+ "legende": "Kodak a inventé le numérique en 1975, et en est mort. Tu aurais fait quoi à sa place ? #kodak #business #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Kodak"
+ ],
+ "scenes": [
+  {
+   "texte": "En 1975, un ingénieur de Kodak, Steven Sasson, invente le premier appareil photo numérique, et son entreprise décide de ne rien en faire.",
+   "media": {
+    "wiki": "Kodak",
+    "repli": "vintage camera film",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8085500/8085500-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Annushka  Ahuja"
+    }
+   },
+   "gros": "1975"
+  },
+  {
+   "texte": "À l'époque, Kodak gagne des fortunes avec les pellicules, et la direction craint que le numérique ruine ce business si rentable.",
+   "media": {
+    "video": "film camera vintage",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34891750/14782197_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Edson Colibri Cardoso"
+    }
+   }
+  },
+  {
+   "texte": "Pendant ce temps, d'autres entreprises japonaises et les téléphones se mettent à produire des appareils numériques, de plus en plus bons.",
+   "media": {
+    "video": "digital camera photographer",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/24879047/11898874_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Ahmed ؜"
+    }
+   }
+  },
+  {
+   "texte": "En 2012, Kodak se déclare en faillite aux États-Unis, après avoir été l'une des marques les plus connues de la planète.",
+   "media": {
+    "video": "empty factory building",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34590332/14658124_1080_1664_60fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Mumtaz  Niazi"
+    }
+   }
+  },
+  {
+   "texte": "Dis-moi en commentaire : à sa place, tu aurais sacrifié ton produit phare pour sauver l'avenir ?",
+   "media": {
+    "video": "business meeting boardroom",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7255750/7255750-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — MART  PRODUCTION"
+    }
+   }
+  }
+ ]
+}

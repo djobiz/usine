@@ -1,0 +1,79 @@
+{
+ "id": "2026-12-07-snack-03",
+ "compte": "snack",
+ "titre": "Schopenhauer et les porcs-épics",
+ "format": "philosophie en une bouchée",
+ "angle": "la bonne distance dans un couple ou une bande",
+ "mise": "journal",
+ "voix": "vivienne",
+ "levier": "exemple du quotidien",
+ "appel": "tague un ami",
+ "etiquette": "Philo",
+ "legende": "Trop près, ça pique ; trop loin, on a froid. Tague la personne avec qui tu as trouvé la bonne distance. #schopenhauer #philosophie #amitie",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Le_Dilemme_du_porc-%C3%A9pic"
+ ],
+ "scenes": [
+  {
+   "texte": "Un soir d'hiver très froid, des porcs-épics se serrent les uns contre les autres pour se réchauffer, mais leurs piquants les blessent.",
+   "media": {
+    "video": "hedgehog winter snow",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/14171671/14171671-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 34,
+     "credit": "Pexels — binary Ego"
+    }
+   }
+  },
+  {
+   "texte": "Alors ils s'écartent, et ils ont froid de nouveau, jusqu'à trouver la distance où l'on a chaud sans se piquer.",
+   "media": {
+    "video": "two hedgehogs",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/37923770/16092367_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Irina Фея"
+    }
+   }
+  },
+  {
+   "texte": "C'est une image du philosophe allemand Arthur Schopenhauer, au dix-neuvième siècle, pour parler des relations humaines.",
+   "media": {
+    "wiki": "Arthur Schopenhauer",
+    "repli": "old german philosopher portrait",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/7424094/7424094-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 23,
+     "credit": "Pexels — Gustavo Fring"
+    }
+   }
+  },
+  {
+   "texte": "Dans la vie, c'est un ami trop envahissant, ou un collègue qu'on supporte mal, et il faut chercher la bonne distance.",
+   "media": {
+    "video": "friends talking cafe",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/13929626/13929626-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Mizuno K"
+    }
+   }
+  },
+  {
+   "texte": "Tague la personne avec qui tu as trouvé la bonne distance.",
+   "media": {
+    "video": "two friends walking",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6565353/6565353-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Tim Douglas"
+    }
+   }
+  }
+ ]
+}

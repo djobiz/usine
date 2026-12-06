@@ -1,0 +1,82 @@
+{
+ "id": "2026-12-07-escalade-03",
+ "compte": "escalade",
+ "titre": "Devine : combien de potes dans cette maison ?",
+ "format": "jeu combien de couchages",
+ "angle": "la 3D jouet, puis la vraie maison en preuve",
+ "mise": "jouet",
+ "voix": "elevenlabs:alice",
+ "levier": "jeu devine le nombre de couchages (compte à rebours)",
+ "appel": "commente ton chiffre",
+ "etiquette": "Devine !",
+ "legende": "Une maison avec piscine dans les Pyrénées-Atlantiques : combien de personnes peuvent y dormir ? Ton chiffre en commentaire. #casagiga #devine #maisonagroupe",
+ "sources": [],
+ "scenes": [
+  {
+   "texte": "Voici une grande maison avec piscine, dans les Pyrénées-Atlantiques, pensée pour que toute une bande y vive ensemble.",
+   "media": {
+    "casagiga": 14,
+    "i": 0,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p14_6c2151c4ac23cc6e.jpg",
+     "type": "image",
+     "credit": "CasaGiga 14"
+    }
+   },
+   "plan": "villa",
+   "gros": "?",
+   "sous": "couchages"
+  },
+  {
+   "texte": "Et elle existe en vrai, c'est une vraie annonce qu'on a trouvée sur CasaGiga, avec ses vraies photos.",
+   "media": {
+    "casagiga": 14,
+    "i": 3,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p14_5b650c05bdc1e446.jpg",
+     "type": "image",
+     "credit": "CasaGiga 14"
+    }
+   },
+   "plan": "ecran",
+   "etiquette": "La vraie maison"
+  },
+  {
+   "texte": "Alors à ton avis, combien de personnes peuvent dormir ici ? Écris ton chiffre en commentaire.",
+   "plan": "bande",
+   "gros": "? ",
+   "sous": "couchages",
+   "chrono": 3,
+   "bulle": "Ton chiffre en commentaire",
+   "media": {}
+  },
+  {
+   "texte": "La réponse, c'est vingt-trois couchages, pour toute la bande, dans une seule maison.",
+   "plan": "fete",
+   "gros": "23",
+   "sous": "couchages",
+   "media": {}
+  },
+  {
+   "texte": "Et le prix démarre à 45 euros par personne et par nuit, la piscine comprise.",
+   "plan": "piscine",
+   "gros": "45 €",
+   "sous": "par personne / nuit",
+   "media": {}
+  },
+  {
+   "texte": "C'est ça, une CasaGiga : une grande maison louée en entier, à plusieurs, pour faire la fête ou se retrouver.",
+   "plan": "fin",
+   "sous": "La maison entière, pour toute la bande",
+   "media": {}
+  }
+ ],
+ "marque": "CasaGiga",
+ "voix_edge": "vivienne",
+ "eleven": {
+  "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+  "nom": "Alice - Clear, Engaging Educator",
+  "modele": "eleven_multilingual_v2",
+  "dossier": "voix/escalade-03"
+ }
+}

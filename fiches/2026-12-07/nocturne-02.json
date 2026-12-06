@@ -1,0 +1,90 @@
+{
+ "id": "2026-12-07-nocturne-02",
+ "compte": "nocturne",
+ "titre": "Le wombat fait des crottes cubiques",
+ "format": "science animaux",
+ "angle": "fait surprenant, expliqué",
+ "mise": "cadre",
+ "voix": "remy",
+ "levier": "fait improbable animal",
+ "appel": "tague un ami",
+ "etiquette": "Science",
+ "legende": "Le wombat est le seul animal connu qui fait des crottes en forme de cubes. Tague un ami qui adore les faits bizarres. #wombat #animaux #science",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Wombat"
+ ],
+ "scenes": [
+  {
+   "texte": "Il existe un animal qui fait des crottes en forme de cubes, et ce n'est pas une blague : c'est le wombat.",
+   "media": {
+    "video": "wombat australia",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/20616586/20616586-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Petra Nesti"
+    }
+   },
+   "gros": "Cube"
+  },
+  {
+   "texte": "Le wombat vit en Australie, il ressemble à un petit ours trapu, et il passe ses journées à creuser des terriers.",
+   "media": {
+    "video": "wombat grass walking",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/24868918/11898746_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 4,
+     "credit": "Pexels — Orhan Pergel"
+    }
+   }
+  },
+  {
+   "texte": "Pendant des années, on ne savait pas comment il faisait, jusqu'à ce que des chercheurs étudient ses intestins et publient leurs résultats en 2018.",
+   "media": {
+    "photo": "wombat close up",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/19899367/pexels-photo-19899367.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Leigh Williams"
+    }
+   }
+  },
+  {
+   "texte": "Les parois de l'intestin ne sont pas aussi souples partout, et cette différence de souplesse forme peu à peu des cubes.",
+   "media": {
+    "video": "laboratory scientist microscope",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8771135/8771135-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — Gustavo Fring"
+    }
+   }
+  },
+  {
+   "texte": "Le wombat les empile sur des rochers ou des troncs pour marquer son territoire, et les cubes ne roulent pas.",
+   "media": {
+    "video": "rocks forest animal",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35054123/14849454_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — Dara"
+    }
+   }
+  },
+  {
+   "texte": "Tague un ami qui ne croira jamais ça sans la vidéo.",
+   "media": {
+    "video": "wombat cute",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/37701903/15985974_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Joolsmagools  ®️"
+    }
+   }
+  }
+ ]
+}

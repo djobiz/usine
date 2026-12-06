@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-07-snack-01",
+ "compte": "snack",
+ "titre": "Camus et le rocher de Sisyphe",
+ "format": "philosophie en une bouchée",
+ "angle": "l'image d'abord, puis l'exemple du lundi",
+ "mise": "plein",
+ "voix": "vivienne",
+ "levier": "exemple du quotidien",
+ "appel": "commente ton chiffre",
+ "etiquette": "Philo",
+ "legende": "Sisyphe pousse son rocher chaque jour, et Camus dit qu'on doit l'imaginer heureux. Et toi, c'est quoi ton rocher ? #camus #philosophie #sisyphe",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Le_Mythe_de_Sisyphe"
+ ],
+ "scenes": [
+  {
+   "texte": "Dans la mythologie grecque, Sisyphe est condamné à pousser un énorme rocher en haut d'une montagne, et le rocher retombe chaque fois qu'il arrive au sommet.",
+   "media": {
+    "video": "man pushing boulder hill",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8726245/8726245-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Katya Wolf"
+    }
+   }
+  },
+  {
+   "texte": "Pour la plupart des gens, c'est un supplice sans fin, mais pour Albert Camus, en 1942, c'est l'image de nos vies.",
+   "media": {
+    "wiki": "Albert Camus",
+    "repli": "old paris cafe 1940s",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/35221469/14921240_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Samar Layek"
+    }
+   }
+  },
+  {
+   "texte": "Pense à ton lundi : le réveil, le métro, les mails, et le lendemain, tout recommence exactement pareil.",
+   "media": {
+    "video": "commuters metro morning",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7952229/7952229-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Felicity Tai"
+    }
+   }
+  },
+  {
+   "texte": "Camus dit que la seule façon d'échapper à l'absurdité, c'est de regarder son rocher en face, et d'y trouver sa propre joie.",
+   "media": {
+    "video": "sunrise hill hiker",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8680054/8680054-hd_1080_1620_25fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Nadezhda Moryak"
+    }
+   }
+  },
+  {
+   "texte": "Il conclut qu'il faut imaginer Sisyphe heureux, car la lutte elle-même suffit à remplir un cœur d'homme.",
+   "media": {
+    "video": "person smiling sunrise",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6876674/6876674-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Dario Fernandez Ruz"
+    }
+   }
+  },
+  {
+   "texte": "Dis-moi en commentaire : c'est quoi ton rocher, à toi ?",
+   "media": {
+    "video": "mountain climbing",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/29904835/12836462_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 31,
+     "credit": "Pexels — Juan Castelblanco"
+    }
+   }
+  }
+ ]
+}

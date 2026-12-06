@@ -1,0 +1,90 @@
+{
+ "id": "2026-12-07-nocturne-01",
+ "compte": "nocturne",
+ "titre": "La lumière du Soleil a 100 000 ans de retard",
+ "format": "science espace",
+ "angle": "cold open sur le chiffre",
+ "mise": "plein",
+ "voix": "vivienne",
+ "levier": "cold open chiffre choc",
+ "appel": "commente ton chiffre",
+ "etiquette": "Science",
+ "legende": "La lumière que tu reçois du Soleil a mis 8 minutes à venir… après avoir mis des milliers d'années à sortir. Tu le savais ? #science #soleil #espace",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Soleil"
+ ],
+ "scenes": [
+  {
+   "texte": "La lumière du Soleil met environ huit minutes pour arriver jusqu'à toi, mais elle a d'abord mis des milliers d'années pour sortir de l'étoile.",
+   "media": {
+    "video": "sun close up solar",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/37944582/16100876_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Nicola Narracci"
+    }
+   },
+   "gros": "8 min"
+  },
+  {
+   "texte": "Au cœur du Soleil, la matière est tellement dense qu'un grain de lumière fait des trillions de petits rebonds avant de s'échapper.",
+   "media": {
+    "video": "sun surface plasma",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/40247704/17190445_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Nicola Narracci"
+    }
+   }
+  },
+  {
+   "texte": "Selon les estimations, ce trajet intérieur peut durer de dix mille à plusieurs centaines de milliers d'années.",
+   "media": {
+    "video": "stars space galaxy",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/30056318/12892193_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Lentes  Bella"
+    }
+   }
+  },
+  {
+   "texte": "Ensuite, dans le vide de l'espace, la lumière file à 300 000 kilomètres par seconde, et elle atteint la Terre en huit minutes et vingt secondes.",
+   "media": {
+    "photo": "earth from space sunrise",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/18471693/pexels-photo-18471693.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Jovan Vasiljević"
+    }
+   }
+  },
+  {
+   "texte": "Donc quand tu bronzes au soleil, tu reçois une lumière née dans le cœur de l'étoile il y a des milliers d'années.",
+   "media": {
+    "video": "sunlight beach sunbathing",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5805685/5805685-hd_720_1144_30fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Konstantin Mishchenko"
+    }
+   }
+  },
+  {
+   "texte": "Dis-moi en commentaire : quel chiffre t'a le plus étonné ?",
+   "media": {
+    "video": "sunrise horizon",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/29119700/12580605_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 32,
+     "credit": "Pexels — Matthias Groeneveld"
+    }
+   }
+  }
+ ]
+}

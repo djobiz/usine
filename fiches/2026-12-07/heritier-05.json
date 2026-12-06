@@ -1,0 +1,82 @@
+{
+ "id": "2026-12-07-heritier-05",
+ "compte": "heritier",
+ "titre": "Balzac, la nuit, le café et les dettes",
+ "format": "grand destin",
+ "angle": "cold open sur l'écrivain acharné",
+ "mise": "plein",
+ "voix": "remy",
+ "levier": "cold open travail nocturne",
+ "appel": "aucun",
+ "etiquette": "Paris, 1830",
+ "legende": "Balzac écrivait la nuit, buvait du café noir et courait après ses dettes. #balzac #litterature #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Honor%C3%A9_de_Balzac"
+ ],
+ "scenes": [
+  {
+   "texte": "Chaque nuit, vers minuit, Honoré de Balzac se lève, enfile sa robe de moine blanche et se met à écrire pendant des heures.",
+   "media": {
+    "wiki": "Honoré de Balzac",
+    "repli": "candle writing desk night",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/40677340/17376969_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 36,
+     "credit": "Pexels — Büşra"
+    }
+   }
+  },
+  {
+   "texte": "Il travaille jusqu'à midi, et il boit une quantité énorme de café noir pour tenir, au point de s'en abîmer le cœur.",
+   "media": {
+    "video": "black coffee pouring",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/40773844/17415006_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 62,
+     "credit": "Pexels — Kuiyibo Campos"
+    }
+   }
+  },
+  {
+   "texte": "Ce qui le pousse, c'est l'argent : il a monté des affaires qui ont échoué, et il est écrasé de dettes pendant presque toute sa vie.",
+   "media": {
+    "wiki": "Maison de Balzac",
+    "repli": "old paris apartment",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/36533628/15492289_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Alejo R"
+    }
+   }
+  },
+  {
+   "texte": "En vingt ans, il écrit près de quatre-vingt-dix romans et nouvelles, qui forment La Comédie humaine, une fresque de toute la société.",
+   "media": {
+    "wiki": "La Comédie humaine",
+    "repli": "old books library",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/11384843/11384843-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Sahil Sharma"
+    }
+   }
+  },
+  {
+   "texte": "Il se marie enfin avec Ève Hańska en 1850, et il meurt cinq mois plus tard, à 51 ans, épuisé par le travail.",
+   "media": {
+    "wiki": "Évelyne Hańska",
+    "repli": "old paris cemetery",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/35457937/15022359_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 48,
+     "credit": "Pexels — Matthias Groeneveld"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "id": "2026-12-07-snack-05",
+ "compte": "snack",
+ "titre": "Kant : ose penser par toi-même",
+ "format": "philosophie en une bouchée",
+ "angle": "la phrase, puis l'exemple des réseaux",
+ "mise": "cadre",
+ "voix": "vivienne",
+ "levier": "exemple du quotidien",
+ "appel": "abonne-toi",
+ "etiquette": "Philo",
+ "legende": "Sapere aude : ose te servir de ton propre entendement. Abonne-toi pour une grande idée par jour. #kant #philosophie #lumieres",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Qu%27est-ce_que_les_Lumi%C3%A8res_%3F"
+ ],
+ "scenes": [
+  {
+   "texte": "En 1784, le philosophe Emmanuel Kant définit les Lumières par une formule latine : sapere aude, ose te servir de ton propre entendement.",
+   "media": {
+    "wiki": "Immanuel Kant",
+    "repli": "old german philosopher study",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8321908/8321908-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 23,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   }
+  },
+  {
+   "texte": "Pour lui, la paresse nous pousse à laisser les autres penser à notre place, un guide, un chef, un médecin, un livre.",
+   "media": {
+    "video": "crowd following leader",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/28581051/12425869_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Anya  Juárez Tenorio"
+    }
+   }
+  },
+  {
+   "texte": "Aujourd'hui, ça ressemble à ceux qui répètent une opinion vue dans une vidéo, sans vérifier d'où elle vient.",
+   "media": {
+    "video": "scrolling smartphone social media",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/17512949/17512949-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Nathan J Hilton"
+    }
+   }
+  },
+  {
+   "texte": "Penser par soi-même, ce n'est pas tout refuser, c'est comprendre pourquoi on croit ce qu'on croit.",
+   "media": {
+    "video": "person reading book",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/27378937/12129403_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Furkan Elveren"
+    }
+   }
+  },
+  {
+   "texte": "Abonne-toi pour recevoir chaque jour une grande idée expliquée en une minute.",
+   "media": {
+    "video": "library books",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/29582650/12732892_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Julio Lopez"
+    }
+   }
+  }
+ ]
+}

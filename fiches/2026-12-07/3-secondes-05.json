@@ -1,0 +1,81 @@
+{
+ "id": "2026-12-07-3-secondes-05",
+ "compte": "3-secondes",
+ "titre": "L'être vivant le plus vieux du monde",
+ "format": "record",
+ "angle": "l'arbre qui a vu les pyramides",
+ "mise": "journal",
+ "voix": "vivienne",
+ "levier": "record âge",
+ "appel": "partage",
+ "etiquette": "Record",
+ "legende": "Un arbre californien a plus de 4 800 ans, plus vieux que les pyramides. Partage-le à quelqu'un qui pense que son grand-père est vieux. #record #nature #arbre",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Mathusalem_(arbre)"
+ ],
+ "scenes": [
+  {
+   "texte": "En Californie, un arbre vit depuis plus de 4 800 ans, et il était déjà là quand on a commencé à construire les pyramides d'Égypte.",
+   "media": {
+    "wiki": "Methuselah (tree)",
+    "repli": "ancient bristlecone pine",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/41382903/17744880_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — JaredShots"
+    }
+   },
+   "gros": "4 800 ans"
+  },
+  {
+   "texte": "C'est un pin bristlecone, nommé Mathusalem, et il pousse dans les montagnes Blanches, à plus de 3 000 mètres d'altitude.",
+   "media": {
+    "wiki": "White Mountains (California)",
+    "repli": "white mountains california",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/33113445/14114408_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Vasilis Karkalas"
+    }
+   }
+  },
+  {
+   "texte": "Le bois est dur et riche en résine, et les conditions sont si sèches que ni les insectes ni les champignons ne s'y attaquent facilement.",
+   "media": {
+    "video": "old tree bark close up",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7830057/7830057-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 30,
+     "credit": "Pexels — Monstera Production"
+    }
+   }
+  },
+  {
+   "texte": "Son emplacement exact est gardé secret, pour éviter que des visiteurs n'abîment cet arbre fragile.",
+   "media": {
+    "video": "mountain forest trail",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38625629/16404729_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — DC's Photography"
+    }
+   }
+  },
+  {
+   "texte": "Partage cette vidéo à quelqu'un qui pense avoir tout vu.",
+   "media": {
+    "video": "ancient tree sunrise",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/40072854/17104617_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — HÜSEYİN AVCI"
+    }
+   }
+  }
+ ]
+}

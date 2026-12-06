@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-07-le-fil-02",
+ "compte": "le-fil",
+ "titre": "What the Federal Reserve actually does",
+ "format": "money explainer",
+ "angle": "three jobs, one idea",
+ "mise": "cadre",
+ "voix": "ava",
+ "levier": "explainer economy",
+ "appel": "tague un ami",
+ "etiquette": "Explained",
+ "legende": "The Fed controls interest rates, and that touches your mortgage, your savings and your job. Tag a friend who always asks. #fed #economy #explained",
+ "sources": [
+  "https://www.federalreserve.gov/aboutthefed.htm"
+ ],
+ "scenes": [
+  {
+   "texte": "The Federal Reserve, often called the Fed, is the central bank of the United States, and it was created by Congress in 1913.",
+   "media": {
+    "wiki": "Federal Reserve",
+    "repli": "federal reserve building washington",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/16378750/16378750-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Milan Vaghasia"
+    }
+   }
+  },
+  {
+   "texte": "It has a dual mandate from Congress: keep prices stable and keep as many people employed as possible.",
+   "media": {
+    "video": "grocery store prices",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/29369224/12652933_1080_1918_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — frank minjarez"
+    }
+   }
+  },
+  {
+   "texte": "Its main tool is the federal funds rate, the rate banks charge each other, which pushes up or down the cost of loans across the economy.",
+   "media": {
+    "video": "stock market trading screen",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38431825/16320066_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Zulfugar Karimov"
+    }
+   }
+  },
+  {
+   "texte": "When rates go up, mortgages and credit cards get more expensive, and when they go down, borrowing gets cheaper.",
+   "media": {
+    "video": "house for sale sign",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8293132/8293132-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  },
+  {
+   "texte": "The decisions are made by a committee that meets eight times a year, and its chair holds a press conference after each meeting.",
+   "media": {
+    "video": "press conference podium",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34793915/14751800_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 21,
+     "credit": "Pexels — ash  iraq"
+    }
+   }
+  },
+  {
+   "texte": "Tag a friend who still thinks the Fed prints your paycheck.",
+   "media": {
+    "video": "dollar bills counting",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6700011/6700011-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 28,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   }
+  }
+ ]
+}

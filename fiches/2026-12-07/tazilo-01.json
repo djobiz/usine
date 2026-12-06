@@ -1,0 +1,94 @@
+{
+ "id": "2026-12-07-tazilo-01",
+ "compte": "tazilo",
+ "titre": "Shackleton's impossible escape",
+ "format": "survival story",
+ "angle": "cold open on the ship being crushed",
+ "mise": "journal",
+ "voix": "andrew",
+ "levier": "cold open survival",
+ "appel": "commente ton chiffre",
+ "etiquette": "1914",
+ "legende": "28 men, a crushed ship and no way home. Would you have survived? #shackleton #history #survival",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Endurance_(1912_ship)"
+ ],
+ "scenes": [
+  {
+   "texte": "In 1915, a wooden ship called Endurance is crushed by the ice of Antarctica, and 28 men are left stranded with no radio and no hope of rescue.",
+   "media": {
+    "wiki": "Endurance (1912 ship)",
+    "repli": "antarctic ship ice",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/10995717/10995717-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 34,
+     "credit": "Pexels — Nadezhda Moryak"
+    }
+   },
+   "gros": "28"
+  },
+  {
+   "texte": "Their leader, Ernest Shackleton, had planned to cross Antarctica on foot, and instead he now had to save every one of his men.",
+   "media": {
+    "wiki": "Ernest Shackleton",
+    "repli": "old polar explorer",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/7037873/7037873-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 53,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "They camped on the drifting ice for months, then sailed three small lifeboats to a barren place called Elephant Island.",
+   "media": {
+    "video": "antarctic ice sea storm",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/17808011/17808011-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Max Mishin"
+    }
+   }
+  },
+  {
+   "texte": "Shackleton and five others then sailed eight hundred miles across the roughest ocean on Earth in a boat just twenty-two feet long.",
+   "media": {
+    "wiki": "James Caird (lifeboat)",
+    "repli": "small boat rough sea",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/36463102/15461617_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Sururi Ballıdağ Director"
+    }
+   }
+  },
+  {
+   "texte": "After crossing the mountains of South Georgia on foot, he returned with a rescue ship, and every single man came home alive in 1916.",
+   "media": {
+    "video": "mountains snow trek",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/27568681/12171084_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — 𝐊𝐔𝐑𝐃𝐈𝐒𝐓𝐀𝐍"
+    }
+   }
+  },
+  {
+   "texte": "Tell me in the comments: what is the one thing you would have packed first?",
+   "media": {
+    "video": "backpack snow expedition",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/30213970/12953297_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 4,
+     "credit": "Pexels — Buho Viagens"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "id": "2026-12-07-mars-04",
+ "compte": "mars",
+ "titre": "Van Meegeren : le faussaire qui a trompé Göring",
+ "format": "faux et faussaires",
+ "angle": "l'astuce finale du procès",
+ "mise": "journal",
+ "voix": "vivienne",
+ "levier": "cold open faussaire",
+ "appel": "aucun",
+ "etiquette": "Affaire vraie",
+ "legende": "Il a vendu un faux Vermeer à un dirigeant nazi, et c'est ce qui l'a sauvé d'une condamnation pour trahison. #faussaire #vermeer #affairevraie",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Han_van_Meegeren"
+ ],
+ "scenes": [
+  {
+   "texte": "En 1945, un peintre néerlandais est accusé d'avoir vendu un trésor national aux nazis, et il risque la peine de mort.",
+   "media": {
+    "wiki": "Han van Meegeren",
+    "repli": "old dutch painter studio",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/5223093/5223093-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 27,
+     "credit": "Pexels — Pavel Danilyuk"
+    }
+   },
+   "gros": "1945"
+  },
+  {
+   "texte": "Il s'appelle Han van Meegeren, et le tableau en question est un Vermeer, acheté par le dirigeant nazi Hermann Göring.",
+   "media": {
+    "wiki": "Hermann Göring",
+    "repli": "old museum painting",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/37273778/15790528_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Ludovic Delot"
+    }
+   }
+  },
+  {
+   "texte": "Pour se défendre, il avoue un secret extraordinaire : ce Vermeer, c'est lui qui l'a peint, et ce n'est qu'un faux.",
+   "media": {
+    "video": "artist painting canvas",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8157134/8157134-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — Pavel Danilyuk"
+    }
+   }
+  },
+  {
+   "texte": "Personne ne le croit, alors il refait un faux Vermeer devant les enquêteurs, avec une peinture qu'il avait lui-même préparée.",
+   "media": {
+    "wiki": "Johannes Vermeer",
+    "repli": "painter brush canvas",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/3796271/3796271-hd_720_1366_50fps.mp4",
+     "type": "video",
+     "vdur": 31,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Il a été condamné pour falsification à un an de prison, mais il est mort d'une crise cardiaque avant d'y entrer.",
+   "media": {
+    "video": "old prison cell",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/10475372/10475372-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Ron Lach"
+    }
+   }
+  }
+ ]
+}

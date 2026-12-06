@@ -1,0 +1,79 @@
+{
+ "id": "2026-12-07-snack-04",
+ "compte": "snack",
+ "titre": "Le bateau de Thésée",
+ "format": "philosophie en une bouchée",
+ "angle": "la question qui rend fou",
+ "mise": "plein",
+ "voix": "remy",
+ "levier": "paradoxe quotidien",
+ "appel": "commente ton chiffre",
+ "etiquette": "Philo",
+ "legende": "Si on remplace toutes les pièces d'un bateau, est-ce toujours le même bateau ? Dis-moi ta réponse en commentaire. #philosophie #paradoxe #thesee",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Bateau_de_Th%C3%A9s%C3%A9e"
+ ],
+ "scenes": [
+  {
+   "texte": "Dans l'Antiquité, les Athéniens gardaient le bateau de Thésée, et chaque fois qu'une planche pourrissait, on la remplaçait par une neuve.",
+   "media": {
+    "video": "old wooden ship dock",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39332906/16738113_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Teju"
+    }
+   }
+  },
+  {
+   "texte": "Au bout de quelques siècles, il n'y avait plus aucune planche d'origine, et pourtant les gens disaient que c'était le même bateau.",
+   "media": {
+    "video": "ship repair carpenter",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/40805440/17435101_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — bobest Imagery"
+    }
+   }
+  },
+  {
+   "texte": "Les philosophes de l'époque, comme Plutarque, se demandaient si ce bateau était toujours celui de Thésée.",
+   "media": {
+    "wiki": "Plutarch",
+    "repli": "ancient greek statue",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/38087140/16170711_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — K"
+    }
+   }
+  },
+  {
+   "texte": "La question vaut pour ton corps aussi : les cellules se renouvellent, et pourtant tu te sens toujours la même personne.",
+   "media": {
+    "video": "person mirror reflection",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6608208/6608208-hd_720_1366_24fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Anastasia  Shuraeva"
+    }
+   }
+  },
+  {
+   "texte": "Alors, c'est le même bateau ? Donne-moi ta réponse en commentaire.",
+   "media": {
+    "video": "boat sea sunset",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/20751017/20751017-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 44,
+     "credit": "Pexels — Erdi İrbit"
+    }
+   }
+  }
+ ]
+}

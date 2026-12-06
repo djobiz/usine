@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-07-tazilo-04",
+ "compte": "tazilo",
+ "titre": "The year without a summer",
+ "format": "disaster story",
+ "angle": "one volcano, one global chill",
+ "mise": "plein",
+ "voix": "ava",
+ "levier": "cold open volcano",
+ "appel": "commente ton chiffre",
+ "etiquette": "1816",
+ "legende": "In 1816, snow fell in June because of a volcano on the other side of the world. #history #tambora #weather",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Year_Without_a_Summer"
+ ],
+ "scenes": [
+  {
+   "texte": "In June 1816, snow falls in parts of New England and Canada, and farmers watch their crops freeze in the middle of what should be summer.",
+   "media": {
+    "video": "snow falling field june",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35403864/15000308_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Zülfü Demir📸"
+    }
+   },
+   "gros": "1816"
+  },
+  {
+   "texte": "The cause is the eruption of Mount Tambora in Indonesia, in April 1815, the most powerful volcanic eruption in recorded history.",
+   "media": {
+    "wiki": "Mount Tambora",
+    "repli": "volcano eruption ash",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/29171249/12597258_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — LauraB"
+    }
+   }
+  },
+  {
+   "texte": "It threw so much ash and gas into the sky that sunlight was partly blocked, and temperatures dropped across the northern hemisphere.",
+   "media": {
+    "video": "ash cloud sky",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/40375656/17252064_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Jumarie Mangampo"
+    }
+   }
+  },
+  {
+   "texte": "Harvests failed in Europe and North America, food prices soared, and thousands of people faced hunger.",
+   "media": {
+    "video": "empty field farmer",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/41474224/17785079_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 21,
+     "credit": "Pexels — Kenan Turguç"
+    }
+   }
+  },
+  {
+   "texte": "That gloomy summer even helped create a classic: Mary Shelley began writing Frankenstein while stuck indoors in Switzerland.",
+   "media": {
+    "wiki": "Mary Shelley",
+    "repli": "old castle stormy night",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/19675280/19675280-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Selman Korun"
+    }
+   }
+  },
+  {
+   "texte": "Tell me in the comments: would you have noticed that the weather was off?",
+   "media": {
+    "video": "cloudy sky storm",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/12460328/12460328-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Altaf Shah"
+    }
+   }
+  }
+ ]
+}

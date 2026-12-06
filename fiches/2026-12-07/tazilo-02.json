@@ -1,0 +1,94 @@
+{
+ "id": "2026-12-07-tazilo-02",
+ "compte": "tazilo",
+ "titre": "Operation Mincemeat: the corpse that fooled Hitler",
+ "format": "spy story",
+ "angle": "the plan, then the twist",
+ "mise": "plein",
+ "voix": "ava",
+ "levier": "cold open spy",
+ "appel": "tague un ami",
+ "etiquette": "1943",
+ "legende": "A dead man with fake papers helped the Allies invade Sicily. Tag a friend who loves spy stories. #history #ww2 #operationmincemeat",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Operation_Mincemeat"
+ ],
+ "scenes": [
+  {
+   "texte": "In April 1943, a dead man washes up on a beach in Spain, with a briefcase chained to his wrist, and it is all part of a British trick.",
+   "media": {
+    "wiki": "Operation Mincemeat",
+    "repli": "old spanish beach",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39227592/16692577_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 30,
+     "credit": "Pexels — Nico Rodríguez"
+    }
+   },
+   "gros": "1943"
+  },
+  {
+   "texte": "British intelligence took the body of a man who had died of pneumonia, and gave him a fake identity: Major William Martin of the Royal Marines.",
+   "media": {
+    "wiki": "Ewen Montagu",
+    "repli": "british intelligence office wwii",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39183308/16672852_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — silvia lusetti"
+    }
+   }
+  },
+  {
+   "texte": "In his pockets they placed theater tickets, a love letter and fake documents saying that the Allies would invade Greece, not Sicily.",
+   "media": {
+    "video": "old letter envelope wartime",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39597264/16878742_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — Tolga deniz Aran"
+    }
+   }
+  },
+  {
+   "texte": "Spain was officially neutral, but local officials passed the papers to German agents, and Hitler moved troops toward Greece.",
+   "media": {
+    "wiki": "Adolf Hitler",
+    "repli": "wwii german soldiers",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/9466137/9466137-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 21,
+     "credit": "Pexels — Mikhail Nilov"
+    }
+   }
+  },
+  {
+   "texte": "In July 1943, the Allies landed in Sicily, and the real identity of the man was kept secret for more than a decade.",
+   "media": {
+    "video": "ships sea wwii",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/26737538/11997404_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 24,
+     "credit": "Pexels — zeki subaşı"
+    }
+   }
+  },
+  {
+   "texte": "Tag a friend who would have loved to work for British intelligence.",
+   "media": {
+    "video": "vintage typewriter spy",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6037656/6037656-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  }
+ ]
+}

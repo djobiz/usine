@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-07-3-secondes-04",
+ "compte": "3-secondes",
+ "titre": "Quiz : l'oiseau le plus rapide",
+ "format": "quiz",
+ "angle": "jeu : plongée à 380 à l'heure",
+ "mise": "cadre",
+ "voix": "remy",
+ "levier": "jeu quiz animal",
+ "appel": "aucun",
+ "etiquette": "Quiz",
+ "legende": "Quel est l'oiseau le plus rapide du monde ? #quiz #animaux #record",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Faucon_p%C3%A8lerin"
+ ],
+ "scenes": [
+  {
+   "texte": "Quel est l'oiseau le plus rapide du monde, quand il plonge sur sa proie ? Tu as cinq secondes pour choisir.",
+   "media": {
+    "video": "bird flying sky",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/19683567/19683567-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 35,
+     "credit": "Pexels — Antje Urban"
+    }
+   }
+  },
+  {
+   "texte": "La bonne réponse, c'est le faucon pèlerin, qui peut dépasser 380 kilomètres par heure en piqué, plus vite qu'une voiture de course.",
+   "media": {
+    "wiki": "Peregrine falcon",
+    "repli": "peregrine falcon flying",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/35328824/14968856_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — W4tan"
+    }
+   },
+   "gros": "380 km/h"
+  },
+  {
+   "texte": "Il chasse en plongeant sur d'autres oiseaux, et son nez est équipé de petits cônes qui l'aident à respirer à cette vitesse.",
+   "media": {
+    "video": "falcon hunting sky",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/26673845/11986976_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Manoo Media"
+    }
+   }
+  },
+  {
+   "texte": "On le trouve sur tous les continents, sauf l'Antarctique, et il niche parfois sur les tours des grandes villes.",
+   "media": {
+    "video": "city skyscraper bird",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35097150/14868587_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 21,
+     "credit": "Pexels — Joolsmagools  ®️"
+    }
+   }
+  },
+  {
+   "texte": "Et à vol horizontal, il ne dépasse pas les 100 kilomètres par heure, car la vitesse record vient de la gravité.",
+   "media": {
+    "video": "bird gliding clouds",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34894926/14783136_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Tatianaa Co"
+    }
+   }
+  }
+ ],
+ "quiz": {
+  "question": "Quel est l'oiseau le plus rapide du monde ?",
+  "choix": [
+   "L'aigle royal",
+   "Le faucon pèlerin",
+   "Le martinet"
+  ],
+  "bonne": 1,
+  "chrono": 5,
+  "chrono_apres": 0
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "id": "2026-12-07-escalade-02",
+ "compte": "escalade",
+ "titre": "20 potes en Dordogne, 43 euros chacun",
+ "format": "annonce CasaGiga",
+ "angle": "piscine + prix par personne, puis le concept",
+ "mise": "cadre",
+ "voix": "remy",
+ "levier": "prix par personne piscine",
+ "appel": "tague un ami",
+ "etiquette": "CasaGiga",
+ "legende": "Une maison avec piscine en Dordogne pour 20, à partir de 43 euros par personne. Tague le pote qui organise tout. #casagiga #piscine #dordogne",
+ "sources": [],
+ "scenes": [
+  {
+   "texte": "Une maison avec piscine, en Dordogne, où vingt personnes dorment sous le même toit, pour 43 euros chacune.",
+   "media": {
+    "casagiga": 2957,
+    "i": 0,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/2474/photo-01.webp",
+     "type": "image",
+     "credit": "CasaGiga 2957"
+    }
+   },
+   "gros": "43 €",
+   "sous": "par personne / nuit"
+  },
+  {
+   "texte": "On appelle ça une CasaGiga : une grande maison qu'on loue en entier, à plusieurs, et dont on répartit la note.",
+   "media": {
+    "casagiga": 2957,
+    "i": 2,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/2474/photo-03.webp",
+     "type": "image",
+     "credit": "CasaGiga 2957"
+    }
+   }
+  },
+  {
+   "texte": "Le matin on petit-déjeune au bord de la piscine, et l'après-midi c'est baby-foot, ping-pong ou jeux dans le jardin.",
+   "media": {
+    "video": "pool party villa",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/15060861/15060861-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 31,
+     "credit": "Pexels — Peggy Anke"
+    }
+   }
+  },
+  {
+   "texte": "Le soir, tout le monde cuisine, trinque et mange à la même grande table, comme une vraie bande de copains.",
+   "media": {
+    "video": "group dinner laughing",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/4781556/4781556-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Ça, c'est la vraie maison, une vraie annonce, avec ses vraies photos.",
+   "media": {
+    "casagiga": 2957,
+    "i": 5,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/2474/photo-06.webp",
+     "type": "image",
+     "credit": "CasaGiga 2957"
+    }
+   }
+  },
+  {
+   "texte": "Tague le pote qui organise toujours tout, c'est lui qui doit voir cette vidéo.",
+   "media": {
+    "casagiga": 2957,
+    "i": 7,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/2474/photo-08.webp",
+     "type": "image",
+     "credit": "CasaGiga 2957"
+    }
+   }
+  }
+ ]
+}

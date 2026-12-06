@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-07-nocturne-04",
+ "compte": "nocturne",
+ "titre": "La méduse qui revient à l'état de bébé",
+ "format": "science animaux",
+ "angle": "cold open sur l'immortalité",
+ "mise": "cadre",
+ "voix": "remy",
+ "levier": "cold open immortelle",
+ "appel": "aucun",
+ "etiquette": "Science",
+ "legende": "Cette minuscule méduse peut revenir à l'état de bébé quand elle est en danger. #meduse #science #nature",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Turritopsis_dohrnii"
+ ],
+ "scenes": [
+  {
+   "texte": "Il existe une méduse minuscule qui peut revenir à l'état de bébé quand elle est blessée, et on l'appelle la méduse immortelle.",
+   "media": {
+    "video": "jellyfish underwater glowing",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/28635601/12436947_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Alvin David"
+    }
+   }
+  },
+  {
+   "texte": "Elle s'appelle Turritopsis dohrnii, elle mesure à peine quatre millimètres, et on la trouve dans les mers du monde entier.",
+   "media": {
+    "video": "small jellyfish tank",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/13847608/13847608-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 36,
+     "credit": "Pexels — Cameron Gawn"
+    }
+   }
+  },
+  {
+   "texte": "Quand elle est menacée, elle ne meurt pas : elle se transforme en une sorte de polype, qui est sa forme de jeunesse.",
+   "media": {
+    "video": "microscope marine biology",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6130312/6130312-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  },
+  {
+   "texte": "Ensuite, elle recommence son cycle de vie, et en théorie elle peut le refaire encore et encore.",
+   "media": {
+    "video": "jellyfish pulsing dark",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/13320123/13320123-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 60,
+     "credit": "Pexels — Boyan Minchev"
+    }
+   }
+  },
+  {
+   "texte": "En réalité, la plupart finissent mangées par d'autres animaux, et elles ne sont donc immortelles que sur le papier.",
+   "media": {
+    "video": "ocean fish eating",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/10604884/10604884-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 31,
+     "credit": "Pexels — Vincuk Konan"
+    }
+   }
+  }
+ ]
+}

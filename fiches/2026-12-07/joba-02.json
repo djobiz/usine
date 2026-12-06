@@ -1,0 +1,94 @@
+{
+ "id": "2026-12-07-joba-02",
+ "compte": "joba",
+ "titre": "Apple en 1997 : 150 millions de Microsoft pour survivre",
+ "format": "business raconté",
+ "angle": "l'allié inattendu",
+ "mise": "cadre",
+ "voix": "vivienne",
+ "levier": "cold open sauvetage",
+ "appel": "tague un ami",
+ "etiquette": "Business",
+ "legende": "En 1997, Apple était au bord de la faillite et son grand rival lui a injecté 150 millions de dollars. Tague un fan d'Apple. #apple #microsoft #business",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Apple"
+ ],
+ "scenes": [
+  {
+   "texte": "En 1997, Apple est à quelques mois de la faillite, et son grand rival, Microsoft, vient à son secours avec 150 millions de dollars.",
+   "media": {
+    "wiki": "Apple Inc.",
+    "repli": "apple store logo",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/9474105/9474105-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Greta Hoffman"
+    }
+   },
+   "gros": "150 M$"
+  },
+  {
+   "texte": "Steve Jobs est revenu dans l'entreprise qu'il avait fondée, et il annonce ce partenariat sur scène, devant un public stupéfait.",
+   "media": {
+    "wiki": "Steve Jobs",
+    "repli": "steve jobs presentation stage",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/41312224/17705931_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Max Medyk"
+    }
+   }
+  },
+  {
+   "texte": "Bill Gates apparaît sur un grand écran, et une partie du public siffle, car Microsoft est alors vu comme l'ennemi.",
+   "media": {
+    "wiki": "Bill Gates",
+    "repli": "large screen conference",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/7652726/7652726-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Thirdman"
+    }
+   }
+  },
+  {
+   "texte": "Microsoft avait ses raisons : Apple continuait à développer des versions de Office pour ses ordinateurs, et ça lui rapportait de l'argent.",
+   "media": {
+    "video": "office computer 1990s",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/12271136/12271136-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Sasha Poberailo"
+    }
+   }
+  },
+  {
+   "texte": "Quelques années plus tard, l'iPod puis l'iPhone feront d'Apple l'une des entreprises les plus valorisées du monde.",
+   "media": {
+    "video": "smartphone hand modern",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/9305509/9305509-hd_720_1366_30fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Monstera Production"
+    }
+   }
+  },
+  {
+   "texte": "Tague un ami qui n'a jamais lâché son iPhone.",
+   "media": {
+    "video": "apple store customers",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6565790/6565790-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Tim Douglas"
+    }
+   }
+  }
+ ]
+}

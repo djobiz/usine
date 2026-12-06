@@ -1,0 +1,90 @@
+{
+ "id": "2026-12-07-le-fil-05",
+ "compte": "le-fil",
+ "titre": "The debt ceiling, explained without the jargon",
+ "format": "money explainer",
+ "angle": "the credit card analogy",
+ "mise": "plein",
+ "voix": "andrew",
+ "levier": "explainer debt analogy",
+ "appel": "commente ton chiffre",
+ "etiquette": "Explained",
+ "legende": "The debt ceiling is not about new spending, it is about paying bills Congress already approved. Does the analogy make sense to you? #debtceiling #economy #explained",
+ "sources": [
+  "https://www.treasury.gov/initiatives/pages/debt-limit.aspx"
+ ],
+ "scenes": [
+  {
+   "texte": "The debt ceiling is a limit set by Congress on the total amount the United States government can borrow to pay its bills.",
+   "media": {
+    "video": "us treasury building",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6590515/6590515-hd_720_1366_50fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Sergei Starostin"
+    }
+   }
+  },
+  {
+   "texte": "Think of a credit card with a spending limit: it does not stop you from buying things, it only limits how much you can owe.",
+   "media": {
+    "video": "credit card payment",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6898096/6898096-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Mikhail Nilov"
+    }
+   }
+  },
+  {
+   "texte": "The spending itself is approved separately by Congress, and the ceiling only decides whether the government can pay for what it has already agreed to buy.",
+   "media": {
+    "video": "congress voting",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6904058/6904058-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Anna Shvets"
+    }
+   }
+  },
+  {
+   "texte": "If the limit is reached and not raised, the Treasury can run out of ways to pay its obligations, which could shake financial markets.",
+   "media": {
+    "video": "wall street trading floor",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7579943/7579943-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   }
+  },
+  {
+   "texte": "Congress has raised or suspended the limit dozens of times since it was introduced in 1917.",
+   "media": {
+    "video": "old documents congress",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6746602/6746602-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Gül Işık"
+    }
+   }
+  },
+  {
+   "texte": "Tell me in the comments: does the credit card comparison help you understand it?",
+   "media": {
+    "video": "laptop calculator budget",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6781916/6781916-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Artem Podrez"
+    }
+   }
+  }
+ ]
+}

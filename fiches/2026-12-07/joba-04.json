@@ -1,0 +1,81 @@
+{
+ "id": "2026-12-07-joba-04",
+ "compte": "joba",
+ "titre": "Le Monopoly a été inventé pour dénoncer les propriétaires",
+ "format": "business raconté",
+ "angle": "l'histoire qu'on ne raconte pas",
+ "mise": "journal",
+ "voix": "vivienne",
+ "levier": "cold open histoire cachée",
+ "appel": "aucun",
+ "etiquette": "Business",
+ "legende": "Le Monopoly est né d'un jeu créé pour montrer les dangers du monopole. #monopoly #histoire #business",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Monopoly"
+ ],
+ "scenes": [
+  {
+   "texte": "Le Monopoly, ce jeu où l'on rêve de posséder toute la ville, a été imaginé à l'origine pour dénoncer ceux qui ont tout.",
+   "media": {
+    "wiki": "Monopoly (game)",
+    "repli": "monopoly board game vintage",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/4008530/4008530-hd_720_1366_50fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "En 1904, une Américaine, Elizabeth Magie, brevette le Landlord's Game, avec des règles pour montrer les effets injustes de la propriété.",
+   "media": {
+    "wiki": "Elizabeth Magie",
+    "repli": "old board game 1900s",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/4691635/4691635-hd_720_1366_50fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Dans sa version, il y avait deux jeux : un où tout le monde s'enrichissait ensemble, et l'autre où un seul gagnait en ruinant les autres.",
+   "media": {
+    "video": "board game players hands",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34317041/14537807_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Evgenij Mikhailov"
+    }
+   }
+  },
+  {
+   "texte": "En 1935, un vendeur nommé Charles Darrow vend sa propre version à la société Parker Brothers, et il est présenté comme l'inventeur.",
+   "media": {
+    "wiki": "Charles Darrow",
+    "repli": "old toy company",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34774897/14742640_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Faizan Meer"
+    }
+   }
+  },
+  {
+   "texte": "Elizabeth Magie n'a reçu que 500 dollars pour son brevet, et son nom n'a été remis en avant que beaucoup plus tard.",
+   "media": {
+    "video": "dollar bills vintage",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6590509/6590509-hd_720_1366_50fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Sergei Starostin"
+    }
+   }
+  }
+ ]
+}

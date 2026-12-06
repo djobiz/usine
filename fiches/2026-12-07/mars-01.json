@@ -1,0 +1,94 @@
+{
+ "id": "2026-12-07-mars-01",
+ "compte": "mars",
+ "titre": "Le casse du Louvre : 4 minutes pour les bijoux",
+ "format": "affaire racontée",
+ "angle": "cold open sur les 4 minutes",
+ "mise": "plein",
+ "voix": "remy",
+ "levier": "cold open chiffre choc",
+ "appel": "commente ton chiffre",
+ "etiquette": "Affaire vraie",
+ "legende": "Le 19 octobre 2025, des voleurs ont vidé une vitrine du Louvre en quelques minutes. Selon toi, comment ont-ils fait ? #louvre #fait divers #affairevraie",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Vol_de_bijoux_du_mus%C3%A9e_du_Louvre"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 19 octobre 2025, en plein jour, des voleurs entrent dans le musée du Louvre et repartent en quelques minutes avec des bijoux de la Couronne.",
+   "media": {
+    "wiki": "Louvre",
+    "repli": "paris museum night",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/26761204/12001720_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Samar Layek"
+    }
+   },
+   "gros": "4 min"
+  },
+  {
+   "texte": "Ils arrivent avec un camion muni d'un monte-charge, montent jusqu'à un balcon, et découpent une fenêtre de la galerie d'Apollon.",
+   "media": {
+    "wiki": "Galerie d'Apollon",
+    "repli": "museum gallery gold",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/37273773/15790522_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Ludovic Delot"
+    }
+   }
+  },
+  {
+   "texte": "À l'intérieur, ils brisent des vitrines, s'emparent de plusieurs joyaux et s'enfuient sur des scooters, avant que la police arrive.",
+   "media": {
+    "video": "paris street scooter",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36170063/15339178_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Tatianaa Co"
+    }
+   }
+  },
+  {
+   "texte": "Le butin est estimé à environ 88 millions d'euros, mais sa valeur historique est bien plus grande, car ces bijoux sont uniques.",
+   "media": {
+    "wiki": "Joyaux de la Couronne de France",
+    "repli": "crown jewels museum",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/40733895/17399146_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Christian Werner"
+    }
+   }
+  },
+  {
+   "texte": "Dans les semaines qui ont suivi, plusieurs suspects ont été arrêtés par les enquêteurs, mais la procédure judiciaire se poursuit.",
+   "media": {
+    "video": "police investigation paris",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/10482312/10482312-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Dis-moi en commentaire : comment, selon toi, un tel vol a-t-il été possible ?",
+   "media": {
+    "video": "museum security camera",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5824034/5824034-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Charlotte May"
+    }
+   }
+  }
+ ]
+}

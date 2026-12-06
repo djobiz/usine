@@ -1,0 +1,82 @@
+{
+ "id": "2026-12-07-absurdistan-05",
+ "compte": "absurdistan",
+ "titre": "Israël : Gadi Eisenkot forme un gouvernement",
+ "format": "actu monde",
+ "angle": "le contexte en 4 phrases",
+ "mise": "cadre",
+ "voix": "vivienne",
+ "levier": "actu gouvernement",
+ "appel": "partage",
+ "etiquette": "Actu",
+ "legende": "En Israël, Gadi Eisenkot réussit à former un gouvernement, selon Le Monde. Partage pour que tes amis suivent l'actu. #israel #actu #monde",
+ "sources": [
+  "https://www.lemonde.fr"
+ ],
+ "scenes": [
+  {
+   "texte": "En Israël, Gadi Eisenkot a réussi à former un gouvernement pour succéder à Benyamin Nétanyahou, selon Le Monde.",
+   "media": {
+    "wiki": "Gadi Eisenkot",
+    "repli": "jerusalem old city skyline",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/35040540/14843635_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Sururi Ballıdağ Director"
+    }
+   }
+  },
+  {
+   "texte": "Ancien chef d'état-major de l'armée israélienne, Gadi Eisenkot est entré en politique après avoir quitté l'uniforme en 2019.",
+   "media": {
+    "wiki": "Gadi Eisenkot",
+    "repli": "israel flag",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/15965166/15965166-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Th2city Santana"
+    }
+   }
+  },
+  {
+   "texte": "Benyamin Nétanyahou a dirigé le pays pendant la plus grande partie des vingt dernières années, ce qui rend ce changement important.",
+   "media": {
+    "wiki": "Benjamin Netanyahu",
+    "repli": "knesset building",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/36715599/15561548_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Chris Zhou"
+    }
+   }
+  },
+  {
+   "texte": "Pour gouverner, il faut une majorité de députés à la Knesset, le Parlement israélien, qui compte 120 sièges.",
+   "media": {
+    "wiki": "Knesset",
+    "repli": "parliament building interior",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34732221/14723409_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Airam Dato-on"
+    }
+   }
+  },
+  {
+   "texte": "Partage cette vidéo à quelqu'un qui aime comprendre l'actu en deux minutes.",
+   "media": {
+    "video": "news studio desk",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38868674/16523089_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Yusuf Çelik"
+    }
+   }
+  }
+ ]
+}

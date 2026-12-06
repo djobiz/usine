@@ -1,0 +1,94 @@
+{
+ "id": "2026-12-07-tazilo-05",
+ "compte": "tazilo",
+ "titre": "Gutenberg and the machine that changed the world",
+ "format": "invention story",
+ "angle": "the book that changed everything",
+ "mise": "journal",
+ "voix": "andrew",
+ "levier": "cold open invention",
+ "appel": "partage",
+ "etiquette": "1450",
+ "legende": "Before him, a book took months to copy by hand. Share this with a book lover. #gutenberg #history #printingpress",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Johannes_Gutenberg"
+ ],
+ "scenes": [
+  {
+   "texte": "Around 1450, a German goldsmith named Johannes Gutenberg builds a machine that will make books cheap enough for ordinary people.",
+   "media": {
+    "wiki": "Johannes Gutenberg",
+    "repli": "medieval printing workshop",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/38938855/16561716_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Abhishek  Shekhawat"
+    }
+   },
+   "gros": "1450"
+  },
+  {
+   "texte": "Before that, every book in Europe was copied by hand, usually by monks, and a single Bible could take years to finish.",
+   "media": {
+    "video": "monk writing manuscript",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/33350918/14201074_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — K"
+    }
+   }
+  },
+  {
+   "texte": "Gutenberg used movable metal letters that could be arranged into any text, and an adapted wine press to stamp them on paper.",
+   "media": {
+    "wiki": "Printing press",
+    "repli": "old printing press",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39134700/16653254_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Edwin Lopez"
+    }
+   }
+  },
+  {
+   "texte": "His most famous work, the Gutenberg Bible, was printed in the mid-1450s, and about 180 copies were produced.",
+   "media": {
+    "wiki": "Gutenberg Bible",
+    "repli": "old bible book",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/5199829/5199829-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   }
+  },
+  {
+   "texte": "Within fifty years, millions of books were printed across Europe, and ideas began to travel faster than ever before.",
+   "media": {
+    "video": "library old books",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/9115655/9115655-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Büşra  Yaman"
+    }
+   }
+  },
+  {
+   "texte": "Share this with someone who loves books, and tell them it all started in Mainz.",
+   "media": {
+    "video": "open book pages",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36862846/15616757_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Canan İldeniz"
+    }
+   }
+  }
+ ]
+}

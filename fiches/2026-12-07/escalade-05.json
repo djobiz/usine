@@ -1,0 +1,90 @@
+{
+ "id": "2026-12-07-escalade-05",
+ "compte": "escalade",
+ "titre": "La soirée de la dernière fois, racontée",
+ "format": "soirée racontée",
+ "angle": "récit à la première personne, la maison en preuve",
+ "mise": "plein",
+ "voix": "vivienne",
+ "levier": "soirée vécue 1re personne",
+ "appel": "partage",
+ "etiquette": "CasaGiga",
+ "legende": "Seize potes, une maison, trois heures du matin : on a tous gardé ce souvenir. Partage-la à ta bande. #casagiga #soiree #potes",
+ "sources": [],
+ "scenes": [
+  {
+   "texte": "On était seize, il était trois heures du matin, et personne ne voulait aller se coucher.",
+   "media": {
+    "video": "friends party dancing night",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7271824/7271824-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — MART  PRODUCTION"
+    }
+   }
+  },
+  {
+   "texte": "Quelqu'un avait mis la playlist des années 2000, et tout le monde chantait faux dans la grande pièce.",
+   "media": {
+    "video": "toast champagne friends",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39323987/16733554_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Alef Morais"
+    }
+   }
+  },
+  {
+   "texte": "Dehors, une moitié de la bande était dans le jacuzzi, l'autre jouait au baby-foot comme si c'était une finale.",
+   "media": {
+    "video": "hot tub friends",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/3806684/3806684-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — RingTheBell.com Task Manager"
+    }
+   }
+  },
+  {
+   "texte": "Cette maison, c'était une CasaGiga : une grande maison qu'on avait louée en entier, à plusieurs.",
+   "media": {
+    "casagiga": 2724,
+    "i": 0,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p2724_e2cdff83b5242541.jpg",
+     "type": "image",
+     "credit": "CasaGiga 2724"
+    }
+   }
+  },
+  {
+   "texte": "Elle accueille dix personnes, avec piscine, dans l'Allier, à partir de 71 euros par personne et par nuit.",
+   "media": {
+    "casagiga": 2724,
+    "i": 5,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p2724_b9318ac2ed57ce72.jpg",
+     "type": "image",
+     "credit": "CasaGiga 2724"
+    }
+   },
+   "gros": "71 €",
+   "sous": "par personne / nuit"
+  },
+  {
+   "texte": "Envoie cette vidéo à ta bande, et choisissez ensemble la prochaine date.",
+   "media": {
+    "casagiga": 2724,
+    "i": 9,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p2724_703c09e4f6241f16.jpg",
+     "type": "image",
+     "credit": "CasaGiga 2724"
+    }
+   }
+  }
+ ]
+}

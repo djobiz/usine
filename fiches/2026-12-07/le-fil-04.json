@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-07-le-fil-04",
+ "compte": "le-fil",
+ "titre": "What the Supreme Court does, in plain English",
+ "format": "civics explainer",
+ "angle": "nine justices, one rule",
+ "mise": "cadre",
+ "voix": "ava",
+ "levier": "explainer civics court",
+ "appel": "partage",
+ "etiquette": "Explained",
+ "legende": "Nine justices, life terms, and the last word on what the law means. Share this with someone who has questions. #supremecourt #civics #explained",
+ "sources": [
+  "https://www.supremecourt.gov/about/about.aspx"
+ ],
+ "scenes": [
+  {
+   "texte": "The Supreme Court is the highest court in the United States, and its nine justices serve for life unless they choose to retire.",
+   "media": {
+    "wiki": "Supreme Court of the United States",
+    "repli": "supreme court building",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/6101348/6101348-hd_720_1366_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — KATRIN  BOLOVTSOVA"
+    }
+   }
+  },
+  {
+   "texte": "Each year, thousands of people ask the Court to hear their case, but it only agrees to take up about sixty to eighty of them.",
+   "media": {
+    "video": "law books library",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6101353/6101353-hd_720_1366_30fps.mp4",
+     "type": "video",
+     "vdur": 30,
+     "credit": "Pexels — KATRIN  BOLOVTSOVA"
+    }
+   }
+  },
+  {
+   "texte": "The justices read written briefs, listen to lawyers argue in the courtroom, and then vote in private.",
+   "media": {
+    "video": "courtroom lawyer",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34535552/14632776_1080_1920_50fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — khezez  | خزاز"
+    }
+   }
+  },
+  {
+   "texte": "A majority of five is enough to decide a case, and one justice in the majority writes the opinion explaining why.",
+   "media": {
+    "video": "judge writing",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6101349/6101349-hd_720_1366_30fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — KATRIN  BOLOVTSOVA"
+    }
+   }
+  },
+  {
+   "texte": "Those decisions can change the law for the whole country, which is why the nominations are such a big deal.",
+   "media": {
+    "video": "washington dc monument",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/25751664/11906050_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Pablo Buendia"
+    }
+   }
+  },
+  {
+   "texte": "Share this with someone who has always wondered what the Court actually does.",
+   "media": {
+    "video": "american flag courthouse",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/19543875/19543875-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Eric Skaggs"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "id": "2026-12-07-3-secondes-02",
+ "compte": "3-secondes",
+ "titre": "L'avion le plus rapide jamais piloté",
+ "format": "record",
+ "angle": "cold open sur la vitesse",
+ "mise": "cadre",
+ "voix": "vivienne",
+ "levier": "record vitesse",
+ "appel": "tague un ami",
+ "etiquette": "Record",
+ "legende": "Un avion piloté à plus de 7 000 kilomètres par heure, en 1967. Tague quelqu'un qui n'a jamais pris l'avion aussi vite. #record #avion #vitesse",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/North_American_X-15"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 3 octobre 1967, un pilote atteint 7 274 kilomètres par heure à bord d'un avion, soit plus de six fois la vitesse du son.",
+   "media": {
+    "wiki": "North American X-15",
+    "repli": "x-15 rocket plane",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/7106862/7106862-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 23,
+     "credit": "Pexels — Kindel Media"
+    }
+   },
+   "gros": "7 274 km/h"
+  },
+  {
+   "texte": "Cet appareil s'appelait le X-15, et il était lancé depuis le dessous d'un bombardier géant, avant d'allumer son moteur-fusée.",
+   "media": {
+    "wiki": "North American X-15",
+    "repli": "bomber airplane takeoff",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/32298513/13774039_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 23,
+     "credit": "Pexels — Ali"
+    }
+   }
+  },
+  {
+   "texte": "Le pilote, William Knight, a établi ce record qui tient toujours pour un avion à équipage, et plus de cinquante ans après personne ne l'a battu.",
+   "media": {
+    "video": "pilot cockpit",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36675372/15547522_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 104,
+     "credit": "Pexels — Christiana Dj"
+    }
+   }
+  },
+  {
+   "texte": "À cette vitesse, la carlingue chauffe énormément, et l'avion était fait d'un alliage spécial capable de résister à la chaleur.",
+   "media": {
+    "video": "jet fighter sky",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/12954782/12954782-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Rachel Lustiva"
+    }
+   }
+  },
+  {
+   "texte": "Tague un ami qui trouve que son TGV n'est pas assez rapide.",
+   "media": {
+    "video": "rocket launch sky",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7106859/7106859-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Kindel Media"
+    }
+   }
+  }
+ ]
+}

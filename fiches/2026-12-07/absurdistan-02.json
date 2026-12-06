@@ -1,0 +1,94 @@
+{
+ "id": "2026-12-07-absurdistan-02",
+ "compte": "absurdistan",
+ "titre": "Paris : une avenue va porter le nom de Malik Oussekine",
+ "format": "actu paris",
+ "angle": "le contexte historique expliqué",
+ "mise": "cadre",
+ "voix": "remy",
+ "levier": "actu mémoire",
+ "appel": "tague un ami",
+ "etiquette": "Actu",
+ "legende": "Une avenue de Paris, qui portait le nom d'un colonisateur de l'Algérie, va être rebaptisée en hommage à Malik Oussekine. Tague quelqu'un qui connaît son histoire. #paris #histoire #actu",
+ "sources": [
+  "https://www.ouest-france.fr"
+ ],
+ "scenes": [
+  {
+   "texte": "À Paris, une avenue qui porte le nom d'un colonisateur de l'Algérie va être rebaptisée en hommage à Malik Oussekine, selon Ouest-France.",
+   "media": {
+    "video": "paris street sign avenue",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/14408764/14408764-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Rüveyda"
+    }
+   }
+  },
+  {
+   "texte": "Malik Oussekine était un étudiant de 22 ans, mort dans la nuit du 5 au 6 décembre 1986, après une manifestation étudiante à Paris.",
+   "media": {
+    "wiki": "Malik Oussekine",
+    "repli": "paris street night 1980s",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/35113001/14875982_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Guillaume Boulanger"
+    }
+   }
+  },
+  {
+   "texte": "Il a été frappé par des policiers dans un hall d'immeuble du Quartier latin, et sa mort a provoqué une immense émotion en France.",
+   "media": {
+    "wiki": "Quartier Latin Paris",
+    "repli": "paris latin quarter street",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/32382194/13812173_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Nelemson G"
+    }
+   }
+  },
+  {
+   "texte": "Quelques jours plus tard, le projet de réforme universitaire qui avait déclenché les manifestations a été retiré par le gouvernement.",
+   "media": {
+    "wiki": "Mouvement étudiant de 1986 en France",
+    "repli": "student protest paris",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/6217895/6217895-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 21,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Une plaque rappelle déjà son nom dans la rue Monsieur-le-Prince, et ce changement de nom va prolonger cette mémoire.",
+   "media": {
+    "wiki": "Rue Monsieur-le-Prince",
+    "repli": "paris street plaque",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/32382191/13812155_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Nelemson G"
+    }
+   }
+  },
+  {
+   "texte": "Tague un ami qui connaît cette histoire, ou qui devrait la connaître.",
+   "media": {
+    "video": "paris street evening",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38876421/16527599_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Filip Aurel Vlček"
+    }
+   }
+  }
+ ]
+}

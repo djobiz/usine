@@ -1,0 +1,82 @@
+{
+ "id": "2026-12-07-tazilo-03",
+ "compte": "tazilo",
+ "titre": "Hannibal crosses the Alps with elephants",
+ "format": "war story",
+ "angle": "the impossible route",
+ "mise": "cadre",
+ "voix": "andrew",
+ "levier": "cold open war",
+ "appel": "aucun",
+ "etiquette": "218 BC",
+ "legende": "In 218 BC, a general crossed the Alps with elephants to attack Rome. #hannibal #history #rome",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Hannibal"
+ ],
+ "scenes": [
+  {
+   "texte": "In 218 BC, a general from Carthage marches an army through the Alps in winter, and he brings elephants with him.",
+   "media": {
+    "wiki": "Hannibal",
+    "repli": "snowy alps mountains",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/38979290/16582954_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Faris faz"
+    }
+   },
+   "gros": "218 BC"
+  },
+  {
+   "texte": "His name is Hannibal, and he wants to attack Rome directly, so he skips the sea and chooses the hardest road he can find.",
+   "media": {
+    "wiki": "Hannibal",
+    "repli": "ancient carthage ruins",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/30252979/12969610_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 4,
+     "credit": "Pexels — sayari bechir"
+    }
+   }
+  },
+  {
+   "texte": "Ancient writers say that he set out with around fifty thousand soldiers and thirty-seven elephants, but only a part of them survived the crossing.",
+   "media": {
+    "video": "elephants walking",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36124266/15319652_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 32,
+     "credit": "Pexels — Joolsmagools  ®️"
+    }
+   }
+  },
+  {
+   "texte": "The cold, the avalanches and the attacks by mountain tribes killed thousands of his men before they even saw Italy.",
+   "media": {
+    "video": "mountain pass snow storm",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36233964/15366445_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 56,
+     "credit": "Pexels — Guriqbal Billing"
+    }
+   }
+  },
+  {
+   "texte": "Even so, he beat the Romans in several battles, including Cannae in 216 BC, one of the most studied victories in military history.",
+   "media": {
+    "wiki": "Battle of Cannae",
+    "repli": "ancient battle painting",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/27906470/12259189_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Menderes Kahraman"
+    }
+   }
+  }
+ ]
+}

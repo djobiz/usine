@@ -1,0 +1,81 @@
+{
+ "id": "2026-12-07-3-secondes-01",
+ "compte": "3-secondes",
+ "titre": "Le plus haut gratte-ciel du monde",
+ "format": "record",
+ "angle": "la hauteur en gros, puis la comparaison",
+ "mise": "plein",
+ "voix": "remy",
+ "levier": "record géant comparé",
+ "appel": "commente ton chiffre",
+ "etiquette": "Record",
+ "legende": "Une tour de 828 mètres à Dubaï, presque trois fois la tour Eiffel. Elle a combien d'étages, d'après toi ? #record #dubai #burjkhalifa",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Burj_Khalifa"
+ ],
+ "scenes": [
+  {
+   "texte": "La plus haute tour du monde se trouve à Dubaï, elle s'appelle Burj Khalifa, et elle mesure 828 mètres de haut.",
+   "media": {
+    "wiki": "Burj Khalifa",
+    "repli": "dubai skyline burj khalifa",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/31257755/13348954_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Nelemson G"
+    }
+   },
+   "gros": "828 m"
+  },
+  {
+   "texte": "C'est presque trois fois la hauteur de la tour Eiffel, qui mesure environ 330 mètres, antenne comprise.",
+   "media": {
+    "wiki": "Eiffel Tower",
+    "repli": "eiffel tower paris",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/36154964/15332717_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 26,
+     "credit": "Pexels — Melike"
+    }
+   }
+  },
+  {
+   "texte": "Elle a été inaugurée en 2010, et elle compte plus de 160 étages, avec des appartements, des bureaux et un hôtel.",
+   "media": {
+    "video": "dubai skyscraper looking up",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/18316572/18316572-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Tom Shutkin"
+    }
+   }
+  },
+  {
+   "texte": "Par temps clair, on peut la voir à des dizaines de kilomètres, et le soleil se couche plus tard en haut qu'au pied de la tour.",
+   "media": {
+    "video": "dubai sunset skyline",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36470953/15464924_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Asi Si"
+    }
+   }
+  },
+  {
+   "texte": "Dis-moi en commentaire : tu monterais au dernier étage, ou tu resterais bien au sol ?",
+   "media": {
+    "video": "glass elevator city",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/20391421/20391421-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — Cheng"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "id": "2026-12-07-le-fil-03",
+ "compte": "le-fil",
+ "titre": "The Electoral College in 60 seconds",
+ "format": "civics explainer",
+ "angle": "why 270 matters",
+ "mise": "plein",
+ "voix": "andrew",
+ "levier": "explainer civics 270",
+ "appel": "aucun",
+ "etiquette": "Explained",
+ "legende": "Why does a candidate need 270 electoral votes, and where does that number come from? #electoralcollege #civics #explained",
+ "sources": [
+  "https://www.archives.gov/electoral-college/about"
+ ],
+ "scenes": [
+  {
+   "texte": "When Americans vote for president, they are really voting for a group of electors who then cast the votes that count.",
+   "media": {
+    "video": "voting booth usa",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8847526/8847526-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 28,
+     "credit": "Pexels — Mikhail Nilov"
+    }
+   },
+   "gros": "270"
+  },
+  {
+   "texte": "There are 538 electoral votes in total, so a candidate needs at least 270 to win the presidency.",
+   "media": {
+    "video": "election map usa",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8847372/8847372-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Mikhail Nilov"
+    }
+   }
+  },
+  {
+   "texte": "Each state gets as many electors as it has members of Congress, so big states like California and Texas carry the most weight.",
+   "media": {
+    "wiki": "California",
+    "repli": "california highway",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/9011090/9011090-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — Kindel Media"
+    }
+   }
+  },
+  {
+   "texte": "In nearly every state, the candidate who wins the most votes there takes all of its electoral votes.",
+   "media": {
+    "video": "crowd election night",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/1585622/1585622-hd_720_1280_30fps.mp4",
+     "type": "video",
+     "vdur": 21,
+     "credit": "Pexels — Salomé Renard"
+    }
+   }
+  },
+  {
+   "texte": "That is why a candidate can win the popular vote across the country and still lose the election, as happened in 2000 and 2016.",
+   "media": {
+    "video": "newsroom election results",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8847913/8847913-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 23,
+     "credit": "Pexels — Mikhail Nilov"
+    }
+   }
+  }
+ ]
+}

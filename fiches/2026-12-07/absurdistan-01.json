@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-07-absurdistan-01",
+ "compte": "absurdistan",
+ "titre": "L'hiver s'installe : de la neige jusqu'en plaine ?",
+ "format": "actu météo",
+ "angle": "ce que ça change cette semaine",
+ "mise": "plein",
+ "voix": "vivienne",
+ "levier": "actu météo neige",
+ "appel": "commente ton chiffre",
+ "etiquette": "Actu",
+ "legende": "Neige possible en plaine, gelées et ciel gris : l'hiver s'installe en France cette semaine. Ça fait combien chez toi ce matin ? #meteo #hiver #neige",
+ "sources": [
+  "https://www.ladepeche.fr"
+ ],
+ "scenes": [
+  {
+   "texte": "Cette semaine, l'hiver s'installe pour de bon en France, avec de la neige possible jusque dans certaines plaines, d'après les prévisions.",
+   "media": {
+    "video": "snow falling village winter",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35450523/15019019_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Physical  Pixel"
+    }
+   }
+  },
+  {
+   "texte": "Après plusieurs jours de grisaille, le froid s'installe, et on annonce des gelées le matin dans une bonne partie du pays.",
+   "media": {
+    "video": "frost morning field",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39452807/16802231_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 27,
+     "credit": "Pexels — Luis Lomoro"
+    }
+   }
+  },
+  {
+   "texte": "Pour les automobilistes, ça veut dire des routes glissantes, surtout tôt le matin, et des trajets qui peuvent durer plus longtemps.",
+   "media": {
+    "video": "car driving snowy road",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35815439/15185867_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — HÜSEYİN AVCI"
+    }
+   }
+  },
+  {
+   "texte": "Les services de la météo recommandent de suivre les bulletins de vigilance, qui changent d'une région à l'autre.",
+   "media": {
+    "video": "weather forecast map",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39537199/16846219_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 36,
+     "credit": "Pexels — Sümerya Sümer"
+    }
+   }
+  },
+  {
+   "texte": "Et chez toi, ça fait combien de degrés ce matin ? Donne ton chiffre en commentaire.",
+   "media": {
+    "video": "cold breath winter morning",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/30845601/13191484_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 42,
+     "credit": "Pexels — Matthias Groeneveld"
+    }
+   }
+  }
+ ]
+}

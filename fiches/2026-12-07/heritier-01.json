@@ -1,0 +1,95 @@
+{
+ "id": "2026-12-07-heritier-01",
+ "compte": "heritier",
+ "titre": "Beethoven, sourd, dirige sa Neuvième",
+ "format": "grand destin",
+ "angle": "cold open sur le silence de la salle",
+ "mise": "journal",
+ "voix": "remy",
+ "levier": "cold open destin",
+ "appel": "commente ton chiffre",
+ "etiquette": "Vienne, 1824",
+ "legende": "Il ne l'a jamais entendue. Beethoven et sa Neuvième symphonie : tu l'avais déjà écoutée en entier ? #beethoven #histoire #musiqueclassique",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Symphonie_no_9_de_Beethoven"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 7 mai 1824, à Vienne, une salle entière applaudit à tout rompre, mais l'homme qui a écrit la musique ne l'entend pas.",
+   "media": {
+    "wiki": "Ludwig van Beethoven",
+    "repli": "old concert hall orchestra",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/29660629/12760003_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Nemika F"
+    }
+   },
+   "gros": "1824"
+  },
+  {
+   "texte": "Beethoven est devenu presque totalement sourd, et il se tient sur scène, le dos tourné au public, à côté du chef d'orchestre.",
+   "media": {
+    "wiki": "Ludwig van Beethoven portrait",
+    "repli": "conductor orchestra back",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/6193825/6193825-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 29,
+     "credit": "Pexels — Thirdman"
+    }
+   }
+  },
+  {
+   "texte": "Il vient de terminer sa Neuvième symphonie, celle qui finit par l'Ode à la joie, que des millions de gens connaissent aujourd'hui.",
+   "media": {
+    "video": "orchestra choir singing",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7569461/7569461-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "À la fin, la cantatrice Caroline Unger le prend par la manche et le fait se retourner, pour qu'il voie enfin les gens debout.",
+   "media": {
+    "wiki": "Caroline Unger",
+    "repli": "applause audience theatre",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34488757/14613449_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Luis Quintero"
+    }
+   }
+  },
+  {
+   "texte": "Il a mis plusieurs années à composer cette œuvre alors que le silence l'enfermait déjà, et il est mort trois ans plus tard.",
+   "media": {
+    "wiki": "Beethoven manuscript",
+    "repli": "old sheet music piano",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/7352276/7352276-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Pavel Danilyuk"
+    }
+   }
+  },
+  {
+   "texte": "Dis-moi en commentaire : quelle est la plus belle musique que tu connaisses ?",
+   "media": {
+    "video": "piano keys close up",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/10222348/10222348-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  }
+ ]
+}

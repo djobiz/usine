@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-07-nocturne-05",
+ "compte": "nocturne",
+ "titre": "Ton ADN déplié mesure deux mètres",
+ "format": "science corps",
+ "angle": "l'échelle pour le comprendre",
+ "mise": "plein",
+ "voix": "vivienne",
+ "levier": "chiffre échelle ADN",
+ "appel": "partage",
+ "etiquette": "Science",
+ "legende": "Dans chaque cellule, ton ADN déplié mesure deux mètres. Partage à quelqu'un qui aime les chiffres fous. #adn #science #corps",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Acide_d%C3%A9soxyribonucl%C3%A9ique"
+ ],
+ "scenes": [
+  {
+   "texte": "Dans chacune de tes cellules, ton ADN, s'il était déplié, mesurerait environ deux mètres de long.",
+   "media": {
+    "video": "dna helix animation",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34862096/14774382_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Nicola Narracci"
+    }
+   },
+   "gros": "2 m"
+  },
+  {
+   "texte": "Pourtant, le noyau d'une cellule fait quelques millièmes de millimètre, et tout ça est enroulé comme une pelote de laine.",
+   "media": {
+    "video": "cell microscope blue",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35460855/15023551_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Nicola Narracci"
+    }
+   }
+  },
+  {
+   "texte": "Ton corps compte à peu près trente à quarante mille milliards de cellules, ce qui donne un fil d'ADN absolument gigantesque.",
+   "media": {
+    "video": "human body cells animation",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5839078/5839078-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Monstera Production"
+    }
+   }
+  },
+  {
+   "texte": "Mis bout à bout, on dit que cet ADN ferait des dizaines de fois l'aller-retour entre la Terre et le Soleil.",
+   "media": {
+    "photo": "earth sun space",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/14618855/pexels-photo-14618855.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Zelch Csaba"
+    }
+   }
+  },
+  {
+   "texte": "Partage cette vidéo à quelqu'un qui n'a jamais pensé qu'il portait un fil aussi long.",
+   "media": {
+    "video": "scientist laboratory",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8326454/8326454-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Kindel Media"
+    }
+   }
+  }
+ ]
+}

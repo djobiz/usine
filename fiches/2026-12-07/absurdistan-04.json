@@ -1,0 +1,81 @@
+{
+ "id": "2026-12-07-absurdistan-04",
+ "compte": "absurdistan",
+ "titre": "Riyad : une tour touchée par un projectile",
+ "format": "actu monde",
+ "angle": "les faits établis seulement",
+ "mise": "plein",
+ "voix": "remy",
+ "levier": "actu proche-orient",
+ "appel": "commente ton chiffre",
+ "etiquette": "Actu",
+ "legende": "À Riyad, l'iconique tour Al Faisaliah a été touchée par un projectile, au lendemain d'une alerte des Houthis. Qu'en penses-tu ? #riyad #actu #monde",
+ "sources": [
+  "https://www.rfi.fr"
+ ],
+ "scenes": [
+  {
+   "texte": "À Riyad, en Arabie saoudite, l'iconique tour Al Faisaliah a été touchée par un projectile, rapporte RFI.",
+   "media": {
+    "wiki": "Al Faisaliah Center",
+    "repli": "riyadh skyline tower",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34505477/14619964_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — Grbr Snts"
+    }
+   }
+  },
+  {
+   "texte": "Cette tour de 267 mètres, inaugurée en 2000, est l'un des symboles de la capitale saoudienne, avec sa grosse boule dorée au sommet.",
+   "media": {
+    "wiki": "Al Faisaliah Center",
+    "repli": "riyadh skyscraper night",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34505476/14619958_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Grbr Snts"
+    }
+   }
+  },
+  {
+   "texte": "L'incident survient au lendemain d'une alerte lancée par les Houthis, un mouvement armé installé au Yémen, voisin de l'Arabie saoudite.",
+   "media": {
+    "wiki": "Houthis",
+    "repli": "yemen mountains",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/37994817/16123417_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 22,
+     "credit": "Pexels — Shuttercraftsman"
+    }
+   }
+  },
+  {
+   "texte": "Les détails et le bilan doivent être confirmés par les autorités, et il faut rester prudent tant que les informations évoluent.",
+   "media": {
+    "video": "city skyline night sirens",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/27616925/12186283_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Teju"
+    }
+   }
+  },
+  {
+   "texte": "Dis-moi en commentaire : tu suis ce genre d'actualité, ou tu la trouves trop lointaine ?",
+   "media": {
+    "video": "world map globe",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8829617/8829617-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Lara Jameson"
+    }
+   }
+  }
+ ]
+}

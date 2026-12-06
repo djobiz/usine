@@ -1,0 +1,96 @@
+{
+ "id": "2026-12-07-heritier-02",
+ "compte": "heritier",
+ "titre": "Édith Piaf, la dernière chanson",
+ "format": "grand destin",
+ "angle": "la voix de la Môme en ouverture",
+ "mise": "plein",
+ "voix": "vivienne",
+ "levier": "cold open dernier jour",
+ "appel": "tague un ami",
+ "etiquette": "Octobre 1963",
+ "legende": "Une petite femme qui a fait trembler Paris avec sa voix. Tague quelqu'un qui connaît toutes ses chansons. #piaf #chanson #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/%C3%89dith_Piaf"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 10 octobre 1963, Édith Piaf s'éteint dans le sud de la France, à seulement 47 ans, après une vie qui ressemble à un roman.",
+   "media": {
+    "wiki": "Édith Piaf",
+    "repli": "vintage paris singer",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8042694/8042694-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — ANTONI SHKRABA production"
+    }
+   },
+   "gros": "47 ans"
+  },
+  {
+   "texte": "Elle est née dans une famille pauvre à Paris, et elle a commencé par chanter dans la rue pour gagner quelques pièces.",
+   "media": {
+    "wiki": "Belleville Paris",
+    "repli": "old paris street 1930s",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/29576694/12731112_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Karography"
+    }
+   }
+  },
+  {
+   "texte": "Un directeur de cabaret l'entend en 1935 et la surnomme la Môme Piaf, ce qui veut dire le petit moineau en argot.",
+   "media": {
+    "wiki": "Louis Leplée",
+    "repli": "vintage cabaret stage",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34230814/14506953_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 117,
+     "credit": "Pexels — Nicolas"
+    }
+   }
+  },
+  {
+   "texte": "Elle enchaîne les triomphes, de La Vie en rose jusqu'à Non, je ne regrette rien, enregistrée en 1960.",
+   "media": {
+    "wiki": "La Vie en rose",
+    "repli": "vinyl record player",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/17850211/17850211-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Elina"
+    }
+   }
+  },
+  {
+   "texte": "Elle chantait même quand elle était malade et épuisée, parce que la scène était, disait-elle, ce qui la gardait en vie.",
+   "media": {
+    "wiki": "Olympia Paris",
+    "repli": "stage spotlight microphone",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8042698/8042698-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — ANTONI SHKRABA production"
+    }
+   }
+  },
+  {
+   "texte": "Tague un ami qui sait par cœur au moins une de ses chansons.",
+   "media": {
+    "video": "vinyl record spinning",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36056985/15290991_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — Matheus Bertelli"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-07-joba-05",
+ "compte": "joba",
+ "titre": "Isaac Newton a perdu une fortune à la bourse",
+ "format": "finance racontée",
+ "angle": "même un génie se fait avoir",
+ "mise": "plein",
+ "voix": "remy",
+ "levier": "cold open génie ruiné",
+ "appel": "partage",
+ "etiquette": "Marchés",
+ "legende": "Même Newton s'est fait avoir par une bulle financière en 1720. Partage à quelqu'un qui croit que ça n'arrive qu'aux autres. #newton #bourse #bulle",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Bulle_de_la_mer_du_Sud"
+ ],
+ "scenes": [
+  {
+   "texte": "En 1720, le plus grand scientifique de son temps, Isaac Newton, perd une énorme fortune dans une bulle financière.",
+   "media": {
+    "wiki": "Isaac Newton",
+    "repli": "london stock exchange old",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/13801277/13801277-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Mizuno K"
+    }
+   },
+   "gros": "1720"
+  },
+  {
+   "texte": "La Compagnie des mers du Sud promettait des profits colossaux grâce au commerce avec l'Amérique du Sud, et l'action grimpait en flèche.",
+   "media": {
+    "wiki": "South Sea Company",
+    "repli": "old london street 1700s",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/35818190/15186900_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 44,
+     "credit": "Pexels — Yousaf Abbasi"
+    }
+   }
+  },
+  {
+   "texte": "Newton avait déjà vendu une partie de ses actions avec un joli bénéfice, mais en voyant les autres s'enrichir, il est reparti en acheter.",
+   "media": {
+    "video": "old coins gold",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/41044355/17564471_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Ninety Seven Years"
+    }
+   }
+  },
+  {
+   "texte": "La bulle a éclaté, et il aurait perdu autour de vingt mille livres, soit des millions d'euros d'aujourd'hui.",
+   "media": {
+    "video": "stock chart crash",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38993333/16589281_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Jakub Zerdzicki"
+    }
+   }
+  },
+  {
+   "texte": "On lui prête cette phrase : je peux calculer le mouvement des astres, mais pas la folie des hommes.",
+   "media": {
+    "video": "night sky stars",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/18184370/18184370-hd_1080_1620_25fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — Sahand Gholizadeh"
+    }
+   }
+  },
+  {
+   "texte": "Partage cette vidéo à quelqu'un qui croit que seuls les autres se font avoir.",
+   "media": {
+    "video": "investor thinking desk",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7579567/7579567-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 23,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   }
+  }
+ ]
+}

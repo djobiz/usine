@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-07-mars-02",
+ "compte": "mars",
+ "titre": "Anvers 2003 : le casse du siècle des diamants",
+ "format": "casse racontée",
+ "angle": "l'enquête, puis l'erreur",
+ "mise": "journal",
+ "voix": "vivienne",
+ "levier": "cold open casse",
+ "appel": "tague un ami",
+ "etiquette": "Affaire vraie",
+ "legende": "Un coffre-fort ultra-protégé, et des voleurs qui l'ont vidé sans alarme. Tague un ami qui adore les casses. #anvers #diamants #affairevraie",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Vol_de_diamants_d%27Anvers"
+ ],
+ "scenes": [
+  {
+   "texte": "Le lundi 17 février 2003, le personnel d'Anvers, en Belgique, découvre que le coffre du Centre du diamant a été vidé pendant le week-end.",
+   "media": {
+    "wiki": "Antwerp Diamond Centre",
+    "repli": "antwerp diamond district",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/38128019/16188342_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Neha .U"
+    }
+   },
+   "gros": "2003"
+  },
+  {
+   "texte": "Le coffre, sous la terre, était protégé par dix systèmes de sécurité, et pourtant aucune alarme ne s'était déclenchée.",
+   "media": {
+    "video": "bank vault door",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/13964902/13964902-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Julio Lopez"
+    }
+   }
+  },
+  {
+   "texte": "Environ cent vingt-trois coffrets sur cent soixante avaient été ouverts, et le butin de diamants, d'or et de bijoux dépassait cent millions de dollars.",
+   "media": {
+    "wiki": "Diamond",
+    "repli": "diamonds close up",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8516679/8516679-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Hanna Pad"
+    }
+   }
+  },
+  {
+   "texte": "Les voleurs ont fini par se faire prendre à cause d'un sac de déchets jeté en forêt, qui contenait des indices.",
+   "media": {
+    "video": "forest trash bag police",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/9543940/9543940-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 66,
+     "credit": "Pexels — Ron Lach"
+    }
+   }
+  },
+  {
+   "texte": "Leonardo Notarbartolo, le chef présumé, a été condamné, mais la plus grande partie du butin n'a jamais été retrouvée.",
+   "media": {
+    "video": "courthouse judge gavel",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34536748/14633437_1080_1920_50fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — khezez  | خزاز"
+    }
+   }
+  },
+  {
+   "texte": "Tague un ami qui aurait voulu lire le plan complet de ce casse.",
+   "media": {
+    "video": "diamond sparkle dark",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/10718916/10718916-hd_720_1280_30fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Ashley Ruiz"
+    }
+   }
+  }
+ ]
+}

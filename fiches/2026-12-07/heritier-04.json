@@ -1,0 +1,96 @@
+{
+ "id": "2026-12-07-heritier-04",
+ "compte": "heritier",
+ "titre": "Rimbaud, le poète qui s'est arrêté à 20 ans",
+ "format": "grand destin",
+ "angle": "cold open : il arrête d'écrire à 20 ans",
+ "mise": "journal",
+ "voix": "remy",
+ "levier": "cold open poète disparu",
+ "appel": "commente ton chiffre",
+ "etiquette": "Harar, 1880",
+ "legende": "Il a changé la poésie avant 20 ans, puis il a tout arrêté. Tu aurais fait pareil ? #rimbaud #poesie #litterature",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Arthur_Rimbaud"
+ ],
+ "scenes": [
+  {
+   "texte": "À vingt ans, Arthur Rimbaud a déjà écrit presque toute son œuvre, et il décide de ne plus jamais écrire.",
+   "media": {
+    "wiki": "Arthur Rimbaud",
+    "repli": "old poet portrait",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/6037425/6037425-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 22,
+     "credit": "Pexels — cottonbro studio"
+    }
+   },
+   "gros": "20 ans"
+  },
+  {
+   "texte": "Il est né en 1854 à Charleville, dans les Ardennes, et il envoie ses premiers poèmes à seize ans, avec un talent incroyable.",
+   "media": {
+    "wiki": "Charleville-Mézières",
+    "repli": "old french town",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/37414437/15846042_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Enes Coşkun"
+    }
+   }
+  },
+  {
+   "texte": "Il vit une histoire orageuse avec le poète Paul Verlaine, jusqu'à ce coup de pistolet tiré à Bruxelles en 1873.",
+   "media": {
+    "wiki": "Paul Verlaine",
+    "repli": "old brussels street",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/19239939/19239939-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Késsio Lemos"
+    }
+   }
+  },
+  {
+   "texte": "Après Une saison en enfer, il part : il voyage en Europe, puis il travaille comme négociant à Aden et à Harar, en Éthiopie.",
+   "media": {
+    "wiki": "Harar",
+    "repli": "ethiopia old city",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39890023/17014395_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Othmane Ettalbi"
+    }
+   }
+  },
+  {
+   "texte": "Il meurt à Marseille en 1891, à 37 ans, et ce n'est qu'après sa mort que sa poésie devient célèbre.",
+   "media": {
+    "wiki": "Marseille 1891",
+    "repli": "old marseille harbor",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34299492/14531259_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Stephan Leuzinger"
+    }
+   }
+  },
+  {
+   "texte": "Dis-moi en commentaire : à quel âge as-tu pensé tout quitter pour recommencer ?",
+   "media": {
+    "video": "lonely road sunset",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39617649/16887153_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Fitriyani Nurhasanah"
+    }
+   }
+  }
+ ]
+}

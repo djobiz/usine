@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-07-3-secondes-03",
+ "compte": "3-secondes",
+ "titre": "Quiz : le plus petit pays du monde",
+ "format": "quiz",
+ "angle": "jeu : choisir entre trois pays",
+ "mise": "plein",
+ "voix": "vivienne",
+ "levier": "jeu quiz pays",
+ "appel": "commente ton chiffre",
+ "etiquette": "Quiz",
+ "legende": "Quel est le plus petit pays du monde ? Réponds avant la fin du compte à rebours, et dis-moi en commentaire si tu as trouvé. #quiz #geographie #pays",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Cit%C3%A9_du_Vatican"
+ ],
+ "scenes": [
+  {
+   "texte": "Quel est le plus petit pays du monde ? Tu as cinq secondes pour choisir parmi les trois réponses qui s'affichent.",
+   "media": {
+    "video": "world map globe spinning",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7602132/7602132-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Marina Leonova"
+    }
+   }
+  },
+  {
+   "texte": "La bonne réponse, c'était le Vatican, un État enclavé dans la ville de Rome, qui ne mesure que 0,44 kilomètre carré.",
+   "media": {
+    "wiki": "Vatican City",
+    "repli": "vatican city st peters square",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/37834012/16047932_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Na"
+    }
+   },
+   "gros": "0,44 km²"
+  },
+  {
+   "texte": "Il compte à peu près 800 habitants, et c'est là que vit le pape, au cœur de la basilique Saint-Pierre.",
+   "media": {
+    "wiki": "Saint Peter's Basilica",
+    "repli": "vatican aerial",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34686551/14702187_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Nicoló Monterotondo"
+    }
+   }
+  },
+  {
+   "texte": "Pour comparer, le Vatican tiendrait plus de deux cents fois dans Paris, qui fait 105 kilomètres carrés.",
+   "media": {
+    "video": "paris aerial city",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/29509593/12702459_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 25,
+     "credit": "Pexels — Diana  Arévalo"
+    }
+   }
+  },
+  {
+   "texte": "Dis-moi en commentaire si tu avais trouvé la bonne réponse du premier coup.",
+   "media": {
+    "video": "globe map pins",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8829568/8829568-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Lara Jameson"
+    }
+   }
+  }
+ ],
+ "quiz": {
+  "question": "Quel est le plus petit pays du monde ?",
+  "choix": [
+   "Monaco",
+   "Le Vatican",
+   "Saint-Marin"
+  ],
+  "bonne": 1,
+  "chrono": 5,
+  "chrono_apres": 0
+ }
+}

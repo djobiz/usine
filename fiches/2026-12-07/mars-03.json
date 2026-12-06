@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-07-mars-03",
+ "compte": "mars",
+ "titre": "Les neuf randonneurs de la montagne des morts",
+ "format": "mystère jamais résolu",
+ "angle": "cold open sur la tente déchirée",
+ "mise": "plein",
+ "voix": "remy",
+ "levier": "cold open mystère",
+ "appel": "commente ton chiffre",
+ "etiquette": "Mystère vrai",
+ "legende": "En 1959, neuf randonneurs russes sont morts dans l'Oural, dehors, en pleine nuit. Tu as une théorie ? #dyatlov #mystere #affairevraie",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Incident_du_col_Dyatlov"
+ ],
+ "scenes": [
+  {
+   "texte": "En février 1959, des secouristes trouvent une tente déchirée de l'intérieur sur une montagne de l'Oural, et personne dedans.",
+   "media": {
+    "wiki": "Dyatlov Pass incident",
+    "repli": "snowy mountain tent night",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/35752186/15155888_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — dipesh jadiye"
+    }
+   },
+   "gros": "1959"
+  },
+  {
+   "texte": "Neuf jeunes randonneurs russes, menés par Igor Dyatlov, étaient partis faire une expédition de ski en plein hiver.",
+   "media": {
+    "wiki": "Dyatlov Pass incident",
+    "repli": "russian winter forest",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39399518/16774967_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Adit Syahfiar"
+    }
+   }
+  },
+  {
+   "texte": "Les corps sont retrouvés dans la neige, certains en sous-vêtements, à plusieurs centaines de mètres de la tente, par moins vingt degrés.",
+   "media": {
+    "video": "snow storm forest night",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/15296877/15296877-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Shan Ali"
+    }
+   }
+  },
+  {
+   "texte": "L'enquête de l'époque a conclu à une force naturelle irrésistible, sans aller plus loin, et le dossier a été fermé.",
+   "media": {
+    "video": "old documents investigation",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/17542799/17542799-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Feyza Daştan"
+    }
+   }
+  },
+  {
+   "texte": "Aujourd'hui, la théorie d'une avalanche à plaque est la plus citée, mais les débats ne sont pas totalement clos.",
+   "media": {
+    "video": "avalanche snow mountain",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39581392/16871024_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Nur Rochmah"
+    }
+   }
+  },
+  {
+   "texte": "Dis-moi en commentaire : tu as une théorie sur ce qui s'est passé cette nuit-là ?",
+   "media": {
+    "video": "tent snow night",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6831467/6831467-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   }
+  }
+ ]
+}

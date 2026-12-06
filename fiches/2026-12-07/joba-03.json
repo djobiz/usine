@@ -1,0 +1,79 @@
+{
+ "id": "2026-12-07-joba-03",
+ "compte": "joba",
+ "titre": "Le jour où le pétrole valait moins que rien",
+ "format": "finance racontée",
+ "angle": "le chiffre négatif d'abord",
+ "mise": "plein",
+ "voix": "remy",
+ "levier": "cold open chiffre négatif",
+ "appel": "commente ton chiffre",
+ "etiquette": "Marchés",
+ "legende": "Le 20 avril 2020, le baril américain est descendu sous zéro, à moins 37 dollars. Tu comprends comment c'est possible ? #petrole #bourse #finance",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Prix_du_p%C3%A9trole"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 20 avril 2020, le prix du baril de pétrole américain tombe à moins 37 dollars : les vendeurs payaient pour s'en débarrasser.",
+   "media": {
+    "video": "oil barrels storage",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/37149968/15737677_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Alexandre Henry Alves"
+    }
+   },
+   "gros": "-37 $"
+  },
+  {
+   "texte": "À ce moment-là, le monde est confiné, les avions sont cloués au sol, et presque plus personne ne consomme de pétrole.",
+   "media": {
+    "video": "airplanes parked airport empty",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35434987/15012780_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Numan Gilgil"
+    }
+   }
+  },
+  {
+   "texte": "Les stocks débordent, et les acheteurs qui devaient recevoir le pétrole en mai n'ont plus de place pour le stocker.",
+   "media": {
+    "video": "oil storage tanks aerial",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35442555/15015997_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Emrul Kausar Emon"
+    }
+   }
+  },
+  {
+   "texte": "Un contrat sur le marché du pétrole américain arrivait à échéance le lendemain, et les traders devaient s'en défaire à tout prix.",
+   "media": {
+    "video": "trading screens red",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34975243/14815810_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Cis14_04 09"
+    }
+   }
+  },
+  {
+   "texte": "Le lendemain, le prix est redevenu positif, mais cet épisode reste l'un des plus étranges de l'histoire des marchés.",
+   "media": {
+    "video": "stock chart falling",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35606045/15089453_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Jakub Zerdzicki"
+    }
+   }
+  }
+ ]
+}

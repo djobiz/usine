@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-07-mars-05",
+ "compte": "mars",
+ "titre": "Frank Abagnale : le faux pilote qui encaissait des chèques",
+ "format": "affaire racontée",
+ "angle": "son récit, et ses limites",
+ "mise": "plein",
+ "voix": "remy",
+ "levier": "cold open imposteur",
+ "appel": "partage",
+ "etiquette": "Affaire vraie",
+ "legende": "Un adolescent qui se fait passer pour un pilote de ligne pour voyager gratuitement : l'histoire derrière Arrête-moi si tu peux. Partage-la à un fan de films. #abagnale #imposteur #affairevraie",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Frank_Abagnale"
+ ],
+ "scenes": [
+  {
+   "texte": "À seize ans, un adolescent américain se fait passer pour un pilote de ligne, en uniforme, et voyage gratuitement à travers le monde.",
+   "media": {
+    "wiki": "Frank Abagnale",
+    "repli": "1960s airport pilot uniform",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/36675429/15547592_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 71,
+     "credit": "Pexels — Christiana Dj"
+    }
+   },
+   "gros": "16 ans"
+  },
+  {
+   "texte": "Il s'appelle Frank Abagnale, et, d'après son récit, il a ensuite falsifié des chèques pour des millions de dollars.",
+   "media": {
+    "video": "vintage check signing",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7593328/7593328-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 35,
+     "credit": "Pexels — Pavel Danilyuk"
+    }
+   }
+  },
+  {
+   "texte": "Il se serait fait passer aussi pour un médecin, un avocat, un enseignant, toujours avec le même aplomb.",
+   "media": {
+    "video": "old documents forged",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38121206/16185466_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Shuttercraftsman"
+    }
+   }
+  },
+  {
+   "texte": "Il a été arrêté en France en 1969, puis il a purgé une partie de sa peine aux États-Unis, avant de travailler avec le FBI.",
+   "media": {
+    "wiki": "Federal Bureau of Investigation",
+    "repli": "fbi building",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/36478126/15468098_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Sururi Ballıdağ Director"
+    }
+   }
+  },
+  {
+   "texte": "Une partie de ses histoires est contestée par des journalistes, qui n'ont pas retrouvé les preuves de tout ce qu'il raconte.",
+   "media": {
+    "video": "journalist newspaper",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/41343979/17724553_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 40,
+     "credit": "Pexels — Tomy R.  Putra"
+    }
+   }
+  },
+  {
+   "texte": "Partage cette histoire à celui qui a vu le film de Spielberg, et demande-lui ce qu'il en pense.",
+   "media": {
+    "video": "airplane takeoff vintage",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/33800545/14346448_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Giannis Brakopoulos"
+    }
+   }
+  }
+ ]
+}

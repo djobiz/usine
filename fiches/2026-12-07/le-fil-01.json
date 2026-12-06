@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-07-le-fil-01",
+ "compte": "le-fil",
+ "titre": "How a bill actually becomes law",
+ "format": "civics explainer",
+ "angle": "the real path, with the number that surprises",
+ "mise": "plein",
+ "voix": "andrew",
+ "levier": "explainer civics chiffre",
+ "appel": "commente ton chiffre",
+ "etiquette": "Explained",
+ "legende": "Thousands of bills are introduced every year, and only a tiny share become law. Why do you think that is? #civics #congress #explained",
+ "sources": [
+  "https://www.congress.gov/legislative-process"
+ ],
+ "scenes": [
+  {
+   "texte": "In a typical two-year session of Congress, thousands of bills are introduced, but only a small fraction ever become law.",
+   "media": {
+    "video": "us capitol building",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/29549360/12719952_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Nika Navi"
+    }
+   },
+   "gros": "Few"
+  },
+  {
+   "texte": "A bill starts with a member of the House or the Senate, and it first goes to a committee, where most of them quietly die.",
+   "media": {
+    "video": "congress hearing room",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34535564/14632802_1080_1920_50fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — khezez  | خزاز"
+    }
+   }
+  },
+  {
+   "texte": "If the committee approves it, the bill goes to the full chamber for a vote, and then the other chamber has to pass the same text.",
+   "media": {
+    "video": "senate chamber",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38554905/16376417_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Efrem  Efre"
+    }
+   }
+  },
+  {
+   "texte": "Then it lands on the president's desk, and the president can sign it into law or veto it.",
+   "media": {
+    "video": "signing document pen",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8086207/8086207-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 35,
+     "credit": "Pexels — Ron Lach"
+    }
+   }
+  },
+  {
+   "texte": "Congress can override a veto, but it takes a two-thirds vote in both chambers, which is very hard to get.",
+   "media": {
+    "video": "washington dc capitol night",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35288156/14950026_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 38,
+     "credit": "Pexels — Stephen Leonardi"
+    }
+   }
+  },
+  {
+   "texte": "So tell me in the comments: why do you think so few bills make it all the way?",
+   "media": {
+    "video": "american flag waving",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/16472226/16472226-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — J.  Leonard"
+    }
+   }
+  }
+ ]
+}

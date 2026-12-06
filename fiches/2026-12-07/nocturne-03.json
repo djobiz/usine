@@ -1,0 +1,79 @@
+{
+ "id": "2026-12-07-nocturne-03",
+ "compte": "nocturne",
+ "titre": "Ton cerveau consomme un cinquième de ton énergie",
+ "format": "science corps",
+ "angle": "le chiffre en gros",
+ "mise": "plein",
+ "voix": "vivienne",
+ "levier": "chiffre corps",
+ "appel": "commente ton chiffre",
+ "etiquette": "Science",
+ "legende": "Ton cerveau pèse 2 % de ton poids mais consomme 20 % de ton énergie. Combien de calories ça fait pour toi ? #cerveau #corps #science",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Cerveau_humain"
+ ],
+ "scenes": [
+  {
+   "texte": "Ton cerveau ne pèse qu'environ un kilo et demi, mais il consomme à lui seul à peu près vingt pour cent de l'énergie de ton corps.",
+   "media": {
+    "video": "brain neurons animation",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35003022/14828954_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Nicola Narracci"
+    }
+   },
+   "gros": "20 %"
+  },
+  {
+   "texte": "Il travaille jour et nuit, même quand tu dors, et il utilise à peu près autant d'énergie qu'une ampoule de vingt watts.",
+   "media": {
+    "video": "sleeping person night",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7593906/7593906-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Miriam Alonso"
+    }
+   }
+  },
+  {
+   "texte": "Son carburant principal, c'est le glucose, un sucre que ton sang lui apporte en continu, et c'est pour ça qu'une faim intense te rend irritable.",
+   "media": {
+    "video": "blood cells flowing",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34914562/14789841_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Nicola Narracci"
+    }
+   }
+  },
+  {
+   "texte": "Chaque pensée, chaque souvenir, chaque mouvement vient de milliards de neurones qui s'échangent des signaux électriques.",
+   "media": {
+    "video": "neurons electric signal",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34913285/14789490_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Nicola Narracci"
+    }
+   }
+  },
+  {
+   "texte": "Donne-moi ton chiffre en commentaire : à ton avis, combien de calories ton cerveau brûle par jour ?",
+   "media": {
+    "video": "thinking person desk",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8731319/8731319-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Mikhail Nilov"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "id": "2026-12-07-absurdistan-03",
+ "compte": "absurdistan",
+ "titre": "Gambie : Adama Barrow réélu pour un troisième mandat",
+ "format": "actu monde",
+ "angle": "qui est-il, pourquoi ça compte",
+ "mise": "plein",
+ "voix": "vivienne",
+ "levier": "actu élection",
+ "appel": "aucun",
+ "etiquette": "Actu",
+ "legende": "Présidentielle en Gambie : le sortant Adama Barrow est réélu pour un troisième mandat, selon RFI. #gambie #afrique #actu",
+ "sources": [
+  "https://www.rfi.fr"
+ ],
+ "scenes": [
+  {
+   "texte": "En Gambie, le président sortant Adama Barrow vient d'être réélu pour un troisième mandat, selon RFI.",
+   "media": {
+    "wiki": "Adama Barrow",
+    "repli": "west africa street market",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39681329/16921041_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — bahuz media"
+    }
+   }
+  },
+  {
+   "texte": "La Gambie est un tout petit pays d'Afrique de l'Ouest, entouré presque entièrement par le Sénégal, qui s'étire le long du fleuve Gambie.",
+   "media": {
+    "wiki": "Gambia River",
+    "repli": "gambia river boat",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/16466812/16466812-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Kishan Rahul Jose"
+    }
+   }
+  },
+  {
+   "texte": "Adama Barrow est arrivé au pouvoir en 2017, en battant Yahya Jammeh, qui dirigeait le pays depuis plus de vingt ans.",
+   "media": {
+    "wiki": "Yahya Jammeh",
+    "repli": "african election vote",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8847735/8847735-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Mikhail Nilov"
+    }
+   }
+  },
+  {
+   "texte": "Cette élection se tient dans un pays qui reste l'un des plus petits du continent, et que beaucoup de gens connaissent peu.",
+   "media": {
+    "video": "african village sunset",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/20636703/20636703-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — Ammad Rasool"
+    }
+   }
+  },
+  {
+   "texte": "Les résultats officiels détaillés doivent être confirmés par la commission électorale du pays.",
+   "media": {
+    "video": "ballot box voting",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5925192/5925192-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Sora Shimazaki"
+    }
+   }
+  }
+ ]
+}
