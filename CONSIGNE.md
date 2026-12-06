@@ -242,4 +242,4 @@ Donc : **comptes rodés, 5 par jour depuis le 07/12/2026, une de plus chaque sem
 qui compte (champ `cadence` de `comptes.json`) ; `verifier.py` et `envoyer.py` le suivent. **Chaque lundi**, regarder
 dans le bilan les vues par vidéo de la semaine : si la marche franchie les a fait chuter (moins de la moitié de la
 semaine d'avant, ou des vidéos à moins de 10 vues), poser `"gel": n` (un cran en dessous) pour une semaine, et
-l'écrire au `JOURNAL.md`. Les créneaux restent étalés sur la journée du public (50 min d'écart au moins).
+l'écrire au `JOURNAL.md`. Les créneaux restent étalés sur la journée du public (50 min d'écart au moins). **Les sujets du 05/12 jamais servis** (les vidéos 02 à 15 de chaque compte, restées à 0-4 vues à cause de la cadence, pas du sujet ; passées en privé par Julien) peuvent se refaire, en fiche neuve (autre accroche, autre mise), jamais la même vidéo renvoyée.
