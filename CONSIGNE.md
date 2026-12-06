@@ -80,7 +80,7 @@ mêlées aux vraies photos de l'annonce. On ne lâche pas ce compte : c'est celu
 « CasaGiga » dans le texte (la voix dit « Casa Jiga », le G de géant). Chaque nuit, noter au JOURNAL.md quel angle a fait
 le plus de vues sur Casa Giga, et en refaire le lendemain. **La 3D jouet (Julien, 05/12/2026)** : 2 des fiches
 de Casa Giga chaque jour en mise `jouet` (voir « La mise jouet ») : les jeux (devine le prix par personne, combien de
-couchages) et le concept expliqué par un bonhomme jouet devant les vraies images ; les 12 ou 13 autres comme avant.
+couchages) et le concept expliqué par un bonhomme jouet devant les vraies images ; les autres comme avant.
 `le-fil` et `tazilo` parlent **anglais** (public américain, voix `andrew` ou `ava`).
 
 ## La fiche
