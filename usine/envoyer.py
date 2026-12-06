@@ -5,8 +5,8 @@
 
 Lit out/fabrique-<compte>.jsonl (les vidéos rendues), la fiche de chacune (légende, heure voulue), et
 journal/envois.jsonl (jamais deux fois le même id). Créneaux : de 7 h 30 à 22 h 30 chez le public du compte,
-répartis à intervalles réguliers (± 20 min au hasard), 50 min d'écart au moins. Plafond : 15 par compte et par jour
-(le plafond TikTok par API ; Julien, 02/12/2026). Écrit out/envois-<compte>.jsonl (versé au journal par le travail « bilan »).
+répartis à intervalles réguliers (± 20 min au hasard), 50 min d'écart au moins. Plafond : la cadence du compte
+(usine/cadence.py : 5 par jour au 07/12/2026, +1 par semaine, 15 au plus ; Julien, 06/12/2026). Écrit out/envois-<compte>.jsonl (versé au journal par le travail « bilan »).
 `--essai` : tout sauf l'envoi.
 """
 import json, os, random, subprocess, sys
@@ -17,7 +17,8 @@ from zoneinfo import ZoneInfo
 RACINE = Path(__file__).resolve().parent.parent
 API = "https://api.upload-post.com/api"
 COMPTES = json.loads((RACINE / "usine" / "comptes.json").read_text())
-PLAFOND = 15   # Julien, 02/12/2026 : le maximum, 15 par compte et par jour
+sys.path.insert(0, str(RACINE / "usine"))
+from cadence import par_jour   # Julien, 06/12/2026 : 5 par jour, +1 par semaine (à 15 d'un coup, seule la 1re prenait)
 
 
 def api(*args):
@@ -81,7 +82,7 @@ def main():
                                     f"repos/djobiz/usine/releases/assets/{assets[v.name]}"], stdout=o)
     rendues = [r for r in rendues if essai or (RACINE / r["video"]).exists()]
     faits = deja_envoyes()
-    rendues = [r for r in rendues if r["id"] not in faits][:PLAFOND]
+    rendues = [r for r in rendues if r["id"] not in faits][:par_jour(compte, jour, COMPTES)]
     if not rendues: print("rien à envoyer"); return
     profils = {p.get("username"): (p.get("social_accounts") or {}) for p in api(API + "/uploadposts/users").get("profiles", [])}
     sa = profils.get(compte) or {}

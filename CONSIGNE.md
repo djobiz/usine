@@ -1,4 +1,4 @@
-# La consigne de nuit — écrire les 150 fiches du jour
+# La consigne de nuit — écrire les fiches du jour (la cadence : `python3 usine/cadence.py <jour>`)
 
 > Lue en entier par la tâche Claude de la nuit (1 h – 3 h, heure de Maurice). C'est le **seul** travail de Claude dans
 > l'usine : le rendu et l'envoi tournent seuls en GitHub Actions dès que les fiches sont poussées.
@@ -9,12 +9,12 @@
 
 1. `cd /home/user/usine && git pull -q`.
 2. **Le jour visé** : `python3 -c "from datetime import datetime,timedelta;from zoneinfo import ZoneInfo as Z;n=datetime.now(Z('Europe/Paris'));print((n+timedelta(days=1 if n.hour>=7 else 0)).date())"`.
-   Si `fiches/<jour>/` a déjà 130 fiches ou plus : **ne rien faire**, c'est fini.
+   Si `fiches/<jour>/` a déjà le total de `python3 usine/cadence.py <jour>` : **ne rien faire**, c'est fini.
 3. `python3 usine/bilan.py > /dev/null; python3 usine/contexte.py 8` : le bilan des vues (relevé à l'instant), les sujets
    déjà faits, l'actu du jour, 8 annonces CasaGiga.
 4. Lire `usine/comptes.json` (thème, langue, nombre par jour de chaque compte) et le bilan : **ajuster** (voir « Garder ce
-   qui marche »), puis écrire les fiches dans `fiches/<jour>/<compte>-<NN>.json` : **15 par compte, 150 au total**
-   (Julien, 02/12/2026 : le maximum, le plafond TikTok par API). Écrire compte par compte, un fichier par fiche.
+   qui marche »), puis écrire les fiches dans `fiches/<jour>/<compte>-<NN>.json` : **le nombre de `python3 usine/cadence.py <jour>`
+   pour chaque compte** (Julien, 06/12/2026 : 5 par jour au 07/12, une de plus chaque semaine, 15 au plus ; voir « La cadence »). Écrire compte par compte, un fichier par fiche.
 5. `python3 usine/medias.py fiches/<jour>` (les images et vidéos Pexels et CasaGiga trouvées d'avance ; en arrière-plan
    si c'est long, délai 7 200 000 ms), puis
    `python3 usine/voix_eleven.py fiches/<jour>` (la voix ElevenLabs du jour : voir « La voix ElevenLabs »), puis
@@ -24,8 +24,8 @@
    rendu sur GitHub (un travail par compte).
 7. **En arrière-plan** (Bash `run_in_background`, délai 7 200 000 ms) : `python3 usine/envoyer_lot.py fiches/<jour>` ; il
    attend le rendu, programme tout sur Upload-Post, verse le journal et pousse. À sa fin, lire sa dernière ligne
-   (`BILAN : n/150`) ; s'il s'est arrêté sur « pas revenu », le relancer une fois (il ne renvoie jamais deux fois
-   la même vidéo) ; si ce n'est pas 150/150, regarder les lignes `échec` et les noter au `JOURNAL.md` (un abonnement
+   (`BILAN : n/total`) ; s'il s'est arrêté sur « pas revenu », le relancer une fois (il ne renvoie jamais deux fois
+   la même vidéo) ; si tout n'est pas parti, regarder les lignes `échec` et les noter au `JOURNAL.md` (un abonnement
    Upload-Post échu se dit en une ligne, sans rien créer d'autre). Puis terminer.
 
 ## Le calibrage de Julien (n° 1, 02/12/2026) — il prime sur tout
@@ -57,13 +57,13 @@
 
 Un grand thème par compte ; à eux tous, tout est couvert : l'actu, les faits divers, l'histoire, les jeux, la
 littérature, la philosophie, la science, l'argent, CasaGiga. **@hiboofoo n'est jamais dans l'usine** (Julien le tourne
-dans Grok). **kemora** (anglais, histoires vraies incroyables) : `par_jour` à 0 tant que son TikTok n'est pas relié à Upload-Post ; vérifier chaque nuit (`/api/uploadposts/users`, profil `kemora`) et le passer à 15 dès qu'il l'est (total 165). **@lescalade2 = CasaGiga** : le concept expliqué (une grande maison qu'on loue entière, à plusieurs, pour une
+dans Grok). **kemora** (anglais, histoires vraies incroyables) : `par_jour` à 0 tant que son TikTok n'est pas relié à Upload-Post ; vérifier chaque nuit (`/api/uploadposts/users`, profil `kemora`) et dès qu'il l'est, lui poser `"cadence": {"depuis": <jour>, "debut": 1}` (un compte neuf part à 1 par jour : voir « La cadence »). **@lescalade2 = CasaGiga** : le concept expliqué (une grande maison qu'on loue entière, à plusieurs, pour une
 fête, une famille, un groupe ; le prix par personne contre l'hôtel ; les vraies photos de l'annonce avec
 `{"casagiga": n°, "i": k}`), grossier et choc de temps en temps ; jamais la CasaGiga n° 1, jamais d'adresse.
 **Casa Giga, le cahier des angles (Julien, 05/12/2026 : le compte porte désormais le nom « Casa Giga » ; ce qui plaît, ce
-sont les vraies photos des maisons ; il veut du choc, de l'inventif, jamais la même vidéo)**. Les 15 du jour se
-répartissent ainsi : **5 « annonce »** (le format qui marche : une vraie maison, ses photos, le prix par personne ; le
-plus fou en tête : piscine, château, 30 couchages) ; **10 qui explorent, au moins 5 angles différents dans la journée**,
+sont les vraies photos des maisons ; il veut du choc, de l'inventif, jamais la même vidéo)**. Ses vidéos du jour (5 au
+07/12/2026, puis la cadence) : **2 « annonce »** (le format qui marche : une vraie maison, ses photos, le prix par personne ; le
+plus fou en tête : piscine, château, 30 couchages) ; **2 en 3D `jouet`** (voir plus bas) et **le reste explore, un angle différent chaque jour**,
 parmi : la **soirée racontée** (« On était seize, il était trois heures du matin… », un récit vécu à la première
 personne, des vidéos Pexels de gens qui font la fête, dansent, trinquent, puis la vraie maison en preuve) ; les **types
 de potes en Casa Giga** (celui qui dort jamais, celle qui fait les comptes, le relou de la playlist) ; le **calcul qui
@@ -78,7 +78,7 @@ jacuzzi, piscine, barbecue, grande tablée, billard, soirée dansante (vidéos l
 « table tennis friends », « hot tub friends », « backyard football friends », « pool party », « barbecue friends »),
 mêlées aux vraies photos de l'annonce. On ne lâche pas ce compte : c'est celui qui marche. Le nom s'écrit
 « CasaGiga » dans le texte (la voix dit « Casa Jiga », le G de géant). Chaque nuit, noter au JOURNAL.md quel angle a fait
-le plus de vues sur Casa Giga, et en refaire le lendemain. **La 3D jouet (Julien, 05/12/2026)** : 2 ou 3 des 15 fiches
+le plus de vues sur Casa Giga, et en refaire le lendemain. **La 3D jouet (Julien, 05/12/2026)** : 2 des fiches
 de Casa Giga chaque jour en mise `jouet` (voir « La mise jouet ») : les jeux (devine le prix par personne, combien de
 couchages) et le concept expliqué par un bonhomme jouet devant les vraies images ; les 12 ou 13 autres comme avant.
 `le-fil` et `tazilo` parlent **anglais** (public américain, voix `andrew` ou `ava`).
@@ -140,7 +140,7 @@ sous-titres mot à mot ; **mêlée aux vrais médias** : un bonhomme présentate
 vidéo Pexels ou la vraie photo de l'annonce, ou la vraie photo plein cadre avec un bonhomme qui surgit dans le coin.
 Même voix Edge gratuite, même fiche, rien à coder.
 
-- **Quand** : Casa Giga (`escalade`) écrit **2 ou 3 de ses 15 fiches par jour** en `jouet` (jamais plus de 3 : le
+- **Quand** : Casa Giga (`escalade`) écrit **2 de ses fiches par jour** en `jouet`, l'une en ElevenLabs, l'autre en voix gratuite (jamais plus de 3 : le
   rendu 3D est lent, `verifier.py` bloque au-delà) ; le reste est inchangé. Les bons sujets : les jeux (« devine le prix
   par personne », « combien de couchages », « combien de potes rentrent dedans »), le concept expliqué par le
   présentateur jouet devant de vraies images, le calcul hôtel contre Casa Giga. Toujours au moins une vraie maison
@@ -227,7 +227,19 @@ Même voix Edge gratuite, même fiche, rien à coder.
 - Environ **un tiers du lot rejoue ce qui a marché** (le même format, un autre sujet ; un sujet à 1 000 vues et plus peut
   se refaire une semaine après sur un autre compte), **deux tiers explorent** : formats, angles, mises, voix, longueurs
   différents d'une fiche à l'autre (le champ `format` les nomme, pour que le bilan les compare).
-- Chaque compte est au maximum (15) : ce qui se règle, c'est le thème, les formats et les angles ; un compte sous 150 vues
+- Chaque compte suit sa cadence (ci-dessous) : ce qui se règle, c'est le thème, les formats et les angles ; un compte sous 150 vues
   de moyenne trois jours de suite change d'angle ; on peut **changer le thème d'un compte** dans `comptes.json` (et l'écrire au journal).
 - Ce qui monte ailleurs (un format vu dans l'actu des réseaux) se tente le jour même.
-- Total : 150 par jour, jamais plus de 15 par compte (le plafond TikTok par API).
+- Total : la somme de `usine/cadence.py`, jamais plus de 15 par compte (le plafond TikTok par API).
+
+## La cadence (Julien, 06/12/2026)
+
+Le 05/12/2026, à 15 vidéos par compte d'un coup, **seule la première vidéo de chaque compte a pris** (250-710 vues) ;
+les 14 autres sont restées à 0-4 vues, sur les 10 comptes. Le 04/12, à 5 par compte, toutes avaient pris (Casa Giga :
+5 vidéos à 1 660-1 840). Les 90 vidéos en trop du lot du 06/12 ont été annulées sur Upload-Post le matin même.
+Donc : **comptes rodés, 5 par jour depuis le 07/12/2026, une de plus chaque semaine** (15 au plus, vers le 15/02/2027) ;
+**compte neuf, 1 par jour la première semaine après le rodage, une de plus chaque semaine**. C'est `usine/cadence.py`
+qui compte (champ `cadence` de `comptes.json`) ; `verifier.py` et `envoyer.py` le suivent. **Chaque lundi**, regarder
+dans le bilan les vues par vidéo de la semaine : si la marche franchie les a fait chuter (moins de la moitié de la
+semaine d'avant, ou des vidéos à moins de 10 vues), poser `"gel": n` (un cran en dessous) pour une semaine, et
+l'écrire au `JOURNAL.md`. Les créneaux restent étalés sur la journée du public (50 min d'écart au moins).

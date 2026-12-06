@@ -1,5 +1,5 @@
 {
- "_note": "place Upload-Post → compte TikTok, thème, langue, voix, fuseau du public, couleur, vidéos par jour. Julien, 02/12/2026 : le maximum, 15 par jour et par compte (plafond TikTok par API) ; les jeux interactifs, 1 ou 2 par jour en tout. Claude ajuste les thèmes chaque nuit.",
+ "_note": "place Upload-Post → compte TikTok, thème, langue, voix, fuseau du public, couleur, cadence. Julien, 06/12/2026 : à 15 par jour seule la 1re vidéo prenait ; on part de 5 par jour (comptes rodés, 07/12/2026) ou de 1 (compte neuf), +1 par semaine jusqu'à 15 : usine/cadence.py. Claude ajuste les thèmes chaque nuit.",
  "escalade": {
   "tiktok": "@lescalade2",
   "theme": "CasaGiga : les grandes maisons à louer en groupe, le concept, les fêtes, les groupes, le prix par personne contre l'hôtel ; grossier et choc de temps en temps",
@@ -11,7 +11,10 @@
   "fuseau": "Europe/Paris",
   "couleur": "#FF5A36",
   "fond": "#13233A",
-  "par_jour": 15
+  "cadence": {
+   "depuis": "2026-12-07",
+   "debut": 5
+  }
  },
  "heritier": {
   "tiktok": "@darevo7",
@@ -24,7 +27,10 @@
   "fuseau": "Europe/Paris",
   "couleur": "#E9C46A",
   "fond": "#1D1A16",
-  "par_jour": 15
+  "cadence": {
+   "depuis": "2026-12-07",
+   "debut": 5
+  }
  },
  "absurdistan": {
   "tiktok": "@absurdistan713",
@@ -37,7 +43,10 @@
   "fuseau": "Europe/Paris",
   "couleur": "#FFD400",
   "fond": "#101010",
-  "par_jour": 15
+  "cadence": {
+   "depuis": "2026-12-07",
+   "debut": 5
+  }
  },
  "nocturne": {
   "tiktok": "@je.savais.pas8",
@@ -50,7 +59,10 @@
   "fuseau": "Europe/Paris",
   "couleur": "#4CC9F0",
   "fond": "#0B1A2B",
-  "par_jour": 15
+  "cadence": {
+   "depuis": "2026-12-07",
+   "debut": 5
+  }
  },
  "mars": {
   "tiktok": "@frissons02",
@@ -63,7 +75,10 @@
   "fuseau": "Europe/Paris",
   "couleur": "#E63946",
   "fond": "#0D0D0D",
-  "par_jour": 15
+  "cadence": {
+   "depuis": "2026-12-07",
+   "debut": 5
+  }
  },
  "le-fil": {
   "tiktok": "@the.brief1",
@@ -76,7 +91,10 @@
   "fuseau": "America/New_York",
   "couleur": "#3A86FF",
   "fond": "#0A1128",
-  "par_jour": 15
+  "cadence": {
+   "depuis": "2026-12-07",
+   "debut": 5
+  }
  },
  "joba": {
   "tiktok": "@djoba6329",
@@ -89,7 +107,10 @@
   "fuseau": "Europe/Paris",
   "couleur": "#2EC4B6",
   "fond": "#0E1E1B",
-  "par_jour": 15
+  "cadence": {
+   "depuis": "2026-12-07",
+   "debut": 5
+  }
  },
  "tazilo": {
   "tiktok": "@tazilo6",
@@ -102,7 +123,10 @@
   "fuseau": "America/New_York",
   "couleur": "#F4A261",
   "fond": "#1E140C",
-  "par_jour": 15
+  "cadence": {
+   "depuis": "2026-12-07",
+   "debut": 5
+  }
  },
  "3-secondes": {
   "tiktok": "@3seconds31",
@@ -115,7 +139,10 @@
   "fuseau": "Europe/Paris",
   "couleur": "#C77DFF",
   "fond": "#160B24",
-  "par_jour": 15
+  "cadence": {
+   "depuis": "2026-12-07",
+   "debut": 5
+  }
  },
  "snack": {
   "tiktok": "@le.snack.du.coin1",
@@ -128,7 +155,10 @@
   "fuseau": "Europe/Paris",
   "couleur": "#FF8FAB",
   "fond": "#241018",
-  "par_jour": 15
+  "cadence": {
+   "depuis": "2026-12-07",
+   "debut": 5
+  }
  },
  "kemora": {
   "tiktok": "@kemora",
@@ -141,7 +171,7 @@
   "fuseau": "America/New_York",
   "couleur": "#C77DFF",
   "fond": "#160A22",
-  "par_jour": 0,
-  "_attente": "0 tant que le TikTok kemora n'est pas relié à la place Upload-Post « kemora » (lien donné à Julien le 05/12/2026) ; passer à 15 dès que c'est relié."
+  "_attente": "0 tant que le TikTok kemora n'est pas relié à la place Upload-Post « kemora » (lien donné à Julien le 05/12/2026) ; passer à 15 dès que c'est relié.",
+  "cadence": null
  }
 }

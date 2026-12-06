@@ -1,8 +1,8 @@
 # L'usine à vidéos
 
-150 vidéos courtes par jour (15 par compte, le plafond TikTok), gratuites, sur 10 comptes TikTok (un grand thème chacun).
+Des vidéos courtes chaque jour (5 par compte au 07/12/2026, une de plus chaque semaine jusqu'à 15 : `usine/cadence.py`), gratuites, sur 10 comptes TikTok (un grand thème chacun).
 
-- **La nuit** (1 h – 3 h, heure de Maurice), une tâche Claude lit `CONSIGNE.md`, écrit les 150 fiches du jour dans
+- **La nuit** (1 h – 3 h, heure de Maurice), une tâche Claude lit `CONSIGNE.md`, écrit les fiches du jour dans
   `fiches/AAAA-MM-JJ/` et les pousse.
 - **Le push déclenche** `.github/workflows/usine.yml` : un travail par compte rend les vidéos (Remotion, voix Edge,
   images et vidéos libres : Pexels, Wikimedia Commons, photos des annonces CasaGiga) et les dépose dans la release

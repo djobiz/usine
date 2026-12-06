@@ -20,6 +20,8 @@ from pathlib import Path
 
 RACINE = Path(__file__).resolve().parent.parent
 COMPTES = json.loads((RACINE / "usine" / "comptes.json").read_text())
+sys.path.insert(0, str(RACINE / "usine"))
+from cadence import par_jour
 VOIX = {"vivienne", "remy", "andrew", "ava"}
 MEDIAS = {"video", "photo", "wiki", "casagiga", "url", "repli"}
 MISES = {"plein", "cadre", "journal", "jouet"}
@@ -104,8 +106,10 @@ def main():
             q = fi["quiz"]
             if not (q.get("question") and 2 <= len(q.get("choix", [])) <= 4 and 0 <= int(q.get("bonne", -1)) < len(q["choix"])):
                 erreurs.append(f"{n} : jeu mal formé")
-    for c, k in par_compte.items():
-        if k > 15: erreurs.append(f"{c} : {k} vidéos (15 au plus : le plafond TikTok par API)")
+    jour = Path(sys.argv[1]).name if len(sys.argv) > 1 and Path(sys.argv[1]).name[:2] == "20" else None
+    vise = {c: par_jour(c, jour, COMPTES) for c in COMPTES if not c.startswith("_")}
+    for c, k in par_compte.items():   # la cadence (Julien, 06/12/2026 : à 15 d'un coup, seule la 1re vidéo prenait)
+        if k > vise.get(c, 0): erreurs.append(f"{c} : {k} vidéos ({vise.get(c, 0)} au plus ce jour : la cadence, usine/cadence.py)")
     for c, k in jouets.items():
         if k > JOUET_MAX: erreurs.append(f"{c} : {k} vidéos en mise jouet ({JOUET_MAX} au plus : le rendu 3D est lent)")
         if c != "escalade": alertes.append(f"{c} : {k} jouet hors Casa Giga (permis seulement si la 3D de Casa Giga fait mieux)")
@@ -113,7 +117,7 @@ def main():
         if k > 6 and ap != "aucun": alertes.append(f"{c} : l'appel « {ap} » sur {k} fiches ; les faire tourner")
     if eleven > 1: erreurs.append(f"{eleven} fiches en voix ElevenLabs (une par jour : Julien, 05/12/2026)")
     if jeux > 2: erreurs.append(f"{jeux} jeux dans la journée (2 au plus : Julien, 02/12/2026)")
-    if not 130 <= total <= 155: alertes.append(f"{total} fiches (150 visées : 15 par compte)")
+    if total < sum(vise.values()) - 5: alertes.append(f"{total} fiches ({sum(vise.values())} visées : la cadence)")
     for a in alertes: print("alerte :", a)
     for e in erreurs: print("ERREUR :", e)
     print(f"{total} fiches, {dict(par_compte)}, {jeux} jeu(x)")
