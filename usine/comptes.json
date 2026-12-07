@@ -70,7 +70,7 @@
    "debut": 5
   },
   "carte": {
-   "objectif": "Le format qui a déjà marché ailleurs (« LE … JOUR », Hiboofoo) ; plus tard un livre ; sinon le pont CasaGiga.",
+   "objectif": "Le format qui a déjà marché (« LE … JOUR », Hiboofoo) ; si elle prend : un livre, ou pub CasaGiga.",
    "identite": {
     "nom": "Le Dernier Jour",
     "promesse": "Le dernier, le premier ou le plus beau jour d'un destin célèbre, heure par heure.",
@@ -101,7 +101,7 @@
     "mêlé"
    ],
    "jouet_max": 1,
-   "pont": "Le plus beau jour d'une bande : un anniversaire, un mariage, un EVG en CasaGiga."
+   "pont": "(si la chaîne prend, et avec Julien) Le plus beau jour d'une bande : un anniversaire, un mariage, un EVG en CasaGiga."
   }
  },
  "absurdistan": {
@@ -120,7 +120,7 @@
    "debut": 5
   },
   "carte": {
-   "objectif": "Une audience large sur l'actu insolite ; si le compte ne perce pas, le pont CasaGiga.",
+   "objectif": "Une audience large sur l'actu insolite ; si elle prend : la faire rapporter (produit, ou pub CasaGiga).",
    "identite": {
     "nom": "Absurdistan",
     "promesse": "L'info la plus folle du jour, et elle est vraie.",
@@ -153,7 +153,7 @@
     "mêlé"
    ],
    "jouet_max": 1,
-   "pont": "Les infos folles autour des fêtes, des locations, des groupes, des voisins : une bande en CasaGiga qui en parle autour de la table."
+   "pont": "(si la chaîne prend, et avec Julien) Les infos folles autour des fêtes, des locations, des groupes, des voisins : une bande en CasaGiga qui en parle autour de la table."
   }
  },
  "nocturne": {
@@ -172,7 +172,7 @@
    "debut": 5
   },
   "carte": {
-   "objectif": "Audience large ; plus tard un livre « Je savais pas » (les meilleurs faits) ; sinon le pont CasaGiga.",
+   "objectif": "Une audience large ; si elle prend : un livre « Je savais pas », ou pub CasaGiga.",
    "identite": {
     "nom": "Je savais pas",
     "promesse": "Un fait que tu ne savais pas, expliqué en une minute.",
@@ -204,7 +204,7 @@
     "mêlé"
    ],
    "jouet_max": 1,
-   "pont": "Les faits étonnants sur le sommeil, la fête, les grandes tablées, les maisons ; « en CasaGiga, on a testé »."
+   "pont": "(si la chaîne prend, et avec Julien) Les faits étonnants sur le sommeil, la fête, les grandes tablées, les maisons ; « en CasaGiga, on a testé »."
   }
  },
  "mars": {
@@ -223,7 +223,7 @@
    "debut": 5
   },
   "carte": {
-   "objectif": "Audience fidèle (les affaires vraies) ; plus tard un livre ou une série longue ; sinon le pont CasaGiga.",
+   "objectif": "Une audience fidèle (les affaires vraies) ; si elle prend : un livre, une série longue, ou pub CasaGiga.",
    "identite": {
     "nom": "Frissons",
     "promesse": "Une affaire vraie, racontée comme un film, sans gore.",
@@ -255,7 +255,7 @@
     "mêlé"
    ],
    "jouet_max": 1,
-   "pont": "Les histoires vraies qui se racontent à la veillée, quand la bande est réunie en CasaGiga."
+   "pont": "(si la chaîne prend, et avec Julien) Les histoires vraies qui se racontent à la veillée, quand la bande est réunie en CasaGiga."
   }
  },
  "le-fil": {
@@ -274,7 +274,7 @@
    "debut": 5
   },
   "carte": {
-   "objectif": "Audience américaine (la plus rentable en Creator Rewards) ; plus tard, un produit à vendre (guide argent).",
+   "objectif": "Une audience américaine ; si elle prend : la faire rapporter (un guide argent, ou pub CasaGiga).",
    "identite": {
     "nom": "The Brief",
     "promesse": "Today's story in 45 seconds, and what it means for your wallet.",
@@ -305,7 +305,7 @@
     "mêlé"
    ],
    "jouet_max": 1,
-   "pont": "Travel and group trips: why renting a whole house beats a hotel (in English)."
+   "pont": "(si la chaîne prend, et avec Julien) Travel and group trips: why renting a whole house beats a hotel (in English)."
   }
  },
  "joba": {
@@ -324,7 +324,7 @@
    "debut": 5
   },
   "carte": {
-   "objectif": "L'argent : la cible des marques (luxe, finance) ; plus tard une formation ou un livre d'argent.",
+   "objectif": "L'argent, la cible des marques ; si elle prend : une formation ou un livre d'argent.",
    "identite": {
     "nom": "Djoba",
     "promesse": "Comment les riches ont fait, ou tout perdu, en une minute.",
@@ -355,7 +355,7 @@
     "mêlé"
    ],
    "jouet_max": 1,
-   "pont": "L'argent du groupe : combien coûte un week-end à 20 à l'hôtel contre en CasaGiga."
+   "pont": "(si la chaîne prend, et avec Julien) L'argent du groupe : combien coûte un week-end à 20 à l'hôtel contre en CasaGiga."
   }
  },
  "tazilo": {
@@ -374,7 +374,7 @@
    "debut": 5
   },
   "carte": {
-   "objectif": "Audience américaine (histoire) ; sinon le pont CasaGiga en anglais.",
+   "objectif": "Une audience américaine (l'histoire) ; si elle prend : la faire rapporter.",
    "identite": {
     "nom": "Lost History",
     "promesse": "The photo, the trick or the person history forgot.",
@@ -405,7 +405,7 @@
     "mêlé"
    ],
    "jouet_max": 1,
-   "pont": "Big houses with a story (castles, old farms) you can rent with your group."
+   "pont": "(si la chaîne prend, et avec Julien) Big houses with a story (castles, old farms) you can rent with your group."
   }
  },
  "3-secondes": {
@@ -424,7 +424,7 @@
    "debut": 5
   },
   "carte": {
-   "objectif": "Le jeu : les commentaires et les partages ; puis le pont CasaGiga en jeu (devine le prix).",
+   "objectif": "La chaîne de jeux : commentaires et partages ; si elle prend : la faire rapporter (pub CasaGiga en jeu « devine le prix »).",
    "identite": {
     "nom": "3 Secondes",
     "promesse": "Tu as 3 secondes pour deviner.",
@@ -455,7 +455,7 @@
     "mêlé"
    ],
    "jouet_max": 1,
-   "pont": "Devine le prix par personne de cette maison (les vraies photos CasaGiga)."
+   "pont": "(si la chaîne prend, et avec Julien) Devine le prix par personne de cette maison (les vraies photos CasaGiga)."
   }
  },
  "snack": {
@@ -474,7 +474,7 @@
    "debut": 5
   },
   "carte": {
-   "objectif": "La culture qu'aime Julien (philo, livres) ; plus tard un livre ou une newsletter ; sinon le pont CasaGiga.",
+   "objectif": "La culture qu'aime Julien ; si elle prend : un livre ou une newsletter.",
    "identite": {
     "nom": "Le Snack du Coin",
     "promesse": "Une grande idée en une bouchée, avec un exemple de ta vie.",
@@ -505,7 +505,7 @@
     "mêlé"
    ],
    "jouet_max": 1,
-   "pont": "La philosophie de la grande tablée : l'amitié, la fête, le partage (Épicure en CasaGiga)."
+   "pont": "(si la chaîne prend, et avec Julien) La philosophie de la grande tablée : l'amitié, la fête, le partage (Épicure en CasaGiga)."
   }
  },
  "kemora": {
@@ -522,7 +522,7 @@
   "_attente": "0 tant que le TikTok kemora n'est pas relié à la place Upload-Post « kemora » (lien donné à Julien le 05/12/2026) ; passer à 15 dès que c'est relié.",
   "cadence": null,
   "carte": {
-   "objectif": "Audience américaine (histoires vraies incroyables) ; compte neuf, à 1 par jour dès qu'il est relié.",
+   "objectif": "Une audience américaine (histoires vraies) ; compte neuf, à 1 par jour dès qu'il est relié ; si elle prend : la faire rapporter.",
    "identite": {
     "nom": "Unbelievable",
     "promesse": "A true story you won't believe, told like a movie.",
@@ -551,7 +551,7 @@
     "mêlé"
    ],
    "jouet_max": 1,
-   "pont": "The group trip that turned into a story (in English)."
+   "pont": "(si la chaîne prend, et avec Julien) The group trip that turned into a story (in English)."
   }
  }
 }

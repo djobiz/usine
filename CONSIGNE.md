@@ -54,10 +54,12 @@ fond, et terminé. Tu as les clés, tu dois tout tenter, tout essayer, faire de 
   de l'identité, `slogan` = sa promesse ; jamais les décors de villa hors Casa Giga sauf en fond.
 - **Un format `libre` qui bat la moyenne du compte** entre dans les `formats` de sa carte (et une ligne au JOURNAL.md).
   Un format de la carte essayé 4 fois sans jamais passer la moitié de la moyenne en sort.
-- **Le but, compte par compte** (Julien) : soit un compte cartonne et on le garde tel quel ; soit, **chaque lundi**, un
-  compte sous 150 vues de moyenne trois semaines de suite passe à son **pont CasaGiga** (le même thème, avec CasaGiga
-  dedans : l'histoire racontée par une bande en CasaGiga, l'actu folle autour des fêtes et des locations, le jeu « devine
-  le prix ») ; ou un produit à vendre derrière (livre, formation), noté dans `objectif` quand il existe. Écrit au JOURNAL.md.
+- **Le but, compte par compte** (Julien, 07/12/2026) : une chaîne qui **prend** se garde, puis on la fait rapporter
+  (un livre, une formation, un produit, ou de la pub pour CasaGiga : son `pont`, décidé avec Julien) ; une chaîne qui
+  **reste à ~150 vues** (chaque lundi : sous 150 de moyenne trois semaines de suite) **s'arrête, ou repart sous un
+  format tout autre**, ou laisse la place à une chaîne neuve ; jamais CasaGiga plaqué sur une chaîne qui ne prend pas.
+  Écrit au JOURNAL.md. **Comprendre l'algorithme de TikTok est aussi le but** : chaque leçon (cadence, heure, rodage,
+  format qui prend) en une ligne au JOURNAL.md, que le chat du matin reporte dans `djobiz/vie` `specs/algo-tiktok.md`.
 
 ## Le calibrage de Julien (n° 1, 02/12/2026) — il prime sur tout
 
