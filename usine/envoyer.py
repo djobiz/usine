@@ -82,7 +82,12 @@ def main():
                                     f"repos/djobiz/usine/releases/assets/{assets[v.name]}"], stdout=o)
     rendues = [r for r in rendues if essai or (RACINE / r["video"]).exists()]
     faits = deja_envoyes()
-    rendues = [r for r in rendues if r["id"] not in faits][:par_jour(compte, jour, COMPTES)]
+    # une vidéo déjà programmée ce jour-là hors du lot (faite à la main dans un chat, ex. le château du 08/12) compte dans la cadence
+    j = RACINE / "journal" / "envois.jsonl"
+    hors_lot = sum(1 for l in (j.read_text().splitlines() if j.exists() else []) if l.strip()
+                   and (e := json.loads(l)).get("compte") == compte and str(e.get("creneau", "")).startswith(jour)
+                   and e.get("etat") == "programmé" and e["id"] not in fiches)
+    rendues = [r for r in rendues if r["id"] not in faits][:max(0, par_jour(compte, jour, COMPTES) - hors_lot)]
     if not rendues: print("rien à envoyer"); return
     profils = {p.get("username"): (p.get("social_accounts") or {}) for p in api(API + "/uploadposts/users").get("profiles", [])}
     sa = profils.get(compte) or {}

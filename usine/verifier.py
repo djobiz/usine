@@ -67,8 +67,8 @@ def main():
         par_compte[c] += 1
         if fi.get("quiz"): jeux += 1
         vx = str(fi.get("voix") or "")
-        if vx.startswith("elevenlabs:"):   # posée par usine/voix_eleven.py (une par jour, Casa Giga en jouet)
-            eleven += 1
+        if vx.startswith("elevenlabs:"):   # posée par usine/voix_eleven.py : Casa Giga seulement (Julien, 07/12/2026)
+            if c != "escalade": eleven += 1
             dos = d / (fi.get("eleven") or {}).get("dossier", "-")
             if not all((dos / f"v{k}.mp3").exists() and (dos / f"v{k}.json").exists() for k in range(len(fi.get("scenes") or []))):
                 erreurs.append(f"{n} : voix {vx} sans ses fichiers (relancer usine/voix_eleven.py, ou remettre une voix Edge)")
@@ -142,7 +142,7 @@ def main():
         if k > jm: erreurs.append(f"{c} : {k} vidéos en mise jouet ({jm} au plus : le rendu 3D est lent)")
     for (c, ap), k in appels.items():
         if k > 6 and ap != "aucun": alertes.append(f"{c} : l'appel « {ap} » sur {k} fiches ; les faire tourner")
-    if eleven > 1: erreurs.append(f"{eleven} fiches en voix ElevenLabs (une par jour : Julien, 05/12/2026)")
+    if eleven: erreurs.append(f"{eleven} fiche(s) hors Casa Giga en voix ElevenLabs (Casa Giga seulement : Julien, 07/12/2026)")
     if jeux > 2: erreurs.append(f"{jeux} jeux dans la journée (2 au plus : Julien, 02/12/2026)")
     if total < sum(vise.values()) - 5: alertes.append(f"{total} fiches ({sum(vise.values())} visées : la cadence)")
     for a in alertes: print("alerte :", a)

@@ -45,7 +45,7 @@ def get(url, headers=None, tries=4):
 
 # ---------------- la voix ----------------
 def pour_la_voix(t):
-    t = t.replace("*", "")
+    t = re.sub(r"\[[^\]]*\]\s*", "", t.replace("*", ""))   # les balises ElevenLabs ([excited]…) ne se disent pas en Edge
     # Le G de « géant », pas de « guerre » (Julien, 05/12/2026) : « Casa Jiga » pour la voix
     t = re.sub(r"\b[Cc]asa ?[Gg]igas?\b", "Casa Jiga", t)
     return t

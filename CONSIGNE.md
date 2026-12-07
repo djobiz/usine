@@ -19,7 +19,7 @@
    pour chaque compte** (Julien, 06/12/2026 : 5 par jour au 07/12, une de plus chaque semaine, 15 au plus ; voir « La cadence »). Écrire compte par compte, un fichier par fiche.
 5. `python3 usine/medias.py fiches/<jour>` (les images et vidéos Pexels et CasaGiga trouvées d'avance ; en arrière-plan
    si c'est long, délai 7 200 000 ms), puis
-   `python3 usine/voix_eleven.py fiches/<jour>` (la voix ElevenLabs du jour : voir « La voix ElevenLabs »), puis
+   `python3 usine/voix_eleven.py fiches/<jour>` (la voix ElevenLabs de Casa Giga : voir « La voix ElevenLabs »), puis
    `python3 usine/verifier.py fiches/<jour>` jusqu'à zéro erreur.
 6. Une ligne dans `JOURNAL.md` (ce qui a été gardé, changé, essayé, et pourquoi), puis
    `git add -A && git commit -m "Fiches du <jour>" && git push` (réessayer 4 fois si le réseau coupe). Le push lance le
@@ -156,7 +156,8 @@ couchages) et le concept expliqué par un bonhomme jouet devant les vraies image
   `jouet` (la 3D jouet mêlée aux vrais médias ; voir « La mise jouet »).
 - **levier** et **appel** : voir « Le calibrage n° 2 » ; obligatoires.
 - **voix** : `vivienne` ou `remy` (français), `andrew` ou `ava` (anglais) ; jamais une autre. Seule exception :
-  `elevenlabs:<nom>`, posée par `usine/voix_eleven.py` lui-même (jamais à la main).
+  `elevenlabs:lucas`, posée par `usine/voix_eleven.py` lui-même (jamais à la main) sur toutes les Casa Giga ; écrire
+  la fiche en `vivienne` ou `remy` (la voix de secours).
 - **Le jeu** (1 ou 2 par jour en tout, sur `3-secondes`) : ajouter
   `"quiz": {"question": "…", "choix": ["…", "…", "…"], "bonne": 1, "chrono": 5, "chrono_apres": 0}` ; la scène
   `chrono_apres` pose la question, puis 5 s de silence avec le compte à rebours, puis les scènes suivantes donnent la
@@ -173,7 +174,7 @@ vidéo Pexels ou la vraie photo de l'annonce, ou la vraie photo plein cadre avec
 Même voix Edge gratuite, même fiche, rien à coder.
 
 - **Quand** : quand le plan du jour le dit (Casa Giga : 3 au plus ; les autres comptes : 1 au plus, voir « L'identité et le
-  plan du jour ») ; la première de Casa Giga prend la voix ElevenLabs du jour. Les bons sujets : les jeux (« devine le prix
+  plan du jour »)  ; toutes les Casa Giga prennent la voix ElevenLabs (Lucas), tant que le crédit tient. Les bons sujets : les jeux (« devine le prix
   par personne », « combien de couchages », « combien de potes rentrent dedans »), le concept expliqué par le
   présentateur jouet devant de vraies images, le calcul hôtel contre Casa Giga. Toujours au moins une vraie maison
   (`ecran` ou `photo` avec `{"casagiga": n, "i": k}`). Les autres comptes : ouverts le 07/12/2026 (Julien : « où sont les petits bonshommes ? »), une par jour au plus.
@@ -222,19 +223,33 @@ Même voix Edge gratuite, même fiche, rien à coder.
 }
 ```
 
-## La voix ElevenLabs (Julien, 05/12/2026) — une vidéo jouet de Casa Giga par jour
+## La voix ElevenLabs (Julien, 07/12/2026) — toute Casa Giga, une voix survoltée
 
-- Des 2 ou 3 vidéos `jouet` de Casa Giga, **une seule par jour** prend une voix ElevenLabs, **une voix différente
-  chaque jour** : les voix du compte qui parlent français, à tour de rôle, aucune ne revient avant que toutes aient
-  servi (le tour est noté dans `usine/voix_eleven.json`). Les fiches s'écrivent en voix Edge comme d'habitude ;
-  `python3 usine/voix_eleven.py fiches/<jour>` (étape 5, avant le contrôle et le push) choisit la première fiche jouet
-  de Casa Giga, fait dire ses scènes (eleven_multilingual_v2, « Casa Jiga » pour la voix), pose les mp3 et les mots
-  horodatés dans `fiches/<jour>/voix/<fiche>/` et écrit `"voix": "elevenlabs:<nom>"` dans la fiche : le bilan compare
-  les voix. Le rendu GitHub prend ces fichiers au lieu d'Edge (s'ils manquent : voix Edge, rien ne casse).
+Julien, 07/12/2026 (le château a passé 1 000 vues, mais on n'y voyait pas assez le château) : *« passer à la vitesse
+supérieure »*, ElevenLabs pour la voix, *« un discours assez excité… il faut faire halluciner les gens : ils peuvent venir
+à plusieurs, faire la fête, s'éclater, tout faire ; il faut les appâter à fond »*. Remplace le tour des voix du 05/12.
+
+- **Toutes les fiches `escalade` du jour** passent en ElevenLabs, **une seule voix, toujours la même** (l'identité du
+  compte) : **Lucas** (« Dynamic, young, fresh », français), modèle `eleven_v3`, qui joue les émotions. Les fiches
+  s'écrivent en voix Edge (`vivienne` ou `remy`, la voix de secours) ; `python3 usine/voix_eleven.py fiches/<jour>`
+  (étape 5) pose les mp3 et les mots horodatés dans `fiches/<jour>/voix/<fiche>/` et écrit `"voix": "elevenlabs:lucas"`.
+  Le rendu GitHub prend ces fichiers (s'ils manquent : voix Edge, rien ne casse).
+- **Le ton Casa Giga** : survolté, tutoiement, des phrases qui claquent et finissent souvent par « ! », comme un pote qui
+  n'en revient pas (« Attends, attends ! », « Regarde-moi ça ! », « Tu ramènes toute la bande ! ») ; on fait rêver : à
+  plusieurs, la fête, la musique à fond, s'éclater, tout faire. Toujours des vraies phrases, jamais de mensonge sur la
+  maison (ses chiffres viennent de l'annonce). Les balises `eleven_v3` sont permises dans le texte : `[excited]` en tête
+  de la 1ʳᵉ scène (le script l'ajoute s'il n'y en a pas), `[laughs]` ou `[whispers]` une fois au plus ailleurs ; elles
+  se disent, ne s'affichent pas, et la voix Edge les retire.
+- **La maison d'abord, en grand** : **une scène = une photo, 8 à 10 scènes, et au moins 7 vraies photos de la maison sur
+  10** (toutes celles de l'annonce, la plus folle en tête : vue aérienne, piscine, façade) ; 2 vidéos libres au plus,
+  pour la fête. Une maison avec moins de 6 photos ne fait pas une annonce. Chaque scène dit ce que montre sa photo
+  (« Regarde-moi ces cheminées ! » sur la cheminée). Modèle : `fiches/essai/escalade-chateau-v2.json` (le château de
+  la Sarthe, 07/12/2026).
 - La clé (`ELEVEN_LABS_API_KEY`) n'existe que dans l'environnement de la tâche de nuit : jamais dans le dépôt, jamais
   dans les secrets GitHub, jamais dans une fiche.
 - **Le crédit** : le script lit d'abord l'abonnement ; s'il reste moins de 1 500 caractères (ou moins que le texte), il
-  ne fait rien (la vidéo garde sa voix Edge) et écrit au `JOURNAL.md` « Crédit ElevenLabs épuisé… Julien : recharger ».
+  ne fait rien pour les fiches qui ne rentrent plus (elles gardent leur voix Edge) et écrit au `JOURNAL.md`
+  « Crédit ElevenLabs épuisé… Julien : recharger ».
   Le dire aussi à Julien dans le compte rendu de la nuit. Jamais rien qui débite une carte (pas de dépassement, pas
   d'achat, pas de changement d'offre).
 
