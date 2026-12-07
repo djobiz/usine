@@ -12,7 +12,12 @@ Alertes : total loin de 150, une vidéo hors 20-90 s estimés, deux fiches d'un 
 Le calibrage (Julien, 05/12/2026) : chaque fiche dit sa `voix`, son `format`, son `angle`, sa `mise`, son `levier` (ce qui
 accroche) et son `appel` (UN seul appel à l'action par vidéo, parmi APPELS) ; sinon erreur. Un même appel sur plus de
 6 fiches d'un compte, ou deux appels dans la même vidéo : alerte (on les fait tourner et on mesure).
-La mise `jouet` (3D) : 3 par compte et par jour au plus, des `plan` connus, un vrai média pour `ecran` et `photo`.
+La mise `jouet` (3D) : `jouet_max` de la carte du compte (3 pour Casa Giga, 1 ailleurs), des `plan` connus, un vrai média
+pour `ecran` et `photo`.
+Le plan du jour (Julien, 07/12/2026 : identité, angle, levier, et tout essayer) : `plans/<jour>.json` (usine/algo.py) ;
+chaque fiche suit son créneau (même `mode`, `format`, `levier`, `mise`, `medias`, `appel` ; en `libre`, un format neuf
+qui n'est ni « libre » ni déjà dans la carte), ses médias sont bien de la famille dite, et elle finit par le `rituel`
+de l'identité du compte (comptes.json, `carte`).
 """
 import json, re, sys
 from collections import Counter
@@ -22,6 +27,7 @@ RACINE = Path(__file__).resolve().parent.parent
 COMPTES = json.loads((RACINE / "usine" / "comptes.json").read_text())
 sys.path.insert(0, str(RACINE / "usine"))
 from cadence import par_jour
+from algo import medias_de
 VOIX = {"vivienne", "remy", "andrew", "ava"}
 MEDIAS = {"video", "photo", "wiki", "casagiga", "url", "repli"}
 MISES = {"plein", "cadre", "journal", "jouet"}
@@ -45,6 +51,10 @@ def main():
     faits = {json.loads(l)["id"] for l in j.read_text().splitlines() if l.strip()} if j.exists() else set()
     ids, par_compte, jeux, total = set(), Counter(), 0, 0
     jouets, appels, eleven = Counter(), Counter(), 0
+    jour = d.name if d.name[:2] == "20" else None
+    pf = RACINE / "plans" / f"{jour}.json"
+    plan = json.loads(pf.read_text()) if jour and pf.exists() else None
+    if plan is None: alertes.append(f"pas de plan pour {jour} : lancer python3 usine/algo.py {jour} avant d'écrire les fiches")
     for f in sorted(d.glob("*.json")):
         try: fi = json.loads(f.read_text())
         except Exception as e: erreurs.append(f"{f.name} : JSON illisible ({e})"); continue
@@ -84,6 +94,24 @@ def main():
                     erreurs.append(f"{n} scène {k + 1} : chrono = un nombre de secondes (1 à 10)")
                 if s.get("comparer") is not None and not (isinstance(s["comparer"], list) and len(s["comparer"]) == 4):
                     erreurs.append(f"{n} scène {k + 1} : comparer = [titre, prix, titre, prix]")
+        carte = COMPTES[c].get("carte") or {}
+        if plan is not None:
+            cr = next((x for x in plan.get(c, []) if n.endswith("-" + x["n"])), None)
+            if not cr: erreurs.append(f"{n} : aucun créneau dans le plan du jour")
+            else:
+                for k in ("mode", "levier", "mise", "medias", "appel") + (("format",) if cr["mode"] != "libre" else ()):
+                    if fi.get(k) != cr[k]: erreurs.append(f"{n} : {k} « {fi.get(k)} » au lieu de « {cr[k]} » (le plan du jour)")
+                if cr["mode"] == "libre" and (fi.get("format") in (None, "libre") or fi.get("format") in (carte.get("formats") or [])):
+                    erreurs.append(f"{n} : créneau libre = un format neuf, nommé dans `format` (ni « libre » ni déjà dans la carte)")
+                if mise != "jouet" and cr["medias"] != medias_de(fi):
+                    erreurs.append(f"{n} : médias « {medias_de(fi)} » au lieu de « {cr['medias']} » (60 % des scènes au moins)")
+        rit = ((carte.get("identite") or {}).get("rituel") or "").lower()
+        if rit:
+            mots = re.findall(r"[\wÀ-ÿ'’]+", rit)
+            debut = " ".join(mots[:max(2, len(mots) - 1)])
+            fin = " ".join(s.get("texte", "") for s in (fi.get("scenes") or [])[-2:]).lower().replace("’", "'")
+            if debut.replace("’", "'") not in " ".join(re.findall(r"[\wÀ-ÿ'’]+", fin)):
+                erreurs.append(f"{n} : l'identité du compte : finir par son rituel « {carte['identite']['rituel']} »")
         leg = fi.get("legende", "")
         if len(leg) < 20: erreurs.append(f"{n} : légende vide")
         if re.search(r"https?://|www\.|@\w", leg): erreurs.append(f"{n} : ni lien ni @ dans la légende")
@@ -106,13 +134,12 @@ def main():
             q = fi["quiz"]
             if not (q.get("question") and 2 <= len(q.get("choix", [])) <= 4 and 0 <= int(q.get("bonne", -1)) < len(q["choix"])):
                 erreurs.append(f"{n} : jeu mal formé")
-    jour = Path(sys.argv[1]).name if len(sys.argv) > 1 and Path(sys.argv[1]).name[:2] == "20" else None
     vise = {c: par_jour(c, jour, COMPTES) for c in COMPTES if not c.startswith("_")}
     for c, k in par_compte.items():   # la cadence (Julien, 06/12/2026 : à 15 d'un coup, seule la 1re vidéo prenait)
         if k > vise.get(c, 0): erreurs.append(f"{c} : {k} vidéos ({vise.get(c, 0)} au plus ce jour : la cadence, usine/cadence.py)")
     for c, k in jouets.items():
-        if k > JOUET_MAX: erreurs.append(f"{c} : {k} vidéos en mise jouet ({JOUET_MAX} au plus : le rendu 3D est lent)")
-        if c != "escalade": alertes.append(f"{c} : {k} jouet hors Casa Giga (permis seulement si la 3D de Casa Giga fait mieux)")
+        jm = int((COMPTES[c].get("carte") or {}).get("jouet_max", 1 if c != "escalade" else JOUET_MAX))
+        if k > jm: erreurs.append(f"{c} : {k} vidéos en mise jouet ({jm} au plus : le rendu 3D est lent)")
     for (c, ap), k in appels.items():
         if k > 6 and ap != "aucun": alertes.append(f"{c} : l'appel « {ap} » sur {k} fiches ; les faire tourner")
     if eleven > 1: erreurs.append(f"{eleven} fiches en voix ElevenLabs (une par jour : Julien, 05/12/2026)")

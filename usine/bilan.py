@@ -6,12 +6,13 @@
 Relie chaque envoi du journal (journal/envois.jsonl, 5 derniers jours) à sa vidéo publiée (historique Upload-Post :
 même place, même début de légende), puis lit ses vues. Le .md est ce que Claude lit la nuit : le moins de mots possible.
 """
-import json, os, subprocess
+import json, os, subprocess, sys
 from collections import defaultdict
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 RACINE = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(RACINE / "usine"))
 API = "https://api.upload-post.com/api"
 
 
@@ -22,7 +23,14 @@ def get(path):
     except Exception: return {}
 
 
-CALIBRAGE = ("mise", "voix", "format", "levier", "appel")   # Julien, 05/12/2026 : voir ce qui marche, compte par compte
+CALIBRAGE = ("mode", "mise", "medias", "voix", "format", "levier", "appel", "heure")   # Julien, 05 et 07/12/2026 : voir ce qui marche, compte par compte
+
+
+def tranche(creneau):
+    """L'heure du public, par tranche (07/12/2026 : le 06/12, seules les vidéos de 22 h avaient pris)."""
+    try: h = datetime.fromisoformat(creneau).hour
+    except Exception: return None
+    return "matin" if h < 11 else "midi" if h < 14 else "après-midi" if h < 18 else "soir" if h < 21 else "fin de soirée"
 
 
 def fiche(eid):
@@ -58,6 +66,10 @@ def main():
     lignes, maintenant = [], datetime.now(timezone.utc)
     for e in envois:   # les champs du calibrage viennent de la fiche (les vieux envois ne les ont pas tous)
         fi = fiche(e["id"])
+        if fi and not fi.get("medias"):
+            from algo import medias_de
+            fi["medias"] = medias_de(fi)
+        e["heure"] = tranche(e.get("creneau"))
         for k in CALIBRAGE:
             if not e.get(k) and fi.get(k): e[k] = fi[k]
     for e in envois:

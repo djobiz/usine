@@ -1,5 +1,5 @@
 {
- "_note": "place Upload-Post → compte TikTok, thème, langue, voix, fuseau du public, couleur, cadence. Julien, 06/12/2026 : à 15 par jour seule la 1re vidéo prenait ; on part de 5 par jour (comptes rodés, 07/12/2026) ou de 1 (compte neuf), +1 par semaine jusqu'à 15 : usine/cadence.py. Claude ajuste les thèmes chaque nuit.",
+ "_note": "place Upload-Post → compte TikTok, thème, langue, voix, fuseau du public, couleur, cadence. Julien, 06/12/2026 : à 15 par jour seule la 1re vidéo prenait ; on part de 5 par jour (comptes rodés, 07/12/2026) ou de 1 (compte neuf), +1 par semaine jusqu'à 15 : usine/cadence.py. Claude ajuste les thèmes chaque nuit. Depuis le 07/12/2026 (Julien) : chaque compte a sa `carte` : objectif, identité (promesse, ouverture, rituel, étiquette, ton), formats et leviers à tester, médias permis, pont CasaGiga ; usine/algo.py en tire le plan du jour.",
  "escalade": {
   "tiktok": "@lescalade2",
   "theme": "CasaGiga : les grandes maisons à louer en groupe, le concept, les fêtes, les groupes, le prix par personne contre l'hôtel ; grossier et choc de temps en temps",
@@ -14,6 +14,44 @@
   "cadence": {
    "depuis": "2026-12-07",
    "debut": 5
+  },
+  "carte": {
+   "objectif": "Les réservations CasaGiga : c'est le compte qui vend. Chaque vidéo fait comprendre le concept et donne envie d'en louer une.",
+   "identite": {
+    "nom": "Casa Giga",
+    "promesse": "La maison entière, pour toute la bande, au prix par personne.",
+    "ouverture": "La première seconde montre la maison la plus folle ou le prix par personne en chiffre géant.",
+    "rituel": "Toute la maison, pour toute la bande.",
+    "etiquette": "Casa Giga",
+    "ton": "Un pote qui a trouvé le bon plan : direct, jeune, parfois grossier, jamais vendeur."
+   },
+   "formats": [
+    "annonce CasaGiga",
+    "jeu devine le prix",
+    "calcul hôtel contre CasaGiga",
+    "soirée racontée",
+    "les types de potes",
+    "classement des maisons",
+    "grossier EVG",
+    "c'est quoi une CasaGiga"
+   ],
+   "leviers": [
+    "prix choc",
+    "devine le prix (compte à rebours)",
+    "chiffre géant couchages",
+    "comparaison hôtel",
+    "récit vécu",
+    "humour potes",
+    "classement",
+    "le plus fou en tête"
+   ],
+   "medias": [
+    "photos",
+    "mêlé",
+    "vidéos"
+   ],
+   "jouet_max": 3,
+   "pont": "C'est CasaGiga."
   }
  },
  "heritier": {
@@ -30,6 +68,40 @@
   "cadence": {
    "depuis": "2026-12-07",
    "debut": 5
+  },
+  "carte": {
+   "objectif": "Le format qui a déjà marché ailleurs (« LE … JOUR », Hiboofoo) ; plus tard un livre ; sinon le pont CasaGiga.",
+   "identite": {
+    "nom": "Le Dernier Jour",
+    "promesse": "Le dernier, le premier ou le plus beau jour d'un destin célèbre, heure par heure.",
+    "ouverture": "L'heure et la date (« Le 1er décembre 1955, 18 heures… »), la personne, le geste.",
+    "rituel": "C'était son dernier jour.",
+    "etiquette": "Le dernier jour",
+    "ton": "Intime, au présent, comme si on y était ; le rituel s'adapte (« C'était son premier jour. »)."
+   },
+   "formats": [
+    "dernier jour",
+    "dernière nuit",
+    "premier jour",
+    "le plus beau jour",
+    "jour de gloire",
+    "la dernière photo"
+   ],
+   "leviers": [
+    "cold open heure",
+    "cold open geste choc",
+    "célébrité",
+    "destin brisé",
+    "argent et destin"
+   ],
+   "medias": [
+    "archives",
+    "photos",
+    "vidéos",
+    "mêlé"
+   ],
+   "jouet_max": 1,
+   "pont": "Le plus beau jour d'une bande : un anniversaire, un mariage, un EVG en CasaGiga."
   }
  },
  "absurdistan": {
@@ -46,6 +118,42 @@
   "cadence": {
    "depuis": "2026-12-07",
    "debut": 5
+  },
+  "carte": {
+   "objectif": "Une audience large sur l'actu insolite ; si le compte ne perce pas, le pont CasaGiga.",
+   "identite": {
+    "nom": "Absurdistan",
+    "promesse": "L'info la plus folle du jour, et elle est vraie.",
+    "ouverture": "« Bienvenue en Absurdistan » puis, dans la même phrase, le fait le plus fou (qui, où, quoi).",
+    "rituel": "En Absurdistan, tout est vrai.",
+    "etiquette": "C'est vrai",
+    "ton": "Un ami incrédule qui n'en revient pas, ironique, jamais méchant ni partisan. Jamais une info banale (météo, chiffres officiels) : si rien n'est fou, l'info d'il y a un an ou dix ans."
+   },
+   "formats": [
+    "l'info la plus folle du jour",
+    "la loi absurde",
+    "vrai ou faux",
+    "pendant ce temps (3 infos folles)",
+    "le chiffre qui ne veut rien dire",
+    "vous vous souvenez de",
+    "l'actu racontée à un enfant"
+   ],
+   "leviers": [
+    "cold open incroyable",
+    "vrai ou faux",
+    "chiffre absurde",
+    "comparaison avec la vie de tous les jours",
+    "rappel nostalgique",
+    "indignation drôle"
+   ],
+   "medias": [
+    "vidéos",
+    "photos",
+    "archives",
+    "mêlé"
+   ],
+   "jouet_max": 1,
+   "pont": "Les infos folles autour des fêtes, des locations, des groupes, des voisins : une bande en CasaGiga qui en parle autour de la table."
   }
  },
  "nocturne": {
@@ -62,6 +170,41 @@
   "cadence": {
    "depuis": "2026-12-07",
    "debut": 5
+  },
+  "carte": {
+   "objectif": "Audience large ; plus tard un livre « Je savais pas » (les meilleurs faits) ; sinon le pont CasaGiga.",
+   "identite": {
+    "nom": "Je savais pas",
+    "promesse": "Un fait que tu ne savais pas, expliqué en une minute.",
+    "ouverture": "Le fait le plus étonnant en une phrase, avec une image qui le montre.",
+    "rituel": "Maintenant, tu sais.",
+    "etiquette": "Je savais pas",
+    "ton": "Curieux, émerveillé, simple ; le pourquoi expliqué avec un exemple du quotidien (rituel validé par Julien le 01/11/2026)."
+   },
+   "formats": [
+    "fait étonnant",
+    "le corps humain",
+    "l'animal incroyable",
+    "l'espace",
+    "l'invention par accident",
+    "le mythe démonté",
+    "pourquoi… ?"
+   ],
+   "leviers": [
+    "question qu'on s'est tous posée",
+    "fait choc",
+    "mythe démonté",
+    "comparaison visuelle",
+    "pourquoi d'enfant"
+   ],
+   "medias": [
+    "vidéos",
+    "photos",
+    "archives",
+    "mêlé"
+   ],
+   "jouet_max": 1,
+   "pont": "Les faits étonnants sur le sommeil, la fête, les grandes tablées, les maisons ; « en CasaGiga, on a testé »."
   }
  },
  "mars": {
@@ -78,6 +221,41 @@
   "cadence": {
    "depuis": "2026-12-07",
    "debut": 5
+  },
+  "carte": {
+   "objectif": "Audience fidèle (les affaires vraies) ; plus tard un livre ou une série longue ; sinon le pont CasaGiga.",
+   "identite": {
+    "nom": "Frissons",
+    "promesse": "Une affaire vraie, racontée comme un film, sans gore.",
+    "ouverture": "Le moment le plus fort de l'affaire, avec la date et le lieu.",
+    "rituel": "Et ça, c'est une histoire vraie.",
+    "etiquette": "Affaire vraie",
+    "ton": "Un conteur grave et posé, le soir ; les affaires connues d'abord (c'est ce qui marche)."
+   },
+   "formats": [
+    "affaire racontée",
+    "le détail qui a tout fait basculer",
+    "l'arnaque du siècle",
+    "mystère jamais résolu",
+    "le casse",
+    "enquête en pistes",
+    "le procès"
+   ],
+   "leviers": [
+    "cold open chiffre choc",
+    "cold open mystère",
+    "affaire célèbre",
+    "le détail",
+    "question au public"
+   ],
+   "medias": [
+    "archives",
+    "photos",
+    "vidéos",
+    "mêlé"
+   ],
+   "jouet_max": 1,
+   "pont": "Les histoires vraies qui se racontent à la veillée, quand la bande est réunie en CasaGiga."
   }
  },
  "le-fil": {
@@ -94,6 +272,40 @@
   "cadence": {
    "depuis": "2026-12-07",
    "debut": 5
+  },
+  "carte": {
+   "objectif": "Audience américaine (la plus rentable en Creator Rewards) ; plus tard, un produit à vendre (guide argent).",
+   "identite": {
+    "nom": "The Brief",
+    "promesse": "Today's story in 45 seconds, and what it means for your wallet.",
+    "ouverture": "The single number or fact of the day, then why it matters to you.",
+    "rituel": "That's the brief.",
+    "etiquette": "The Brief",
+    "ton": "A smart friend explaining the news over coffee; neutral, never partisan."
+   },
+   "formats": [
+    "money explainer",
+    "the number of the day",
+    "what it means for you",
+    "the story behind the headline",
+    "then vs now",
+    "US news explained"
+   ],
+   "leviers": [
+    "cold open number",
+    "your wallet",
+    "then vs now",
+    "myth vs fact",
+    "countdown 3 things"
+   ],
+   "medias": [
+    "vidéos",
+    "photos",
+    "archives",
+    "mêlé"
+   ],
+   "jouet_max": 1,
+   "pont": "Travel and group trips: why renting a whole house beats a hotel (in English)."
   }
  },
  "joba": {
@@ -110,6 +322,40 @@
   "cadence": {
    "depuis": "2026-12-07",
    "debut": 5
+  },
+  "carte": {
+   "objectif": "L'argent : la cible des marques (luxe, finance) ; plus tard une formation ou un livre d'argent.",
+   "identite": {
+    "nom": "Djoba",
+    "promesse": "Comment les riches ont fait, ou tout perdu, en une minute.",
+    "ouverture": "Le chiffre géant (la fortune, la perte) et la personne.",
+    "rituel": "L'argent, ça se raconte.",
+    "etiquette": "L'argent",
+    "ton": "Un initié qui raconte les coulisses, admiratif mais lucide ; jamais un conseil d'investissement."
+   },
+   "formats": [
+    "grand destin d'argent",
+    "la faillite racontée",
+    "le chiffre choc",
+    "le luxe expliqué",
+    "l'histoire du bitcoin",
+    "combien ça coûte vraiment"
+   ],
+   "leviers": [
+    "chiffre géant",
+    "ascension et chute",
+    "le secret",
+    "comparaison avec ton salaire",
+    "prix Nobel ou célébrité"
+   ],
+   "medias": [
+    "vidéos",
+    "photos",
+    "archives",
+    "mêlé"
+   ],
+   "jouet_max": 1,
+   "pont": "L'argent du groupe : combien coûte un week-end à 20 à l'hôtel contre en CasaGiga."
   }
  },
  "tazilo": {
@@ -126,6 +372,40 @@
   "cadence": {
    "depuis": "2026-12-07",
    "debut": 5
+  },
+  "carte": {
+   "objectif": "Audience américaine (histoire) ; sinon le pont CasaGiga en anglais.",
+   "identite": {
+    "nom": "Lost History",
+    "promesse": "The photo, the trick or the person history forgot.",
+    "ouverture": "A real archive photo and the one sentence that makes you look twice.",
+    "rituel": "History is stranger than fiction.",
+    "etiquette": "Lost History",
+    "ton": "A storyteller in a museum at night; concrete, dates and names."
+   },
+   "formats": [
+    "photo story",
+    "wartime trick",
+    "hoax story",
+    "disaster story",
+    "discovery story",
+    "the forgotten person"
+   ],
+   "leviers": [
+    "cold open archive photo",
+    "cold open spy",
+    "cold open disaster",
+    "the twist",
+    "question to the viewer"
+   ],
+   "medias": [
+    "archives",
+    "photos",
+    "vidéos",
+    "mêlé"
+   ],
+   "jouet_max": 1,
+   "pont": "Big houses with a story (castles, old farms) you can rent with your group."
   }
  },
  "3-secondes": {
@@ -142,6 +422,40 @@
   "cadence": {
    "depuis": "2026-12-07",
    "debut": 5
+  },
+  "carte": {
+   "objectif": "Le jeu : les commentaires et les partages ; puis le pont CasaGiga en jeu (devine le prix).",
+   "identite": {
+    "nom": "3 Secondes",
+    "promesse": "Tu as 3 secondes pour deviner.",
+    "ouverture": "La question tout de suite, puis le compte à rebours de 3 secondes avant la réponse.",
+    "rituel": "T'avais trouvé en 3 secondes ?",
+    "etiquette": "3 secondes",
+    "ton": "Un animateur de jeu, rapide, joueur ; le record expliqué en le comparant à un objet du quotidien."
+   },
+   "formats": [
+    "record",
+    "jeu interactif",
+    "plus grand ou plus petit",
+    "premier de l'histoire",
+    "classement",
+    "devine le chiffre"
+   ],
+   "leviers": [
+    "compte à rebours",
+    "comparaison visuelle",
+    "record contre-intuitif",
+    "duel A ou B",
+    "chiffre géant"
+   ],
+   "medias": [
+    "vidéos",
+    "photos",
+    "archives",
+    "mêlé"
+   ],
+   "jouet_max": 1,
+   "pont": "Devine le prix par personne de cette maison (les vraies photos CasaGiga)."
   }
  },
  "snack": {
@@ -158,6 +472,40 @@
   "cadence": {
    "depuis": "2026-12-07",
    "debut": 5
+  },
+  "carte": {
+   "objectif": "La culture qu'aime Julien (philo, livres) ; plus tard un livre ou une newsletter ; sinon le pont CasaGiga.",
+   "identite": {
+    "nom": "Le Snack du Coin",
+    "promesse": "Une grande idée en une bouchée, avec un exemple de ta vie.",
+    "ouverture": "« Aujourd'hui au menu : » puis l'idée ou la phrase du livre.",
+    "rituel": "Bon appétit.",
+    "etiquette": "Au menu",
+    "ton": "Un ami cultivé, simple, jamais prof ; l'exemple de la vie de tous les jours avant le nom savant."
+   },
+   "formats": [
+    "idée de philo",
+    "livre en une bouchée",
+    "citation expliquée",
+    "le philosophe face à aujourd'hui",
+    "mot expliqué",
+    "dicton vrai ou faux"
+   ],
+   "leviers": [
+    "question perso",
+    "première phrase du livre",
+    "idée choc",
+    "exemple du quotidien",
+    "vrai ou faux"
+   ],
+   "medias": [
+    "vidéos",
+    "photos",
+    "archives",
+    "mêlé"
+   ],
+   "jouet_max": 1,
+   "pont": "La philosophie de la grande tablée : l'amitié, la fête, le partage (Épicure en CasaGiga)."
   }
  },
  "kemora": {
@@ -172,6 +520,38 @@
   "couleur": "#C77DFF",
   "fond": "#160A22",
   "_attente": "0 tant que le TikTok kemora n'est pas relié à la place Upload-Post « kemora » (lien donné à Julien le 05/12/2026) ; passer à 15 dès que c'est relié.",
-  "cadence": null
+  "cadence": null,
+  "carte": {
+   "objectif": "Audience américaine (histoires vraies incroyables) ; compte neuf, à 1 par jour dès qu'il est relié.",
+   "identite": {
+    "nom": "Unbelievable",
+    "promesse": "A true story you won't believe, told like a movie.",
+    "ouverture": "The craziest moment, the date and the place.",
+    "rituel": "And yes, it's a true story.",
+    "etiquette": "True story",
+    "ton": "A movie trailer voice, warm, context first."
+   },
+   "formats": [
+    "survival story",
+    "crazy luck",
+    "love story",
+    "revenge story",
+    "the impossible coincidence"
+   ],
+   "leviers": [
+    "cold open moment",
+    "the twist",
+    "question to the viewer",
+    "then vs now"
+   ],
+   "medias": [
+    "archives",
+    "photos",
+    "vidéos",
+    "mêlé"
+   ],
+   "jouet_max": 1,
+   "pont": "The group trip that turned into a story (in English)."
+  }
  }
 }

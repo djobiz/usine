@@ -12,8 +12,10 @@
    Si `fiches/<jour>/` a déjà le total de `python3 usine/cadence.py <jour>` : **ne rien faire**, c'est fini.
 3. `python3 usine/bilan.py > /dev/null; python3 usine/contexte.py 8` : le bilan des vues (relevé à l'instant), les sujets
    déjà faits, l'actu du jour, 8 annonces CasaGiga.
-4. Lire `usine/comptes.json` (thème, langue, nombre par jour de chaque compte) et le bilan : **ajuster** (voir « Garder ce
-   qui marche »), puis écrire les fiches dans `fiches/<jour>/<compte>-<NN>.json` : **le nombre de `python3 usine/cadence.py <jour>`
+4. `python3 usine/algo.py <jour>` : **le plan du jour** (`plans/<jour>.json`), créneau par créneau : le mode (exploite,
+   explore, libre), le format, le levier, la mise, les médias, l'appel. **On l'écrit tel quel** (voir « L'identité et le
+   plan du jour ») ; `verifier.py` bloque une fiche qui s'en écarte.
+   Lire `usine/comptes.json` (la `carte` de chaque compte : objectif, identité, formats, leviers) et le bilan, puis écrire les fiches dans `fiches/<jour>/<compte>-<NN>.json` : **le nombre de `python3 usine/cadence.py <jour>`
    pour chaque compte** (Julien, 06/12/2026 : 5 par jour au 07/12, une de plus chaque semaine, 15 au plus ; voir « La cadence »). Écrire compte par compte, un fichier par fiche.
 5. `python3 usine/medias.py fiches/<jour>` (les images et vidéos Pexels et CasaGiga trouvées d'avance ; en arrière-plan
    si c'est long, délai 7 200 000 ms), puis
@@ -27,6 +29,35 @@
    (`BILAN : n/total`) ; s'il s'est arrêté sur « pas revenu », le relancer une fois (il ne renvoie jamais deux fois
    la même vidéo) ; si tout n'est pas parti, regarder les lignes `échec` et les noter au `JOURNAL.md` (un abonnement
    Upload-Post échu se dit en une ligne, sans rien créer d'autre). Puis terminer.
+
+## L'identité et le plan du jour (Julien, 07/12/2026) — avant tout le reste
+
+Julien, après une vidéo d'Absurdistan prise au hasard (un bulletin météo lu sur une image) : *« c'est un peu nul ; où
+sont les leviers, où est l'angle, où est l'identité ? Toutes les vidéos, c'est les mêmes : une news avec une image en
+fond, et terminé. Tu as les clés, tu dois tout tenter, tout essayer, faire de l'A/B testing. »*
+
+- **Chaque compte a sa `carte`** dans `usine/comptes.json` : son **objectif** (ce qu'il sert : vendre CasaGiga, une
+  audience, plus tard un livre ou une formation), son **identité** (la promesse, l'ouverture, le **rituel** de fin, l'étiquette, le
+  ton), les **formats** (les angles) et les **leviers** à essayer, les **médias** permis, et son **pont CasaGiga**.
+  **Chaque vidéo se reconnaît** : elle tient la promesse, s'ouvre comme dit l'`ouverture`, porte l'`etiquette` de la
+  carte, et finit par le **rituel** (dernière ou avant-dernière scène, avant l'appel ou juste après ; `verifier.py`
+  bloque sinon). Une info banale qui ne tient pas la promesse (une météo sur Absurdistan) ne s'écrit pas.
+- **Le plan du jour vient de `usine/algo.py`** (notre algorithme, comme celui de TikTok ou « En vrac » de Themascan) :
+  ~60 % des créneaux **exploitent** ce qui a fait des vues (tirage pondéré par les vues, jamais figé), ~40 %
+  **explorent** (un format et un réglage jamais ou peu essayés), et **un créneau `libre` par compte** dès 4 vidéos : un
+  format neuf, inventé dans l'identité du compte, nommé dans `format`. La fiche reprend du plan `mode`, `format`,
+  `levier`, `mise`, `medias` et `appel` à l'identique.
+- **Les médias** (`medias`) : `vidéos` (au moins 60 % des scènes en vidéo Pexels), `photos` (Pexels ou CasaGiga),
+  `archives` (Wikimedia), `mêlé` (rien ne domine) ; une vidéo qui bouge vaut mieux qu'une image fixe, mais on mesure.
+  **La mise `jouet`** (les petits bonshommes) est ouverte à tous les comptes, **une par jour au plus** hors Casa Giga
+  (`jouet_max`) : le présentateur jouet devant l'écran géant (`ecran`, `photo`, `bande`, `fete`, `fin`), `marque` = le nom
+  de l'identité, `slogan` = sa promesse ; jamais les décors de villa hors Casa Giga sauf en fond.
+- **Un format `libre` qui bat la moyenne du compte** entre dans les `formats` de sa carte (et une ligne au JOURNAL.md).
+  Un format de la carte essayé 4 fois sans jamais passer la moitié de la moyenne en sort.
+- **Le but, compte par compte** (Julien) : soit un compte cartonne et on le garde tel quel ; soit, **chaque lundi**, un
+  compte sous 150 vues de moyenne trois semaines de suite passe à son **pont CasaGiga** (le même thème, avec CasaGiga
+  dedans : l'histoire racontée par une bande en CasaGiga, l'actu folle autour des fêtes et des locations, le jeu « devine
+  le prix ») ; ou un produit à vendre derrière (livre, formation), noté dans `objectif` quand il existe. Écrit au JOURNAL.md.
 
 ## Le calibrage de Julien (n° 1, 02/12/2026) — il prime sur tout
 
@@ -61,9 +92,8 @@ dans Grok). **kemora** (anglais, histoires vraies incroyables) : `par_jour` à 0
 fête, une famille, un groupe ; le prix par personne contre l'hôtel ; les vraies photos de l'annonce avec
 `{"casagiga": n°, "i": k}`), grossier et choc de temps en temps ; jamais la CasaGiga n° 1, jamais d'adresse.
 **Casa Giga, le cahier des angles (Julien, 05/12/2026 : le compte porte désormais le nom « Casa Giga » ; ce qui plaît, ce
-sont les vraies photos des maisons ; il veut du choc, de l'inventif, jamais la même vidéo)**. Ses vidéos du jour (5 au
-07/12/2026, puis la cadence) : **2 « annonce »** (le format qui marche : une vraie maison, ses photos, le prix par personne ; le
-plus fou en tête : piscine, château, 30 couchages) ; **2 en 3D `jouet`** (voir plus bas) et **le reste explore, un angle différent chaque jour**,
+sont les vraies photos des maisons ; il veut du choc, de l'inventif, jamais la même vidéo)**. Ses vidéos du jour suivent le plan (`usine/algo.py`, depuis le 07/12/2026) : l'**annonce** (le format qui marche : une vraie maison, ses photos, le prix par personne ; le
+plus fou en tête : piscine, château, 30 couchages) sort le plus souvent tant qu'elle gagne, mais **une vidéo différente a toujours sa chance** (Julien, 07/12/2026) ; les angles de sa carte,
 parmi : la **soirée racontée** (« On était seize, il était trois heures du matin… », un récit vécu à la première
 personne, des vidéos Pexels de gens qui font la fête, dansent, trinquent, puis la vraie maison en preuve) ; les **types
 de potes en Casa Giga** (celui qui dort jamais, celle qui fait les comptes, le relou de la playlist) ; le **calcul qui
@@ -78,8 +108,8 @@ jacuzzi, piscine, barbecue, grande tablée, billard, soirée dansante (vidéos l
 « table tennis friends », « hot tub friends », « backyard football friends », « pool party », « barbecue friends »),
 mêlées aux vraies photos de l'annonce. On ne lâche pas ce compte : c'est celui qui marche. Le nom s'écrit
 « CasaGiga » dans le texte (la voix dit « Casa Jiga », le G de géant). Chaque nuit, noter au JOURNAL.md quel angle a fait
-le plus de vues sur Casa Giga, et en refaire le lendemain. **La 3D jouet (Julien, 05/12/2026)** : 2 des fiches
-de Casa Giga chaque jour en mise `jouet` (voir « La mise jouet ») : les jeux (devine le prix par personne, combien de
+le plus de vues sur Casa Giga, et en refaire le lendemain. **La 3D jouet (Julien, 05/12/2026)** : quand le plan donne la mise `jouet` (3 au plus par jour)
+(voir « La mise jouet ») : les jeux (devine le prix par personne, combien de
 couchages) et le concept expliqué par un bonhomme jouet devant les vraies images ; les autres comme avant.
 `le-fil` et `tazilo` parlent **anglais** (public américain, voix `andrew` ou `ava`).
 
@@ -140,12 +170,11 @@ sous-titres mot à mot ; **mêlée aux vrais médias** : un bonhomme présentate
 vidéo Pexels ou la vraie photo de l'annonce, ou la vraie photo plein cadre avec un bonhomme qui surgit dans le coin.
 Même voix Edge gratuite, même fiche, rien à coder.
 
-- **Quand** : Casa Giga (`escalade`) écrit **2 de ses fiches par jour** en `jouet`, l'une en ElevenLabs, l'autre en voix gratuite (jamais plus de 3 : le
-  rendu 3D est lent, `verifier.py` bloque au-delà) ; le reste est inchangé. Les bons sujets : les jeux (« devine le prix
+- **Quand** : quand le plan du jour le dit (Casa Giga : 3 au plus ; les autres comptes : 1 au plus, voir « L'identité et le
+  plan du jour ») ; la première de Casa Giga prend la voix ElevenLabs du jour. Les bons sujets : les jeux (« devine le prix
   par personne », « combien de couchages », « combien de potes rentrent dedans »), le concept expliqué par le
   présentateur jouet devant de vraies images, le calcul hôtel contre Casa Giga. Toujours au moins une vraie maison
-  (`ecran` ou `photo` avec `{"casagiga": n, "i": k}`). Les autres comptes : pas encore ; on l'ouvrira si la 3D de Casa
-  Giga fait mieux que ses autres vidéos (le bilan, ligne « par mise »).
+  (`ecran` ou `photo` avec `{"casagiga": n, "i": k}`). Les autres comptes : ouverts le 07/12/2026 (Julien : « où sont les petits bonshommes ? »), une par jour au plus.
 - **Chaque scène** a un `plan` : un décor jouet — `villa` (vue large), `bande` (les potes devant, en gros plan),
   `maison` (la façade et le panneau), `fete` (tout le monde saute), `hotel` (la tour grise de l'hôtel au fond, pour la
   comparaison), `piscine`, `jacuzzi`, `barbecue`, `pingpong`, `babyfoot`, `foot`, `principe` (vue du dessus), `fin` (le
@@ -224,6 +253,7 @@ Même voix Edge gratuite, même fiche, rien à coder.
 
 ## Garder ce qui marche (chaque nuit, en lisant le bilan)
 
+- **Le partage exploiter / explorer, c'est `usine/algo.py`** (ci-dessus) ; ce qui suit vaut pour le choix des sujets.
 - Environ **un tiers du lot rejoue ce qui a marché** (le même format, un autre sujet ; un sujet à 1 000 vues et plus peut
   se refaire une semaine après sur un autre compte), **deux tiers explorent** : formats, angles, mises, voix, longueurs
   différents d'une fiche à l'autre (le champ `format` les nomme, pour que le bilan les compare).
