@@ -245,8 +245,13 @@ def fabriquer(fiche_path):
     for k, s in enumerate(fi["scenes"]):
         mp3, wav = d / f"v{k}.mp3", d / f"v{k}.wav"
         if eleven:
-            mp3.write_bytes((eleven / f"v{k}.mp3").read_bytes())
-            mots = recoller(json.loads((eleven / f"v{k}.json").read_text()))
+            tempo = float(fi.get("tempo", 1.12))   # Julien, 07/12/2026 : « la voix, il faut qu'elle soit rapide, qu'elle comble tout »
+            src = eleven / f"v{k}.mp3"
+            if abs(tempo - 1) > 0.01:
+                subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(src), "-filter:a", f"atempo={tempo}", str(mp3)], check=True)
+            else:
+                mp3.write_bytes(src.read_bytes())
+            mots = [{**m, "d": m["d"] / tempo, "f": m["f"] / tempo} for m in recoller(json.loads((eleven / f"v{k}.json").read_text()))]
         else:
             mots = recoller(tts(pour_la_voix(s["texte"]), voix, rate, mp3))
         en_wav(mp3, wav)
@@ -263,7 +268,7 @@ def fabriquer(fiche_path):
             if med.get("vdur"): sc["media"]["vdur"] = med["vdur"]
             sc["credit"] = med.get("credit", "")
         morceaux.append(wav); t += dur
-        pause = float(s.get("pause", 0.12))
+        pause = float(s.get("pause", fi.get("pause", 0.12)))
         if k == chrono_apres:
             chrono = float(quiz.get("chrono", 5))
             q_info = {"question": quiz["question"], "choix": quiz["choix"], "bonne": int(quiz["bonne"]),
@@ -274,7 +279,30 @@ def fabriquer(fiche_path):
             sc["chrono"] = {"d": round(t + 0.2, 3), "f": round(t + 0.2 + n, 3)}
             pause = n + 0.4
         morceaux.append(pause); t += pause
-        scenes.append(sc)
+        puis = [m for m in (s.get("puis") or []) if m] if fi.get("mise") != "jouet" else []
+        if puis and sc.get("media"):
+            # Julien, 07/12/2026 : « tu montres la table, puis des gens qui mangent à table et qui s'éclatent » : la photo
+            # de la maison d'abord (40 % de la scène, 1,4 s au moins), puis chaque média de « puis », à parts égales
+            fin_sc, deb_sc = t, sc["debut"]
+            dur_sc = fin_sc - deb_sc
+            coupe1 = deb_sc + max(1.4, 0.4 * dur_sc) if dur_sc > 2.4 else fin_sc
+            bornes = [deb_sc, coupe1] + [coupe1 + (fin_sc - coupe1) * (j + 1) / len(puis) for j in range(len(puis))]
+            parts = [dict(sc)]
+            for j, m in enumerate(puis):
+                if bornes[j + 1] >= fin_sc - 0.3: break
+                med2 = trouver(m, c["langue"])
+                if not med2: continue
+                p2 = telecharger(med2, d / f"m{k}p{j}")
+                sub = {"debut": round(bornes[j + 1], 3), "media": {"type": med2["type"], "src": f"{eid}/{p2.name}"},
+                       "credit": med2.get("credit", "")}
+                if med2.get("vdur"): sub["media"]["vdur"] = med2["vdur"]
+                parts.append(sub)
+            for j, pa in enumerate(parts):   # chaque morceau garde ses mots (les sous-titres suivent)
+                f_ = parts[j + 1]["debut"] if j + 1 < len(parts) else 1e9
+                pa["mots"] = [m for m in sc["mots"] if pa["debut"] - 0.01 <= m["d"] < f_]
+            scenes.extend(parts)
+        else:
+            scenes.append(sc)
     if scenes and "media" not in scenes[0]:
         raise RuntimeError("aucune image pour la première scène")
     if fi.get("mise") != "jouet":

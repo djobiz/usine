@@ -229,22 +229,32 @@ Julien, 07/12/2026 (le château a passé 1 000 vues, mais on n'y voyait pas asse
 supérieure »*, ElevenLabs pour la voix, *« un discours assez excité… il faut faire halluciner les gens : ils peuvent venir
 à plusieurs, faire la fête, s'éclater, tout faire ; il faut les appâter à fond »*. Remplace le tour des voix du 05/12.
 
-- **Toutes les fiches `escalade` du jour** passent en ElevenLabs, **une seule voix, toujours la même** (l'identité du
-  compte) : **Lucas** (« Dynamic, young, fresh », français), modèle `eleven_v3`, qui joue les émotions. Les fiches
-  s'écrivent en voix Edge (`vivienne` ou `remy`, la voix de secours) ; `python3 usine/voix_eleven.py fiches/<jour>`
-  (étape 5) pose les mp3 et les mots horodatés dans `fiches/<jour>/voix/<fiche>/` et écrit `"voix": "elevenlabs:lucas"`.
-  Le rendu GitHub prend ces fichiers (s'ils manquent : voix Edge, rien ne casse).
-- **Le ton Casa Giga** : survolté, tutoiement, des phrases qui claquent et finissent souvent par « ! », comme un pote qui
-  n'en revient pas (« Attends, attends ! », « Regarde-moi ça ! », « Tu ramènes toute la bande ! ») ; on fait rêver : à
-  plusieurs, la fête, la musique à fond, s'éclater, tout faire. Toujours des vraies phrases, jamais de mensonge sur la
-  maison (ses chiffres viennent de l'annonce). Les balises `eleven_v3` sont permises dans le texte : `[excited]` en tête
-  de la 1ʳᵉ scène (le script l'ajoute s'il n'y en a pas), `[laughs]` ou `[whispers]` une fois au plus ailleurs ; elles
-  se disent, ne s'affichent pas, et la voix Edge les retire.
-- **La maison d'abord, en grand** : **une scène = une photo, 8 à 10 scènes, et au moins 7 vraies photos de la maison sur
-  10** (toutes celles de l'annonce, la plus folle en tête : vue aérienne, piscine, façade) ; 2 vidéos libres au plus,
-  pour la fête. Une maison avec moins de 6 photos ne fait pas une annonce. Chaque scène dit ce que montre sa photo
-  (« Regarde-moi ces cheminées ! » sur la cheminée). Modèle : `fiches/essai/escalade-chateau-v2.json` (le château de
-  la Sarthe, 07/12/2026).
+- **Toutes les fiches `escalade` du jour** passent en ElevenLabs (`eleven_v3`, qui joue les émotions). **Les voix se
+  testent** (Julien, 07/12/2026 : *« pour les voix, c'est pareil, tu peux essayer différentes voix »*) : `voix_eleven.py`
+  choisit seul, fiche par fiche, dans son `POOL` de voix françaises jeunes et vives (Lucas, Yariq, Simon, Léo, Manon) :
+  ~60 % la voix qui a fait le plus de vues, ~40 % la moins essayée. Les fiches s'écrivent en voix Edge (`vivienne` ou
+  `remy`, la voix de secours) ; le script pose les mp3 et les mots horodatés dans `fiches/<jour>/voix/<fiche>/` et écrit
+  `"voix": "elevenlabs:<voix>"`. Le rendu accélère la voix ElevenLabs (`"tempo"`, 1,12 par défaut).
+- **Le ton Casa Giga : survolté et jeune** (Julien, 07/12/2026 : *« il est pas si survolté que ça, j'ai vu des vidéos encore
+  mieux ; j'aime bien quand ça parle jeune »*) : tutoiement, argot de potes (« de ouf », « grave », « la dinguerie »,
+  « on va se mettre bien »), des phrases qui claquent et finissent par « ! », un pote qui n'en revient pas ; on fait
+  rêver : à plusieurs, la fête, s'éclater, tout faire. **La voix parle beaucoup et comble tout** : un texte dense, pas de
+  blanc (`"pause": 0.05` dans la fiche). Jamais de mensonge sur la maison (ses chiffres viennent de l'annonce). Les
+  balises `eleven_v3` : `[excited]` en tête de la 1ʳᵉ scène (le script l'ajoute sinon), `[laughs]`, `[shouts]` ou
+  `[whispers]` une ou deux fois ailleurs ; elles se disent, ne s'affichent pas, la voix Edge les retire.
+- **Les images s'enchaînent, on ne s'ennuie pas** (Julien, 07/12/2026 : *« tu montres la table, elle est vide, c'est
+  pauvre ; tu montres la table, puis des gens qui mangent à table et qui s'éclatent »*) : **une scène = une vraie photo de
+  la maison, puis `"puis"`, une vidéo libre de gens qui vivent ce que montre la photo** : la photo dure 40 % de la scène
+  (1,4 s au moins), la vidéo le reste. Billard → `{"video": "friends playing pool billiards"}` ; table → `"friends dinner
+  party laughing table"` ; cheminée → `"friends toast champagne fireplace"` ; piscine → `"pool party friends"` ; jardin →
+  `"friends barbecue garden summer"` ; salon → `"friends dancing living room"` (avec `"repli"` : un mot plus large).
+  **8 à 10 scènes, au moins 7 vraies photos de la maison**, une image nouvelle toutes les 2 à 3 secondes. Une maison avec
+  moins de 6 photos ne fait pas une annonce. Chaque scène dit ce que montre sa photo. Modèle :
+  `fiches/essai/escalade-chateau-v3.json` (le château de la Sarthe, 07/12/2026, 18 plans en 49 s).
+- **Le calibrage, sur tout** (Julien, 07/12/2026, vaut pour tous les comptes) : le bilan compare l'heure, la voix, le
+  levier, l'appel, le format, la mise, les médias, le rythme (images par 10 s), la durée, et pour chacun les vues et
+  l'engagement (likes + commentaires + partages pour 100 vues) ; chaque nuit, en tirer les réglages du lendemain (le
+  plan `usine/algo.py` exploite ~60 %, explore ~40 %) et noter au JOURNAL.md ce qui a gagné.
 - La clé (`ELEVEN_LABS_API_KEY`) n'existe que dans l'environnement de la tâche de nuit : jamais dans le dépôt, jamais
   dans les secrets GitHub, jamais dans une fiche.
 - **Le crédit** : le script lit d'abord l'abonnement ; s'il reste moins de 1 500 caractères (ou moins que le texte), il

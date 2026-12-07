@@ -23,7 +23,7 @@ def get(path):
     except Exception: return {}
 
 
-CALIBRAGE = ("mode", "mise", "medias", "voix", "format", "levier", "appel", "heure")   # Julien, 05 et 07/12/2026 : voir ce qui marche, compte par compte
+CALIBRAGE = ("mode", "mise", "medias", "voix", "format", "levier", "appel", "heure", "rythme", "duree")   # Julien, 05 et 07/12/2026 : voir ce qui marche, compte par compte
 
 
 def tranche(creneau):
@@ -46,10 +46,13 @@ def moyennes(ls):
     for k in CALIBRAGE:
         g = defaultdict(list)
         for x in ls:
-            if x.get("vues") is not None: g[str(x.get(k) or "?")[:40]].append(x["vues"])
+            if x.get("vues") is not None: g[str(x.get(k) or "?")[:40]].append(x)
         if not g: continue
-        out.append(f"- par {k} : " + " · ".join(f"{v} {round(sum(vs) / len(vs))} ({len(vs)})"
-                                              for v, vs in sorted(g.items(), key=lambda kv: -sum(kv[1]) / len(kv[1]))))
+        def m(xs): return sum(x["vues"] for x in xs) / len(xs)
+        def eng(xs):   # likes + commentaires + partages pour 100 vues (ceux qui ont regardé et réagi)
+            v = sum(x["vues"] for x in xs); return round(100 * sum((x.get("likes") or 0) + (x.get("commentaires") or 0) + (x.get("partages") or 0) for x in xs) / v, 1) if v else 0
+        out.append(f"- par {k} : " + " · ".join(f"{v} {round(m(xs))} ({len(xs)}, {eng(xs)} %)"
+                                              for v, xs in sorted(g.items(), key=lambda kv: -m(kv[1]))))
     return out
 
 
@@ -70,6 +73,12 @@ def main():
             from algo import medias_de
             fi["medias"] = medias_de(fi)
         e["heure"] = tranche(e.get("creneau"))
+        n_img = sum(1 + len(s.get("puis") or []) for s in fi.get("scenes") or [])   # le rythme : images par 10 s
+        if n_img and e.get("duree"):
+            r = 10 * n_img / float(e["duree"])
+            e["rythme"] = "lent (<2/10 s)" if r < 2 else "moyen (2-3/10 s)" if r < 3 else "rapide (3+/10 s)"
+        if e.get("duree"):
+            d_ = float(e["duree"]); e["duree"] = "<30 s" if d_ < 30 else "30-45 s" if d_ < 45 else "45 s +"
         for k in CALIBRAGE:
             if not e.get(k) and fi.get(k): e[k] = fi[k]
     for e in envois:
