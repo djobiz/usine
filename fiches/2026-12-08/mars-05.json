@@ -1,0 +1,86 @@
+{
+ "id": "2026-12-08-mars-05",
+ "compte": "mars",
+ "titre": "Kryptos : le code de la CIA que personne n'a cassé",
+ "mode": "explore",
+ "medias": "photos",
+ "format": "mystère jamais résolu",
+ "angle": "mystère jamais résolu : la sculpture et son quatrième message",
+ "mise": "journal",
+ "voix": "vivienne",
+ "levier": "question au public",
+ "appel": "tague un ami",
+ "etiquette": "Affaire vraie",
+ "legende": "Devant le siège de la CIA, une sculpture cache un message que personne n'a lu depuis 1990. Toi, tu crois qu'on le lira un jour ? Tague un ami qui adore les énigmes #kryptos #cia #mystere",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Kryptos"
+ ],
+ "scenes": [
+  {
+   "texte": "Dans la cour du siège de la CIA, en Virginie, une sculpture en métal porte depuis 1990 un message que personne au monde n'a su lire en entier.",
+   "media": {
+    "photo": "cia headquarters building",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/13363427/pexels-photo-13363427.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Ashutosh"
+    }
+   }
+  },
+  {
+   "texte": "Elle s'appelle Kryptos, elle est l'œuvre de l'artiste Jim Sanborn, et elle porte quatre messages codés, gravés dans le cuivre.",
+   "media": {
+    "photo": "copper sculpture letters",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/31773521/pexels-photo-31773521.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Mohammed Alim"
+    }
+   }
+  },
+  {
+   "texte": "Les trois premiers ont été déchiffrés, le dernier en 1999 par un chercheur indépendant, avec un simple ordinateur et beaucoup de patience.",
+   "media": {
+    "photo": "computer code screen",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/41389988/pexels-photo-41389988.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Dan Davison"
+    }
+   }
+  },
+  {
+   "texte": "Mais le quatrième, quatre-vingt-dix-sept lettres seulement, résiste depuis plus de trente ans, et l'artiste a donné quelques indices, sans jamais le résoudre pour eux.",
+   "media": {
+    "photo": "secret code paper letters",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/7319085/pexels-photo-7319085.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Tous les ans, des passionnés du monde entier essaient d'y arriver, et la phrase finale n'a toujours pas livré son secret.",
+   "media": {
+    "photo": "people puzzle table",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/6633488/pexels-photo-6633488.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — kaboompics"
+    }
+   }
+  },
+  {
+   "texte": "Toi, tu crois qu'on le lira un jour ? Tague un ami qui adore les énigmes. Et ça, c'est une histoire vraie.",
+   "media": {
+    "photo": "mystery key lock",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/36511026/pexels-photo-36511026.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Alexiou Konstadinos"
+    }
+   }
+  }
+ ]
+}

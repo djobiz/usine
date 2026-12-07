@@ -1,0 +1,63 @@
+{
+ "id": "2026-12-08-tazilo-05",
+ "compte": "tazilo",
+ "titre": "Garbo: the spy who invented an entire network",
+ "mode": "exploite",
+ "medias": "vidéos",
+ "format": "photo story",
+ "angle": "photo story : a Spanish double agent decorated by both sides",
+ "mise": "cadre",
+ "voix": "andrew",
+ "levier": "cold open spy",
+ "appel": "aucun",
+ "etiquette": "Lost History",
+ "legende": "Juan Pujol invented a whole network of fake spies and helped fool Hitler before D-Day. #garbo #ww2 #spy #losthistory",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Juan_Pujol_Garc%C3%ADa"
+ ],
+ "scenes": [
+  {
+   "texte": "This is Juan Pujol, a Spanish chicken farmer who became one of the most important spies of World War Two without ever leaving a desk.",
+   "media": {
+    "video": "vintage spy 1940s",
+    "repli": "spy shadow man"
+   },
+   "gros": "27"
+  },
+  {
+   "texte": "The British turned him down, so he went to the Germans, pretended to be their agent, and began sending reports about people who did not exist.",
+   "media": {
+    "video": "typewriter letters desk",
+    "repli": "old typewriter"
+   }
+  },
+  {
+   "texte": "He invented a network of twenty seven fake spies, each with a name, a story and a personality, and Berlin believed every word.",
+   "media": {
+    "video": "old documents files",
+    "repli": "secret files desk"
+   }
+  },
+  {
+   "texte": "Before D-Day, his messages convinced the Germans that the real invasion would come at Calais, so they kept their best troops far from Normandy.",
+   "media": {
+    "video": "normandy beach ww2",
+    "repli": "beach waves sunrise"
+   }
+  },
+  {
+   "texte": "The Germans gave him the Iron Cross, and the British gave him an honor too, which makes him one of the only men decorated by both sides.",
+   "media": {
+    "video": "medal ribbon",
+    "repli": "war medals"
+   }
+  },
+  {
+   "texte": "One man, one typewriter, and an army that never existed. History is stranger than fiction.",
+   "media": {
+    "video": "old city street night",
+    "repli": "city lights night"
+   }
+  }
+ ]
+}

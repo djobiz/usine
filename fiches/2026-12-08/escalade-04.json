@@ -1,0 +1,171 @@
+{
+ "id": "2026-12-08-escalade-04",
+ "compte": "escalade",
+ "titre": "Devine le prix : 14 potes dans les vignobles du Piémont",
+ "mode": "explore",
+ "medias": "photos",
+ "format": "calcul hôtel contre CasaGiga",
+ "angle": "devine le prix : trois secondes pour trouver, puis le calcul face à l'hôtel",
+ "mise": "cadre",
+ "voix": "elevenlabs:manon",
+ "levier": "devine le prix (compte à rebours)",
+ "appel": "tague un ami",
+ "etiquette": "Devine le prix !",
+ "legende": "Deux maisons en pierre dans les vignes du Piémont, près d'Alba, pour 14 : tu dirais combien par personne et par nuit ? Réponse dans la vidéo, tague celui qui aurait dit moins cher 👇 #casagiga #devineleprix #italie #maisonagroupe",
+ "sources": [
+  "https://casagiga.com/fr/casagiga-110"
+ ],
+ "pause": 0.05,
+ "scenes": [
+  {
+   "texte": "[excited] Devine combien ça coûte par personne et par nuit : deux maisons en pierre au milieu des vignobles du Piémont, près d'Alba !",
+   "media": {
+    "casagiga": 110,
+    "i": 0,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p110_848ae8c05783db1b.jpg",
+     "type": "image",
+     "credit": "CasaGiga 110"
+    }
+   },
+   "puis": [
+    {
+     "video": "friends vineyard wine toast"
+    }
+   ],
+   "gros": "? €",
+   "sous": "par personne / nuit"
+  },
+  {
+   "texte": "Quatorze personnes dorment dedans, cinq chambres, deux maisons indépendantes, et tout ça rien que pour ta bande !",
+   "media": {
+    "casagiga": 110,
+    "i": 2,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p110_6848134c82aa743a.jpg",
+     "type": "image",
+     "credit": "CasaGiga 110"
+    }
+   },
+   "puis": [
+    {
+     "video": "friends arriving italian countryside"
+    }
+   ],
+   "gros": "14",
+   "sous": "personnes"
+  },
+  {
+   "texte": "Depuis la terrasse couverte, tu vois les vignes à perte de vue, et par temps clair, les sommets des Alpes !",
+   "media": {
+    "casagiga": 110,
+    "i": 22,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p110_f5aeafecc3ed0d3b.jpg",
+     "type": "image",
+     "credit": "CasaGiga 110"
+    }
+   },
+   "puis": [
+    {
+     "video": "friends terrace wine sunset"
+    }
+   ]
+  },
+  {
+   "texte": "Allez, pense à ton chiffre dans ta tête, tu as trois secondes : trois, deux, un, et voilà la réponse qui arrive !",
+   "media": {
+    "casagiga": 110,
+    "i": 4,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p110_aa41a53c07a45889.jpg",
+     "type": "image",
+     "credit": "CasaGiga 110"
+    }
+   },
+   "puis": [
+    {
+     "video": "friends thinking guessing laughing"
+    }
+   ],
+   "gros": "3 · 2 · 1"
+  },
+  {
+   "texte": "Quatre-vingt-dix-huit euros par personne et par nuit, voilà le prix, pour toute la maison, la salle à manger et la terrasse !",
+   "media": {
+    "casagiga": 110,
+    "i": 5,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p110_5ff45016a7735c90.jpg",
+     "type": "image",
+     "credit": "CasaGiga 110"
+    }
+   },
+   "puis": [
+    {
+     "video": "friends breakfast table happy"
+    }
+   ],
+   "gros": "98 €",
+   "sous": "par personne / nuit"
+  },
+  {
+   "texte": "À l'hôtel, quatorze potes, ça fait au moins sept chambres éparpillées dans les couloirs, alors qu'ici, le salon est à vous !",
+   "media": {
+    "casagiga": 110,
+    "i": 6,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p110_a687c8e9ae9d6ef9.jpg",
+     "type": "image",
+     "credit": "CasaGiga 110"
+    }
+   },
+   "puis": [
+    {
+     "video": "friends living room dancing"
+    }
+   ]
+  },
+  {
+   "texte": "Les chambres ont de grands lits et des fenêtres sur les collines, tout le monde dort comme un roi, vraiment !",
+   "media": {
+    "casagiga": 110,
+    "i": 7,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p110_8127495480be5d66.jpg",
+     "type": "image",
+     "credit": "CasaGiga 110"
+    }
+   },
+   "puis": [
+    {
+     "video": "friends waking up morning happy"
+    }
+   ]
+  },
+  {
+   "texte": "Alors, tu avais trouvé ? Tague le pote qui aurait dit moins cher, et rappelle-lui que c'est toute la maison, pour toute la bande.",
+   "media": {
+    "casagiga": 110,
+    "i": 23,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p110_61a51e16db0ed69f.jpg",
+     "type": "image",
+     "credit": "CasaGiga 110"
+    }
+   },
+   "puis": [
+    {
+     "video": "friends laughing vineyard"
+    }
+   ]
+  }
+ ],
+ "voix_edge": "vivienne",
+ "eleven": {
+  "voice_id": "m5U7XCsc8v988k2RJAqN",
+  "nom": "Manon - voix française spontanée",
+  "modele": "eleven_v3",
+  "dossier": "voix/escalade-04"
+ }
+}

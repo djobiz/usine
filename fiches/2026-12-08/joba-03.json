@@ -1,0 +1,87 @@
+{
+ "id": "2026-12-08-joba-03",
+ "compte": "joba",
+ "titre": "Combien coûte vraiment une voiture neuve ?",
+ "mode": "explore",
+ "medias": "photos",
+ "format": "combien ça coûte vraiment",
+ "angle": "ascension et chute : la valeur qui s'effondre dès la première année",
+ "mise": "plein",
+ "voix": "vivienne",
+ "levier": "ascension et chute",
+ "appel": "tague un ami",
+ "etiquette": "L'argent",
+ "legende": "Une voiture neuve à 30 000 € perd environ un cinquième de sa valeur dès la première année. Tague un ami qui vient d'en acheter une 👇 #voiture #argent #budget",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/D%C3%A9pr%C3%A9ciation_(comptabilit%C3%A9)"
+ ],
+ "scenes": [
+  {
+   "texte": "Une voiture neuve à trente mille euros perd environ six mille euros de valeur dès la première année, avant même que tu aies mis un litre d'essence.",
+   "media": {
+    "photo": "new car showroom",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/12565887/pexels-photo-12565887.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Jacob Moore"
+    }
+   },
+   "gros": "- 6 000 €"
+  },
+  {
+   "texte": "On estime qu'une voiture perd à peu près un cinquième de sa valeur la première année, puis un peu moins chaque année qui suit.",
+   "media": {
+    "photo": "car dealership keys",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/7144237/pexels-photo-7144237.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Antoni Shkraba"
+    }
+   }
+  },
+  {
+   "texte": "Six mille euros en douze mois, ça fait cinq cents euros par mois qui disparaissent, comme un abonnement que tu n'as jamais choisi.",
+   "media": {
+    "photo": "calculator money desk",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/7111592/pexels-photo-7111592.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Tara Winstead"
+    }
+   }
+  },
+  {
+   "texte": "Ajoute l'assurance, l'entretien, le carburant et le parking, et le vrai prix d'une voiture se compte en centaines d'euros chaque mois.",
+   "media": {
+    "photo": "gas station fuel pump",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/31161428/pexels-photo-31161428.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — liza sigareva"
+    }
+   }
+  },
+  {
+   "texte": "C'est pour ça qu'un véhicule d'occasion de deux ou trois ans est souvent un meilleur calcul : la grosse chute de valeur a déjà eu lieu.",
+   "media": {
+    "photo": "used car lot",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/28588813/pexels-photo-28588813.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — By Esmirna"
+    }
+   }
+  },
+  {
+   "texte": "Tague un ami qui vient d'acheter une voiture neuve, mais gentiment. L'argent, ça se raconte.",
+   "media": {
+    "photo": "friends car road trip",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/5080837/pexels-photo-5080837.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  }
+ ]
+}

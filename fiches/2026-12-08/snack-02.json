@@ -1,0 +1,60 @@
+{
+ "id": "2026-12-08-snack-02",
+ "compte": "snack",
+ "titre": "L'habit ne fait pas le moine : vrai ou faux ?",
+ "mode": "explore",
+ "medias": "mêlé",
+ "format": "dicton vrai ou faux",
+ "angle": "dicton vrai ou faux : la blouse blanche qui change les résultats",
+ "mise": "journal",
+ "voix": "remy",
+ "levier": "idée choc",
+ "appel": "partage",
+ "etiquette": "Au menu",
+ "legende": "L'habit ne fait pas le moine : vrai ou faux ? Une expérience de 2012 dit que ce que tu portes change ta façon de penser. Partage cette idée à quelqu'un qui hésite sur sa tenue #dicton #psychologie #lesnack",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Cognition_incarn%C3%A9e"
+ ],
+ "scenes": [
+  {
+   "texte": "Aujourd'hui au menu : L'habit ne fait pas le moine, un dicton que tout le monde connaît, mais qui est peut-être faux.",
+   "media": {
+    "wiki": "Monk robe",
+    "repli": "monk robe medieval"
+   },
+   "gros": "Vrai ou faux ?"
+  },
+  {
+   "texte": "En 2012, des chercheurs ont donné à des étudiants une blouse blanche, en leur disant que c'était une blouse de médecin.",
+   "media": {
+    "photo": "white coat doctor"
+   }
+  },
+  {
+   "texte": "D'autres ont reçu exactement la même blouse, mais présentée comme une blouse de peintre, puis tous ont passé un test d'attention.",
+   "media": {
+    "photo": "painter apron studio"
+   }
+  },
+  {
+   "texte": "Résultat : ceux qui pensaient porter une blouse de médecin ont fait moins d'erreurs, comme si le costume leur donnait de la concentration.",
+   "media": {
+    "video": "student test exam",
+    "repli": "exam classroom"
+   }
+  },
+  {
+   "texte": "Donc l'habit ne fait pas le moine, mais il change un peu le moine, car ce que tu portes influence la façon dont tu te sens.",
+   "media": {
+    "photo": "clothes wardrobe mirror"
+   }
+  },
+  {
+   "texte": "Partage cette idée à quelqu'un qui hésite devant son placard, avec un petit sourire. Voilà, c'était ton snack du jour. Bon appétit.",
+   "media": {
+    "video": "friends fashion store",
+    "repli": "clothes store"
+   }
+  }
+ ]
+}

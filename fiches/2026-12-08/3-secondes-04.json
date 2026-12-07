@@ -1,0 +1,123 @@
+{
+ "id": "2026-12-08-3-secondes-04",
+ "compte": "3-secondes",
+ "titre": "Combien de Terres entrent dans le Soleil ?",
+ "mode": "libre",
+ "medias": "mêlé",
+ "format": "la comparaison géante",
+ "angle": "la comparaison géante, présentée par le bonhomme jouet devant la vraie vidéo du Soleil",
+ "mise": "jouet",
+ "voix": "vivienne",
+ "levier": "comparaison visuelle",
+ "appel": "commente ton chiffre",
+ "etiquette": "Devine !",
+ "legende": "Combien de Terres tiendraient dans le Soleil ? Tu as 3 secondes pour trouver. Ton chiffre en commentaire #soleil #espace #quiz #3secondes",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Soleil"
+ ],
+ "marque": "3 Secondes",
+ "slogan": "Tu as 3 secondes pour deviner.",
+ "scenes": [
+  {
+   "texte": "Combien de planètes Terre tiendraient à l'intérieur du Soleil ? Un million, mille, ou un milliard ? Tu as trois secondes.",
+   "media": {
+    "video": "sun surface space",
+    "repli": "sun fire space",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/40247704/17190445_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Nicola Narracci"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/37944582/16100876_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Nicola Narracci"
+    }
+   },
+   "plan": "ecran",
+   "gros": "? Terres",
+   "etiquette": "Devine !",
+   "chrono": 3,
+   "bulle": "Ton chiffre en commentaire"
+  },
+  {
+   "texte": "La réponse, c'est environ un million trois cent mille Terres, si on remplit le Soleil avec des planètes comme la nôtre.",
+   "media": {
+    "video": "earth planet space",
+    "repli": "earth rotating space",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/20349276/20349276-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 4,
+     "credit": "Pexels — Iceberg San"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/20349219/20349219-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Iceberg San"
+    }
+   },
+   "plan": "ecran",
+   "gros": "1,3 million"
+  },
+  {
+   "texte": "Le Soleil représente à lui seul quatre-vingt-dix-neuf virgule quatre-vingt-six pour cent de la masse de tout le système solaire.",
+   "media": {
+    "wiki": "Sun",
+    "repli": "sun solar",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/12297567/12297567-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 33,
+     "credit": "Pexels — Dmitry Marchenkov"
+    }
+   },
+   "plan": "photo"
+  },
+  {
+   "texte": "À côté, la Terre est un grain de sable posé sur un terrain de foot, et pourtant c'est là que tout le monde vit.",
+   "media": {
+    "video": "sand grain beach",
+    "repli": "sand beach macro",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/10245299/10245299-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — dabatepatvideos"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/12795377/12795377-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Abeer H"
+    }
+   },
+   "plan": "ecran",
+   "etiquette": "Un grain de sable"
+  },
+  {
+   "texte": "Alors, quel chiffre avais-tu en tête ? T'avais trouvé en 3 secondes ?",
+   "media": {
+    "video": "sunrise earth horizon",
+    "repli": "sunrise horizon",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/29119700/12580605_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 32,
+     "credit": "Pexels — Matthias Groeneveld"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/28647804/12442282_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 26,
+     "credit": "Pexels — Matthias Groeneveld"
+    }
+   },
+   "plan": "fin",
+   "sous": "T'avais trouvé en 3 secondes ?"
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "id": "2026-12-08-absurdistan-01",
+ "compte": "absurdistan",
+ "titre": "Vrai ou faux : en Suisse, un seul cochon d'Inde est interdit",
+ "mode": "exploite",
+ "medias": "vidéos",
+ "format": "la loi absurde",
+ "angle": "la loi absurde en vrai ou faux",
+ "mise": "plein",
+ "voix": "vivienne",
+ "levier": "vrai ou faux",
+ "appel": "commente ton chiffre",
+ "etiquette": "C'est vrai",
+ "legende": "Bienvenue en Absurdistan : en Suisse, tu n'as pas le droit d'avoir un seul cochon d'Inde. Vrai ou faux ? Et toi, tu en as combien ? #suisse #loiabsurde #cochondinde",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Cochon_d%27Inde"
+ ],
+ "scenes": [
+  {
+   "texte": "Bienvenue en Absurdistan, où, en Suisse, tu n'as pas le droit d'avoir un seul cochon d'Inde, alors, vrai ou faux ?",
+   "media": {
+    "video": "guinea pig cute",
+    "repli": "guinea pig",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/5302727/5302727-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Arkadiusz P"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/18816134/18816134-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Cheng"
+    }
+   }
+  },
+  {
+   "texte": "Les Suisses ont décidé que les animaux sociaux, comme les cochons d'Inde, souffrent de solitude quand ils sont seuls dans une cage.",
+   "media": {
+    "video": "lonely guinea pig cage",
+    "repli": "guinea pig cage",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39780480/16964294_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — Joolsmagools  ®️"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/15863587/15863587-hd_1080_1920_50fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — Don Jon"
+    }
+   }
+  },
+  {
+   "texte": "Donc, depuis 2008, la loi suisse sur la protection des animaux oblige à en avoir au moins deux, sinon c'est une infraction.",
+   "media": {
+    "video": "two guinea pigs eating",
+    "repli": "guinea pigs together",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/32481848/13851129_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Zakhar Vozhdaienko"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/28583161/12426689_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Doğan Alpaslan  Demir"
+    }
+   }
+  },
+  {
+   "texte": "Et ça ne s'arrête pas là : les perruches et les perroquets sont concernés aussi, parce qu'eux non plus ne supportent pas la solitude.",
+   "media": {
+    "video": "parakeets pair cage",
+    "repli": "budgie pair",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/35328583/14968709_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Ozan Çelik"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36308504/15398547_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Mr Catographer"
+    }
+   }
+  },
+  {
+   "texte": "Et si ton cochon d'Inde perd son compagnon, il existe en Suisse des services pour lui retrouver un nouveau copain, parce que c'est la loi.",
+   "media": {
+    "video": "swiss village alps",
+    "repli": "switzerland village",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39481764/16817639_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 48,
+     "credit": "Pexels — Matthias Groeneveld"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/41059159/17574104_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 28,
+     "credit": "Pexels — Benjamin Olivier Schaeuffele"
+    }
+   }
+  },
+  {
+   "texte": "Alors dis-moi, toi, combien d'animaux tu as à la maison ? Donne ton chiffre en commentaire. En Absurdistan, tout est vrai.",
+   "media": {
+    "video": "pets family home",
+    "repli": "dog cat home",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/20620114/20620114-hd_1080_1920_50fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Anna Bondarenko"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6715894/6715894-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Boris Pavlikovsky"
+    }
+   }
+  }
+ ]
+}

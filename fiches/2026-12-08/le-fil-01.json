@@ -1,0 +1,135 @@
+{
+ "id": "2026-12-08-le-fil-01",
+ "compte": "le-fil",
+ "titre": "Fact check: a shutdown does not stop your Social Security check",
+ "mode": "libre",
+ "medias": "vidéos",
+ "format": "fact check",
+ "angle": "myth vs fact : what really stops in a government shutdown",
+ "mise": "journal",
+ "voix": "andrew",
+ "levier": "myth vs fact",
+ "appel": "tague un ami",
+ "etiquette": "The Brief",
+ "legende": "A government shutdown does not stop Social Security checks. Here is what actually does. Tag someone who needs to see this #shutdown #news #factcheck #thebrief",
+ "sources": [
+  "https://www.washingtonpost.com"
+ ],
+ "scenes": [
+  {
+   "texte": "Zero: that is how many Social Security checks stop when the government shuts down, even though many people think they all do.",
+   "media": {
+    "video": "capitol building washington",
+    "repli": "us capitol",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/35288165/14950008_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 26,
+     "credit": "Pexels — Stephen Leonardi"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/29549360/12719952_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Nika Navi"
+    }
+   },
+   "gros": "0"
+  },
+  {
+   "texte": "Congress is running out of time to pass a funding deal, so the word shutdown is back in every headline this week.",
+   "media": {
+    "video": "congress capitol night",
+    "repli": "capitol dome",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34783185/14746693_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Airam Dato-on"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35288164/14950036_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 80,
+     "credit": "Pexels — Stephen Leonardi"
+    }
+   }
+  },
+  {
+   "texte": "The myth says everything closes, but Social Security and Medicare payments keep going, because they are paid by laws that do not need yearly votes.",
+   "media": {
+    "video": "senior couple home",
+    "repli": "elderly couple",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/6129228/6129228-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Leeloo The First"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5798592/5798592-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Vlada Karpovich"
+    }
+   }
+  },
+  {
+   "texte": "What does stop is the work of agencies that count as non essential, so some federal employees are sent home without pay until a deal is signed.",
+   "media": {
+    "video": "empty office desks",
+    "repli": "empty office",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/7439772/7439772-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — cottonbro studio"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8347239/8347239-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Kampus Production"
+    }
+   }
+  },
+  {
+   "texte": "National parks may close their visitor centers, passport offices can slow down, and soldiers and air traffic controllers keep working, but wait for their paychecks.",
+   "media": {
+    "video": "national park visitor center",
+    "repli": "national park sign",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8552243/8552243-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — RDNE Stock project"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34131846/14472971_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Allen Boguslavsky"
+    }
+   }
+  },
+  {
+   "texte": "So tag someone who thinks a shutdown means no checks at all, and show them this. That's the brief.",
+   "media": {
+    "video": "us flag wind",
+    "repli": "american flag",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/36073551/15298519_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 33,
+     "credit": "Pexels — T W"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/27940925/12268248_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 4,
+     "credit": "Pexels — Tom Fournier"
+    }
+   }
+  }
+ ]
+}

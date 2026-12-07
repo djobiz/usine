@@ -1,0 +1,168 @@
+{
+ "id": "2026-12-08-escalade-03",
+ "compte": "escalade",
+ "titre": "23 € par personne la nuit : un corps de ferme pour 15",
+ "mode": "exploite",
+ "medias": "photos",
+ "format": "annonce CasaGiga",
+ "angle": "prix choc : 23 € chacun, la piscine, la grande table, le jardin",
+ "mise": "cadre",
+ "voix": "elevenlabs:simon",
+ "levier": "prix choc",
+ "appel": "aucun",
+ "etiquette": "Casa Giga",
+ "legende": "Un corps de ferme pour 15 en Charente-Maritime, avec piscine, ping-pong, baby-foot et barbecue : dès 23 € par personne et par nuit. #casagiga #prixchoc #maisonagroupe #piscine #weekendentrepotes",
+ "sources": [
+  "https://casagiga.com/fr/casagiga-183"
+ ],
+ "pause": 0.05,
+ "scenes": [
+  {
+   "texte": "[excited] Vingt-trois euros ! Voilà ce que ça coûte par personne et par nuit, pour une maison de quinze avec piscine !",
+   "media": {
+    "casagiga": 183,
+    "i": 0,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/1285/photo-01.webp",
+     "type": "image",
+     "credit": "CasaGiga 183"
+    }
+   },
+   "puis": [
+    {
+     "video": "friends pool party excited"
+    }
+   ],
+   "gros": "23 €",
+   "sous": "par personne / nuit"
+  },
+  {
+   "texte": "C'est un vrai corps de ferme en Charente-Maritime, cinq chambres et un jardin de plus de trois mille mètres carrés !",
+   "media": {
+    "casagiga": 183,
+    "i": 2,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/1285/photo-03.webp",
+     "type": "image",
+     "credit": "CasaGiga 183"
+    }
+   },
+   "puis": [
+    {
+     "video": "friends garden summer party"
+    }
+   ]
+  },
+  {
+   "texte": "Et cette table géante, elle est là pour que toute la bande mange ensemble, la vaisselle est prévue pour seize !",
+   "media": {
+    "casagiga": 183,
+    "i": 4,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/1285/photo-05.webp",
+     "type": "image",
+     "credit": "CasaGiga 183"
+    }
+   },
+   "puis": [
+    {
+     "video": "friends dinner party laughing table"
+    }
+   ]
+  },
+  {
+   "texte": "La cuisine est toute équipée, deux frigos, un lave-vaisselle, une machine à café, tu peux cuisiner pour quinze sans stresser !",
+   "media": {
+    "casagiga": 183,
+    "i": 6,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/1285/photo-07.webp",
+     "type": "image",
+     "credit": "CasaGiga 183"
+    }
+   },
+   "puis": [
+    {
+     "video": "friends cooking kitchen laughing"
+    }
+   ]
+  },
+  {
+   "texte": "Le soir, tout le monde se jette dans les canapés du double salon, devant la cheminée, et on se met bien !",
+   "media": {
+    "casagiga": 183,
+    "i": 7,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/1285/photo-08.webp",
+     "type": "image",
+     "credit": "CasaGiga 183"
+    }
+   },
+   "puis": [
+    {
+     "video": "friends dancing living room"
+    }
+   ]
+  },
+  {
+   "texte": "Dehors, ping-pong, baby-foot, barbecue, et même une balançoire sous le grand arbre, on retombe en enfance, [laughs] grave !",
+   "media": {
+    "casagiga": 183,
+    "i": 15,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/1285/photo-16.webp",
+     "type": "image",
+     "credit": "CasaGiga 183"
+    }
+   },
+   "puis": [
+    {
+     "video": "friends barbecue garden summer"
+    }
+   ]
+  },
+  {
+   "texte": "Cinq chambres, du lit double au dortoir, tout le monde a sa place et personne ne dort dehors !",
+   "media": {
+    "casagiga": 183,
+    "i": 9,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/1285/photo-10.webp",
+     "type": "image",
+     "credit": "CasaGiga 183"
+    }
+   },
+   "puis": [
+    {
+     "video": "friends waking up morning happy"
+    }
+   ]
+  },
+  {
+   "texte": "Quinze potes, dès vingt-trois euros chacun la nuit : c'est ça, une Casa Giga. Toute la maison, pour toute la bande.",
+   "media": {
+    "casagiga": 183,
+    "i": 1,
+    "resolu": {
+     "url": "https://cdn.casagiga.com/scraped/1285/photo-02.webp",
+     "type": "image",
+     "credit": "CasaGiga 183"
+    }
+   },
+   "puis": [
+    {
+     "video": "friends cheering together"
+    }
+   ],
+   "gros": "15",
+   "sous": "potes"
+  }
+ ],
+ "voix_edge": "vivienne",
+ "eleven": {
+  "voice_id": "mvhJVdVoTWVUtL4keT7W",
+  "nom": "Simon - excited, parisian",
+  "modele": "eleven_v3",
+  "dossier": "voix/escalade-03"
+ }
+}

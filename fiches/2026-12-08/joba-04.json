@@ -1,0 +1,122 @@
+{
+ "id": "2026-12-08-joba-04",
+ "compte": "joba",
+ "titre": "Pets.com : 82 millions levés, fermé en moins d'un an",
+ "mode": "libre",
+ "medias": "mêlé",
+ "format": "le flop à 300 jours",
+ "angle": "ascension et chute en jouet : la marionnette chaussette et la bulle internet",
+ "mise": "jouet",
+ "voix": "remy",
+ "levier": "ascension et chute",
+ "appel": "abonne-toi",
+ "etiquette": "L'argent",
+ "legende": "Pets.com a levé plus de 80 millions de dollars en Bourse en 2000, et a fermé la même année. Abonne-toi pour d'autres chutes d'entreprises #petscom #bourse #bulleinternet #argent",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Pets.com"
+ ],
+ "marque": "Djoba",
+ "slogan": "Comment les riches ont fait, ou tout perdu, en une minute.",
+ "scenes": [
+  {
+   "texte": "Quatre-vingt-deux millions de dollars : c'est ce que Pets.com a levé en Bourse en février 2000, pour vendre de la nourriture pour animaux sur internet.",
+   "media": {
+    "wiki": "Pets.com",
+    "repli": "dog food shopping",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/28965224/12530521_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 4,
+     "credit": "Pexels — Andreas Schnabl"
+    }
+   },
+   "plan": "ecran",
+   "gros": "82 M $",
+   "etiquette": "2000"
+  },
+  {
+   "texte": "L'entreprise avait une mascotte, une marionnette chaussette qui parlait, et elle a même payé une publicité pendant le Super Bowl.",
+   "media": {
+    "video": "sock puppet toy",
+    "repli": "puppet toy",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/7351796/7351796-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Vlada Karpovich"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7351699/7351699-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Vlada Karpovich"
+    }
+   },
+   "plan": "ecran",
+   "etiquette": "La mascotte"
+  },
+  {
+   "texte": "Le problème, c'est qu'elle perdait de l'argent sur presque chaque commande, car envoyer un énorme sac de croquettes coûtait plus cher que son prix.",
+   "media": {
+    "video": "heavy package delivery",
+    "repli": "delivery boxes",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/6994935/6994935-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 30,
+     "credit": "Pexels — Kindel Media"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7362805/7362805-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   },
+   "plan": "ecran",
+   "etiquette": "Le calcul"
+  },
+  {
+   "texte": "Quand la bulle internet a éclaté, les investisseurs ont fui, l'action s'est effondrée, et l'entreprise a annoncé sa fermeture en novembre 2000.",
+   "media": {
+    "video": "stock market crash screens",
+    "repli": "stock crash red",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/38993333/16589281_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Jakub Zerdzicki"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/37684920/15977924_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Jakub Zerdzicki"
+    }
+   },
+   "plan": "ecran",
+   "gros": "9 mois"
+  },
+  {
+   "texte": "Abonne-toi pour d'autres histoires de fortunes qui s'écroulent, car dans la finance, l'argent monte vite et tombe encore plus vite. L'argent, ça se raconte.",
+   "media": {
+    "video": "coins falling money",
+    "repli": "money falling",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/4836691/4836691-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Peggy Anke"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/29587248/12735338_1080_1920_16fps.mp4",
+     "type": "video",
+     "vdur": 56,
+     "credit": "Pexels — SHOX ART"
+    }
+   },
+   "plan": "fin",
+   "sous": "L'argent, ça se raconte"
+  }
+ ]
+}

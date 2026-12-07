@@ -1,0 +1,104 @@
+{
+ "id": "2026-12-08-joba-05",
+ "compte": "joba",
+ "titre": "Jakob Fugger, l'homme qui a payé la couronne d'un empereur",
+ "mode": "exploite",
+ "medias": "archives",
+ "format": "histoire d'argent",
+ "angle": "histoire d'argent : le plus riche de l'histoire, et son loyer à 88 centimes",
+ "mise": "journal",
+ "voix": "remy",
+ "levier": "comparaison avec ton salaire",
+ "appel": "aucun",
+ "etiquette": "L'argent",
+ "legende": "Jakob Fugger a financé l'élection d'un empereur, et il a bâti des logements dont le loyer est encore de 88 centimes par an. #fugger #histoire #argent #richesse",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Jakob_Fugger"
+ ],
+ "scenes": [
+  {
+   "texte": "En 1519, un banquier d'Augsbourg prête à un jeune roi plus de la moitié de la somme qu'il lui faut pour acheter la couronne de l'Empire.",
+   "media": {
+    "wiki": "Jakob Fugger",
+    "repli": "jakob fugger portrait",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/6332699/6332699-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — kaboompics"
+    }
+   }
+  },
+  {
+   "texte": "Il s'appelle Jakob Fugger, il vient d'une famille de tisserands, et il a bâti une fortune avec les mines d'argent et de cuivre.",
+   "media": {
+    "wiki": "Augsburg",
+    "repli": "old german city",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/31520589/13436439_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Alyona Nagel"
+    }
+   }
+  },
+  {
+   "texte": "Selon certains historiens, sa fortune pesait environ deux pour cent de toute l'économie européenne, ce qu'aucun milliardaire d'aujourd'hui n'atteint.",
+   "media": {
+    "wiki": "Fugger family",
+    "repli": "old banking florins",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/4836776/4836776-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 39,
+     "credit": "Pexels — Peggy Anke"
+    }
+   }
+  },
+  {
+   "texte": "Le jeune roi, Charles Quint, est devenu empereur grâce à cet argent, et il a mis des années à le rembourser à la famille Fugger.",
+   "media": {
+    "wiki": "Charles V Holy Roman Emperor",
+    "repli": "emperor portrait",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34141703/14476036_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — Airam Dato-on"
+    }
+   }
+  },
+  {
+   "texte": "Mais Fugger a aussi fondé la Fuggerei, des logements pour les pauvres d'Augsbourg, dont le loyer est resté de quatre-vingt-huit centimes par an.",
+   "media": {
+    "wiki": "Fuggerei",
+    "repli": "old german houses",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34843370/14769734_720_1366_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Alyona Nagel"
+    }
+   }
+  },
+  {
+   "texte": "À côté de ton salaire, ça ne se compare même pas : lui prêtait de quoi acheter une couronne, et louait un toit pour presque rien. L'argent, ça se raconte.",
+   "media": {
+    "video": "old coins gold",
+    "repli": "gold coins",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/33212388/14153622_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 32,
+     "credit": "Pexels — Tim Friedrich Weber"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/41044355/17564471_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Ninety Seven Years"
+    }
+   }
+  }
+ ]
+}

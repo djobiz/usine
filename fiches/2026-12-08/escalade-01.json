@@ -1,0 +1,168 @@
+{
+ "id": "2026-12-08-escalade-01",
+ "compte": "escalade",
+ "titre": "Le règlement intérieur de la bande : 16 potes en Charente",
+ "mode": "libre",
+ "medias": "photos",
+ "format": "le règlement intérieur de la bande",
+ "angle": "humour potes : les six articles du week-end parfait, chacun prouvé par une vraie photo",
+ "mise": "journal",
+ "voix": "elevenlabs:manon",
+ "levier": "humour potes",
+ "appel": "tague un ami",
+ "etiquette": "Casa Giga",
+ "legende": "Le règlement intérieur de la bande, article par article, dans une vraie villa de 16 en Charente, dès 58 € par personne et par nuit. Tague le pote qui va le faire respecter 👇 #casagiga #weekendentrepotes #maisonagroupe #humour",
+ "sources": [
+  "https://casagiga.com/fr/casagiga-17"
+ ],
+ "pause": 0.05,
+ "scenes": [
+  {
+   "texte": "[excited] Voilà le règlement intérieur de la bande, version Casa Giga, et croyez-moi, on va le respecter à la lettre !",
+   "media": {
+    "casagiga": 17,
+    "i": 0,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p17_8d85ff576dad9daa.jpg",
+     "type": "image",
+     "credit": "CasaGiga 17"
+    }
+   },
+   "puis": [
+    {
+     "video": "friends arriving house suitcases excited"
+    }
+   ]
+  },
+  {
+   "texte": "Article un : on arrive tous ensemble, seize potes, deux cent quarante mètres carrés rien que pour nous, en Charente !",
+   "media": {
+    "casagiga": 17,
+    "i": 1,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p17_88dfedb3cfb5d1c9.jpg",
+     "type": "image",
+     "credit": "CasaGiga 17"
+    }
+   },
+   "puis": [
+    {
+     "video": "friends hugging arriving happy"
+    }
+   ],
+   "gros": "16",
+   "sous": "potes"
+  },
+  {
+   "texte": "Article deux : celui qui cuisine ne fait pas la vaisselle, et dans cette cuisine de pro, il y a de quoi s'éclater !",
+   "media": {
+    "casagiga": 17,
+    "i": 8,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p17_01316797dc730db7.jpg",
+     "type": "image",
+     "credit": "CasaGiga 17"
+    }
+   },
+   "puis": [
+    {
+     "video": "friends cooking kitchen laughing"
+    }
+   ]
+  },
+  {
+   "texte": "Article trois : le baby-foot, c'est sacré, et le perdant paie la tournée, c'est comme ça, c'est la loi !",
+   "media": {
+    "casagiga": 17,
+    "i": 3,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p17_98a357f8a3c70bb8.jpg",
+     "type": "image",
+     "credit": "CasaGiga 17"
+    }
+   },
+   "puis": [
+    {
+     "video": "friends playing foosball"
+    }
+   ]
+  },
+  {
+   "texte": "Article quatre : ping-pong obligatoire, billard et karaoké le soir, et personne ne dort avant d'avoir chanté, grave !",
+   "media": {
+    "casagiga": 17,
+    "i": 7,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p17_a4f67756a257ca3b.jpg",
+     "type": "image",
+     "credit": "CasaGiga 17"
+    }
+   },
+   "puis": [
+    {
+     "video": "table tennis friends laughing"
+    }
+   ]
+  },
+  {
+   "texte": "Article cinq : le barbecue, c'est dehors, entre les fauteuils blancs, et on mange tard, très tard, tous ensemble !",
+   "media": {
+    "casagiga": 17,
+    "i": 17,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p17_b64c699eacaa7ac8.jpg",
+     "type": "image",
+     "credit": "CasaGiga 17"
+    }
+   },
+   "puis": [
+    {
+     "video": "friends barbecue garden summer"
+    }
+   ]
+  },
+  {
+   "texte": "Article six : le dimanche, tout le monde en canoë sur la rivière Charente, même celui qui a mal au dos, [laughs] surtout lui !",
+   "media": {
+    "casagiga": 17,
+    "i": 21,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p17_c3ee06520f7b6aeb.jpg",
+     "type": "image",
+     "credit": "CasaGiga 17"
+    }
+   },
+   "puis": [
+    {
+     "video": "friends kayaking river laughing"
+    }
+   ]
+  },
+  {
+   "texte": "Et le dernier article, c'est le plus simple : on se divise la note, dès cinquante-huit euros chacun la nuit. Tague le pote qui va faire respecter tout ça, parce que ce soir, c'est toute la maison, pour toute la bande.",
+   "media": {
+    "casagiga": 17,
+    "i": 16,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p17_75b7c50a8b173f33.jpg",
+     "type": "image",
+     "credit": "CasaGiga 17"
+    }
+   },
+   "puis": [
+    {
+     "video": "friends cheering toast garden"
+    }
+   ],
+   "gros": "58 €",
+   "sous": "par personne / nuit"
+  }
+ ],
+ "voix_edge": "vivienne",
+ "eleven": {
+  "voice_id": "m5U7XCsc8v988k2RJAqN",
+  "nom": "Manon - voix française spontanée",
+  "modele": "eleven_v3",
+  "dossier": "voix/escalade-01"
+ }
+}

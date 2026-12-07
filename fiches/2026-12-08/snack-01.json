@@ -1,0 +1,63 @@
+{
+ "id": "2026-12-08-snack-01",
+ "compte": "snack",
+ "titre": "Carpe diem : ce que ça veut vraiment dire",
+ "mode": "exploite",
+ "medias": "vidéos",
+ "format": "idée de philo",
+ "angle": "exemple du quotidien : le « je m'y mets demain »",
+ "mise": "plein",
+ "voix": "vivienne",
+ "levier": "exemple du quotidien",
+ "appel": "aucun",
+ "etiquette": "Au menu",
+ "legende": "Carpe diem ne veut pas dire profite à fond : ça veut dire cueille le jour. Ce que ça change dans ta journée, en une bouchée #carpediem #philosophie #horace #lesnack",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Carpe_diem"
+ ],
+ "scenes": [
+  {
+   "texte": "Aujourd'hui au menu : carpe diem, trois mots latins qu'on a vus mille fois sur des tatouages, et qui ne veulent pas dire ce que tu crois.",
+   "media": {
+    "video": "tattoo arm text",
+    "repli": "hand writing notebook"
+   },
+   "gros": "Carpe diem"
+  },
+  {
+   "texte": "Imagine que tu te dis, depuis des semaines, je m'y mets demain : le sport, le coup de fil, le projet dont tu rêves.",
+   "media": {
+    "video": "person couch phone evening",
+    "repli": "person couch scrolling"
+   }
+  },
+  {
+   "texte": "Le poète romain Horace, il y a plus de deux mille ans, écrit à une amie : cueille le jour, et ne fais pas confiance au lendemain.",
+   "media": {
+    "video": "ancient rome ruins",
+    "repli": "roman ruins sunset"
+   }
+  },
+  {
+   "texte": "Cueille, comme on cueille un fruit : il n'est pas question de tout dévorer d'un coup, mais de le prendre quand il est mûr.",
+   "media": {
+    "video": "picking apple tree",
+    "repli": "hand picking fruit"
+   }
+  },
+  {
+   "texte": "Donc carpe diem, ce n'est pas faire n'importe quoi, c'est faire aujourd'hui la petite chose que tu repousses depuis des semaines.",
+   "media": {
+    "video": "person writing notebook morning",
+    "repli": "morning coffee notebook"
+   }
+  },
+  {
+   "texte": "Voilà, c'était ton snack du jour, une idée en une bouchée. Bon appétit.",
+   "media": {
+    "video": "sunrise window coffee",
+    "repli": "coffee table morning"
+   }
+  }
+ ]
+}

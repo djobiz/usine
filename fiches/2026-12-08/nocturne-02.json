@@ -1,0 +1,135 @@
+{
+ "id": "2026-12-08-nocturne-02",
+ "compte": "nocturne",
+ "titre": "Un nuage pèse autant que cent éléphants",
+ "mode": "exploite",
+ "medias": "vidéos",
+ "format": "fait étonnant",
+ "angle": "comparaison visuelle : le nuage et le troupeau d'éléphants",
+ "mise": "cadre",
+ "voix": "remy",
+ "levier": "comparaison visuelle",
+ "appel": "tague un ami",
+ "etiquette": "Je savais pas",
+ "legende": "Un petit nuage d'été pèse autant que cent éléphants. Tague celui qui regarde le ciel sans le savoir 👇 #nuage #jesavaispas #science #meteo",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Nuage"
+ ],
+ "scenes": [
+  {
+   "texte": "Un petit nuage blanc qui flotte au-dessus de ta tête pèse à peu près autant que cent éléphants, et pourtant il ne tombe pas.",
+   "media": {
+    "video": "cumulus clouds sky",
+    "repli": "white clouds time lapse",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/13538990/13538990-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 53,
+     "credit": "Pexels — MD Nafish Sadik"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/28699828/12455360_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — AP Vibes"
+    }
+   },
+   "gros": "100 éléphants"
+  },
+  {
+   "texte": "Un cumulus moyen contient environ cinq cents tonnes d'eau, sous forme de millions de minuscules gouttelettes de quelques micromètres.",
+   "media": {
+    "video": "clouds forming sky",
+    "repli": "clouds sky",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/30098016/12908063_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 23,
+     "credit": "Pexels — Mohit Singh"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/17040692/17040692-hd_1080_1920_50fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — kokokara"
+    }
+   }
+  },
+  {
+   "texte": "Un éléphant d'Afrique pèse environ cinq tonnes, alors il faudrait en aligner une centaine pour faire le poids d'un seul de ces nuages.",
+   "media": {
+    "video": "elephant herd savanna",
+    "repli": "elephants walking",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/36124266/15319652_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 32,
+     "credit": "Pexels — Joolsmagools  ®️"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/11760786/11760786-hd_720_1366_30fps.mp4",
+     "type": "video",
+     "vdur": 21,
+     "credit": "Pexels — ROMAN ODINTSOV"
+    }
+   }
+  },
+  {
+   "texte": "Pourquoi il ne tombe pas ? Parce que les gouttelettes sont si petites que le moindre courant d'air chaud qui monte suffit à les porter.",
+   "media": {
+    "video": "hot air rising sky",
+    "repli": "sunny sky clouds",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/12222644/12222644-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 33,
+     "credit": "Pexels — Dmitry Marchenkov"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39534668/16845252_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 80,
+     "credit": "Pexels — Philippe WEICKMANN"
+    }
+   }
+  },
+  {
+   "texte": "Quand elles grossissent et s'assemblent, elles deviennent assez lourdes, et là, ça tombe en pluie, d'un coup, sur ta tête.",
+   "media": {
+    "video": "rain falling window",
+    "repli": "rain drops",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/10336271/10336271-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — gusat silviu"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/4536569/4536569-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Pavel Danilyuk"
+    }
+   }
+  },
+  {
+   "texte": "Tague quelqu'un qui regarde souvent les nuages sans savoir ce qu'il a au-dessus de lui. Maintenant, tu sais.",
+   "media": {
+    "video": "sky clouds sunset",
+    "repli": "clouds sunset",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/36906465/15634329_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Nothing Ahead"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38735389/16456565_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — Saurabh Srivastava"
+    }
+   }
+  }
+ ]
+}

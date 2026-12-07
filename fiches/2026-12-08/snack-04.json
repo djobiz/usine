@@ -1,0 +1,62 @@
+{
+ "id": "2026-12-08-snack-04",
+ "compte": "snack",
+ "titre": "Bonjour tristesse : le beau nom grave de tristesse",
+ "mode": "exploite",
+ "medias": "vidéos",
+ "format": "idée de philo",
+ "angle": "première phrase du livre : nommer ce qu'on ressent",
+ "mise": "cadre",
+ "voix": "remy",
+ "levier": "première phrase du livre",
+ "appel": "aucun",
+ "etiquette": "Au menu",
+ "legende": "Françoise Sagan avait dix-huit ans quand elle a écrit cette phrase : « le beau nom grave de tristesse ». Nommer ce qu'on ressent, en une bouchée #sagan #bonjourtristesse #litterature #lesnack",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Bonjour_tristesse"
+ ],
+ "scenes": [
+  {
+   "texte": "Aujourd'hui au menu : Sur ce sentiment inconnu dont l'ennui, la douceur m'obsèdent, j'hésite à apposer le nom, le beau nom grave de tristesse.",
+   "media": {
+    "video": "rainy window woman",
+    "repli": "window rain melancholy"
+   }
+  },
+  {
+   "texte": "C'est la première phrase de Bonjour tristesse, le roman que Françoise Sagan a écrit à dix-huit ans, et qui l'a rendue célèbre en 1954.",
+   "media": {
+    "video": "vintage typewriter writer",
+    "repli": "writer typewriter"
+   }
+  },
+  {
+   "texte": "Imagine un dimanche soir où tu ne sais pas ce que tu ressens : ce n'est pas vraiment de la peine, ce n'est pas vraiment de l'ennui.",
+   "media": {
+    "video": "sunday evening couch",
+    "repli": "person window evening"
+   }
+  },
+  {
+   "texte": "Sagan raconte qu'on hésite à mettre un mot dessus, parce qu'un nom trop grave fait peur, et qu'un nom trop léger ne dit pas tout.",
+   "media": {
+    "video": "notebook pen writing",
+    "repli": "writing notebook"
+   }
+  },
+  {
+   "texte": "Pourtant, mettre un mot sur ce qu'on ressent, ça aide déjà un peu, parce qu'une émotion nommée est moins floue, donc moins lourde.",
+   "media": {
+    "video": "sunrise window calm",
+    "repli": "calm window morning"
+   }
+  },
+  {
+   "texte": "Voilà, c'était ton snack du jour, une phrase de livre en une bouchée. Bon appétit.",
+   "media": {
+    "video": "coffee book table",
+    "repli": "book coffee morning"
+   }
+  }
+ ]
+}

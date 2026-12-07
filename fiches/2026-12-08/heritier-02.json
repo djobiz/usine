@@ -1,0 +1,153 @@
+{
+ "id": "2026-12-08-heritier-02",
+ "compte": "heritier",
+ "titre": "Martin Luther King, la veille du balcon",
+ "mode": "exploite",
+ "medias": "vidéos",
+ "format": "dernier jour",
+ "angle": "dernier jour : l'orage, le discours de la montagne, puis le Lorraine Motel",
+ "mise": "journal",
+ "voix": "remy",
+ "levier": "célébrité",
+ "appel": "abonne-toi",
+ "etiquette": "Le dernier jour",
+ "legende": "Memphis, 3 et 4 avril 1968 : le dernier discours et le dernier jour de Martin Luther King. Abonne-toi pour la suite des grands destins #martinlutherking #histoire #1968",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Martin_Luther_King"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 3 avril 1968, à Memphis, un orage éclate, et Martin Luther King, malade et épuisé, hésite à sortir de sa chambre d'hôtel.",
+   "media": {
+    "video": "thunderstorm night city rain",
+    "repli": "rain night street",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/35170756/14900143_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 29,
+     "credit": "Pexels — Gaber Magdi"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34927440/14794638_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Shadi Ka"
+    }
+   }
+  },
+  {
+   "texte": "Des éboueurs noirs sont en grève depuis des semaines pour un salaire décent, et ils l'attendent dans une église, le Mason Temple, malgré la pluie.",
+   "media": {
+    "video": "crowd church people gathering",
+    "repli": "people gathering",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/35540334/15056465_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — SDMK VINTAGE"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34488757/14613449_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Luis Quintero"
+    }
+   }
+  },
+  {
+   "texte": "Alors il y va, et ce soir-là, il prononce un discours où il dit qu'il a vu la terre promise, même s'il n'y entrera peut-être pas avec eux.",
+   "media": {
+    "video": "microphone stage speech",
+    "repli": "speech microphone",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8246857/8246857-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Henri Mathieu-Saint-Laurent"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38672314/16427250_1080_1920_59fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Dani Mendez"
+    }
+   }
+  },
+  {
+   "texte": "Le lendemain, 4 avril, il passe la journée au Lorraine Motel avec ses amis, il plaisante, il prépare le dîner du soir.",
+   "media": {
+    "video": "old motel balcony evening",
+    "repli": "motel night",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34672414/14696006_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Pușcaș Adryan"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34081918/14455548_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Thuan Pham"
+    }
+   }
+  },
+  {
+   "texte": "À six heures du soir, il sort sur le balcon de sa chambre, et c'est là qu'il est touché par un coup de feu, à trente-neuf ans.",
+   "media": {
+    "video": "sunset balcony city",
+    "repli": "sunset city silhouette",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/29539236/12715618_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Pedro Paiva"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/26793863/12007843_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — restinwest"
+    }
+   }
+  },
+  {
+   "texte": "Des millions de gens ont suivi ses funérailles, et son discours de la veille est devenu l'un des plus célèbres du vingtième siècle.",
+   "media": {
+    "video": "candle vigil night",
+    "repli": "candle light",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34807184/14757779_1080_1596_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Sonila Emini"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/40772104/17413858_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Kuiyibo Campos"
+    }
+   }
+  },
+  {
+   "texte": "Il avait trente-neuf ans, et il savait que sa vie était en danger. C'était son dernier jour.",
+   "media": {
+    "video": "sunrise mountain top",
+    "repli": "mountain sunrise",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39481766/16817662_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 36,
+     "credit": "Pexels — Matthias Groeneveld"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39605083/16881240_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — azra melek"
+    }
+   }
+  }
+ ]
+}

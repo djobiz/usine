@@ -1,0 +1,135 @@
+{
+ "id": "2026-12-08-le-fil-02",
+ "compte": "le-fil",
+ "titre": "Three rate decisions in ten days: what it means for you",
+ "mode": "exploite",
+ "medias": "vidéos",
+ "format": "US news explained",
+ "angle": "countdown 3 things : le Fed, la BCE, la Banque du Japon",
+ "mise": "plein",
+ "voix": "ava",
+ "levier": "countdown 3 things",
+ "appel": "partage",
+ "etiquette": "The Brief",
+ "legende": "Three big central banks decide on interest rates in the next ten days. Here are three things to know about it. Share this with a friend who has a loan #fed #interestrates #money #thebrief",
+ "sources": [
+  "https://www.jechange.fr"
+ ],
+ "scenes": [
+  {
+   "texte": "Three: that is how many central banks will decide on interest rates in the next ten days, and markets are expecting higher rates.",
+   "media": {
+    "video": "federal reserve building",
+    "repli": "stock market screens",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8480284/8480284-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 30,
+     "credit": "Pexels — ArtHouse Studio"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/37789217/16029301_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 22,
+     "credit": "Pexels — Arseniy Kulik"
+    }
+   },
+   "gros": "3"
+  },
+  {
+   "texte": "Number one: the Federal Reserve meets this week, and its decision sets the tone for how expensive borrowing will be across the whole country.",
+   "media": {
+    "video": "federal reserve washington",
+    "repli": "washington dc building",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/16378750/16378750-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Milan Vaghasia"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6590509/6590509-hd_720_1366_50fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Sergei Starostin"
+    }
+   }
+  },
+  {
+   "texte": "Number two: when rates go up, mortgages, car loans and credit card bills usually move too, so your monthly payment can change soon after.",
+   "media": {
+    "video": "credit card payment",
+    "repli": "credit cards",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/6650781/6650781-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Anna Shvets"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6898096/6898096-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Mikhail Nilov"
+    }
+   }
+  },
+  {
+   "texte": "Number three: the Fed is not alone, because the European and Japanese central banks decide a few days later, and markets react to all three together.",
+   "media": {
+    "video": "world map finance",
+    "repli": "global finance screen",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/7579943/7579943-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — Tima Miroshnichenko"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8828911/8828911-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Lara Jameson"
+    }
+   }
+  },
+  {
+   "texte": "So if you are about to borrow money, or you have a variable rate loan, this is the week to look at your numbers. Share this with a friend who has a loan.",
+   "media": {
+    "video": "calculator budget desk",
+    "repli": "budget calculator",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/7247861/7247861-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Leeloo The First"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7710753/7710753-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 28,
+     "credit": "Pexels — kaboompics"
+    }
+   }
+  },
+  {
+   "texte": "Three decisions, ten days, and your wallet in the middle. That's the brief.",
+   "media": {
+    "video": "coins stack money",
+    "repli": "money coins",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8103673/8103673-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — MART  PRODUCTION"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5651768/5651768-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   }
+  }
+ ]
+}

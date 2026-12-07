@@ -1,0 +1,105 @@
+{
+ "id": "2026-12-08-3-secondes-01",
+ "compte": "3-secondes",
+ "titre": "Quiz : la Russie ou Pluton, qui est la plus grande ?",
+ "mode": "exploite",
+ "medias": "mêlé",
+ "format": "jeu interactif",
+ "angle": "duel A ou B : un pays contre une planète naine",
+ "mise": "cadre",
+ "voix": "vivienne",
+ "levier": "duel A ou B",
+ "appel": "tague un ami",
+ "etiquette": "3 secondes",
+ "legende": "La Russie ou Pluton : qui a la plus grande surface ? Tu as 3 secondes. Tague un ami pour voir s'il trouve 👇 #quiz #3secondes #espace #geographie",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Pluton_(plan%C3%A8te_naine)"
+ ],
+ "quiz": {
+  "question": "Qui a la plus grande surface ?",
+  "choix": [
+   "La Russie",
+   "Pluton"
+  ],
+  "bonne": 1,
+  "chrono": 3,
+  "chrono_apres": 0
+ },
+ "scenes": [
+  {
+   "texte": "Qui a la plus grande surface, la Russie ou Pluton ? Tu as trois secondes pour choisir ta réponse.",
+   "media": {
+    "video": "globe russia map",
+    "repli": "earth globe",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/7602139/7602139-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Marina Leonova"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7602132/7602132-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Marina Leonova"
+    }
+   },
+   "gros": "Russie ou Pluton ?"
+  },
+  {
+   "texte": "La réponse, c'est Pluton, dont la surface fait environ dix-sept virgule sept millions de kilomètres carrés, un peu plus que la Russie.",
+   "media": {
+    "wiki": "Pluto",
+    "repli": "pluto planet",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/20436933/20436933-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Iceberg San"
+    }
+   },
+   "gros": "17,7 M km²"
+  },
+  {
+   "texte": "La Russie, elle, fait dix-sept virgule un millions de kilomètres carrés, et c'est pourtant le plus grand pays du monde.",
+   "media": {
+    "photo": "russia red square moscow",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/16197616/pexels-photo-16197616.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Mo3ath photos"
+    }
+   }
+  },
+  {
+   "texte": "Pluton est minuscule, avec un diamètre de seulement deux mille trois cents kilomètres, mais une surface de planète, ça s'étend plus vite qu'on ne l'imagine.",
+   "media": {
+    "video": "pluto space stars",
+    "repli": "space planet small",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39431915/16792076_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — Nicola Narracci"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/30054113/12891205_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — Dubang chang"
+    }
+   }
+  },
+  {
+   "texte": "Tague un ami pour voir s'il trouve la bonne réponse. T'avais trouvé en 3 secondes ?",
+   "media": {
+    "photo": "friends phone laughing",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/3403507/pexels-photo-3403507.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,136 @@
+{
+ "id": "2026-12-08-absurdistan-05",
+ "compte": "absurdistan",
+ "titre": "Pendant ce temps : Wall Street ouvre 23 heures sur 24",
+ "mode": "explore",
+ "medias": "vidéos",
+ "format": "pendant ce temps (3 infos folles)",
+ "angle": "rappel nostalgique : vous vous souvenez de la cloche de fermeture ?",
+ "mise": "journal",
+ "voix": "remy",
+ "levier": "rappel nostalgique",
+ "appel": "abonne-toi",
+ "etiquette": "C'est vrai",
+ "legende": "Bienvenue en Absurdistan : Wall Street va fonctionner 23 heures sur 24, Tesla enterre sa fusion avec SpaceX et Notre-Dame dévoile six nouveaux vitraux. Abonne-toi pour l'actu qui n'en revient pas #bourse #actu",
+ "sources": [
+  "https://www.lemonde.fr",
+  "https://www.bfmtv.com",
+  "https://france3-regions.francetvinfo.fr"
+ ],
+ "scenes": [
+  {
+   "texte": "Bienvenue en Absurdistan, où, vous vous souvenez de la cloche de fermeture de Wall Street ? Bientôt, elle sonnera presque jamais.",
+   "media": {
+    "video": "wall street new york stock",
+    "repli": "new york stock exchange",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/5635831/5635831-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Ono  Kosuki"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/13801277/13801277-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Mizuno K"
+    }
+   }
+  },
+  {
+   "texte": "D'après Le Monde, la Bourse de New York va fonctionner vingt-trois heures sur vingt-quatre, pour séduire les investisseurs étrangers.",
+   "media": {
+    "video": "trader screens stock",
+    "repli": "stock market screens",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8348727/8348727-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Kampus Production"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7580431/7580431-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   }
+  },
+  {
+   "texte": "Pendant ce temps, Tesla a perdu douze pour cent à Wall Street, après avoir enterré son projet de rapprochement avec SpaceX.",
+   "media": {
+    "video": "tesla car electric",
+    "repli": "electric car charging",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/9790183/9790183-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Kindel Media"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/19343053/19343053-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — paashuu"
+    }
+   }
+  },
+  {
+   "texte": "Il paraît que les deux entreprises ne se sont pas mises d'accord sur la valeur de chacune, ce qui arrive aussi dans les héritages.",
+   "media": {
+    "video": "handshake business",
+    "repli": "business meeting",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/5636983/5636983-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Sora Shimazaki"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6931109/6931109-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Mikhail Nilov"
+    }
+   }
+  },
+  {
+   "texte": "Et à Paris, Notre-Dame a dévoilé six nouveaux vitraux, qui font déjà polémique, comme tout ce qui touche à la cathédrale.",
+   "media": {
+    "video": "notre dame paris cathedral",
+    "repli": "stained glass window",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/29562502/12724833_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Julio Lopez"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/32786342/13975440_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Tatiana Tzviatkova"
+    }
+   }
+  },
+  {
+   "texte": "Abonne-toi pour ne pas rater la suite de ces infos qui n'en reviennent pas, car en Absurdistan, tout est vrai.",
+   "media": {
+    "video": "paris night lights",
+    "repli": "paris skyline night",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/36154964/15332717_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 26,
+     "credit": "Pexels — Melike"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34943731/14802076_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 54,
+     "credit": "Pexels — Justin Stretch"
+    }
+   }
+  }
+ ]
+}

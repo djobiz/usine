@@ -1,0 +1,106 @@
+{
+ "id": "2026-12-08-3-secondes-05",
+ "compte": "3-secondes",
+ "titre": "Quiz : combien de litres de sang dans ton corps ?",
+ "mode": "exploite",
+ "medias": "mêlé",
+ "format": "jeu interactif",
+ "angle": "jeu interactif : trois choix, le chiffre géant",
+ "mise": "plein",
+ "voix": "remy",
+ "levier": "chiffre géant",
+ "appel": "aucun",
+ "etiquette": "3 secondes",
+ "legende": "Combien de litres de sang un adulte a-t-il dans le corps ? Trois choix, trois secondes. #quiz #corpshumain #3secondes",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Sang"
+ ],
+ "quiz": {
+  "question": "Combien de litres de sang dans le corps d'un adulte ?",
+  "choix": [
+   "2 litres",
+   "5 litres",
+   "10 litres"
+  ],
+  "bonne": 1,
+  "chrono": 3,
+  "chrono_apres": 0
+ },
+ "scenes": [
+  {
+   "texte": "Combien de litres de sang y a-t-il dans le corps d'un adulte : deux, cinq ou dix ? Tu as trois secondes pour choisir.",
+   "media": {
+    "video": "blood cells microscope",
+    "repli": "red blood cells",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39047840/16615673_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Nicola Narracci"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34914562/14789841_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Nicola Narracci"
+    }
+   },
+   "gros": "2, 5 ou 10 ?"
+  },
+  {
+   "texte": "La bonne réponse, c'est cinq litres environ chez un adulte, un peu plus chez un homme, un peu moins chez une femme.",
+   "media": {
+    "wiki": "Blood",
+    "repli": "blood test tube",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8381266/8381266-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Pavel Danilyuk"
+    }
+   },
+   "gros": "5 L"
+  },
+  {
+   "texte": "Ton cœur fait circuler tout ce sang en une minute environ, et il pompe plusieurs milliers de litres par jour.",
+   "media": {
+    "photo": "heart monitor hospital",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/9408869/pexels-photo-9408869.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Stephen Andrews"
+    }
+   }
+  },
+  {
+   "texte": "Ce sang transporte l'oxygène dans tout ton corps, et il emporte aussi les déchets que tes cellules doivent évacuer.",
+   "media": {
+    "photo": "blood vessels illustration",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/7467103/pexels-photo-7467103.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Nadezhda Moryak"
+    }
+   }
+  },
+  {
+   "texte": "Un don de sang prélève environ un demi-litre, et ton corps le reconstitue en quelques semaines. T'avais trouvé en 3 secondes ?",
+   "media": {
+    "video": "blood donation",
+    "repli": "blood donor",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8460352/8460352-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Los Muertos Crew"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/13149047/13149047-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Extro Vision"
+    }
+   }
+  }
+ ]
+}

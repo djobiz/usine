@@ -1,0 +1,134 @@
+{
+ "id": "2026-12-08-le-fil-04",
+ "compte": "le-fil",
+ "titre": "Myth or fact: can the president write laws alone?",
+ "mode": "exploite",
+ "medias": "vidéos",
+ "format": "US news explained",
+ "angle": "myth vs fact : executive orders, Congress et les tribunaux",
+ "mise": "cadre",
+ "voix": "ava",
+ "levier": "myth vs fact",
+ "appel": "partage",
+ "etiquette": "The Brief",
+ "legende": "A president cannot write laws alone, but an executive order is more than a memo. Here is how it works. Share this with someone who argues about politics #executiveorder #civics #thebrief",
+ "sources": [
+  "https://www.archives.gov/federal-register/executive-orders"
+ ],
+ "scenes": [
+  {
+   "texte": "Zero: that is how many laws a president can write alone, because in the United States, only Congress writes laws.",
+   "media": {
+    "video": "white house washington",
+    "repli": "white house",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39010511/16599957_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — Altaf Shah"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/40228220/17181733_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — nguyen"
+    }
+   }
+  },
+  {
+   "texte": "So what is an executive order? It is a written instruction from the president to the federal agencies, telling them how to carry out laws that already exist.",
+   "media": {
+    "video": "president signing document",
+    "repli": "signing document desk",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8731553/8731553-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Mikhail Nilov"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8731507/8731507-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Mikhail Nilov"
+    }
+   }
+  },
+  {
+   "texte": "It has real power inside the government, and presidents of both parties use it, but it cannot create new taxes or change what Congress has written.",
+   "media": {
+    "video": "us government building",
+    "repli": "government building columns",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39484173/16819188_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Laura Rudi"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/29199226/12607241_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Natalia S"
+    }
+   }
+  },
+  {
+   "texte": "And it can be challenged: Congress can pass a law that overrides it, a future president can cancel it, and courts can block it if they find it illegal.",
+   "media": {
+    "video": "supreme court building",
+    "repli": "courthouse steps",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/18699645/18699645-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Ahmed ؜"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6101348/6101348-hd_720_1366_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — KATRIN  BOLOVTSOVA"
+    }
+   }
+  },
+  {
+   "texte": "So the next time someone says the president just made a new law, you can answer that it is an order, not a law. Share this with someone who argues about politics.",
+   "media": {
+    "video": "people debating table",
+    "repli": "debate people",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8847883/8847883-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 36,
+     "credit": "Pexels — Mikhail Nilov"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/40525531/17316949_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Max Medyk"
+    }
+   }
+  },
+  {
+   "texte": "A big power, but not the last word. That's the brief.",
+   "media": {
+    "video": "us capitol dome",
+    "repli": "capitol dome sky",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/40401020/17262648_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Hanna M"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38374241/16296431_720_1282_30fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Ch  Jawad"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,135 @@
+{
+ "id": "2026-12-08-joba-01",
+ "compte": "joba",
+ "titre": "Ray Kroc : 2,7 millions pour McDonald's, à 58 ans",
+ "mode": "exploite",
+ "medias": "vidéos",
+ "format": "grand destin d'argent",
+ "angle": "chiffre géant : le prix payé en 1961",
+ "mise": "journal",
+ "voix": "remy",
+ "levier": "chiffre géant",
+ "appel": "tague un ami",
+ "etiquette": "L'argent",
+ "legende": "En 1961, Ray Kroc paie 2,7 millions de dollars pour racheter McDonald's aux deux frères qui l'avaient créé. Tague un ami qui rêve de se lancer tard #raykroc #mcdonalds #business #argent",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Ray_Kroc"
+ ],
+ "scenes": [
+  {
+   "texte": "Deux virgule sept millions de dollars : voilà ce que Ray Kroc paie en 1961 pour devenir le seul patron de McDonald's.",
+   "media": {
+    "video": "burger fast food restaurant",
+    "repli": "fast food restaurant",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/30576896/13093682_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 4,
+     "credit": "Pexels — Nazmi Javier"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/19107092/19107092-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — The Castlebar"
+    }
+   },
+   "gros": "2,7 M $"
+  },
+  {
+   "texte": "Il a cinquante-huit ans à ce moment-là, il a vendu des gobelets en papier puis des mixeurs à milkshake, et personne ne l'attend plus.",
+   "media": {
+    "video": "milkshake mixer diner",
+    "repli": "milkshake diner",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/7654102/7654102-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 21,
+     "credit": "Pexels — cottonbro studio"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6188292/6188292-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 30,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "En 1954, il découvre un petit restaurant de San Bernardino, tenu par les frères McDonald, qui servent des burgers à toute vitesse.",
+   "media": {
+    "video": "vintage diner 1950s",
+    "repli": "retro diner",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/7653236/7653236-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 35,
+     "credit": "Pexels — cottonbro studio"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6531891/6531891-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 28,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Il leur propose de franchiser leur système, il ouvre son premier restaurant en 1955, mais il se dispute vite avec les deux frères.",
+   "media": {
+    "video": "man handshake contract",
+    "repli": "contract signing",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8814707/8814707-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Kampus Production"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8061760/8061760-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Pavel Danilyuk"
+    }
+   }
+  },
+  {
+   "texte": "Alors il emprunte pour racheter toute l'affaire, et en quelques décennies, la chaîne devient l'une des plus grandes du monde.",
+   "media": {
+    "video": "golden arches street",
+    "repli": "fast food sign night",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/19193257/19193257-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Rafael Fernanz"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39321605/16731606_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — savia"
+    }
+   }
+  },
+  {
+   "texte": "Un homme qui démarre tard, et qui mise tout sur une idée qui n'était même pas la sienne. L'argent, ça se raconte.",
+   "media": {
+    "video": "businessman city night",
+    "repli": "businessman city",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/18514374/18514374-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Max Medyk"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/18514372/18514372-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Max Medyk"
+    }
+   }
+  }
+ ]
+}

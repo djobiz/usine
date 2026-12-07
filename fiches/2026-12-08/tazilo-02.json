@@ -1,0 +1,63 @@
+{
+ "id": "2026-12-08-tazilo-02",
+ "compte": "tazilo",
+ "titre": "The man who survived both atomic bombs",
+ "mode": "libre",
+ "medias": "vidéos",
+ "format": "the impossible survivor",
+ "angle": "the twist : an ordinary business trip, twice",
+ "mise": "journal",
+ "voix": "ava",
+ "levier": "the twist",
+ "appel": "tague un ami",
+ "etiquette": "Lost History",
+ "legende": "Tsutomu Yamaguchi survived Hiroshima, took a train home to Nagasaki, and survived there too. Tag someone who needs to hear this #history #ww2 #losthistory",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Tsutomu_Yamaguchi"
+ ],
+ "scenes": [
+  {
+   "texte": "In August 1945, an engineer named Tsutomu Yamaguchi was in Hiroshima on a business trip when the first atomic bomb exploded nearby.",
+   "media": {
+    "video": "hiroshima peace memorial",
+    "repli": "hiroshima city"
+   },
+   "gros": "2"
+  },
+  {
+   "texte": "He was badly injured, but he survived, spent the night in a shelter, and the next day made his way to the train station.",
+   "media": {
+    "video": "old train station japan",
+    "repli": "train station platform"
+   }
+  },
+  {
+   "texte": "He took a train back to his home city, Nagasaki, and on August 9, he was telling his boss about the strange light he had seen.",
+   "media": {
+    "video": "japan city 1940s",
+    "repli": "nagasaki city"
+   }
+  },
+  {
+   "texte": "That was the moment the second bomb fell, and once again, he survived, a few kilometers away from the center of the explosion.",
+   "media": {
+    "video": "japan harbor morning",
+    "repli": "harbor morning mist"
+   }
+  },
+  {
+   "texte": "In 2009, the Japanese government officially recognized him as a survivor of both bombings, and he died in 2010 at the age of ninety three.",
+   "media": {
+    "video": "elderly japanese man",
+    "repli": "elderly man portrait"
+   }
+  },
+  {
+   "texte": "He spent his last years speaking about peace and against nuclear weapons. Tag someone who needs to hear this, because history is stranger than fiction.",
+   "media": {
+    "video": "paper cranes peace",
+    "repli": "peace dove sky"
+   }
+  }
+ ]
+}

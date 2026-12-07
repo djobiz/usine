@@ -1,0 +1,74 @@
+{
+ "id": "2026-12-08-tazilo-01",
+ "compte": "tazilo",
+ "titre": "November 1922: Carter sees the tomb of Tutankhamun",
+ "mode": "explore",
+ "medias": "mêlé",
+ "format": "discovery story",
+ "angle": "cold open on the archive photo, the toy host in front of real footage",
+ "mise": "jouet",
+ "voix": "andrew",
+ "levier": "cold open archive photo",
+ "appel": "abonne-toi",
+ "etiquette": "Lost History",
+ "legende": "In November 1922, Howard Carter looked through a hole in a wall and saw gold everywhere. Follow for more lost history #tutankhamun #egypt #history #losthistory",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Tutankhamun"
+ ],
+ "marque": "Lost History",
+ "slogan": "The photo, the trick or the person history forgot.",
+ "scenes": [
+  {
+   "texte": "This is Howard Carter in 1922, a man who had searched the Valley of the Kings for years and found almost nothing.",
+   "media": {
+    "wiki": "Howard Carter",
+    "repli": "archaeologist egypt 1920s"
+   },
+   "plan": "ecran",
+   "etiquette": "1922"
+  },
+  {
+   "texte": "On November 4, his team finds a stone step buried in the sand, and it leads to a sealed door with the royal seal on it.",
+   "media": {
+    "wiki": "Valley of the Kings",
+    "repli": "valley of the kings"
+   },
+   "plan": "photo"
+  },
+  {
+   "texte": "Three weeks later, Carter makes a small hole in the wall and holds up a candle, while his sponsor, Lord Carnarvon, waits behind him.",
+   "media": {
+    "video": "candle dark tomb",
+    "repli": "candle dark corridor"
+   },
+   "plan": "ecran",
+   "etiquette": "The candle"
+  },
+  {
+   "texte": "Carnarvon asks if he can see anything, and Carter answers: yes, wonderful things. Inside were thousands of objects covered in gold.",
+   "media": {
+    "wiki": "Tutankhamun mask",
+    "repli": "golden mask egypt"
+   },
+   "plan": "photo"
+  },
+  {
+   "texte": "The tomb of Tutankhamun, a young pharaoh nobody remembered, had survived untouched for more than three thousand years.",
+   "media": {
+    "video": "egypt desert pyramids",
+    "repli": "egypt desert"
+   },
+   "plan": "ecran",
+   "gros": "3,000 years"
+  },
+  {
+   "texte": "Follow for more forgotten stories from the past, because history is stranger than fiction.",
+   "media": {
+    "video": "museum night artifacts",
+    "repli": "museum gallery night"
+   },
+   "plan": "fin",
+   "sous": "History is stranger than fiction"
+  }
+ ]
+}

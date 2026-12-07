@@ -1,0 +1,136 @@
+{
+ "id": "2026-12-08-absurdistan-03",
+ "compte": "absurdistan",
+ "titre": "Vénus : la sonde prévue pour 30 minutes a tenu 127",
+ "mode": "libre",
+ "medias": "vidéos",
+ "format": "l'objet qui dépasse le mode d'emploi",
+ "angle": "chiffre absurde : l'objet qui dépasse le mode d'emploi, 30 contre 127",
+ "mise": "journal",
+ "voix": "vivienne",
+ "levier": "chiffre absurde",
+ "appel": "partage",
+ "etiquette": "C'est vrai",
+ "legende": "Bienvenue en Absurdistan : une sonde soviétique prévue pour tenir 30 minutes sur Vénus a tenu 127. Partage cette histoire à celui qui dit toujours que ça va planter #venus #espace #incroyable",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/V%C3%A9n%C3%A8ra_13"
+ ],
+ "scenes": [
+  {
+   "texte": "Bienvenue en Absurdistan, où une machine conçue pour tenir environ trente minutes sur Vénus en a tenu cent vingt-sept, en 1982.",
+   "media": {
+    "video": "venus planet space",
+    "repli": "planet orange space",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39974612/17060618_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Efrem  Efre"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36964618/15660333_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — Nicola Narracci"
+    }
+   },
+   "gros": "30 → 127",
+   "sous": "minutes"
+  },
+  {
+   "texte": "Elle s'appelle Venera 13, elle est soviétique, et elle se pose le 1er mars 1982 sur la planète la plus infernale du système solaire.",
+   "media": {
+    "video": "rocket launch night",
+    "repli": "space rocket launch",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/7106683/7106683-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Kindel Media"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7106859/7106859-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Kindel Media"
+    }
+   }
+  },
+  {
+   "texte": "Là-bas, il fait environ quatre cent cinquante degrés, et la pression de l'air écrase tout, comme si tu étais à neuf cents mètres sous l'eau.",
+   "media": {
+    "video": "lava hot orange",
+    "repli": "volcano lava",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/33378632/14210575_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 21,
+     "credit": "Pexels — James Lee"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/19777570/19777570-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Nicola Narracci"
+    }
+   }
+  },
+  {
+   "texte": "Les ingénieurs pensaient qu'elle tomberait en panne en une demi-heure, alors qu'elle a envoyé des mesures et des photos en couleur pendant plus de deux heures.",
+   "media": {
+    "video": "control room screens",
+    "repli": "control room monitors",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8198248/8198248-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — RDNE Stock project"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7586161/7586161-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Los Muertos Crew"
+    }
+   }
+  },
+  {
+   "texte": "Et personne ne viendra la chercher : elle est toujours là-bas, silencieuse, sur le sol de Vénus, des décennies plus tard.",
+   "media": {
+    "video": "space dark stars",
+    "repli": "stars space",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/18184370/18184370-hd_1080_1620_25fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — Sahand Gholizadeh"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/30056318/12892193_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Lentes  Bella"
+    }
+   }
+  },
+  {
+   "texte": "Partage cette histoire à celui qui dit toujours que ça va planter, car en Absurdistan, tout est vrai.",
+   "media": {
+    "video": "astronaut space suit",
+    "repli": "astronaut space",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/7169782/7169782-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — cottonbro studio"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5518692/5518692-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Amina Filkins"
+    }
+   }
+  }
+ ]
+}

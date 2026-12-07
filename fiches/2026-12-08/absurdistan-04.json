@@ -1,0 +1,135 @@
+{
+ "id": "2026-12-08-absurdistan-04",
+ "compte": "absurdistan",
+ "titre": "Pendant ce temps : les girafes fredonnent, les ornithorynques brillent",
+ "mode": "exploite",
+ "medias": "vidéos",
+ "format": "pendant ce temps (3 infos folles)",
+ "angle": "trois infos folles de la science, comparées à la vie de tous les jours",
+ "mise": "cadre",
+ "voix": "vivienne",
+ "levier": "comparaison avec la vie de tous les jours",
+ "appel": "tague un ami",
+ "etiquette": "C'est vrai",
+ "legende": "Bienvenue en Absurdistan : des girafes qui fredonnent la nuit, des ornithorynques qui brillent en bleu et une bière sans alcool qui a le goût de l'alcool. Tague un ami qui fredonne sous la douche #sciencefolle #animaux",
+ "sources": [
+  "https://www.sciencesetavenir.fr",
+  "https://www.courrierinternational.com"
+ ],
+ "scenes": [
+  {
+   "texte": "Bienvenue en Absurdistan, où, pendant ce temps, des chercheurs ont découvert que les girafes fredonnent la nuit, comme toi sous la douche.",
+   "media": {
+    "video": "giraffe night savanna",
+    "repli": "giraffe",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/36149064/15330232_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 61,
+     "credit": "Pexels — Joolsmagools  ®️"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/11025450/11025450-hd_720_1366_30fps.mp4",
+     "type": "video",
+     "vdur": 25,
+     "credit": "Pexels — ROMAN ODINTSOV"
+    }
+   }
+  },
+  {
+   "texte": "Ils ont analysé près de mille heures d'enregistrements, et ils ont entendu un bourdonnement que personne n'avait remarqué avant.",
+   "media": {
+    "video": "audio recording waveform",
+    "repli": "sound waves",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/27915859/12262549_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Ahmed ؜"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/12330877/12330877-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — utopia 36"
+    }
+   }
+  },
+  {
+   "texte": "Deuxième info : en 2020, des chercheurs ont éclairé trois ornithorynques de musée aux ultraviolets, et leur fourrure brune a brillé en bleu-vert.",
+   "media": {
+    "video": "ultraviolet glow blue light",
+    "repli": "blue neon light",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/6944580/6944580-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Alena Darmel"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8574408/8574408-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Vincuk Konan"
+    }
+   }
+  },
+  {
+   "texte": "Troisième info : des chercheurs belges ont trouvé la formule de boissons sans alcool qui ont le parfait goût d'alcool, comme un verre qui te ment gentiment.",
+   "media": {
+    "video": "beer glass bar",
+    "repli": "drinks bar glasses",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/9757154/9757154-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — KoolShooters"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5847918/5847918-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Pavel Danilyuk"
+    }
+   }
+  },
+  {
+   "texte": "Une girafe qui chante, un animal qui brille, une bière qui fait semblant, voilà ce que la science a trouvé cette semaine.",
+   "media": {
+    "video": "laboratory scientist",
+    "repli": "scientist lab",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/5752055/5752055-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Artem Podrez"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8326454/8326454-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Kindel Media"
+    }
+   }
+  },
+  {
+   "texte": "Tague un ami qui fredonne sous la douche sans le savoir, parce qu'en Absurdistan, tout est vrai.",
+   "media": {
+    "video": "friends laughing together",
+    "repli": "shower singing",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/9376129/9376129-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 29,
+     "credit": "Pexels — cottonbro studio"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/9187875/9187875-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Darina Belonogova"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,128 @@
+{
+ "id": "2026-12-08-le-fil-05",
+ "compte": "le-fil",
+ "titre": "Tesla falls 12 %: why a stock market story reaches your wallet",
+ "mode": "explore",
+ "medias": "mêlé",
+ "format": "the story behind the headline",
+ "angle": "the story behind the headline : the toy host explains, with real market footage",
+ "mise": "jouet",
+ "voix": "andrew",
+ "levier": "your wallet",
+ "appel": "aucun",
+ "etiquette": "Your wallet",
+ "legende": "Tesla lost 12 percent in one day after dropping its merger plan with SpaceX. What it means for a regular saver. #tesla #stocks #money #thebrief",
+ "sources": [
+  "https://www.bfmtv.com"
+ ],
+ "marque": "The Brief",
+ "slogan": "Today's story in 45 seconds, and what it means for your wallet.",
+ "scenes": [
+  {
+   "texte": "Twelve percent: that is how much Tesla stock fell in a single day on Wall Street after it dropped its plan to merge with SpaceX.",
+   "media": {
+    "video": "tesla car showroom",
+    "repli": "electric car",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/9790209/9790209-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Kindel Media"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/19343046/19343046-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — paashuu"
+    }
+   },
+   "plan": "ecran",
+   "gros": "12 %",
+   "etiquette": "The story"
+  },
+  {
+   "texte": "The two companies could not agree on how much each one was worth, so the biggest merger in history is now off the table.",
+   "media": {
+    "video": "business handshake",
+    "repli": "business meeting",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8141297/8141297-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Alena Darmel"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6100414/6100414-hd_720_1366_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — KATRIN  BOLOVTSOVA"
+    }
+   },
+   "plan": "ecran",
+   "etiquette": "The deal"
+  },
+  {
+   "texte": "When a huge stock falls, investors sell and the market gets nervous, and that is why other stocks moved down that same day.",
+   "media": {
+    "video": "stock market screens red",
+    "repli": "stock exchange screens",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/38431825/16320066_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Zulfugar Karimov"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6120121/6120121-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Nataliya Vaitkevich"
+    }
+   },
+   "plan": "ecran",
+   "etiquette": "The reaction"
+  },
+  {
+   "texte": "And here is your wallet: Tesla is one of the biggest stocks in the market, so if you own an index fund, a small part of your savings moved too.",
+   "media": {
+    "video": "piggy bank coins",
+    "repli": "savings coins",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8369982/8369982-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 25,
+     "credit": "Pexels — RDNE Stock project"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6282309/6282309-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Monstera Production"
+    }
+   },
+   "plan": "ecran",
+   "etiquette": "Your wallet"
+  },
+  {
+   "texte": "One day does not decide your retirement, though, and experts keep saying that long term savers should not panic over a single headline. That's the brief.",
+   "media": {
+    "video": "sunrise city skyline",
+    "repli": "city skyline morning",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39481166/16817508_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Airam Dato-on"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/40541144/17322160_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Nam Nguyen"
+    }
+   },
+   "plan": "fin",
+   "sous": "The Brief"
+  }
+ ]
+}

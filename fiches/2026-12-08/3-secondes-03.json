@@ -1,0 +1,117 @@
+{
+ "id": "2026-12-08-3-secondes-03",
+ "compte": "3-secondes",
+ "titre": "Usain Bolt ou un chat : qui court le plus vite ?",
+ "mode": "exploite",
+ "medias": "vidéos",
+ "format": "record",
+ "angle": "duel A ou B : le record du monde contre le chat du salon",
+ "mise": "journal",
+ "voix": "vivienne",
+ "levier": "duel A ou B",
+ "appel": "abonne-toi",
+ "etiquette": "3 secondes",
+ "legende": "Usain Bolt ou un chat : qui court le plus vite ? Réponse dans la vidéo. Abonne-toi pour un record par jour #bolt #chat #record #3secondes",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Usain_Bolt"
+ ],
+ "scenes": [
+  {
+   "texte": "Qui court le plus vite, Usain Bolt ou un chat domestique ? Trois, deux, un, et voilà la réponse.",
+   "media": {
+    "video": "sprinter running track",
+    "repli": "sprinter track",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/11123558/11123558-hd_720_1282_50fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — Vera Piastro"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/32067871/13668496_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Airam Dato-on"
+    }
+   },
+   "gros": "Bolt ou chat ?"
+  },
+  {
+   "texte": "Le chat gagne : un chat peut atteindre environ quarante-huit kilomètres par heure sur quelques secondes, d'après les estimations courantes.",
+   "media": {
+    "video": "cat running fast",
+    "repli": "cat running",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/18966745/18966745-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Zeynep Gül Ceylan"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35857771/15205991_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Naveed Roy"
+    }
+   }
+  },
+  {
+   "texte": "Usain Bolt, lui, a couru le cent mètres en neuf secondes cinquante-huit à Berlin en 2009, avec une pointe à environ quarante-quatre kilomètres par heure.",
+   "media": {
+    "video": "stadium crowd athletics",
+    "repli": "athletics stadium",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/29996514/12870655_1080_1920_28fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — Mharee Lynn Eulanda Guillena"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34561859/14643725_1080_1920_29fps.mp4",
+     "type": "video",
+     "vdur": 117,
+     "credit": "Pexels — Kevin  Early"
+    }
+   },
+   "gros": "9 s 58"
+  },
+  {
+   "texte": "C'est le record du monde, et il tient toujours, mais sur une courte distance, le chat de ton salon le dépasserait.",
+   "media": {
+    "video": "cat jumping home",
+    "repli": "cat sofa",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/30337438/13004157_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — [A] [B] [S]"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6853188/6853188-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 27,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Abonne-toi pour un record par jour, et dis-toi que ton chat est peut-être plus rapide que toi. T'avais trouvé en 3 secondes ?",
+   "media": {
+    "video": "cat looking camera",
+    "repli": "cat curious",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/27947206/12269500_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 4,
+     "credit": "Pexels — liathyrax"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/31421115/13403742_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Bade Saba"
+    }
+   }
+  }
+ ]
+}

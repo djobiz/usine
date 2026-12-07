@@ -1,0 +1,135 @@
+{
+ "id": "2026-12-08-mars-02",
+ "compte": "mars",
+ "titre": "Anna Delvey, la fausse héritière à 60 millions",
+ "mode": "exploite",
+ "medias": "vidéos",
+ "format": "affaire racontée",
+ "angle": "cold open chiffre choc : la fortune qui n'existait pas",
+ "mise": "plein",
+ "voix": "vivienne",
+ "levier": "cold open chiffre choc",
+ "appel": "partage",
+ "etiquette": "Affaire vraie",
+ "legende": "Une fausse héritière allemande, 60 millions imaginaires, des hôtels de luxe payés en promesses : l'affaire Anna Delvey. Partage ça à quelqu'un qui aime les arnaques #annadelvey #arnaque #affairevraie",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Anna_Sorokin"
+ ],
+ "scenes": [
+  {
+   "texte": "Soixante millions d'euros : c'est la fortune qu'une jeune femme affirmait posséder à New York, alors qu'en vrai, elle n'avait presque rien.",
+   "media": {
+    "video": "new york luxury hotel",
+    "repli": "luxury hotel lobby",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34867892/14776834_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 27,
+     "credit": "Pexels — Airam Dato-on"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/19332991/19332991-hd_1080_1920_50fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Volkan Yılmaz"
+    }
+   },
+   "gros": "60 M €"
+  },
+  {
+   "texte": "Elle se faisait appeler Anna Delvey, elle disait être une riche héritière allemande, et elle fréquentait les meilleurs hôtels, les galeries, les soirées.",
+   "media": {
+    "video": "luxury party gala",
+    "repli": "gala dinner",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/6474951/6474951-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 35,
+     "credit": "Pexels — cottonbro studio"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35760808/15160171_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — Hi Nana Shop"
+    }
+   }
+  },
+  {
+   "texte": "Elle payait avec de faux virements, et quand les gens attendaient l'argent, elle répondait que le virement arrivait demain, avec un grand sourire.",
+   "media": {
+    "video": "credit card payment",
+    "repli": "bank transfer phone",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/7534961/7534961-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — Mikhail Nilov"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/4872944/4872944-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   }
+  },
+  {
+   "texte": "Elle voulait même ouvrir une fondation pour l'art, et elle a demandé un prêt de vingt-deux millions de dollars à des banquiers.",
+   "media": {
+    "video": "art gallery modern",
+    "repli": "modern art museum",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/32236967/13748365_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Richard L"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35499062/15038588_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Zakhar Vozhdaienko"
+    }
+   }
+  },
+  {
+   "texte": "En 2019, un tribunal de New York l'a condamnée pour vol, car elle avait pris près de deux cent mille dollars à des banques, à des hôtels et à des amis.",
+   "media": {
+    "video": "courthouse new york",
+    "repli": "court judge gavel",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34536748/14633437_1080_1920_50fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — khezez  | خزاز"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/29882774/12829089_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Chris"
+    }
+   }
+  },
+  {
+   "texte": "Son vrai nom est Anna Sorokin, elle est née en Russie, et elle avait réussi à tromper presque tout le monde. Et ça, c'est une histoire vraie.",
+   "media": {
+    "video": "woman sunglasses city",
+    "repli": "woman walking new york",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/6083377/6083377-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Keira Burton"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34582219/14654050_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Kenan Turguç"
+    }
+   }
+  }
+ ]
+}

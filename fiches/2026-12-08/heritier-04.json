@@ -1,0 +1,107 @@
+{
+ "id": "2026-12-08-heritier-04",
+ "compte": "heritier",
+ "titre": "Socrate, la dernière nuit avant la ciguë",
+ "mode": "exploite",
+ "medias": "mêlé",
+ "format": "dernière nuit",
+ "angle": "dernière nuit : le coucher du soleil, la coupe, les amis dans la cellule",
+ "mise": "journal",
+ "voix": "remy",
+ "levier": "cold open heure",
+ "appel": "commente ton chiffre",
+ "etiquette": "La dernière nuit",
+ "legende": "Athènes, 399 avant notre ère : le dernier soir de Socrate, entouré de ses amis. Et toi, tu ferais quoi de ta dernière soirée ? Dis-le en commentaire #socrate #philosophie #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Mort_de_Socrate"
+ ],
+ "scenes": [
+  {
+   "texte": "Au coucher du soleil, à Athènes, en 399 avant Jésus-Christ, un vieil homme de soixante-dix ans prend une coupe de ciguë sans trembler.",
+   "media": {
+    "wiki": "The Death of Socrates",
+    "repli": "greek sunset athens",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/38087423/16170807_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — K"
+    }
+   },
+   "gros": "399 av. J.-C."
+  },
+  {
+   "texte": "Il s'appelle Socrate, il a été condamné à mort par un tribunal de cinq cents citoyens qui l'accusent de corrompre la jeunesse.",
+   "media": {
+    "video": "dark prison cell stone",
+    "repli": "stone cell",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/10475369/10475369-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Ron Lach"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/10475372/10475372-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Ron Lach"
+    }
+   }
+  },
+  {
+   "texte": "Pendant un mois, l'exécution a été repoussée à cause d'un bateau sacré, alors Socrate a passé ses derniers jours à discuter avec ses amis.",
+   "media": {
+    "photo": "olive tree greece sunset",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/13436051/pexels-photo-13436051.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Beyza Nur"
+    }
+   }
+  },
+  {
+   "texte": "Ce dernier soir, son ami Criton lui demande s'il a des consignes, et lui répond simplement de prendre soin de soi.",
+   "media": {
+    "wiki": "Socrates",
+    "repli": "ancient greek statue",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/38087140/16170711_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — K"
+    }
+   }
+  },
+  {
+   "texte": "Puis il boit la coupe, il se couche, et ses dernières paroles sont pour une dette : un coq à offrir au dieu de la médecine.",
+   "media": {
+    "video": "greek columns sunset",
+    "repli": "ancient ruins sunset",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/38840472/16510880_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 26,
+     "credit": "Pexels — Mikail Arabacı"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/30515027/13105977_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Kubilay  Öztürk"
+    }
+   }
+  },
+  {
+   "texte": "Dis-moi en commentaire ce que tu ferais, toi, de ta dernière soirée. Pour Socrate, c'était son dernier jour, et il l'a passé à discuter.",
+   "media": {
+    "photo": "candle night table",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/37731521/pexels-photo-37731521.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Li Chunyu"
+    }
+   }
+  }
+ ]
+}

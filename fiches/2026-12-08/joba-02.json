@@ -1,0 +1,104 @@
+{
+ "id": "2026-12-08-joba-02",
+ "compte": "joba",
+ "titre": "Marie Curie, le radium et le brevet qu'elle n'a jamais déposé",
+ "mode": "exploite",
+ "medias": "archives",
+ "format": "histoire d'argent",
+ "angle": "histoire d'argent : une fortune refusée, deux prix Nobel",
+ "mise": "plein",
+ "voix": "vivienne",
+ "levier": "prix Nobel ou célébrité",
+ "appel": "aucun",
+ "etiquette": "L'argent",
+ "legende": "Marie Curie aurait pu devenir riche avec le radium, mais elle a refusé de déposer un brevet. Pourquoi ? #mariecurie #radium #histoire #argent",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Marie_Curie"
+ ],
+ "scenes": [
+  {
+   "texte": "Marie Curie aurait pu devenir l'une des femmes les plus riches du monde, mais elle a choisi de ne jamais déposer de brevet sur le radium.",
+   "media": {
+    "wiki": "Marie Curie",
+    "repli": "marie curie portrait",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8484812/8484812-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Ivan S"
+    }
+   }
+  },
+  {
+   "texte": "Avec son mari Pierre, elle a mis des années à isoler ce métal dans un hangar glacial, en traitant des tonnes de minerai à la main.",
+   "media": {
+    "wiki": "Pierre and Marie Curie laboratory",
+    "repli": "old laboratory physics",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8084898/8084898-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Annushka  Ahuja"
+    }
+   }
+  },
+  {
+   "texte": "Ils ont reçu le prix Nobel de physique en 1903, puis Marie a reçu seule un deuxième Nobel, de chimie, en 1911.",
+   "media": {
+    "wiki": "Nobel Prize",
+    "repli": "nobel medal",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8322283/8322283-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 29,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   }
+  },
+  {
+   "texte": "Pourtant, le radium valait des fortunes, car il servait à soigner des cancers, et des laboratoires du monde entier voulaient en acheter.",
+   "media": {
+    "wiki": "radium",
+    "repli": "radium glowing",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34999373/14827723_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Tanay kundu"
+    }
+   }
+  },
+  {
+   "texte": "Les Curie ont décidé de publier leur méthode librement, pour que tous les chercheurs puissent l'utiliser sans payer à personne.",
+   "media": {
+    "video": "scientists laboratory",
+    "repli": "laboratory vintage",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8666763/8666763-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — cottonbro studio"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8533279/8533279-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Artem Podrez"
+    }
+   }
+  },
+  {
+   "texte": "En 1921, des Américaines lui ont offert un gramme de radium, estimé à cent mille dollars, qu'elle a donné à son laboratoire. L'argent, ça se raconte.",
+   "media": {
+    "wiki": "Marie Curie 1921 Harding",
+    "repli": "vintage american 1921",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/36433472/15448681_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Alex Moliski"
+    }
+   }
+  }
+ ]
+}

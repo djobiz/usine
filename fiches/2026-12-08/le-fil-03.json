@@ -1,0 +1,135 @@
+{
+ "id": "2026-12-08-le-fil-03",
+ "compte": "le-fil",
+ "titre": "A tornado hit Arkansas: three things to do when the sirens sound",
+ "mode": "exploite",
+ "medias": "vidéos",
+ "format": "US news explained",
+ "angle": "countdown 3 things : watch contre warning, la pièce sûre, les alertes",
+ "mise": "cadre",
+ "voix": "andrew",
+ "levier": "countdown 3 things",
+ "appel": "commente ton chiffre",
+ "etiquette": "The Brief",
+ "legende": "A tornado injured at least 25 people in Arkansas. Here are three safety rules that really matter. Do you have a storm plan? Tell us in the comments #tornado #safety #arkansas #thebrief",
+ "sources": [
+  "https://www.nbcnews.com"
+ ],
+ "scenes": [
+  {
+   "texte": "At least twenty five people were hurt when a tornado hit Arkansas, and the storm system is now moving south toward more states.",
+   "media": {
+    "video": "tornado storm clouds",
+    "repli": "storm clouds dark",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39024911/16605716_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Anna Lupa"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/12460328/12460328-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Altaf Shah"
+    }
+   },
+   "gros": "25"
+  },
+  {
+   "texte": "Number one: know the difference, because a watch means conditions are right for a tornado, while a warning means one is on the ground.",
+   "media": {
+    "video": "weather radar storm",
+    "repli": "weather radar",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/30583381/13096938_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Julien Goettelmann"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/11565218/11565218-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 60,
+     "credit": "Pexels — I Am Sorin"
+    }
+   }
+  },
+  {
+   "texte": "Number two: go to the lowest floor of a sturdy building, pick a small room with no windows, and cover your head with a mattress or a helmet.",
+   "media": {
+    "video": "basement stairs house",
+    "repli": "basement house",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/40482317/17299211_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Jaime Joel Vargas Huacre"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8331701/8331701-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 24,
+     "credit": "Pexels — ROMAN ODINTSOV"
+    }
+   }
+  },
+  {
+   "texte": "Number three: leave a mobile home or a car right away, because they offer almost no protection, and get to a real shelter before the storm arrives.",
+   "media": {
+    "video": "mobile home road",
+    "repli": "car road storm",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/30233284/12961822_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Dr Photographer"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/29674485/12764350_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Dubang chang"
+    }
+   }
+  },
+  {
+   "texte": "Keep your phone charged and your alerts on, because a warning can give you only a few minutes to act, and those minutes count.",
+   "media": {
+    "video": "phone alert emergency",
+    "repli": "smartphone alert",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/7822022/7822022-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — RDNE Stock project"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7821861/7821861-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  },
+  {
+   "texte": "So tell us in the comments: do you have a storm plan at home? That's the brief.",
+   "media": {
+    "video": "family home evening",
+    "repli": "house evening",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/10744326/10744326-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Liudmyla Honcharova"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6557561/6557561-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  }
+ ]
+}

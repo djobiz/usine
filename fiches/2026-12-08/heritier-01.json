@@ -1,0 +1,129 @@
+{
+ "id": "2026-12-08-heritier-01",
+ "compte": "heritier",
+ "titre": "Blériot traverse la Manche : l'exploit heure par heure",
+ "mode": "libre",
+ "medias": "mêlé",
+ "format": "l'exploit heure par heure",
+ "angle": "cold open sur l'heure du décollage, le présentateur jouet devant les vraies archives",
+ "mise": "jouet",
+ "voix": "remy",
+ "levier": "cold open heure",
+ "appel": "aucun",
+ "etiquette": "4 h 41",
+ "legende": "Le 25 juillet 1909, à 4 h 41, un homme décolle de Calais sans boussole. Blériot et la première traversée de la Manche en avion : tu l'aurais fait ? #bleriot #histoire #aviation",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Louis_Blériot"
+ ],
+ "marque": "Le Dernier Jour",
+ "slogan": "Le dernier, le premier ou le plus beau jour d'un destin célèbre.",
+ "scenes": [
+  {
+   "texte": "Le 25 juillet 1909, à 4 heures 41 du matin, un homme monte dans un avion en toile et en bois près de Calais.",
+   "media": {
+    "wiki": "Louis Blériot",
+    "repli": "old airplane vintage",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/33800545/14346448_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Giannis Brakopoulos"
+    }
+   },
+   "plan": "ecran",
+   "gros": "4 h 41",
+   "etiquette": "25 juillet 1909"
+  },
+  {
+   "texte": "Il s'appelle Louis Blériot, il est inventeur, et il veut gagner mille livres sterling promises par le Daily Mail à celui qui traversera la Manche.",
+   "media": {
+    "wiki": "Louis Blériot",
+    "repli": "vintage aviator",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/32326493/13789371_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Shafiq 🇺🇸"
+    }
+   },
+   "plan": "photo"
+  },
+  {
+   "texte": "Il n'a pas de boussole, il y a de la brume, et pendant les premières minutes il ne voit plus aucune côte devant lui.",
+   "media": {
+    "video": "airplane over sea fog",
+    "repli": "airplane clouds",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34467289/14605176_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — Jessica Bonafede"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36378071/15428072_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 31,
+     "credit": "Pexels — Messiedo Xadinho"
+    }
+   },
+   "plan": "ecran",
+   "etiquette": "Sans boussole"
+  },
+  {
+   "texte": "Après environ trente-sept minutes de vol, il aperçoit enfin les falaises de Douvres et pose son avion dans un champ, près du château.",
+   "media": {
+    "video": "white cliffs dover coast",
+    "repli": "cliffs sea coast",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34677038/14698047_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 37,
+     "credit": "Pexels — 정규송 Nui MALAMA"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/30477579/13059370_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Altaf Shah"
+    }
+   },
+   "plan": "ecran",
+   "gros": "37 min"
+  },
+  {
+   "texte": "Le soir même, les journaux du monde entier parlent de lui, et son avion, le Blériot XI, devient le plus célèbre de la planète.",
+   "media": {
+    "wiki": "Blériot XI",
+    "repli": "vintage monoplane",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/29386241/12657940_1080_1920_32fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — JA"
+    }
+   },
+   "plan": "photo"
+  },
+  {
+   "texte": "C'était son dernier jour de simple inventeur inconnu, car dès le lendemain, Louis Blériot était un héros dans le monde entier.",
+   "media": {
+    "video": "airplane takeoff sunrise",
+    "repli": "sunrise airfield",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/29726096/12779834_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Shafiq 🇺🇸"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/32252766/13755336_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 29,
+     "credit": "Pexels — Raissa Ogashawara"
+    }
+   },
+   "plan": "fin",
+   "sous": "Le dernier jour"
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "id": "2026-12-08-mars-01",
+ "compte": "mars",
+ "titre": "Unabomber : la phrase qui a trahi Ted Kaczynski",
+ "mode": "exploite",
+ "medias": "vidéos",
+ "format": "affaire racontée",
+ "angle": "le détail qui a tout fait basculer : un frère qui reconnaît un style",
+ "mise": "journal",
+ "voix": "remy",
+ "levier": "le détail",
+ "appel": "tague un ami",
+ "etiquette": "Affaire vraie",
+ "legende": "1995 : le FBI publie un texte, et un homme reconnaît les mots de son propre frère. L'affaire Unabomber. Tague un ami qui adore les enquêtes 👇 #unabomber #affairevraie #fbi #crimehistoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Theodore_Kaczynski"
+ ],
+ "scenes": [
+  {
+   "texte": "En septembre 1995, un grand journal américain publie un texte de trente-cinq mille mots, et un homme dans l'État de New York se met à trembler en le lisant.",
+   "media": {
+    "video": "newspaper printing press",
+    "repli": "newspaper reading",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8134314/8134314-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — kaboompics"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38071228/16162328_1080_1920_59fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Tawseef Ahmad"
+    }
+   }
+  },
+  {
+   "texte": "Ce texte est signé par l'homme que le FBI cherche depuis dix-sept ans, celui qu'on appelle l'Unabomber, qui envoie des colis piégés depuis 1978.",
+   "media": {
+    "video": "fbi agents investigation",
+    "repli": "investigation board",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8369880/8369880-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 50,
+     "credit": "Pexels — cottonbro studio"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7319206/7319206-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 24,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Les enquêteurs n'ont ni nom, ni visage, ni adresse, alors ils font un pari risqué : publier le texte, pour que quelqu'un reconnaisse l'auteur.",
+   "media": {
+    "video": "typewriter paper",
+    "repli": "typing keyboard",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/5647324/5647324-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 26,
+     "credit": "Pexels — Tima Miroshnichenko"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/3945445/3945445-hd_720_1366_50fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Dans l'État de New York, David Kaczynski lit ces pages, et certaines phrases lui rappellent son frère Ted, qui vit seul dans une cabane du Montana.",
+   "media": {
+    "video": "remote cabin forest",
+    "repli": "cabin woods",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/29514236/12704426_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Esmerald Heqimaj"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39635566/16896424_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Damir K"
+    }
+   }
+  },
+  {
+   "texte": "Il hésite longtemps, puis il prévient le FBI, et le 3 avril 1996, des agents arrêtent Ted Kaczynski, dans sa cabane, sans eau courante.",
+   "media": {
+    "video": "forest cabin snow",
+    "repli": "snowy forest",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/30703523/13136674_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Eugene Moshkola"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35836428/15195873_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Damir K"
+    }
+   }
+  },
+  {
+   "texte": "Il a plaidé coupable en 1998 pour trois morts et vingt-trois blessés. Et ça, c'est une histoire vraie.",
+   "media": {
+    "video": "courthouse steps",
+    "repli": "courtroom gavel",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/5637306/5637306-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Sora Shimazaki"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5965068/5965068-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Charlotte May"
+    }
+   }
+  }
+ ]
+}

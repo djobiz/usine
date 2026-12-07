@@ -1,0 +1,110 @@
+{
+ "id": "2026-12-08-heritier-05",
+ "compte": "heritier",
+ "titre": "Pierre Curie, le dernier jour, rue Dauphine",
+ "mode": "exploite",
+ "medias": "archives",
+ "format": "dernier jour",
+ "angle": "cold open sur le geste : traverser la rue sous la pluie, la tête ailleurs",
+ "mise": "plein",
+ "voix": "vivienne",
+ "levier": "cold open geste choc",
+ "appel": "partage",
+ "etiquette": "Le dernier jour",
+ "legende": "Paris, 19 avril 1906 : Pierre Curie, prix Nobel, traverse la rue Dauphine sous la pluie. Partage cette histoire à quelqu'un qui aime les sciences #pierrecurie #histoire #sciences",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Pierre_Curie"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 19 avril 1906, sous une pluie battante, Pierre Curie traverse la rue Dauphine à Paris, la tête pleine de ses pensées et les mains dans les poches.",
+   "media": {
+    "wiki": "Pierre Curie",
+    "repli": "paris street rain 1900",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34298567/14530737_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 32,
+     "credit": "Pexels — SHOX ART"
+    }
+   }
+  },
+  {
+   "texte": "Trois ans plus tôt, il avait reçu le prix Nobel de physique avec sa femme Marie et Henri Becquerel, pour leurs travaux sur la radioactivité.",
+   "media": {
+    "wiki": "Nobel Prize 1903 Curie",
+    "repli": "nobel medal",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/9501824/9501824-hd_720_1366_24fps.mp4",
+     "type": "video",
+     "vdur": 21,
+     "credit": "Pexels — Anastasia  Shuraeva"
+    }
+   }
+  },
+  {
+   "texte": "Ce jour-là, il vient de passer la matinée avec ses collègues, et il rentre à pied, comme tous les jours, sans rien craindre.",
+   "media": {
+    "video": "walking umbrella rain paris",
+    "repli": "umbrella rain street",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/41471575/17782488_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — 정규송 Nui MALAMA"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/41269937/17682192_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Karography"
+    }
+   }
+  },
+  {
+   "texte": "Il glisse sur la chaussée mouillée et passe sous une lourde charrette tirée par des chevaux, il meurt sur le coup, à quarante-six ans.",
+   "media": {
+    "wiki": "Rue Dauphine Paris",
+    "repli": "old paris street horse carriage",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39465612/16810173_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Lena Netkach"
+    }
+   }
+  },
+  {
+   "texte": "Marie, détruite, reprend pourtant son poste à la Sorbonne et devient la première femme professeure de l'université de Paris.",
+   "media": {
+    "wiki": "Marie Curie",
+    "repli": "marie curie portrait",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/6752233/6752233-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 27,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Partage cette histoire à quelqu'un qui aime les sciences, car personne n'avait vu venir la fin de ce grand savant. C'était son dernier jour.",
+   "media": {
+    "video": "laboratory glass vintage",
+    "repli": "laboratory vintage",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/10276362/10276362-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — Ron Lach"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8666764/8666764-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  }
+ ]
+}

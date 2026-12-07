@@ -1,0 +1,168 @@
+{
+ "id": "2026-12-08-escalade-05",
+ "compte": "escalade",
+ "titre": "Les potes qu'on retrouve dans une yourte en Catalogne",
+ "mode": "exploite",
+ "medias": "photos",
+ "format": "annonce CasaGiga",
+ "angle": "humour potes : celui qui dort tôt, celui du feu de camp, celle des cocktails",
+ "mise": "plein",
+ "voix": "elevenlabs:lucas",
+ "levier": "humour potes",
+ "appel": "commente ton chiffre",
+ "etiquette": "Casa Giga",
+ "legende": "Vingt-cinq potes dans des yourtes face aux montagnes de Catalogne, dès 69 € par personne et par nuit : tu amènes combien de potes ? Ton chiffre en commentaire 👇 #casagiga #yourte #catalogne #humour #maisonagroupe",
+ "sources": [
+  "https://casagiga.com/fr/casagiga-3956"
+ ],
+ "pause": 0.05,
+ "scenes": [
+  {
+   "texte": "[excited] Ces yourtes en Catalogne, face aux montagnes, peuvent faire dormir vingt-cinq potes, et j'ai déjà la liste de ceux qui viennent !",
+   "media": {
+    "casagiga": 3956,
+    "i": 0,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3956_6f37a64ad86a7d7d.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3956"
+    }
+   },
+   "puis": [
+    {
+     "video": "friends hiking mountains laughing"
+    }
+   ],
+   "gros": "25",
+   "sous": "potes"
+  },
+  {
+   "texte": "Il y a le pote qui dit qu'il va dormir tôt, alors qu'il dort sous une yourte avec douze matelas au sol !",
+   "media": {
+    "casagiga": 3956,
+    "i": 9,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3956_b99934373b3897c4.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3956"
+    }
+   },
+   "puis": [
+    {
+     "video": "friends sleepover mattresses laughing"
+    }
+   ]
+  },
+  {
+   "texte": "Il y a celui qui s'occupe du feu de camp et qui se prend pour un chef de tribu, c'est vraiment un cas !",
+   "media": {
+    "casagiga": 3956,
+    "i": 16,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3956_3971b3c8aff1fae7.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3956"
+    }
+   },
+   "puis": [
+    {
+     "video": "friends bonfire night"
+    }
+   ]
+  },
+  {
+   "texte": "Il y a celle qui prépare les cocktails au soleil, avec tous les verres alignés, et qui ne dit jamais non à une deuxième tournée !",
+   "media": {
+    "casagiga": 3956,
+    "i": 19,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3956_75fc879b97cc143a.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3956"
+    }
+   },
+   "puis": [
+    {
+     "video": "friends toast cocktails sunny"
+    }
+   ]
+  },
+  {
+   "texte": "Il y a le pote qui ne mange que de la salade, celui qui ne mange que du fromage, et une grande cuisine pour les nourrir tous !",
+   "media": {
+    "casagiga": 3956,
+    "i": 7,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3956_f872f2f94be39419.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3956"
+    }
+   },
+   "puis": [
+    {
+     "video": "friends cooking together kitchen"
+    }
+   ]
+  },
+  {
+   "texte": "Et il y a celui qui veut faire du yoga à sept heures du matin, sur les coussins orange, alors que tout le monde dort encore !",
+   "media": {
+    "casagiga": 3956,
+    "i": 22,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3956_beda3b87be55b643.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3956"
+    }
+   },
+   "puis": [
+    {
+     "video": "friends yoga morning laughing"
+    }
+   ]
+  },
+  {
+   "texte": "Le soir, il y a même un coin pour la musique, avec des tambours, et une scène pour les soirées dansantes !",
+   "media": {
+    "casagiga": 3956,
+    "i": 18,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3956_c75b1663734fcaba.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3956"
+    }
+   },
+   "puis": [
+    {
+     "video": "friends dancing party night"
+    }
+   ]
+  },
+  {
+   "texte": "Dès soixante-neuf euros par personne et par nuit, alors dis-moi en commentaire combien de potes tu amènes. C'est toute la maison, pour toute la bande.",
+   "media": {
+    "casagiga": 3956,
+    "i": 23,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3956_95d3522a1d2d79cf.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3956"
+    }
+   },
+   "puis": [
+    {
+     "video": "friends cheering mountains"
+    }
+   ],
+   "gros": "69 €",
+   "sous": "par personne / nuit"
+  }
+ ],
+ "voix_edge": "remy",
+ "eleven": {
+  "voice_id": "QEZnlKYcLy9N2ierwPEc",
+  "nom": "Lucas - Dynamic, young, fresh",
+  "modele": "eleven_v3",
+  "dossier": "voix/escalade-05"
+ }
+}

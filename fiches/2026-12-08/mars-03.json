@@ -1,0 +1,135 @@
+{
+ "id": "2026-12-08-mars-03",
+ "compte": "mars",
+ "titre": "Stockholm, 1973 : 131 heures dans une banque",
+ "mode": "exploite",
+ "medias": "vidéos",
+ "format": "affaire racontée",
+ "angle": "cold open chiffre choc : 131 heures, et le syndrome qui porte le nom de la ville",
+ "mise": "cadre",
+ "voix": "remy",
+ "levier": "cold open chiffre choc",
+ "appel": "partage",
+ "etiquette": "Affaire vraie",
+ "legende": "Stockholm, août 1973 : quatre otages, 131 heures dans une banque, et une expression née ce jour-là. Partage ça avec quelqu'un qui connaît ce nom sans connaître l'histoire #stockholm #affairevraie #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Syndrome_de_Stockholm"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 23 août 1973, à Stockholm, un homme entre dans une banque, sort une arme et annonce à tout le monde : la fête commence.",
+   "media": {
+    "video": "bank building stockholm",
+    "repli": "stockholm old town",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/32821771/13990304_1080_1556_25fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — Damir K"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36762078/15579647_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Marlon Castor"
+    }
+   },
+   "gros": "131 h"
+  },
+  {
+   "texte": "Il s'appelle Jan-Erik Olsson, il prend quatre otages, trois femmes et un homme, et il exige de l'argent, une voiture et la libération d'un complice.",
+   "media": {
+    "video": "bank vault door",
+    "repli": "bank vault",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/6282146/6282146-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Monstera Production"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/13964902/13964902-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Julio Lopez"
+    }
+   }
+  },
+  {
+   "texte": "Pendant six jours, la Suède entière suit l'affaire à la télévision, et la police négocie, jusqu'à ce que les otages soient libérés, cent trente-et-une heures plus tard.",
+   "media": {
+    "video": "police cars night",
+    "repli": "police lights night",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/5450601/5450601-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Gustavo Fring"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/10476419/10476419-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Et là, l'impensable : les otages défendent leurs ravisseurs, refusent de témoigner contre eux et certains vont même les voir en prison.",
+   "media": {
+    "video": "prison corridor",
+    "repli": "prison bars",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/10475255/10475255-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Ron Lach"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/30308829/12992572_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 4,
+     "credit": "Pexels — Ravi Kant"
+    }
+   }
+  },
+  {
+   "texte": "Un psychiatre, Nils Bejerot, donne un nom à ce réflexe : le syndrome de Stockholm, que le monde entier connaît aujourd'hui.",
+   "media": {
+    "video": "psychologist therapy",
+    "repli": "psychologist office",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8558447/8558447-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Timur Weber"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7423843/7423843-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Gustavo Fring"
+    }
+   }
+  },
+  {
+   "texte": "Une banque, quatre otages, cent trente-et-une heures, et une expression née en Suède. Et ça, c'est une histoire vraie.",
+   "media": {
+    "video": "stockholm night city",
+    "repli": "stockholm city night",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/41289151/17693687_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Andreas Schnabl"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34508982/14621511_1440_1800_25fps.mp4",
+     "type": "video",
+     "vdur": 45,
+     "credit": "Pexels — Sam Hochi Cheung"
+    }
+   }
+  }
+ ]
+}

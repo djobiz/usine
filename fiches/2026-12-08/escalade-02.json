@@ -1,0 +1,168 @@
+{
+ "id": "2026-12-08-escalade-02",
+ "compte": "escalade",
+ "titre": "Un château avec chapelle privée, piscine et 45 couchages",
+ "mode": "exploite",
+ "medias": "photos",
+ "format": "annonce CasaGiga",
+ "angle": "le plus fou en tête : le château du Rhône, sa chapelle, sa grande salle",
+ "mise": "cadre",
+ "voix": "elevenlabs:manon",
+ "levier": "le plus fou en tête",
+ "appel": "abonne-toi",
+ "etiquette": "Casa Giga",
+ "legende": "Un vrai domaine historique près de Lyon : chapelle privée, piscine, grande salle voûtée et 45 couchages, dès 69 € par personne et par nuit sur CasaGiga. Abonne-toi pour la suite #casagiga #chateau #lyon #fete #maisonagroupe",
+ "sources": [
+  "https://casagiga.com/fr/casagiga-2903"
+ ],
+ "pause": 0.05,
+ "scenes": [
+  {
+   "texte": "[excited] Regarde ce château ! Il a une chapelle privée au-dessus du porche, et il peut faire dormir quarante-cinq potes !",
+   "media": {
+    "casagiga": 2903,
+    "i": 1,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p2903_01ea40b308be49ad.jpg",
+     "type": "image",
+     "credit": "CasaGiga 2903"
+    }
+   },
+   "puis": [
+    {
+     "video": "friends arriving castle excited"
+    }
+   ],
+   "gros": "45",
+   "sous": "couchages"
+  },
+  {
+   "texte": "Au milieu du parc, il y a une piscine avec des parasols orange, et toute la bande peut plonger en même temps !",
+   "media": {
+    "casagiga": 2903,
+    "i": 0,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p2903_f0ee8d952624194c.jpg",
+     "type": "image",
+     "credit": "CasaGiga 2903"
+    }
+   },
+   "puis": [
+    {
+     "video": "pool party friends"
+    }
+   ]
+  },
+  {
+   "texte": "Et le soir, cette grande salle aux poutres apparentes accueille la fête, les soirées dansantes sont autorisées à l'intérieur !",
+   "media": {
+    "casagiga": 2903,
+    "i": 3,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p2903_f815a7eabb2bb6ae.jpg",
+     "type": "image",
+     "credit": "CasaGiga 2903"
+    }
+   },
+   "puis": [
+    {
+     "video": "friends dancing night party"
+    }
+   ]
+  },
+  {
+   "texte": "Les tables sont dressées, les fanions sont accrochés, c'est la salle idéale pour un anniversaire de ouf avec toute la famille !",
+   "media": {
+    "casagiga": 2903,
+    "i": 13,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p2903_0291a428e33036d1.jpg",
+     "type": "image",
+     "credit": "CasaGiga 2903"
+    }
+   },
+   "puis": [
+    {
+     "video": "group dinner laughing"
+    }
+   ]
+  },
+  {
+   "texte": "Après la fête, tout le monde se pose dans le salon, devant la cheminée, sur les canapés à fleurs, et on refait le monde !",
+   "media": {
+    "casagiga": 2903,
+    "i": 7,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p2903_91008d473e38bcf0.jpg",
+     "type": "image",
+     "credit": "CasaGiga 2903"
+    }
+   },
+   "puis": [
+    {
+     "video": "friends toast champagne fireplace"
+    }
+   ]
+  },
+  {
+   "texte": "Ces vitraux aux armoiries, ce sont ceux de la chapelle, un truc qu'on ne trouve presque nulle part, franchement la dinguerie !",
+   "media": {
+    "casagiga": 2903,
+    "i": 21,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p2903_ad5b2839787a0c5b.jpg",
+     "type": "image",
+     "credit": "CasaGiga 2903"
+    }
+   },
+   "puis": [
+    {
+     "video": "friends amazed looking up castle"
+    }
+   ]
+  },
+  {
+   "texte": "Dehors, un grand parc, des tables sous les arbres, et un plan d'eau pour la balade du lendemain matin !",
+   "media": {
+    "casagiga": 2903,
+    "i": 15,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p2903_4a272ab65336ea29.jpg",
+     "type": "image",
+     "credit": "CasaGiga 2903"
+    }
+   },
+   "puis": [
+    {
+     "video": "friends walking park autumn"
+    }
+   ]
+  },
+  {
+   "texte": "Les chambres sont réparties dans plusieurs gîtes, dès soixante-neuf euros par personne et par nuit. Abonne-toi pour la suite, parce que ça, c'est toute la maison, pour toute la bande.",
+   "media": {
+    "casagiga": 2903,
+    "i": 19,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p2903_3ee5eb9b19d76456.jpg",
+     "type": "image",
+     "credit": "CasaGiga 2903"
+    }
+   },
+   "puis": [
+    {
+     "video": "friends waking up morning happy"
+    }
+   ],
+   "gros": "69 €",
+   "sous": "par personne / nuit"
+  }
+ ],
+ "voix_edge": "remy",
+ "eleven": {
+  "voice_id": "m5U7XCsc8v988k2RJAqN",
+  "nom": "Manon - voix française spontanée",
+  "modele": "eleven_v3",
+  "dossier": "voix/escalade-02"
+ }
+}

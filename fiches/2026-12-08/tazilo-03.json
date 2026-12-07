@@ -1,0 +1,63 @@
+{
+ "id": "2026-12-08-tazilo-03",
+ "compte": "tazilo",
+ "titre": "The Ghost Army: 1,100 soldiers who fought with inflatable tanks",
+ "mode": "exploite",
+ "medias": "vidéos",
+ "format": "wartime trick",
+ "angle": "wartime trick : rubber tanks, fake radios and loudspeakers",
+ "mise": "plein",
+ "voix": "andrew",
+ "levier": "cold open archive photo",
+ "appel": "tague un ami",
+ "etiquette": "Lost History",
+ "legende": "In 1944, a secret US unit fooled the Germans with inflatable tanks, fake radio messages and recorded sounds. Tag a friend who loves war stories #ghostarmy #ww2 #history #losthistory",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Ghost_Army"
+ ],
+ "scenes": [
+  {
+   "texte": "In 1944, a hidden American unit of about eleven hundred soldiers went to Europe with a secret weapon: inflatable rubber tanks.",
+   "media": {
+    "video": "army tank field",
+    "repli": "vintage army tank"
+   },
+   "gros": "1,100"
+  },
+  {
+   "texte": "They were called the Ghost Army, and their job was not to fight, but to make German commanders believe a whole army was somewhere it was not.",
+   "media": {
+    "video": "military trucks convoy",
+    "repli": "army convoy"
+   }
+  },
+  {
+   "texte": "Their tanks could be inflated in minutes by a few men, and from the air, they looked as real as the steel ones.",
+   "media": {
+    "video": "inflatable balloon big",
+    "repli": "inflatable balloon"
+   }
+  },
+  {
+   "texte": "Sound trucks played recordings of tank engines and marching soldiers, and radio operators sent fake messages, so the enemy would listen to a phantom unit.",
+   "media": {
+    "video": "old radio operator",
+    "repli": "radio operator headphones"
+   }
+  },
+  {
+   "texte": "The unit staged more than twenty deceptions, including one near the Rhine in 1945, and many of its soldiers were artists, painters and designers.",
+   "media": {
+    "video": "artist painting studio",
+    "repli": "painter canvas"
+   }
+  },
+  {
+   "texte": "Their mission stayed secret for decades, but they probably saved thousands of lives. Tag a friend who loves war stories, because history is stranger than fiction.",
+   "media": {
+    "video": "soldiers monument sunset",
+    "repli": "war memorial sunset"
+   }
+  }
+ ]
+}

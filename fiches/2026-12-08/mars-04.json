@@ -1,0 +1,128 @@
+{
+ "id": "2026-12-08-mars-04",
+ "compte": "mars",
+ "titre": "Le manuscrit de Voynich : un livre que personne ne sait lire",
+ "mode": "libre",
+ "medias": "mêlé",
+ "format": "le mystère en jouet",
+ "angle": "cold open mystère, le présentateur jouet devant les vraies pages",
+ "mise": "jouet",
+ "voix": "remy",
+ "levier": "cold open mystère",
+ "appel": "aucun",
+ "etiquette": "Affaire vraie",
+ "legende": "Un livre de plus de 600 ans, écrit dans une langue que personne ne sait lire : le manuscrit de Voynich. #voynich #mystere #histoire #affairevraie",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Manuscrit_de_Voynich"
+ ],
+ "marque": "Frissons",
+ "slogan": "Une affaire vraie, racontée comme un film, sans gore.",
+ "scenes": [
+  {
+   "texte": "Dans une bibliothèque de l'université Yale, aux États-Unis, il y a un livre vieux de plus de six cents ans que personne au monde ne sait lire.",
+   "media": {
+    "wiki": "Voynich manuscript",
+    "repli": "old manuscript pages",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/11384843/11384843-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Sahil Sharma"
+    }
+   },
+   "plan": "ecran",
+   "etiquette": "Mystère"
+  },
+  {
+   "texte": "On l'appelle le manuscrit de Voynich, d'après le libraire qui l'a acheté en 1912, et il compte environ deux cent quarante pages.",
+   "media": {
+    "wiki": "Wilfrid Voynich",
+    "repli": "old book library",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/38530094/16364115_1080_1920_23fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Filip Aurel Vlček"
+    }
+   },
+   "plan": "photo"
+  },
+  {
+   "texte": "Il est rempli de dessins de plantes que personne ne reconnaît, de petites silhouettes de femmes dans des bains, et de schémas d'étoiles.",
+   "media": {
+    "wiki": "Voynich manuscript botanical",
+    "repli": "old plants drawing",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/28773428/12473716_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Fahrettin Turgut"
+    }
+   },
+   "plan": "ecran",
+   "etiquette": "Les dessins"
+  },
+  {
+   "texte": "Le parchemin a été daté au carbone quatorze entre 1404 et 1438, donc ce n'est pas un faux récent, mais le texte, lui, reste muet.",
+   "media": {
+    "video": "old book pages",
+    "repli": "ancient book pages",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/27613481/12185879_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Şeyma  Gül"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36862846/15616757_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Canan İldeniz"
+    }
+   },
+   "plan": "ecran",
+   "gros": "1404-1438"
+  },
+  {
+   "texte": "Des cryptologues, y compris ceux qui ont percé des codes pendant la guerre, ont essayé, et tous ont échoué, jusqu'à aujourd'hui.",
+   "media": {
+    "video": "code breaking letters",
+    "repli": "cipher letters",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/40502386/17309877_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Angelo Delgado"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/9017895/9017895-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Kevin  Malik"
+    }
+   },
+   "plan": "photo"
+  },
+  {
+   "texte": "Un livre, une écriture inconnue, aucun traducteur, et toujours aucune réponse. Et ça, c'est une histoire vraie.",
+   "media": {
+    "video": "old library night",
+    "repli": "library dark",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/9080219/9080219-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Oliver García"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/9569876/9569876-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 26,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   },
+   "plan": "fin",
+   "sous": "Affaire vraie"
+  }
+ ]
+}

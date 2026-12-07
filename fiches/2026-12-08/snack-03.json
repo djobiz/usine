@@ -1,0 +1,74 @@
+{
+ "id": "2026-12-08-snack-03",
+ "compte": "snack",
+ "titre": "Anna Karénine : la première phrase qui résume tout",
+ "mode": "libre",
+ "medias": "mêlé",
+ "format": "la phrase du livre en jouet",
+ "angle": "la phrase du livre, expliquée par le bonhomme jouet",
+ "mise": "jouet",
+ "voix": "vivienne",
+ "levier": "première phrase du livre",
+ "appel": "abonne-toi",
+ "etiquette": "Au menu",
+ "legende": "« Toutes les familles heureuses se ressemblent. » Tolstoï et la première phrase d'Anna Karénine, expliquée par un petit bonhomme. Abonne-toi pour une idée par jour #tolstoi #annakarenine #litterature #lesnack",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Anna_Kar%C3%A9nine"
+ ],
+ "marque": "Le Snack du Coin",
+ "slogan": "Une grande idée en une bouchée, avec un exemple de ta vie.",
+ "scenes": [
+  {
+   "texte": "Aujourd'hui au menu : Toutes les familles heureuses se ressemblent, chaque famille malheureuse l'est à sa façon, la première phrase d'Anna Karénine.",
+   "media": {
+    "wiki": "Leo Tolstoy",
+    "repli": "tolstoy portrait"
+   },
+   "plan": "ecran",
+   "etiquette": "Au menu"
+  },
+  {
+   "texte": "Elle a été écrite par Léon Tolstoï, un écrivain russe, et publiée en feuilleton dans les années 1870, avant de devenir un roman immense.",
+   "media": {
+    "wiki": "Anna Karenina",
+    "repli": "old russian book"
+   },
+   "plan": "photo"
+  },
+  {
+   "texte": "Pense à un dîner de famille où tout va bien : on rit, on se ressemble, on se raconte les mêmes anecdotes que d'habitude.",
+   "media": {
+    "video": "family dinner laughing",
+    "repli": "family dinner table"
+   },
+   "plan": "ecran",
+   "etiquette": "Un dîner heureux"
+  },
+  {
+   "texte": "Maintenant, pense à une famille qui se dispute : chaque dispute a sa raison, son histoire, sa blessure, et aucune ne ressemble à l'autre.",
+   "media": {
+    "video": "family argument table",
+    "repli": "couple argument"
+   },
+   "plan": "ecran",
+   "etiquette": "Un dîner tendu"
+  },
+  {
+   "texte": "Voilà l'idée de Tolstoï : le bonheur est simple et se répète, tandis que le malheur est compliqué, et c'est lui qui fait les histoires.",
+   "media": {
+    "video": "candle table evening",
+    "repli": "candles table"
+   },
+   "plan": "ecran"
+  },
+  {
+   "texte": "Abonne-toi pour une idée en une bouchée chaque jour. Voilà, c'était ton snack du jour. Bon appétit.",
+   "media": {
+    "video": "book reading cafe",
+    "repli": "reading book coffee"
+   },
+   "plan": "fin",
+   "sous": "Bon appétit"
+  }
+ ]
+}

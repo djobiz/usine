@@ -1,0 +1,63 @@
+{
+ "id": "2026-12-08-nocturne-04",
+ "compte": "nocturne",
+ "titre": "Pourquoi on a la chair de poule ?",
+ "mode": "explore",
+ "medias": "vidéos",
+ "format": "le corps humain",
+ "angle": "pourquoi d'enfant : la fourrure qu'on n'a plus",
+ "mise": "cadre",
+ "voix": "vivienne",
+ "levier": "question qu'on s'est tous posée",
+ "appel": "abonne-toi",
+ "etiquette": "Je savais pas",
+ "legende": "La chair de poule est un reste de notre fourrure : tes poils se dressent pour rien. Abonne-toi pour un fait par jour #chairdepoule #corpshumain #jesavaispas",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Chair_de_poule"
+ ],
+ "scenes": [
+  {
+   "texte": "La chair de poule, c'est un réflexe hérité de nos ancêtres, qui avaient une fourrure épaisse, alors que nous, nos poils ne servent plus à grand-chose.",
+   "media": {
+    "video": "goosebumps arm skin",
+    "repli": "goosebumps skin"
+   },
+   "gros": "Chair de poule"
+  },
+  {
+   "texte": "Chaque poil de ta peau est relié à un minuscule muscle, qui se contracte quand tu as froid ou que tu ressens une émotion forte.",
+   "media": {
+    "video": "skin close up hair",
+    "repli": "skin macro"
+   }
+  },
+  {
+   "texte": "En se redressant, les poils piégeaient une couche d'air autour du corps, ce qui gardait la chaleur, un peu comme une doudoune.",
+   "media": {
+    "video": "fluffy cat fur cold",
+    "repli": "cat fur"
+   }
+  },
+  {
+   "texte": "Et quand l'animal avait peur, ses poils gonflaient pour paraître plus gros, c'est ce que fait encore ton chat devant un chien.",
+   "media": {
+    "video": "angry cat fur raised",
+    "repli": "cat hissing"
+   }
+  },
+  {
+   "texte": "Chez nous, le réflexe est resté, alors que la fourrure a disparu, c'est pour ça qu'une belle musique peut te faire frissonner.",
+   "media": {
+    "video": "concert music crowd",
+    "repli": "music concert"
+   }
+  },
+  {
+   "texte": "Abonne-toi pour un fait par jour, et rappelle-toi la prochaine fois que tu as la chair de poule. Maintenant, tu sais.",
+   "media": {
+    "video": "winter cold person coat",
+    "repli": "cold winter"
+   }
+  }
+ ]
+}

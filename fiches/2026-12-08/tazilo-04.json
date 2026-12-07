@@ -1,0 +1,63 @@
+{
+ "id": "2026-12-08-tazilo-04",
+ "compte": "tazilo",
+ "titre": "The London Beer Flood of 1814",
+ "mode": "exploite",
+ "medias": "vidéos",
+ "format": "disaster story",
+ "angle": "disaster story : a wave of beer in the streets of St Giles",
+ "mise": "plein",
+ "voix": "ava",
+ "levier": "the twist",
+ "appel": "commente ton chiffre",
+ "etiquette": "Lost History",
+ "legende": "In 1814, a giant vat of beer burst in London and sent a wave through the streets. Would you have believed it? Tell me in the comments #londonbeerflood #history #losthistory",
+ "sources": [
+  "https://en.wikipedia.org/wiki/London_Beer_Flood"
+ ],
+ "scenes": [
+  {
+   "texte": "On October 17, 1814, a huge wave of beer rolled through the streets of London, and it was not a joke: eight people died.",
+   "media": {
+    "video": "beer pouring dark",
+    "repli": "beer barrel"
+   },
+   "gros": "1814"
+  },
+  {
+   "texte": "It happened in St Giles, a poor neighborhood, next to a brewery that had a giant wooden vat as tall as a house, full of fermenting beer.",
+   "media": {
+    "video": "old london street",
+    "repli": "london old street"
+   }
+  },
+  {
+   "texte": "That afternoon, an iron ring around the vat snapped, the vat burst, and more than a million liters of beer rushed out all at once.",
+   "media": {
+    "video": "wave water rushing",
+    "repli": "flood water street"
+   }
+  },
+  {
+   "texte": "The wave destroyed two houses and flooded the cellars where many families lived, and it filled the streets with the smell of beer.",
+   "media": {
+    "video": "flooded street houses",
+    "repli": "flooded street"
+   }
+  },
+  {
+   "texte": "In court, the brewery was cleared, because the judges ruled it was an act of God, and the families got nothing from it.",
+   "media": {
+    "video": "courtroom old judge",
+    "repli": "courtroom judge"
+   }
+  },
+  {
+   "texte": "Tell me in the comments if you would have believed this story, because history is stranger than fiction.",
+   "media": {
+    "video": "beer glasses pub",
+    "repli": "pub beer"
+   }
+  }
+ ]
+}

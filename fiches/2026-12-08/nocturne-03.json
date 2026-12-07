@@ -1,0 +1,63 @@
+{
+ "id": "2026-12-08-nocturne-03",
+ "compte": "nocturne",
+ "titre": "Non, on n'utilise pas que 10 % de son cerveau",
+ "mode": "exploite",
+ "medias": "vidéos",
+ "format": "fait étonnant",
+ "angle": "mythe démonté : l'imagerie montre que tout le cerveau travaille",
+ "mise": "plein",
+ "voix": "vivienne",
+ "levier": "mythe démonté",
+ "appel": "commente ton chiffre",
+ "etiquette": "Je savais pas",
+ "legende": "Le mythe des 10 % du cerveau est faux : tout ton cerveau s'active, même la nuit. Et toi, tu y croyais ? Dis-le en commentaire #cerveau #jesavaispas #mythe #science",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Mythe_des_10_%25_du_cerveau"
+ ],
+ "scenes": [
+  {
+   "texte": "Non, tu n'utilises pas seulement dix pour cent de ton cerveau, c'est un mythe, et les scanners le montrent depuis des décennies.",
+   "media": {
+    "video": "brain scan mri",
+    "repli": "brain illustration"
+   },
+   "gros": "10 %"
+  },
+  {
+   "texte": "Quand on regarde le cerveau avec une IRM, on voit des zones s'allumer partout, selon ce que tu fais, ce que tu regardes, ce que tu penses.",
+   "media": {
+    "video": "doctor mri screen",
+    "repli": "mri scan"
+   }
+  },
+  {
+   "texte": "Même quand tu dors, ton cerveau travaille : il range tes souvenirs, il se nettoie, et il continue de surveiller ton corps toute la nuit.",
+   "media": {
+    "video": "sleeping person night",
+    "repli": "person sleeping"
+   }
+  },
+  {
+   "texte": "Ton cerveau pèse environ un kilo et demi, soit à peu près deux pour cent de ton poids, mais il consomme un cinquième de ton énergie.",
+   "media": {
+    "video": "brain neurons glowing",
+    "repli": "neurons"
+   }
+  },
+  {
+   "texte": "Si on n'en utilisait vraiment que dix pour cent, les abîmer ne changerait presque rien, alors que la moindre lésion a des conséquences.",
+   "media": {
+    "video": "doctor hospital corridor",
+    "repli": "hospital"
+   }
+  },
+  {
+   "texte": "Et toi, tu y croyais, à ce mythe ? Dis-le en commentaire. Maintenant, tu sais.",
+   "media": {
+    "video": "person thinking window",
+    "repli": "thinking man"
+   }
+  }
+ ]
+}

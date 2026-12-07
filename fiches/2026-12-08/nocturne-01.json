@@ -1,0 +1,128 @@
+{
+ "id": "2026-12-08-nocturne-01",
+ "compte": "nocturne",
+ "titre": "Non, le poisson rouge n'a pas 3 secondes de mémoire",
+ "mode": "libre",
+ "medias": "mêlé",
+ "format": "mythe contre réalité",
+ "angle": "le mythe démonté par le présentateur jouet, devant de vraies images",
+ "mise": "jouet",
+ "voix": "vivienne",
+ "levier": "mythe démonté",
+ "appel": "tague un ami",
+ "etiquette": "Je savais pas",
+ "legende": "Un poisson rouge se souvient pendant des mois, pas trois secondes. Tague quelqu'un qui y croit encore 👇 #poissonrouge #jesavaispas #science",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Poisson_rouge"
+ ],
+ "marque": "Je savais pas",
+ "slogan": "Un fait que tu ne savais pas, expliqué en une minute.",
+ "scenes": [
+  {
+   "texte": "Un poisson rouge ne se souvient pas de trois secondes seulement : des expériences montrent qu'il retient des choses pendant des mois.",
+   "media": {
+    "video": "goldfish aquarium",
+    "repli": "goldfish swimming",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34651435/14687113_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — просто аська"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8434060/8434060-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — MART  PRODUCTION"
+    }
+   },
+   "plan": "ecran",
+   "gros": "3 s ?",
+   "etiquette": "Mythe démonté"
+  },
+  {
+   "texte": "Cette idée de la mémoire de trois secondes, tout le monde la répète, mais elle n'a jamais été démontrée par une vraie étude.",
+   "media": {
+    "video": "goldfish bowl",
+    "repli": "fish bowl",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8433816/8433816-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 21,
+     "credit": "Pexels — MART  PRODUCTION"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35147318/14889495_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 21,
+     "credit": "Pexels — Dursen"
+    }
+   },
+   "plan": "ecran",
+   "etiquette": "Le mythe"
+  },
+  {
+   "texte": "Dans des expériences, des poissons rouges ont appris à tirer un petit levier pour recevoir de la nourriture, et ils s'en sont souvenus.",
+   "media": {
+    "video": "fish feeding aquarium",
+    "repli": "feeding fish",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34753212/14732690_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 33,
+     "credit": "Pexels — Jiwan Sharma"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34806573/14757607_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Uriel Pacheco"
+    }
+   },
+   "plan": "ecran",
+   "etiquette": "L'expérience"
+  },
+  {
+   "texte": "Ils savent aussi reconnaître l'heure du repas, et même la personne qui vient leur donner à manger, comme un chien qui t'attend.",
+   "media": {
+    "video": "goldfish close up",
+    "repli": "goldfish face",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/36626474/15528321_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Taiye Salawu"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8433810/8433810-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 34,
+     "credit": "Pexels — MART  PRODUCTION"
+    }
+   },
+   "plan": "ecran",
+   "etiquette": "L'heure du repas"
+  },
+  {
+   "texte": "Alors la prochaine fois que quelqu'un te dit que son poisson oublie tout en trois secondes, tu peux lui répondre que c'est le mythe qui est oublié. Tague celui qui y croit. Maintenant, tu sais.",
+   "media": {
+    "video": "aquarium fish colorful",
+    "repli": "aquarium",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/11042662/11042662-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Diana ✨"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/15208478/15208478-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Mery Stockera"
+    }
+   },
+   "plan": "fin",
+   "sous": "Maintenant, tu sais"
+  }
+ ]
+}

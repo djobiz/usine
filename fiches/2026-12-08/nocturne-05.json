@@ -1,0 +1,63 @@
+{
+ "id": "2026-12-08-nocturne-05",
+ "compte": "nocturne",
+ "titre": "Pourquoi le ciel est bleu et pas violet ?",
+ "mode": "exploite",
+ "medias": "vidéos",
+ "format": "fait étonnant",
+ "angle": "la question qu'on s'est tous posée, avec la lumière du Soleil",
+ "mise": "plein",
+ "voix": "remy",
+ "levier": "question qu'on s'est tous posée",
+ "appel": "aucun",
+ "etiquette": "Je savais pas",
+ "legende": "Le ciel est bleu parce que l'air disperse la lumière bleue, mais pourquoi pas violet ? #ciel #lumiere #jesavaispas #science",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Diffusion_Rayleigh"
+ ],
+ "scenes": [
+  {
+   "texte": "Le ciel est bleu parce que l'air disperse la lumière du Soleil, et la lumière bleue se disperse bien plus que la rouge.",
+   "media": {
+    "video": "blue sky sun",
+    "repli": "blue sky clouds"
+   },
+   "gros": "Bleu"
+  },
+  {
+   "texte": "La lumière du Soleil paraît blanche, mais elle contient toutes les couleurs, comme un arc-en-ciel mélangé que tu verrais au travers d'un prisme.",
+   "media": {
+    "video": "prism rainbow light",
+    "repli": "rainbow prism"
+   }
+  },
+  {
+   "texte": "Quand elle traverse l'atmosphère, les petites molécules d'air envoient la lumière bleue dans toutes les directions, donc elle te vient de partout.",
+   "media": {
+    "video": "sky atmosphere earth",
+    "repli": "earth atmosphere"
+   }
+  },
+  {
+   "texte": "Alors pourquoi pas violet, puisque le violet se disperse encore plus que le bleu ? Parce que le Soleil en émet moins, et que l'œil humain le voit mal.",
+   "media": {
+    "video": "purple light",
+    "repli": "violet sunset sky"
+   }
+  },
+  {
+   "texte": "Le soir, la lumière traverse beaucoup plus d'air pour arriver jusqu'à toi, le bleu est dispersé ailleurs, et il ne reste que l'orange et le rouge.",
+   "media": {
+    "video": "sunset red sky",
+    "repli": "sunset sky orange"
+   }
+  },
+  {
+   "texte": "Voilà pourquoi le ciel change de couleur au cours de la journée. Maintenant, tu sais.",
+   "media": {
+    "video": "sky time lapse day",
+    "repli": "time lapse sky"
+   }
+  }
+ ]
+}

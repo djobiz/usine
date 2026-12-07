@@ -1,0 +1,134 @@
+{
+ "id": "2026-12-08-absurdistan-02",
+ "compte": "absurdistan",
+ "titre": "À Singapour, le chewing-gum est interdit à la vente",
+ "mode": "exploite",
+ "medias": "vidéos",
+ "format": "la loi absurde",
+ "angle": "indignation drôle : la loi la plus mâchée du monde",
+ "mise": "cadre",
+ "voix": "remy",
+ "levier": "indignation drôle",
+ "appel": "commente ton chiffre",
+ "etiquette": "C'est vrai",
+ "legende": "Bienvenue en Absurdistan : à Singapour, tu ne peux pas acheter de chewing-gum comme ça, depuis 1992. Tu en penses quoi ? Dis-le en commentaire #singapour #loiabsurde #chewinggum",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Singapour"
+ ],
+ "scenes": [
+  {
+   "texte": "Bienvenue en Absurdistan, où, à Singapour, il est interdit de vendre du chewing-gum, et ce depuis 1992, ce n'est pas une blague.",
+   "media": {
+    "video": "chewing gum bubble",
+    "repli": "bubble gum",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/6787373/6787373-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Artem Podrez"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6787369/6787369-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Artem Podrez"
+    }
+   }
+  },
+  {
+   "texte": "La raison, c'est que des gommes collées sur les portes du métro avaient bloqué les rames, alors l'État a coupé le problème à la racine.",
+   "media": {
+    "video": "subway train doors",
+    "repli": "metro train station",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/18870841/18870841-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Vikesh zen"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36538099/15493591_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Earth Photart"
+    }
+   }
+  },
+  {
+   "texte": "Résultat, tu ne peux plus en importer ni en vendre, sauf des chewing-gums médicaux, comme ceux à la nicotine, que tu dois demander à un pharmacien.",
+   "media": {
+    "video": "pharmacy shelf",
+    "repli": "pharmacy counter",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8657330/8657330-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — cottonbro studio"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8657333/8657333-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 61,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Dans les rues, pas un papier gras, pas une tache noire sur le trottoir, la ville est devenue l'une des plus propres du monde.",
+   "media": {
+    "video": "singapore city clean street",
+    "repli": "singapore skyline",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/32248757/13753711_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Richard L"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/32613567/13907569_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 27,
+     "credit": "Pexels — Calvin Seng"
+    }
+   }
+  },
+  {
+   "texte": "Moi, je ne sais pas si je dois applaudir ou m'indigner, mais je sais qu'un pays entier a banni une boule de gomme.",
+   "media": {
+    "video": "person chewing gum thinking",
+    "repli": "chewing gum",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/6787370/6787370-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Artem Podrez"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6787374/6787374-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Artem Podrez"
+    }
+   }
+  },
+  {
+   "texte": "Et toi, tu en penses quoi, un peu de gomme contre une rue propre ? Dis-le en commentaire. En Absurdistan, tout est vrai.",
+   "media": {
+    "video": "city street clean night",
+    "repli": "city street evening",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/27844618/12240584_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Nam Phong Bùi"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/10225518/10225518-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Nikita Nikitin"
+    }
+   }
+  }
+ ]
+}

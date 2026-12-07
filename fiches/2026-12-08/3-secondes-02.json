@@ -1,0 +1,116 @@
+{
+ "id": "2026-12-08-3-secondes-02",
+ "compte": "3-secondes",
+ "titre": "Quel pays a le plus de pyramides ? Pas l'Égypte",
+ "mode": "explore",
+ "medias": "mêlé",
+ "format": "classement",
+ "angle": "classement : le record contre-intuitif du Soudan",
+ "mise": "plein",
+ "voix": "remy",
+ "levier": "record contre-intuitif",
+ "appel": "tague un ami",
+ "etiquette": "3 secondes",
+ "legende": "Quel pays compte le plus de pyramides ? Ce n'est pas l'Égypte. Tague un ami qui allait répondre Égypte 👇 #pyramides #soudan #3secondes #record",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Pyramides_de_M%C3%A9ro%C3%A9"
+ ],
+ "scenes": [
+  {
+   "texte": "Quel pays du monde compte le plus de pyramides ? Trois, deux, un : tu as cru que c'était l'Égypte, mais non.",
+   "media": {
+    "video": "pyramids desert egypt",
+    "repli": "egypt pyramids",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34208468/14498549_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 21,
+     "credit": "Pexels — Bssm Officiel"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/19502488/19502488-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Sutha Hasan"
+    }
+   },
+   "gros": "Pas l'Égypte"
+  },
+  {
+   "texte": "C'est le Soudan, qui en compte plus de deux cents, alors que l'Égypte en a environ cent dix à cent vingt.",
+   "media": {
+    "wiki": "Pyramids of Meroë",
+    "repli": "meroe pyramids sudan",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/20636703/20636703-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — Ammad Rasool"
+    }
+   },
+   "gros": "200+"
+  },
+  {
+   "texte": "Elles ont été construites par le royaume de Koush, un royaume de Nubie qui a même régné sur l'Égypte pendant un temps.",
+   "media": {
+    "wiki": "Kingdom of Kush",
+    "repli": "nubian pyramids",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/31579288/13457945_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 25,
+     "credit": "Pexels — Israyosoy S."
+    }
+   }
+  },
+  {
+   "texte": "Ces pyramides sont plus petites et plus pointues que celles de Gizeh, et elles servaient de tombes aux rois et aux reines.",
+   "media": {
+    "video": "desert sand dunes sunset",
+    "repli": "desert dunes",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/19797595/19797595-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Andrey Denin"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39145684/16657949_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Mohd Atir"
+    }
+   }
+  },
+  {
+   "texte": "Et comme presque personne ne les visite, elles restent presque désertes, au milieu du sable, sous un ciel immense.",
+   "media": {
+    "photo": "desert pyramid sunset",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/15127201/pexels-photo-15127201.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Diego F. Parra"
+    }
+   }
+  },
+  {
+   "texte": "Tague un ami qui allait répondre l'Égypte, et demande-lui s'il avait trouvé. T'avais trouvé en 3 secondes ?",
+   "media": {
+    "video": "friends laughing phone",
+    "repli": "friends phone",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/7128627/7128627-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 58,
+     "credit": "Pexels — cottonbro studio"
+    },
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7951317/7951317-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  }
+ ]
+}

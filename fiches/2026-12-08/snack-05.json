@@ -1,0 +1,63 @@
+{
+ "id": "2026-12-08-snack-05",
+ "compte": "snack",
+ "titre": "Aristote : tous les hommes désirent naturellement savoir",
+ "mode": "exploite",
+ "medias": "vidéos",
+ "format": "idée de philo",
+ "angle": "première phrase du livre : la curiosité comme point de départ",
+ "mise": "plein",
+ "voix": "vivienne",
+ "levier": "première phrase du livre",
+ "appel": "commente ton chiffre",
+ "etiquette": "Au menu",
+ "legende": "« Tous les hommes désirent naturellement savoir. » La première phrase de la Métaphysique d'Aristote. Et toi, qu'est-ce que tu as voulu savoir aujourd'hui ? Dis-le en commentaire #aristote #philosophie #curiosite #lesnack",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/M%C3%A9taphysique_(Aristote)"
+ ],
+ "scenes": [
+  {
+   "texte": "Aujourd'hui au menu : Tous les hommes désirent naturellement savoir, la toute première phrase de la Métaphysique d'Aristote, écrite il y a plus de deux mille trois cents ans.",
+   "media": {
+    "wiki": "Aristotle",
+    "repli": "aristotle statue"
+   },
+   "gros": "Savoir"
+  },
+  {
+   "texte": "Regarde un enfant de trois ans : il demande pourquoi sans arrêt, pourquoi le ciel est bleu, pourquoi la lune nous suit.",
+   "media": {
+    "video": "child curious asking",
+    "repli": "child curious"
+   }
+  },
+  {
+   "texte": "Aristote dit que ce n'est pas un défaut ni une mode, c'est dans notre nature : nous aimons connaître, même quand ça ne sert à rien.",
+   "media": {
+    "video": "library books shelves",
+    "repli": "library"
+   }
+  },
+  {
+   "texte": "Pour lui, la preuve, c'est le plaisir que nous prenons à voir, rien que pour voir, et que ce plaisir vient avant toute utilité.",
+   "media": {
+    "video": "people museum looking",
+    "repli": "museum visitors"
+   }
+  },
+  {
+   "texte": "Donc la curiosité n'est pas un luxe, mais le moteur de tout, de la science à la cuisine, et elle ne s'éteint jamais complètement.",
+   "media": {
+    "video": "telescope night sky",
+    "repli": "night sky telescope"
+   }
+  },
+  {
+   "texte": "Et toi, qu'est-ce que tu as voulu savoir aujourd'hui ? Dis-le en commentaire. Voilà, c'était ton snack du jour. Bon appétit.",
+   "media": {
+    "video": "coffee smartphone curious",
+    "repli": "person curious phone"
+   }
+  }
+ ]
+}

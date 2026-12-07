@@ -1,0 +1,86 @@
+{
+ "id": "2026-12-08-heritier-03",
+ "compte": "heritier",
+ "titre": "De Gaulle, le jour où il quitte la France",
+ "mode": "explore",
+ "medias": "photos",
+ "format": "premier jour",
+ "angle": "premier jour : le 17 juin 1940, le départ pour Londres",
+ "mise": "cadre",
+ "voix": "vivienne",
+ "levier": "célébrité",
+ "appel": "abonne-toi",
+ "etiquette": "Le premier jour",
+ "legende": "Le 17 juin 1940, Charles de Gaulle monte dans un avion pour Londres. Le lendemain, il parle à la BBC. Abonne-toi pour d'autres destins #degaulle #histoire #1940",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Appel_du_18_Juin"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 17 juin 1940, à Bordeaux, un général de brigade que presque personne ne connaît monte dans un petit avion pour l'Angleterre.",
+   "media": {
+    "photo": "old airplane runway vintage",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/13228214/pexels-photo-13228214.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Artem Makarov"
+    }
+   }
+  },
+  {
+   "texte": "Il s'appelle Charles de Gaulle, il a cinquante ans, et quelques heures plus tôt, le maréchal Pétain vient d'annoncer à la radio qu'il faut cesser le combat.",
+   "media": {
+    "photo": "vintage radio 1940",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/9330308/pexels-photo-9330308.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Bianca Jelezniac"
+    }
+   }
+  },
+  {
+   "texte": "Lui refuse de croire que tout est perdu, alors il quitte sa famille, son pays et son uniforme de ministre sans savoir s'il reviendra.",
+   "media": {
+    "photo": "man suitcase old train station",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/27303355/pexels-photo-27303355.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Sabriye Esen"
+    }
+   }
+  },
+  {
+   "texte": "À Londres, le lendemain 18 juin, il s'installe devant un micro de la BBC et lance un appel aux Français pour continuer la guerre.",
+   "media": {
+    "photo": "vintage microphone radio studio",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/675960/mic-music-sound-singer-675960.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — ClickerHappy"
+    }
+   }
+  },
+  {
+   "texte": "Ce soir-là, presque personne ne l'écoute, et pourtant cette voix va devenir celle de la France libre pendant quatre ans.",
+   "media": {
+    "photo": "london night 1940s street",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/29990440/pexels-photo-29990440.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — maxed. RAW"
+    }
+   }
+  },
+  {
+   "texte": "C'était son dernier jour en France, et le premier jour de sa légende.",
+   "media": {
+    "photo": "old airplane sky clouds",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/7746996/pexels-photo-7746996.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Ejov Igor"
+    }
+   }
+  }
+ ]
+}
