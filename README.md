@@ -8,7 +8,7 @@ Des vidéos courtes chaque jour (5 par compte au 07/12/2026, une de plus chaque 
   images et vidéos libres : Pexels, Wikimedia Commons, photos des annonces CasaGiga) et les dépose dans la release
   `lot-<jour>` ; une planche par vidéo dans `planches/`, le journal du rendu dans `journal/fabrique.jsonl`.
 - **L'envoi** part de la tâche de nuit (`usine/envoyer_lot.py`, qui a la clé Upload-Post) : chaque vidéo programmée de
-  7 h 30 à 22 h 30 chez le public du compte ; `journal/envois.jsonl`. Si la clé est un jour posée dans les secrets du
+  sur les 24 h du jour chez le public du compte (nuit comprise, Julien, 08/12/2026) ; `journal/envois.jsonl`. Si la clé est un jour posée dans les secrets du
   dépôt, le workflow programme lui-même.
 - **Les vues** : `usine/bilan.py`, lancé par la tâche de nuit (`bilan/AAAA-MM-JJ.md`, `bilan/vues.jsonl`).
 

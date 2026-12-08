@@ -30,7 +30,7 @@ def tranche(creneau):
     """L'heure du public, par tranche (07/12/2026 : le 06/12, seules les vidéos de 22 h avaient pris)."""
     try: h = datetime.fromisoformat(creneau).hour
     except Exception: return None
-    return "matin" if h < 11 else "midi" if h < 14 else "après-midi" if h < 18 else "soir" if h < 21 else "fin de soirée"
+    return "nuit" if h < 6 else "matin" if h < 11 else "midi" if h < 14 else "après-midi" if h < 18 else "soir" if h < 21 else "fin de soirée"
 
 
 def fiche(eid):

@@ -4,7 +4,8 @@
     python3 usine/envoyer.py fiches/2026-12-03 --compte mars [--essai]
 
 Lit out/fabrique-<compte>.jsonl (les vidéos rendues), la fiche de chacune (légende, heure voulue), et
-journal/envois.jsonl (jamais deux fois le même id). Créneaux : de 7 h 30 à 22 h 30 chez le public du compte,
+journal/envois.jsonl (jamais deux fois le même id). Créneaux : sur les 24 h du jour chez le public du compte (Julien, 08/12/2026 :
+« tu étales sur 24 heures » ; l'idée que la nuit ne prend pas n'était pas prouvée, le bilan jugera par tranche),
 répartis à intervalles réguliers (± 20 min au hasard), 50 min d'écart au moins. Plafond : la cadence du compte
 (usine/cadence.py : 5 par jour au 07/12/2026, +1 par semaine, 15 au plus ; Julien, 06/12/2026). Écrit out/envois-<compte>.jsonl (versé au journal par le travail « bilan »).
 `--essai` : tout sauf l'envoi.
@@ -37,8 +38,8 @@ def deja_envoyes():
 
 
 def creneaux(n, jour, tz, heures=None):
-    debut = datetime.fromisoformat(f"{jour}T07:30").replace(tzinfo=tz)
-    fin = datetime.fromisoformat(f"{jour}T22:30").replace(tzinfo=tz)
+    debut = datetime.fromisoformat(f"{jour}T00:00").replace(tzinfo=tz)   # 24 h (Julien, 08/12/2026)
+    fin = debut + timedelta(days=1)
     tot = (fin - debut).total_seconds()
     out = []
     for k in range(n):

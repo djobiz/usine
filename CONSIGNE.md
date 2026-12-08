@@ -163,7 +163,7 @@ couchages) et le concept expliqué par un bonhomme jouet devant les vraies image
   `chrono_apres` pose la question, puis 5 s de silence avec le compte à rebours, puis les scènes suivantes donnent la
   réponse et l'expliquent.
 - **legende** : une phrase qui donne envie, une question, 3 à 5 hashtags ; ni lien ni @.
-- **heure** (facultatif) : `"18:30"`, heure du public, pour un rendez-vous ; sinon l'envoi étale la journée de 7 h 30 à 22 h 30.
+- **heure** (facultatif) : `"18:30"`, heure du public, pour un rendez-vous ; sinon l'envoi étale les vidéos sur les 24 h du jour, nuit comprise (Julien, 08/12/2026).
 
 ## La mise `jouet` (3D, depuis le 05/12/2026)
 
