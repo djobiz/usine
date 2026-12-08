@@ -15,9 +15,22 @@ import fabriquer as F
 def main():
     d = Path(sys.argv[1])
     n = manque = 0
-    for f in sorted(d.glob("*.json")):
+    # Casa Giga d'abord : si Pexels limite le débit, ce sont ses vidéos de gens qui doivent passer (08/12/2026)
+    for f in sorted(d.glob("*.json"), key=lambda p: (not p.name.startswith("escalade"), p.name)):
         fi = json.loads(f.read_text())
         for s in fi.get("scenes", []):
+            # « puis » : la photo de la maison, puis des gens qui la vivent (Julien, 07/12/2026). Le rendu, sur GitHub,
+            # n'a pas la clé Pexels : sans cette étape, aucune de ces vidéos ne sortait (raté du 08/12/2026)
+            if fi.get("mise") != "jouet":
+                for pm in s.get("puis") or []:
+                    if not isinstance(pm, dict) or pm.get("resolu") or not (pm.get("video") or pm.get("photo")): continue
+                    try:
+                        q = pm.get("video") or pm.get("photo")
+                        rp = (F.pexels_video(q) if pm.get("video") else None) or F.pexels_photo(q)
+                    except Exception as e:
+                        rp = None; print(f"{fi['id']} : {e}")
+                    if rp: pm["resolu"] = rp; n += 1
+                    else: manque += 1; print(f"{fi['id']} : rien pour « puis » {pm}")
             m = s.get("media") or {}
             if m.get("resolu"): continue
             r = None
