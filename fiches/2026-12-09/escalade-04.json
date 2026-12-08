@@ -1,0 +1,170 @@
+{
+ "id": "2026-12-09-escalade-04",
+ "compte": "escalade",
+ "titre": "14 euros par personne pour une maison dans les Alpes-Maritimes ?",
+ "mode": "libre",
+ "medias": "mêlé",
+ "format": "le mythe démonté",
+ "angle": "le plus fou en tête : le prix à 14 €, puis le mythe démonté, louer une maison entière n'est pas réservé aux riches",
+ "mise": "journal",
+ "voix": "elevenlabs:simon",
+ "levier": "le plus fou en tête",
+ "appel": "tague un ami",
+ "etiquette": "Casa Giga",
+ "legende": "Quatorze euros par personne et par nuit pour une maison dans les Alpes-Maritimes, d'après l'annonce. Oui, c'est vrai. #casagiga #alpesmaritimes #bonplan #maisonagroupe",
+ "sources": [
+  "https://casagiga.com/fr/casagiga-3921"
+ ],
+ "pause": 0.05,
+ "scenes": [
+  {
+   "texte": "Quatorze euros par personne et par nuit pour une maison dans les Alpes-Maritimes : oui, ça existe vraiment, d'après l'annonce !",
+   "media": {
+    "casagiga": 3921,
+    "i": 0,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3921_e0e810315fefedb1.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3921"
+    }
+   },
+   "puis": [
+    {
+     "video": "friends cheering holiday house",
+     "resolu": {
+      "url": "https://videos.pexels.com/video-files/6111486/6111486-hd_1080_1920_24fps.mp4",
+      "type": "video",
+      "vdur": 10,
+      "credit": "Pexels — Julia Larson"
+     }
+    }
+   ],
+   "gros": "14 €",
+   "sous": "par personne / nuit"
+  },
+  {
+   "texte": "On entend toujours que louer une maison entière, c'est réservé aux riches, mais c'est faux, et on va te le démontrer !",
+   "media": {
+    "video": "person surprised phone shocked",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6657887/6657887-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  },
+  {
+   "texte": "Une CasaGiga, c'est une maison qu'on loue en entier, à plusieurs, donc la note se partage entre tous, comme les courses et la vaisselle !",
+   "media": {
+    "casagiga": 3921,
+    "i": 2,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3921_97aa09073fabe32f.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3921"
+    }
+   },
+   "puis": [
+    {
+     "video": "friends cooking kitchen together",
+     "resolu": {
+      "url": "https://videos.pexels.com/video-files/6998505/6998505-hd_1080_1920_25fps.mp4",
+      "type": "video",
+      "vdur": 9,
+      "credit": "Pexels — Vlada Karpovich"
+     }
+    }
+   ]
+  },
+  {
+   "texte": "Pour huit personnes, tu paies une seule maison, au lieu de quatre chambres d'hôtel avec chacune son petit-déjeuner et sa serviette !",
+   "media": {
+    "video": "hotel breakfast buffet room",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6466347/6466347-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 25,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Tu as des chambres, une cuisine et des pièces à vivre rien que pour ta bande, avec huit couchages pour les potes les plus proches !",
+   "media": {
+    "casagiga": 3921,
+    "i": 5,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3921_e0613179504bc5dc.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3921"
+    }
+   },
+   "puis": [
+    {
+     "video": "friends playing cards table",
+     "resolu": {
+      "url": "https://videos.pexels.com/video-files/6962281/6962281-hd_720_1366_25fps.mp4",
+      "type": "video",
+      "vdur": 56,
+      "credit": "Pexels — cottonbro studio"
+     }
+    }
+   ]
+  },
+  {
+   "texte": "Le calcul est simple : plus vous êtes nombreux, plus le prix par personne baisse, et plus la fête est grande, de ouf !",
+   "media": {
+    "video": "friends laughing dinner together",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/4781556/4781556-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "En plus, elle est dans les Alpes-Maritimes, entre mer et montagne, donc tu peux faire la fête ou te balader, au choix !",
+   "media": {
+    "casagiga": 3921,
+    "i": 8,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3921_45e0cb359ebbfcf3.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3921"
+    }
+   },
+   "puis": [
+    {
+     "video": "friends hiking mountains",
+     "resolu": {
+      "url": "https://videos.pexels.com/video-files/29241641/12618460_1080_1920_60fps.mp4",
+      "type": "video",
+      "vdur": 4,
+      "credit": "Pexels — Eren Sever"
+     }
+    }
+   ]
+  },
+  {
+   "texte": "Tague le pote qui dit toujours que c'est trop cher, parce qu'en CasaGiga, c'est toute la maison, pour toute la bande !",
+   "media": {
+    "video": "friends group hug sunset",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8692161/8692161-hd_720_1366_24fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Yaroslav Shuraev"
+    }
+   }
+  }
+ ],
+ "voix_edge": "remy",
+ "eleven": {
+  "voice_id": "mvhJVdVoTWVUtL4keT7W",
+  "nom": "Simon - excited, parisian",
+  "modele": "eleven_v3",
+  "dossier": "voix/escalade-04"
+ }
+}

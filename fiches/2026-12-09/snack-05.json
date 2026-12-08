@@ -1,0 +1,103 @@
+{
+ "id": "2026-12-09-snack-05",
+ "compte": "snack",
+ "titre": "Le kintsugi : réparer en rendant plus beau",
+ "mode": "libre",
+ "medias": "mêlé",
+ "format": "l'idée d'ailleurs",
+ "angle": "l'idée d'ailleurs : l'art japonais de réparer la céramique avec de l'or",
+ "mise": "jouet",
+ "voix": "vivienne",
+ "levier": "exemple du quotidien",
+ "appel": "aucun",
+ "etiquette": "Au menu",
+ "legende": "Au Japon, on répare une tasse cassée avec de l'or, et la fissure devient la plus belle partie. #kintsugi #japon #philosophie #culture",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Kintsugi"
+ ],
+ "marque": "Le Snack du Coin",
+ "slogan": "Une grande idée en une bouchée, avec un exemple de ta vie.",
+ "scenes": [
+  {
+   "texte": "Aujourd'hui au menu : le kintsugi, l'art japonais de réparer une tasse cassée avec de la laque saupoudrée d'or.",
+   "media": {
+    "wiki": "Kintsugi",
+    "repli": "golden repaired ceramic bowl",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/41295477/17698202_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Sergei Starostin"
+    }
+   },
+   "plan": "ecran",
+   "etiquette": "Au menu"
+  },
+  {
+   "texte": "Au lieu de cacher les fissures, on les souligne avec des lignes dorées, et la tasse devient plus belle qu'avant.",
+   "media": {
+    "video": "broken ceramic cup hands repair",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6717621/6717621-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 21,
+     "credit": "Pexels — cottonbro studio"
+    }
+   },
+   "plan": "ecran"
+  },
+  {
+   "texte": "Selon une légende, cette technique serait née vers le quinzième siècle, quand un shogun a renvoyé un bol cassé en Chine, avant de le récupérer avec des agrafes qu'il trouvait laides.",
+   "media": {
+    "wiki": "Ashikaga Yoshimasa",
+    "repli": "japanese old painting",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8823772/8823772-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — ANTONI SHKRABA production"
+    }
+   },
+   "plan": "photo"
+  },
+  {
+   "texte": "Les artisans japonais ont alors cherché une manière plus élégante de réparer, et le kintsugi est né de cette envie.",
+   "media": {
+    "video": "gold paint ceramic bowl artisan",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7222357/7222357-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 44,
+     "credit": "Pexels — cottonbro studio"
+    }
+   },
+   "plan": "ecran"
+  },
+  {
+   "texte": "Derrière cette idée, il y a une leçon de vie : nos cassures, nos ratés et nos coups durs font partie de notre histoire, et n'ont pas à être cachés.",
+   "media": {
+    "video": "friends hugging comforting",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6382074/6382074-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Liza Summer"
+    }
+   },
+   "plan": "photo"
+  },
+  {
+   "texte": "La prochaine fois que tu rates quelque chose, pense à la tasse dorée. Bon appétit.",
+   "media": {
+    "video": "tea cup steam table",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7577435/7577435-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Miriam Alonso"
+    }
+   },
+   "plan": "ecran"
+  }
+ ]
+}

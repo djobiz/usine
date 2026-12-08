@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-09-nocturne-01",
+ "compte": "nocturne",
+ "titre": "Un nuage de 500 tonnes",
+ "mode": "exploite",
+ "medias": "vidéos",
+ "format": "fait étonnant",
+ "angle": "comparaison visuelle : un cumulus moyen pèse autant que quatre-vingts éléphants",
+ "mise": "journal",
+ "voix": "vivienne",
+ "levier": "comparaison visuelle",
+ "appel": "tague un ami",
+ "etiquette": "Je savais pas",
+ "legende": "Ce petit nuage blanc pèse environ 500 tonnes, soit à peu près quatre-vingts éléphants. Tague un ami qui regarde les nuages. #science #nuage #saviezvous #culturegenerale",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Cumulus_(nuage)"
+ ],
+ "scenes": [
+  {
+   "texte": "Ce nuage blanc et léger au-dessus de toi pèse environ cinq cents tonnes, soit le poids d'à peu près quatre-vingts éléphants.",
+   "media": {
+    "video": "white clouds blue sky",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/33767528/14334578_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — Larkkid Dung"
+    }
+   },
+   "gros": "500 t"
+  },
+  {
+   "texte": "Il s'agit d'un cumulus de taille moyenne, ces gros nuages en forme de chou-fleur qu'on voit souvent en été.",
+   "media": {
+    "video": "elephant herd walking",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39328494/16735979_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 36,
+     "credit": "Pexels — Georgie Mortimer"
+    }
+   }
+  },
+  {
+   "texte": "Ce poids vient de l'eau qu'il contient, des milliards de minuscules gouttelettes, réparties sur un très grand volume.",
+   "media": {
+    "video": "water droplets rain macro",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/26793261/12007638_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 32,
+     "credit": "Pexels — Ambareesh Sridhar Photography"
+    }
+   }
+  },
+  {
+   "texte": "Alors pourquoi il ne tombe pas ? Parce que ces gouttelettes sont si petites qu'elles flottent dans l'air, portées par des courants montants.",
+   "media": {
+    "video": "hot air balloon sky",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/15712735/15712735-hd_1080_1906_30fps.mp4",
+     "type": "video",
+     "vdur": 22,
+     "credit": "Pexels — Onur Erkan"
+    }
+   }
+  },
+  {
+   "texte": "Et l'air plus chaud en dessous le pousse vers le haut, un peu comme un ballon posé au-dessus d'un chauffage.",
+   "media": {
+    "video": "warm air rising sun field",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/32239554/13749305_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 26,
+     "credit": "Pexels — Matthias Groeneveld"
+    }
+   }
+  },
+  {
+   "texte": "Tague un ami qui regarde les nuages sans jamais penser à leur poids. Maintenant, tu sais.",
+   "media": {
+    "video": "friends looking up sky",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/10653794/10653794-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 21,
+     "credit": "Pexels — Ron Lach"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-09-mars-03",
+ "compte": "mars",
+ "titre": "Le faux ministre qui a vidé des comptes avec un masque en silicone",
+ "mode": "exploite",
+ "medias": "vidéos",
+ "format": "affaire racontée",
+ "angle": "l'arnaque au faux ministre de la Défense : une visioconférence, un masque, des dizaines de millions d'euros",
+ "mise": "cadre",
+ "voix": "remy",
+ "levier": "cold open chiffre choc",
+ "appel": "commente ton chiffre",
+ "etiquette": "Affaire vraie",
+ "legende": "Des dizaines de millions d'euros virés parce qu'un homme portait le visage d'un ministre. Combien de faux messages as-tu déjà reçus ? #arnaque #faitdivers #histoirevraie",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Arnaque_au_faux_Le_Drian"
+ ],
+ "scenes": [
+  {
+   "texte": "Entre 2015 et 2016, des dizaines de millions d'euros ont été virés par des chefs d'entreprise et des institutions parce qu'un homme avait pris le visage du ministre de la Défense.",
+   "media": {
+    "video": "silicone mask man office suit",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7643852/7643852-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — MART  PRODUCTION"
+    }
+   },
+   "gros": "2015"
+  },
+  {
+   "texte": "Les victimes recevaient une demande confidentielle, puis un appel en visioconférence, avec le visage du ministre derrière un petit écran, devant un faux décor de bureau officiel.",
+   "media": {
+    "video": "video call laptop screen office",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8522975/8522975-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — Jeff Vinluan"
+    }
+   }
+  },
+  {
+   "texte": "Le prétexte était urgent et secret : il fallait payer une rançon pour libérer des otages français détenus à l'étranger, sans en parler à personne.",
+   "media": {
+    "video": "phone call urgent businessman office",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8347686/8347686-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Kampus Production"
+    }
+   }
+  },
+  {
+   "texte": "Plusieurs patrons ont cru à l'histoire, parce que le visage ressemblait, parce que l'urgence était forte, et parce qu'on ne dit pas non à un ministre.",
+   "media": {
+    "video": "money transfer bank laptop",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8937989/8937989-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — Leeloo The First"
+    }
+   }
+  },
+  {
+   "texte": "Les enquêteurs ont fini par remonter la piste jusqu'à une bande organisée, et plusieurs personnes ont été condamnées par la justice française.",
+   "media": {
+    "video": "police investigation arrest evidence",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6266751/6266751-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   }
+  },
+  {
+   "texte": "La leçon vaut pour tout le monde : si on te demande de payer en urgence et de ne rien dire, raccroche. Écris ton chiffre en commentaire : combien de faux messages de ta banque as-tu déjà reçus ? Et ça, c'est une histoire vraie.",
+   "media": {
+    "video": "laptop phishing warning email",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7652166/7652166-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Kindel Media"
+    }
+   }
+  }
+ ]
+}

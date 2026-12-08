@@ -1,0 +1,103 @@
+{
+ "id": "2026-12-09-3-secondes-05",
+ "compte": "3-secondes",
+ "titre": "Quel grand pays n'a aucune rivière ?",
+ "mode": "exploite",
+ "medias": "vidéos",
+ "format": "quiz",
+ "angle": "le jeu du jour : Arabie saoudite, Égypte ou Australie, compte à rebours de cinq secondes",
+ "mise": "journal",
+ "voix": "vivienne",
+ "levier": "jeu quiz pays",
+ "appel": "tague un ami",
+ "etiquette": "3 secondes",
+ "legende": "Quel grand pays n'a aucune rivière permanente ? Tu as trois secondes. Tague un ami qui aurait répondu l'Égypte. #quiz #geographie #3secondes",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/G%C3%A9ographie_de_l%27Arabie_saoudite"
+ ],
+ "quiz": {
+  "question": "Quel grand pays n'a aucune rivière permanente ?",
+  "choix": [
+   "L'Arabie saoudite",
+   "L'Égypte",
+   "L'Australie"
+  ],
+  "bonne": 0,
+  "chrono": 5,
+  "chrono_apres": 0
+ },
+ "scenes": [
+  {
+   "texte": "Quel grand pays n'a aucune rivière permanente : l'Arabie saoudite, l'Égypte ou l'Australie ? Tu as trois secondes pour répondre.",
+   "media": {
+    "video": "desert sand dunes",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/12902301/12902301-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Mike Derkach"
+    }
+   }
+  },
+  {
+   "texte": "La réponse, c'est l'Arabie saoudite, un pays près de quatre fois plus grand que la France, sans aucun fleuve qui coule toute l'année.",
+   "media": {
+    "video": "desert dry riverbed",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/15340967/15340967-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 24,
+     "credit": "Pexels — Vasilis Karkalas"
+    }
+   }
+  },
+  {
+   "texte": "Il y a des oueds, ces lits de rivière à sec qui se remplissent d'un coup quand il pleut, mais l'eau disparaît très vite.",
+   "media": {
+    "video": "oasis palm trees desert",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/27998475/12284726_1440_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Viajaldesierto"
+    }
+   }
+  },
+  {
+   "texte": "Alors le pays tire son eau de nappes très profondes et de grandes usines qui transforment l'eau de mer en eau potable.",
+   "media": {
+    "video": "desalination plant water",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/29949671/12852790_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — Jose Cubillas"
+    }
+   }
+  },
+  {
+   "texte": "C'est l'un des plus gros producteurs d'eau dessalée de la planète, et ça se voit dans ses villes en plein désert.",
+   "media": {
+    "video": "water tap glass pouring",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39111244/16640085_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 22,
+     "credit": "Pexels — Santiago Peña Bossano"
+    }
+   }
+  },
+  {
+   "texte": "Tague un ami qui aurait répondu l'Égypte, à cause du Nil. T'avais trouvé en 3 secondes ?",
+   "media": {
+    "video": "friends laughing phone",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6565431/6565431-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Tim Douglas"
+    }
+   }
+  }
+ ]
+}

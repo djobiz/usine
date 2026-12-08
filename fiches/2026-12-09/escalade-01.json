@@ -1,0 +1,172 @@
+{
+ "id": "2026-12-09-escalade-01",
+ "compte": "escalade",
+ "titre": "Une maison avec piscine pour 30 en Vaucluse, dès 40 € par personne",
+ "mode": "exploite",
+ "medias": "mêlé",
+ "format": "annonce CasaGiga",
+ "angle": "comparaison hôtel : 30 couchages contre 15 chambres d'hôtel, piscine privée et grand jardin",
+ "mise": "cadre",
+ "voix": "elevenlabs:simon",
+ "levier": "comparaison hôtel",
+ "appel": "aucun",
+ "etiquette": "Casa Giga",
+ "legende": "Une maison entière avec piscine privée pour trente personnes en Vaucluse, dès 40 € par personne et par nuit sur CasaGiga. #casagiga #vaucluse #piscine #maisonagroupe #fete",
+ "sources": [
+  "https://casagiga.com/fr/casagiga-3738"
+ ],
+ "pause": 0.05,
+ "scenes": [
+  {
+   "texte": "Regarde cette maison en Vaucluse : une grande maison avec piscine privée, où trente personnes peuvent dormir sous le même toit !",
+   "media": {
+    "casagiga": 3738,
+    "i": 0,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3738_5ef277914ff51b9d.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3738"
+    }
+   },
+   "puis": [
+    {
+     "video": "pool party villa friends",
+     "resolu": {
+      "url": "https://videos.pexels.com/video-files/10039411/10039411-hd_1080_1920_24fps.mp4",
+      "type": "video",
+      "vdur": 7,
+      "credit": "Pexels — Los Muertos Crew"
+     }
+    }
+   ],
+   "gros": "30",
+   "sous": "couchages"
+  },
+  {
+   "texte": "Une CasaGiga, c'est ça : une grande maison qu'on loue en entier, à plusieurs, pour une fête, une famille ou une bande de potes !",
+   "media": {
+    "video": "friends arriving house luggage",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7128356/7128356-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 42,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Pour dormir à trente, tu as des chambres pour deux, trois ou cinq, et le soir, tout le monde se retrouve autour de la même grande tablée !",
+   "media": {
+    "casagiga": 3738,
+    "i": 3,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3738_0414365068d90084.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3738"
+    }
+   },
+   "puis": [
+    {
+     "video": "friends dinner party laughing table",
+     "resolu": {
+      "url": "https://videos.pexels.com/video-files/6961521/6961521-hd_720_1366_25fps.mp4",
+      "type": "video",
+      "vdur": 25,
+      "credit": "Pexels — cottonbro studio"
+     }
+    }
+   ]
+  },
+  {
+   "texte": "À l'hôtel, pour trente personnes, il te faudrait au moins quinze chambres, chacune à payer, sans jamais être tous au même endroit !",
+   "media": {
+    "video": "hotel room corridor doors",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6429455/6429455-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Polina Tankilevitch"
+    }
+   }
+  },
+  {
+   "texte": "Là, tu as un très grand jardin de plus de trois mille mètres carrés, avec terrasse, pergola, trampoline et aire de jeux, de ouf !",
+   "media": {
+    "casagiga": 3738,
+    "i": 8,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3738_a9d484284202c981.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3738"
+    }
+   },
+   "puis": [
+    {
+     "video": "friends playing trampoline garden",
+     "resolu": {
+      "url": "https://videos.pexels.com/video-files/34631452/14677601_1080_1920_30fps.mp4",
+      "type": "video",
+      "vdur": 6,
+      "credit": "Pexels — md Jahangir alam"
+     }
+    }
+   ]
+  },
+  {
+   "texte": "Tu fais le barbecue, la bande plonge dans la piscine, et personne ne compte les chambres d'hôtel ni les petits-déjeuners à payer !",
+   "media": {
+    "video": "friends barbecue summer garden",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8775224/8775224-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Julia M Cameron"
+    }
+   }
+  },
+  {
+   "texte": "Et le prix ? Dès quarante euros par personne et par nuit, d'après l'annonce, pour toute la maison, c'est la dinguerie !",
+   "media": {
+    "casagiga": 3738,
+    "i": 12,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3738_3c4489871a9a729f.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3738"
+    }
+   },
+   "puis": [
+    {
+     "video": "friends toast champagne celebration",
+     "resolu": {
+      "url": "https://videos.pexels.com/video-files/39323987/16733554_1080_1920_30fps.mp4",
+      "type": "video",
+      "vdur": 5,
+      "credit": "Pexels — Alef Morais"
+     }
+    }
+   ],
+   "gros": "40 €",
+   "sous": "par personne / nuit"
+  },
+  {
+   "texte": "Alors garde cette maison pour ta prochaine bande, parce que c'est ça, CasaGiga : toute la maison, pour toute la bande !",
+   "media": {
+    "video": "group friends cheering sunset",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8695010/8695010-hd_720_1366_24fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Yaroslav Shuraev"
+    }
+   }
+  }
+ ],
+ "voix_edge": "vivienne",
+ "eleven": {
+  "voice_id": "mvhJVdVoTWVUtL4keT7W",
+  "nom": "Simon - excited, parisian",
+  "modele": "eleven_v3",
+  "dossier": "voix/escalade-01"
+ }
+}

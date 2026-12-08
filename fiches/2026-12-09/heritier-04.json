@@ -1,0 +1,107 @@
+{
+ "id": "2026-12-09-heritier-04",
+ "compte": "heritier",
+ "titre": "Pierre Curie, le jeudi de la rue Dauphine",
+ "mode": "libre",
+ "medias": "mêlé",
+ "format": "le jour ordinaire qui bascule",
+ "angle": "19 avril 1906 : un jour ordinaire sous la pluie, le physicien Nobel traverse la rue",
+ "mise": "jouet",
+ "voix": "vivienne",
+ "levier": "cold open travail nocturne",
+ "appel": "aucun",
+ "etiquette": "Le dernier jour",
+ "legende": "Le 19 avril 1906, un prix Nobel sort de son laboratoire sous la pluie. Un jour ordinaire qui bascule. #pierrecurie #histoire #science",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Pierre_Curie"
+ ],
+ "marque": "Le Dernier Jour",
+ "slogan": "Le dernier, le premier ou le plus beau jour d'un destin célèbre, heure par heure.",
+ "scenes": [
+  {
+   "texte": "Le 19 avril 1906, à Paris, il pleut, et le physicien Pierre Curie, prix Nobel de physique depuis trois ans, sort de son laboratoire.",
+   "media": {
+    "wiki": "Pierre Curie",
+    "repli": "physicist laboratory old portrait",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8666764/8666764-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — cottonbro studio"
+    }
+   },
+   "plan": "ecran",
+   "etiquette": "Le dernier jour",
+   "gros": "1906"
+  },
+  {
+   "texte": "Il a quarante-six ans, il travaille avec sa femme Marie sur la radioactivité, et ils ont deux petites filles, Irène et Ève.",
+   "media": {
+    "wiki": "Marie Curie",
+    "repli": "woman scientist laboratory old",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8447700/8447700-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 23,
+     "credit": "Pexels — MART  PRODUCTION"
+    }
+   },
+   "plan": "ecran"
+  },
+  {
+   "texte": "Ce jeudi-là, il déjeune avec des collègues, passe chez son éditeur, puis traverse la rue Dauphine, au milieu des voitures à cheval.",
+   "media": {
+    "wiki": "Rue Dauphine",
+    "repli": "old paris street rain",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34298567/14530737_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 32,
+     "credit": "Pexels — SHOX ART"
+    }
+   },
+   "plan": "photo"
+  },
+  {
+   "texte": "Il glisse sur le pavé mouillé et passe sous les roues d'une lourde charrette tirée par deux chevaux, et il meurt aussitôt.",
+   "media": {
+    "video": "rainy paris street horse carriage",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/40515741/17312005_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 27,
+     "credit": "Pexels — David Saurik"
+    }
+   },
+   "plan": "ecran"
+  },
+  {
+   "texte": "Marie reprendra seule son cours à la Sorbonne, la première femme à y enseigner, puis recevra un second prix Nobel en 1911.",
+   "media": {
+    "wiki": "Marie Curie",
+    "repli": "sorbonne paris old",
+    "i": 1,
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/26976529/12041176_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Karography"
+    }
+   },
+   "plan": "photo"
+  },
+  {
+   "texte": "Leur découverte brille encore dans les laboratoires du monde entier, mais lui, ce soir-là, ne rentre pas à la maison. C'était son dernier jour.",
+   "media": {
+    "video": "laboratory glass glowing night",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/10189159/10189159-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Ron Lach"
+    }
+   },
+   "plan": "ecran"
+  }
+ ]
+}

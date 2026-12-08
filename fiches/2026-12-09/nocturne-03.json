@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-09-nocturne-03",
+ "compte": "nocturne",
+ "titre": "Pourquoi le ciel est bleu",
+ "mode": "exploite",
+ "medias": "vidéos",
+ "format": "fait étonnant",
+ "angle": "la question d'un enfant : la lumière blanche, l'air, la diffusion du bleu, le coucher de soleil",
+ "mise": "plein",
+ "voix": "vivienne",
+ "levier": "pourquoi d'enfant",
+ "appel": "commente ton chiffre",
+ "etiquette": "Je savais pas",
+ "legende": "Pourquoi le ciel est bleu, et pourquoi il devient orange le soir. Combien de couleurs vois-tu au-dessus de toi ? #science #ciel #saviezvous",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Diffusion_Rayleigh"
+ ],
+ "scenes": [
+  {
+   "texte": "Pourquoi le ciel est bleu ? La lumière du Soleil paraît blanche, mais elle contient toutes les couleurs de l'arc-en-ciel.",
+   "media": {
+    "video": "blue sky sun clouds",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/12222644/12222644-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 33,
+     "credit": "Pexels — Dmitry Marchenkov"
+    }
+   }
+  },
+  {
+   "texte": "Quand cette lumière traverse l'air, elle rencontre des molécules d'azote et d'oxygène qui la renvoient dans toutes les directions.",
+   "media": {
+    "video": "prism rainbow light",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/3710529/3710529-hd_720_1366_50fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Mais elles renvoient beaucoup plus le bleu, dont les ondes sont plus courtes, que le rouge, dont les ondes sont plus longues.",
+   "media": {
+    "video": "ocean waves blue water",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/9620654/9620654-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Ahmed ؜"
+    }
+   }
+  },
+  {
+   "texte": "Et au coucher du soleil, la lumière traverse beaucoup plus d'air, le bleu est dispersé sur le côté, et il ne reste que l'orange et le rouge.",
+   "media": {
+    "video": "sunset orange sky",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34504957/14619605_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 34,
+     "credit": "Pexels — İrfan Simsar"
+    }
+   }
+  },
+  {
+   "texte": "Il est vrai que le violet est dispersé encore plus, mais notre œil y est moins sensible, et le Soleil en émet moins.",
+   "media": {
+    "video": "child looking up sky",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6133543/6133543-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 56,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Combien de couleurs vois-tu dans le ciel en ce moment ? Écris ton chiffre en commentaire. Maintenant, tu sais.",
+   "media": {
+    "video": "person watching sunset sky",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35684742/15123508_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 37,
+     "credit": "Pexels — Nothing Ahead"
+    }
+   }
+  }
+ ]
+}

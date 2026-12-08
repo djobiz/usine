@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-09-le-fil-01",
+ "compte": "le-fil",
+ "titre": "The trade deficit hits a 19-month high",
+ "mode": "exploite",
+ "medias": "vidéos",
+ "format": "US news explained",
+ "angle": "imports at a record despite tariffs; what a tariff is and where it lands in your bill",
+ "mise": "cadre",
+ "voix": "andrew",
+ "levier": "your wallet",
+ "appel": "tague un ami",
+ "etiquette": "The Brief",
+ "legende": "The US trade deficit just hit its highest level in nineteen months. Here is what that means for your wallet. Tag a friend who always checks the price tag. #economy #tariffs #news #money",
+ "sources": [
+  "https://www.bfmtv.com/economie"
+ ],
+ "scenes": [
+  {
+   "texte": "The US trade deficit just hit its highest level in nineteen months, according to new figures reported this week.",
+   "media": {
+    "video": "container ship port cargo cranes",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34508126/14620744_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — David Saurik"
+    }
+   },
+   "gros": "19 months"
+  },
+  {
+   "texte": "And imports reached a record high, even though the administration has put new tariffs on goods coming from many countries.",
+   "media": {
+    "video": "cargo containers stacked port",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/37656181/15962487_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — TwoSix ZeroFive"
+    }
+   }
+  },
+  {
+   "texte": "A tariff is a tax on imported goods, paid first by the company that brings them in, and then often passed on to shoppers.",
+   "media": {
+    "video": "shopping store shelves products",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/30703758/13137188_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — TBD Tuyên"
+    }
+   }
+  },
+  {
+   "texte": "So whether prices go up depends on whether companies absorb the cost, switch suppliers, or raise what you pay at the register.",
+   "media": {
+    "video": "supermarket checkout receipt",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/37101039/15717532_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Ronie Aristosa"
+    }
+   }
+  },
+  {
+   "texte": "Economists will be watching whether that gap shrinks in the coming months, and what it does to prices on everyday goods.",
+   "media": {
+    "video": "family shopping cart grocery",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/9640146/9640146-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Greta Hoffman"
+    }
+   }
+  },
+  {
+   "texte": "Tag a friend who always checks the price tag before buying anything. That's the brief.",
+   "media": {
+    "video": "coffee morning phone news",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7011568/7011568-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — George Milton"
+    }
+   }
+  }
+ ]
+}

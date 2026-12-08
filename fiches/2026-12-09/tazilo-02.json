@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-09-tazilo-02",
+ "compte": "tazilo",
+ "titre": "The Johnstown Flood, 1889",
+ "mode": "exploite",
+ "medias": "vidéos",
+ "format": "history story",
+ "angle": "a dam, a private lake, a wall of water; over two thousand dead; the first big Red Cross response",
+ "mise": "plein",
+ "voix": "ava",
+ "levier": "cold open disaster",
+ "appel": "commente ton chiffre",
+ "etiquette": "Lost History",
+ "legende": "On May 31, 1889, a dam failed and a wall of water hit Johnstown, Pennsylvania. How many could have been saved? #history #flood #disaster",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Johnstown_Flood"
+ ],
+ "scenes": [
+  {
+   "texte": "On May 31, 1889, a wall of water, taller than a house, hits the town of Johnstown, Pennsylvania, and more than two thousand people lose their lives.",
+   "media": {
+    "video": "flood water river destruction",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/19027381/19027381-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Adem Albayrak"
+    }
+   },
+   "gros": "2,209"
+  },
+  {
+   "texte": "Fourteen miles upstream, an old dam holding back a private lake finally gave way after days of heavy rain.",
+   "media": {
+    "video": "dam lake mountains",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/27700827/12208514_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Sarah Choi"
+    }
+   }
+  },
+  {
+   "texte": "The lake belonged to a wealthy fishing club, and people in town had long worried that the dam was poorly maintained.",
+   "media": {
+    "video": "storm rain river rising",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/11142482/11142482-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Micaela Alejandro"
+    }
+   }
+  },
+  {
+   "texte": "Telegraph operators sent warnings down the valley, but many residents had heard false alarms before, and didn't leave in time.",
+   "media": {
+    "video": "railroad train telegraph old",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36238181/15368173_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 26,
+     "credit": "Pexels — indianrailwayvibes"
+    }
+   }
+  },
+  {
+   "texte": "In the weeks after, people across the country sent money and supplies, and the Red Cross, led by Clara Barton, ran one of its first big disaster responses.",
+   "media": {
+    "video": "rescue volunteers aid supplies",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6646665/6646665-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  },
+  {
+   "texte": "How many people do you think could have been saved by one clear warning? Type your number in the comments. History is stranger than fiction.",
+   "media": {
+    "video": "mountain lake calm morning",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39820738/16984837_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Andrey Denin"
+    }
+   }
+  }
+ ]
+}

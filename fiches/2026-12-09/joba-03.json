@@ -1,0 +1,105 @@
+{
+ "id": "2026-12-09-joba-03",
+ "compte": "joba",
+ "titre": "Le timbre qui vaut huit millions de dollars",
+ "mode": "libre",
+ "medias": "mêlé",
+ "format": "l'objet qui vaut une fortune",
+ "angle": "le un-cent magenta de Guyane britannique, 1856, l'objet unique le plus cher au monde",
+ "mise": "jouet",
+ "voix": "remy",
+ "levier": "cold open génie ruiné",
+ "appel": "partage",
+ "etiquette": "L'argent",
+ "legende": "Un timbre de la taille d'un ongle s'est vendu plus de huit millions de dollars. Partage ça à un ami qui garde tout. #timbre #collection #argent #fortune",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Un_cent_magenta_de_Guyane_britannique"
+ ],
+ "marque": "Djoba",
+ "slogan": "Comment les riches ont fait, ou tout perdu, en une minute.",
+ "scenes": [
+  {
+   "texte": "Un petit timbre de la taille d'un ongle s'est vendu plus de huit millions de dollars, ce qui en fait l'un des objets les plus chers du monde, à poids égal.",
+   "media": {
+    "wiki": "British Guiana 1c magenta",
+    "repli": "rare stamp collector",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39597266/16878741_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 23,
+     "credit": "Pexels — Tolga deniz Aran"
+    }
+   },
+   "plan": "ecran",
+   "etiquette": "L'argent",
+   "gros": "8 M$"
+  },
+  {
+   "texte": "Il a été imprimé en 1856 en Guyane britannique, quand le stock de timbres a manqué, et il n'en existe qu'un seul exemplaire connu.",
+   "media": {
+    "wiki": "British Guiana 1c magenta",
+    "repli": "old stamp paper",
+    "i": 1,
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39597264/16878742_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — Tolga deniz Aran"
+    }
+   },
+   "plan": "ecran"
+  },
+  {
+   "texte": "Il a été retrouvé en 1873 par un jeune écolier écossais, qui l'a vendu pour quelques shillings à un collectionneur du coin.",
+   "media": {
+    "video": "stamp collector magnifying glass",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6657748/6657748-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 21,
+     "credit": "Pexels — kaboompics"
+    }
+   },
+   "plan": "ecran"
+  },
+  {
+   "texte": "Il a ensuite changé de main plusieurs fois, à des prix de plus en plus fous, entre les mains de grands collectionneurs.",
+   "media": {
+    "video": "auction hammer gavel",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6101348/6101348-hd_720_1366_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — KATRIN  BOLOVTSOVA"
+    }
+   },
+   "plan": "photo"
+  },
+  {
+   "texte": "Pour le prix d'un seul timbre, on pourrait s'offrir plusieurs appartements dans une grande ville.",
+   "media": {
+    "video": "city apartments buildings aerial",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38004063/16128367_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 22,
+     "credit": "Pexels — Matthias Groeneveld"
+    }
+   },
+   "plan": "photo"
+  },
+  {
+   "texte": "Un petit morceau de papier devient une fortune à cause de sa rareté. Partage ça à un ami qui garde tout. L'argent, ça se raconte.",
+   "media": {
+    "video": "old letters stamps desk",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7344553/7344553-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — MART  PRODUCTION"
+    }
+   },
+   "plan": "ecran"
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-09-3-secondes-04",
+ "compte": "3-secondes",
+ "titre": "Quel oiseau vole à reculons ?",
+ "mode": "exploite",
+ "medias": "mêlé",
+ "format": "quiz",
+ "angle": "quiz oral : colibri, hirondelle ou aigle, trois secondes avant la réponse",
+ "mise": "journal",
+ "voix": "remy",
+ "levier": "jeu quiz animal",
+ "appel": "abonne-toi",
+ "etiquette": "3 secondes",
+ "legende": "Quel est le seul oiseau capable de voler à reculons ? Tu as trois secondes. Abonne-toi pour d'autres devinettes. #quiz #oiseaux #3secondes #culturegenerale",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Colibri"
+ ],
+ "scenes": [
+  {
+   "texte": "Quel est le seul oiseau capable de voler à reculons : le colibri, l'hirondelle ou l'aigle ? Tu as trois secondes pour répondre.",
+   "media": {
+    "video": "hummingbird flying flower",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38994537/16589656_1440_1800_7fps.mp4",
+     "type": "video",
+     "vdur": 120,
+     "credit": "Pexels — teyi  徐"
+    }
+   }
+  },
+  {
+   "texte": "La réponse, c'est le colibri, qui peut voler à reculons, sur le côté, et même rester immobile en l'air devant une fleur.",
+   "media": {
+    "photo": "hummingbird close up",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/38982423/pexels-photo-38982423.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — teyi  徐"
+    }
+   }
+  },
+  {
+   "texte": "Il bat des ailes jusqu'à plus de cinquante fois par seconde, et ses ailes dessinent des huit, ce qui lui donne cette précision.",
+   "media": {
+    "wiki": "Hummingbird",
+    "repli": "hummingbird wings",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/32022386/13648978_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Jean Paul  Montanaro"
+    }
+   }
+  },
+  {
+   "texte": "Son cœur peut dépasser mille deux cents battements par minute en plein vol, ce qui est incroyable pour un si petit animal.",
+   "media": {
+    "video": "bird wings slow motion",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/17662346/17662346-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Doğu Karagöz"
+    }
+   }
+  },
+  {
+   "texte": "Il a besoin de beaucoup d'énergie, donc il boit du nectar toute la journée, et il visite des centaines de fleurs.",
+   "media": {
+    "photo": "flower nectar hummingbird feeder",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/40221887/pexels-photo-40221887.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Fabricio Oliveira"
+    }
+   }
+  },
+  {
+   "texte": "Abonne-toi pour d'autres devinettes comme celle-là, et dis-toi que le colibri nous bat tous en vol. T'avais trouvé en 3 secondes ?",
+   "media": {
+    "video": "bird flying sunset",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/33996520/14422040_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Burak Bahadır  Büyükkılınç"
+    }
+   }
+  }
+ ]
+}

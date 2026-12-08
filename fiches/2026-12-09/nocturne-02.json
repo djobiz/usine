@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-09-nocturne-02",
+ "compte": "nocturne",
+ "titre": "Non, on n'utilise pas que 10 % de son cerveau",
+ "mode": "exploite",
+ "medias": "vidéos",
+ "format": "fait étonnant",
+ "angle": "mythe démonté : les scanners montrent que presque tout le cerveau travaille",
+ "mise": "plein",
+ "voix": "remy",
+ "levier": "mythe démonté",
+ "appel": "tague un ami",
+ "etiquette": "Je savais pas",
+ "legende": "Le mythe des 10 % du cerveau est faux, et les scanners le prouvent. Tague un ami qui y croit encore. #science #cerveau #mythe #saviezvous",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Mythe_des_10_%25_du_cerveau"
+ ],
+ "scenes": [
+  {
+   "texte": "Non, on n'utilise pas seulement dix pour cent de son cerveau, c'est l'un des mythes les plus répandus au monde.",
+   "media": {
+    "video": "brain scan mri",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6010950/6010950-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   },
+   "gros": "10 %"
+  },
+  {
+   "texte": "Les scanners cérébraux montrent qu'on utilise presque toutes les zones du cerveau au cours d'une journée.",
+   "media": {
+    "video": "doctor looking brain scan",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8460389/8460389-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Los Muertos Crew"
+    }
+   }
+  },
+  {
+   "texte": "Même quand tu dors, beaucoup de régions restent actives, parce qu'elles gèrent la respiration, la mémoire et les rêves.",
+   "media": {
+    "video": "sleeping person night bed",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/9615483/9615483-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 39,
+     "credit": "Pexels — Ron Lach"
+    }
+   }
+  },
+  {
+   "texte": "Le cerveau compte environ quatre-vingt-six milliards de neurones, et chacun d'eux est relié à des milliers d'autres.",
+   "media": {
+    "video": "brain neurons animation",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35003022/14828954_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Nicola Narracci"
+    }
+   }
+  },
+  {
+   "texte": "Si les neuf dixièmes ne servaient à rien, une lésion dans presque n'importe quelle zone n'aurait aucune conséquence, et ce n'est pas le cas.",
+   "media": {
+    "video": "person reading studying",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/9198577/9198577-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 35,
+     "credit": "Pexels — Mikhail Nilov"
+    }
+   }
+  },
+  {
+   "texte": "Tague un ami qui croit encore à ce mythe. Maintenant, tu sais.",
+   "media": {
+    "video": "friends talking laughing",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8479671/8479671-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Anna Tarazevich"
+    }
+   }
+  }
+ ]
+}

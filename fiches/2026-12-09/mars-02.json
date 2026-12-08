@@ -1,0 +1,94 @@
+{
+ "id": "2026-12-09-mars-02",
+ "compte": "mars",
+ "titre": "Les joyaux de la Couronne d'Irlande ont disparu en 1907",
+ "mode": "exploite",
+ "medias": "mêlé",
+ "format": "affaire racontée",
+ "angle": "Dublin, 6 juillet 1907 : le coffre fermé, les clés intactes, les bijoux jamais retrouvés",
+ "mise": "plein",
+ "voix": "vivienne",
+ "levier": "cold open chiffre choc",
+ "appel": "tague un ami",
+ "etiquette": "Affaire vraie",
+ "legende": "En 1907, les joyaux de la Couronne d'Irlande ont disparu d'un coffre fermé à clé, et on ne les a jamais retrouvés. Tague un ami qui garde bien ses clés. #mystere #histoirevraie #irlande",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Joyaux_de_la_couronne_d%27Irlande"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 6 juillet 1907, au château de Dublin, on découvre que les joyaux de la Couronne d'Irlande, des centaines de pierres précieuses, ont disparu.",
+   "media": {
+    "wiki": "Irish Crown Jewels",
+    "repli": "crown jewels diamonds jewelry",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8516559/8516559-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Hanna Pad"
+    }
+   },
+   "gros": "1907"
+  },
+  {
+   "texte": "Ils étaient gardés dans un coffre-fort du château, dans le bureau du responsable des cérémonies, qui portait le titre d'Ulster King of Arms.",
+   "media": {
+    "wiki": "Dublin Castle",
+    "repli": "dublin castle courtyard",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34574436/14650911_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — Cagatay Kozan"
+    }
+   }
+  },
+  {
+   "texte": "Le coffre n'avait pas été forcé : il avait été ouvert avec de vraies clés, et il n'y avait aucune trace d'effraction.",
+   "media": {
+    "photo": "old safe keys lock",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/36575138/pexels-photo-36575138.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Peter Dyllong"
+    }
+   }
+  },
+  {
+   "texte": "Le responsable, Arthur Vicars, a été renvoyé, accusé de négligence, et son entourage a été soupçonné, sans qu'aucune preuve ne tienne.",
+   "media": {
+    "wiki": "Arthur Vicars",
+    "repli": "old victorian gentleman portrait",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/7424094/7424094-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 23,
+     "credit": "Pexels — Gustavo Fring"
+    }
+   }
+  },
+  {
+   "texte": "Le roi Édouard VII est furieux, la police enquête, mais en plus de cent ans, personne n'a jamais retrouvé les bijoux.",
+   "media": {
+    "video": "detective investigation old papers desk",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7319207/7319207-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 29,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Aujourd'hui encore, on ne sait ni qui les a pris, ni où ils sont. Tague un ami qui garde bien ses clés. Et ça, c'est une histoire vraie.",
+   "media": {
+    "photo": "crown jewels display glass",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/41272865/pexels-photo-41272865.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Leonard Richards"
+    }
+   }
+  }
+ ]
+}

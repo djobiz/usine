@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-09-snack-01",
+ "compte": "snack",
+ "titre": "On ne se baigne jamais deux fois dans le même fleuve",
+ "mode": "explore",
+ "medias": "mêlé",
+ "format": "citation expliquée",
+ "angle": "citation d'Héraclite expliquée par la bande d'amis, la photo d'enfance, le café du matin",
+ "mise": "cadre",
+ "voix": "vivienne",
+ "levier": "exemple du quotidien",
+ "appel": "commente ton chiffre",
+ "etiquette": "Au menu",
+ "legende": "On ne se baigne jamais deux fois dans le même fleuve : ce que ça veut dire dans ta vie. Quel changement t'a le plus marqué cette année ? #philosophie #heraclite #citation",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/H%C3%A9raclite"
+ ],
+ "scenes": [
+  {
+   "texte": "Aujourd'hui au menu : « On ne se baigne jamais deux fois dans le même fleuve », une phrase attribuée au philosophe grec Héraclite.",
+   "media": {
+    "video": "river flowing water",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/33604777/14284440_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — 정규송 Nui MALAMA"
+    }
+   }
+  },
+  {
+   "texte": "Il vivait à Éphèse, il y a environ deux mille cinq cents ans, et il pensait que tout change tout le temps.",
+   "media": {
+    "wiki": "Heraclitus",
+    "repli": "ancient greek philosopher statue",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/38530094/16364115_1080_1920_23fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Filip Aurel Vlček"
+    }
+   }
+  },
+  {
+   "texte": "Imagine : entre deux baignades, l'eau a déjà coulé plus loin, et toi aussi tu as changé, avec une journée de plus dans les jambes.",
+   "media": {
+    "photo": "river water stones",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/38785283/pexels-photo-38785283.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Hany Nafady"
+    }
+   }
+  },
+  {
+   "texte": "C'est pareil avec ton quartier, ta bande d'amis, ou même ton café du matin : en apparence rien ne bouge, mais tout bouge un peu.",
+   "media": {
+    "video": "friends kitchen coffee morning",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5147318/5147318-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 34,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Regarde une photo de toi à dix ans, et tu verras bien que la même personne n'est plus tout à fait la même.",
+   "media": {
+    "photo": "old family photo album",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/17790673/pexels-photo-17790673.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Radwan Menzer"
+    }
+   }
+  },
+  {
+   "texte": "Quel est le changement dont tu es le plus fier cette année ? Écris-le en commentaire. Bon appétit.",
+   "media": {
+    "video": "person walking river sunrise",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/20583513/20583513-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 21,
+     "credit": "Pexels — Matthias Groeneveld"
+    }
+   }
+  }
+ ]
+}

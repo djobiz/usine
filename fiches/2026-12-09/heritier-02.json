@@ -1,0 +1,97 @@
+{
+ "id": "2026-12-09-heritier-02",
+ "compte": "heritier",
+ "titre": "Robert Capa, la dernière photo du delta du fleuve Rouge",
+ "mode": "explore",
+ "medias": "archives",
+ "format": "la dernière photo",
+ "angle": "25 mai 1954 : le photographe de guerre descend de la jeep, une mine, sa dernière image",
+ "mise": "journal",
+ "voix": "vivienne",
+ "levier": "cold open heure",
+ "appel": "aucun",
+ "etiquette": "Le dernier jour",
+ "legende": "Le 25 mai 1954, un photographe descend de sa jeep en Indochine pour une dernière image. #robertcapa #photographie #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Robert_Capa"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 25 mai 1954, dans le delta du fleuve Rouge, en Indochine, un photographe descend d'une jeep pour suivre des soldats à pied.",
+   "media": {
+    "wiki": "Robert Capa",
+    "repli": "war photographer camera 1950s",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/12331347/12331347-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — utopia 36"
+    }
+   },
+   "gros": "1954"
+  },
+  {
+   "texte": "Il s'appelle Robert Capa, il a quarante ans, et il a photographié la guerre d'Espagne, le débarquement de Normandie et toute la Seconde Guerre mondiale.",
+   "media": {
+    "wiki": "Normandy landings",
+    "repli": "soldiers beach landing",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/38943943/16565010_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Adin mohan"
+    }
+   }
+  },
+  {
+   "texte": "Ses photos du 6 juin 1944, prises sur la plage d'Omaha, sont restées floues, mais elles sont devenues parmi les plus célèbres de l'histoire.",
+   "media": {
+    "wiki": "Omaha Beach",
+    "repli": "beach soldiers waves",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/36625664/15528123_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — 정규송 Nui MALAMA"
+    }
+   }
+  },
+  {
+   "texte": "Il ne devait rester là que quelques jours, car un magazine américain, Life, l'avait envoyé remplacer un autre photographe.",
+   "media": {
+    "wiki": "Life (magazine)",
+    "repli": "old magazine covers",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/38772410/16474107_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Gönüldenbirkare"
+    }
+   }
+  },
+  {
+   "texte": "En avançant dans un champ, il marche sur une mine et il est mortellement blessé, l'appareil photo toujours à la main.",
+   "media": {
+    "video": "rice field soldiers walking mist",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/9466137/9466137-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 21,
+     "credit": "Pexels — Mikhail Nilov"
+    }
+   }
+  },
+  {
+   "texte": "Sa dernière image montre une colonne de soldats qui avance dans les herbes hautes, et elle est restée sa dernière. C'était son dernier jour.",
+   "media": {
+    "video": "soldiers walking tall grass",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/24868918/11898746_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 4,
+     "credit": "Pexels — Orhan Pergel"
+    }
+   }
+  }
+ ]
+}

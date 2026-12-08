@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-09-le-fil-03",
+ "compte": "le-fil",
+ "titre": "What a government shutdown actually costs you",
+ "mode": "libre",
+ "medias": "vidéos",
+ "format": "what it costs you",
+ "angle": "the funding bill this week, the 35-day shutdown of 2018-2019, who feels it first",
+ "mise": "journal",
+ "voix": "andrew",
+ "levier": "your wallet",
+ "appel": "tague un ami",
+ "etiquette": "The Brief",
+ "legende": "Congress is racing to keep the government open. Here is who feels a shutdown first. Tag a friend who works for the government. #shutdown #congress #news #money",
+ "sources": [
+  "https://thehill.com"
+ ],
+ "scenes": [
+  {
+   "texte": "Congress is racing to pass a narrow funding bill this week, because without one, parts of the federal government would shut down.",
+   "media": {
+    "video": "capitol building washington dc",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/29549360/12719952_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Nika Navi"
+    }
+   },
+   "gros": "35 days"
+  },
+  {
+   "texte": "The longest shutdown on record lasted thirty-five days, from December 2018 to January 2019, and about eight hundred thousand federal workers missed paychecks.",
+   "media": {
+    "video": "airport security line travelers",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34782571/14746196_1080_1920_120fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Emrul Kausar Emon"
+    }
+   }
+  },
+  {
+   "texte": "Many worked without pay, others were sent home, and national parks, museums and some services slowed down or closed their doors.",
+   "media": {
+    "video": "federal worker office desk empty",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8347239/8347239-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Kampus Production"
+    }
+   }
+  },
+  {
+   "texte": "For regular families, the risk is delays, from passport processing to some small business loans and certain government programs.",
+   "media": {
+    "video": "family kitchen bills budget table",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6962837/6962837-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 21,
+     "credit": "Pexels — Mikhail Nilov"
+    }
+   }
+  },
+  {
+   "texte": "Once the government reopens, workers are paid back, but rent and groceries don't wait, which is why a shutdown hits wallets first.",
+   "media": {
+    "video": "savings piggy bank coins",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8369976/8369976-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  },
+  {
+   "texte": "Tag a friend who works for the government or knows someone who does. That's the brief.",
+   "media": {
+    "video": "friends talking cafe",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/13929626/13929626-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Mizuno K"
+    }
+   }
+  }
+ ]
+}

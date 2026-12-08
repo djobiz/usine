@@ -1,0 +1,205 @@
+{
+ "id": "2026-12-09-escalade-02",
+ "compte": "escalade",
+ "titre": "Les 4 types de potes qu'on retrouve dans un domaine de 54 couchages",
+ "mode": "explore",
+ "medias": "photos",
+ "format": "les types de potes",
+ "angle": "humour potes : celui qui ne dort jamais, celle qui fait les comptes, le relou de la playlist, le cuistot",
+ "mise": "journal",
+ "voix": "elevenlabs:simon",
+ "levier": "humour potes",
+ "appel": "partage",
+ "etiquette": "Casa Giga",
+ "legende": "Dans un domaine de 54 couchages dans le Var, tu retrouves forcément ces quatre potes. Dès 66 € par personne et par nuit sur CasaGiga. #casagiga #var #potes #fete #maisonagroupe",
+ "sources": [
+  "https://casagiga.com/fr/casagiga-3792"
+ ],
+ "pause": 0.05,
+ "scenes": [
+  {
+   "texte": "Dans une CasaGiga de cinquante-quatre couchages, tu retrouves forcément ces quatre types de potes, et on va tous les reconnaître !",
+   "media": {
+    "casagiga": 3792,
+    "i": 0,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3792_52035740c1833107.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3792"
+    }
+   },
+   "puis": [
+    {
+     "video": "friends arriving castle excited",
+     "resolu": {
+      "url": "https://videos.pexels.com/video-files/32333366/13792983_1080_1920_30fps.mp4",
+      "type": "video",
+      "vdur": 12,
+      "credit": "Pexels — Pexels"
+     }
+    }
+   ],
+   "gros": "54",
+   "sous": "couchages"
+  },
+  {
+   "texte": "Le premier, c'est celui qui ne dort jamais, il est encore debout à cinq heures du matin, et il te réveille pour te raconter sa soirée !",
+   "media": {
+    "casagiga": 3792,
+    "i": 2,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3792_3dcbc615977bf2ae.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3792"
+    }
+   },
+   "puis": [
+    {
+     "video": "friends laughing party couch night",
+     "resolu": {
+      "url": "https://videos.pexels.com/video-files/8127926/8127926-hd_1080_1920_25fps.mp4",
+      "type": "video",
+      "vdur": 12,
+      "credit": "Pexels — Alena Darmel"
+     }
+    }
+   ]
+  },
+  {
+   "texte": "La deuxième, c'est celle qui fait les comptes, elle a déjà divisé le prix par personne, au centime près, avant même d'arriver !",
+   "media": {
+    "casagiga": 3792,
+    "i": 4,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3792_9980ed6325e9b919.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3792"
+    }
+   },
+   "puis": [
+    {
+     "video": "woman calculating expenses friends",
+     "resolu": {
+      "url": "https://videos.pexels.com/video-files/7710747/7710747-hd_720_1366_25fps.mp4",
+      "type": "video",
+      "vdur": 26,
+      "credit": "Pexels — kaboompics"
+     }
+    }
+   ]
+  },
+  {
+   "texte": "Le troisième, c'est le relou de la playlist, qui change de musique toutes les trente secondes, et qui répète que c'est lui le DJ !",
+   "media": {
+    "casagiga": 3792,
+    "i": 6,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3792_28e20e5beed59ff7.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3792"
+    }
+   },
+   "puis": [
+    {
+     "video": "friends dancing phone playlist party",
+     "resolu": {
+      "url": "https://videos.pexels.com/video-files/41492495/17794658_1080_1920_60fps.mp4",
+      "type": "video",
+      "vdur": 6,
+      "credit": "Pexels — Alberto Escalona"
+     }
+    }
+   ]
+  },
+  {
+   "texte": "Et le quatrième, c'est le cuistot du groupe, qui prend la cuisine d'assaut et qui jure qu'il sait faire à manger pour cinquante !",
+   "media": {
+    "casagiga": 3792,
+    "i": 8,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3792_007f3a29d0b3d24e.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3792"
+    }
+   },
+   "puis": [
+    {
+     "video": "man cooking barbecue friends",
+     "resolu": {
+      "url": "https://videos.pexels.com/video-files/17551142/17551142-hd_1080_1920_24fps.mp4",
+      "type": "video",
+      "vdur": 18,
+      "credit": "Pexels — K"
+     }
+    }
+   ]
+  },
+  {
+   "texte": "Et tous ensemble, ils profitent de la piscine privée, du très grand jardin clos et des soirées dansantes autorisées à l'intérieur !",
+   "media": {
+    "casagiga": 3792,
+    "i": 10,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3792_82b0997a25f838d4.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3792"
+    }
+   },
+   "puis": [
+    {
+     "video": "pool party friends",
+     "resolu": {
+      "url": "https://videos.pexels.com/video-files/7293547/7293547-hd_1080_1920_30fps.mp4",
+      "type": "video",
+      "vdur": 8,
+      "credit": "Pexels — Kindel Media"
+     }
+    }
+   ]
+  },
+  {
+   "texte": "Le tout dès soixante-six euros par personne et par nuit, d'après l'annonce, avec treize chambres pour toute la tribu !",
+   "media": {
+    "casagiga": 3792,
+    "i": 12,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p3792_acc9719e03b3e27e.jpg",
+     "type": "image",
+     "credit": "CasaGiga 3792"
+    }
+   },
+   "puis": [
+    {
+     "video": "friends group selfie laughing",
+     "resolu": {
+      "url": "https://videos.pexels.com/video-files/7951317/7951317-hd_1080_1920_30fps.mp4",
+      "type": "video",
+      "vdur": 8,
+      "credit": "Pexels — RDNE Stock project"
+     }
+    }
+   ],
+   "gros": "66 €",
+   "sous": "par personne / nuit"
+  },
+  {
+   "texte": "Partage ça à ton pote qui est forcément un de ces quatre types, parce qu'en CasaGiga, c'est toute la maison, pour toute la bande !",
+   "media": {
+    "video": "friends group photo cheering",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7509464/7509464-hd_1066_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Antoni Shkraba"
+    }
+   }
+  }
+ ],
+ "voix_edge": "remy",
+ "eleven": {
+  "voice_id": "mvhJVdVoTWVUtL4keT7W",
+  "nom": "Simon - excited, parisian",
+  "modele": "eleven_v3",
+  "dossier": "voix/escalade-02"
+ }
+}

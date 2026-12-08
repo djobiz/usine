@@ -1,0 +1,97 @@
+{
+ "id": "2026-12-09-heritier-01",
+ "compte": "heritier",
+ "titre": "Jules Verne, le dernier jour d'un voyageur immobile",
+ "mode": "exploite",
+ "medias": "archives",
+ "format": "dernière nuit",
+ "angle": "Amiens, 24 mars 1905 : l'écrivain presque aveugle meurt, ses derniers romans paraîtront après lui",
+ "mise": "journal",
+ "voix": "remy",
+ "levier": "cold open travail nocturne",
+ "appel": "tague un ami",
+ "etiquette": "Le dernier jour",
+ "legende": "Le 24 mars 1905, Jules Verne s'éteint chez lui à Amiens, après avoir écrit presque jusqu'au bout. Quel est ton roman préféré ? #julesverne #histoire #litterature",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Jules_Verne"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 24 mars 1905, à Amiens, Jules Verne meurt chez lui, à soixante-dix-sept ans, après avoir écrit presque jusqu'au bout.",
+   "media": {
+    "wiki": "Jules Verne",
+    "repli": "old writer portrait desk",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8036697/8036697-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — Ron Lach"
+    }
+   },
+   "gros": "1905"
+  },
+  {
+   "texte": "Presque aveugle et malade du diabète, il ne quittait plus guère sa maison du boulevard Longueville, où il avait passé ses dernières années.",
+   "media": {
+    "wiki": "Maison de Jules Verne",
+    "repli": "old house amiens street",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34843370/14769734_720_1366_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Alyona Nagel"
+    }
+   }
+  },
+  {
+   "texte": "Pourtant, il continuait à travailler, car il avait encore des romans en préparation, que son fils Michel publierait après sa mort.",
+   "media": {
+    "wiki": "Michel Verne",
+    "repli": "old manuscripts desk",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/7977563/7977563-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  },
+  {
+   "texte": "Dans ces pages, on voyage sous la mer, en ballon ou dans l'espace, des aventures imaginées par un homme qui voyageait surtout dans sa tête.",
+   "media": {
+    "wiki": "Vingt mille lieues sous les mers",
+    "repli": "submarine ocean deep",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/40483403/17299644_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — JUN HO LEE"
+    }
+   }
+  },
+  {
+   "texte": "Quand il s'éteint, ses livres sont déjà traduits dans le monde entier, et ils le sont toujours. Tague un ami qui rêve encore de grands voyages.",
+   "media": {
+    "video": "old book pages turning library",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/11384843/11384843-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Sahil Sharma"
+    }
+   }
+  },
+  {
+   "texte": "Il avait inventé tant de voyages, et ce jour-là, il partait pour le seul dont personne ne revient. C'était son dernier jour.",
+   "media": {
+    "video": "steam ship sea sunset",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35653337/15109008_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — azra melek"
+    }
+   }
+  }
+ ]
+}

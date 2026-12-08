@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-09-snack-02",
+ "compte": "snack",
+ "titre": "Le paradoxe du tas",
+ "mode": "exploite",
+ "medias": "vidéos",
+ "format": "idée de philo",
+ "angle": "le tas de sable : à partir de quel grain, l'exemple du cheveu et du retard",
+ "mise": "cadre",
+ "voix": "remy",
+ "levier": "exemple du quotidien",
+ "appel": "aucun",
+ "etiquette": "Au menu",
+ "legende": "Un grain de sable n'est pas un tas, deux non plus, alors à quel grain ça devient un tas ? #philosophie #paradoxe #culture",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Paradoxe_sorite"
+ ],
+ "scenes": [
+  {
+   "texte": "Aujourd'hui au menu : le paradoxe du tas, une énigme qui date de l'Antiquité grecque et qui fait encore débat aujourd'hui.",
+   "media": {
+    "video": "pile of sand grains",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34837839/14767440_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — Aryan"
+    }
+   }
+  },
+  {
+   "texte": "Un grain de sable, ce n'est pas un tas, et deux grains non plus, et trois non plus, car ajouter un seul grain ne change rien.",
+   "media": {
+    "video": "sand pile hands",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/11686714/11686714-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Anna Bondarenko"
+    }
+   }
+  },
+  {
+   "texte": "Pourtant, si tu continues à en ajouter un à la fois, tu finis forcément par avoir un tas, mais à quel grain exactement ?",
+   "media": {
+    "video": "sand falling hourglass",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/17230362/17230362-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Alice Trinh"
+    }
+   }
+  },
+  {
+   "texte": "On retrouve ça partout dans la vie : à partir de combien de cheveux perdus est-on chauve, ou de combien de minutes de retard est-on en retard ?",
+   "media": {
+    "video": "man mirror hair morning",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6322928/6322928-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   }
+  },
+  {
+   "texte": "La leçon des philosophes, c'est que beaucoup de mots n'ont pas de frontière nette, et qu'on se comprend quand même très bien.",
+   "media": {
+    "video": "alarm clock morning bed",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7593903/7593903-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Miriam Alonso"
+    }
+   }
+  },
+  {
+   "texte": "La prochaine fois qu'on te dit c'est un peu tôt, ou c'est un peu tard, souviens-toi qu'il n'y a pas de grain exact. Bon appétit.",
+   "media": {
+    "video": "dinner table friends food",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6555612/6555612-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  }
+ ]
+}

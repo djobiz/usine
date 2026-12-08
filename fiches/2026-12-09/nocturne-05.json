@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-09-nocturne-05",
+ "compte": "nocturne",
+ "titre": "Combien de temps pour compter jusqu'à un milliard ?",
+ "mode": "libre",
+ "medias": "vidéos",
+ "format": "le calcul qui donne le vertige",
+ "angle": "le calcul qui donne le vertige : un nombre par seconde, sans dormir",
+ "mise": "journal",
+ "voix": "vivienne",
+ "levier": "question qu'on s'est tous posée",
+ "appel": "aucun",
+ "etiquette": "Je savais pas",
+ "legende": "Compter jusqu'à un milliard, un nombre par seconde, ça prend près de trente-deux ans. #science #maths #saviezvous #culturegenerale",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Milliard"
+ ],
+ "scenes": [
+  {
+   "texte": "Si tu comptais un nombre par seconde, sans dormir ni t'arrêter, il te faudrait près de trente-deux ans pour arriver à un milliard.",
+   "media": {
+    "video": "clock ticking time close",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7034335/7034335-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   },
+   "gros": "32 ans"
+  },
+  {
+   "texte": "Un million, c'est facile : ça prend environ onze jours et demi de comptage non-stop, mais un milliard, c'est mille fois plus.",
+   "media": {
+    "video": "person counting numbers desk",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7710748/7710748-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — kaboompics"
+    }
+   }
+  },
+  {
+   "texte": "Si tu avais commencé à vingt ans, tu aurais fini à cinquante-deux ans, sans avoir dormi une seule minute pendant tout ce temps.",
+   "media": {
+    "video": "calendar pages flying",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/19798266/19798266-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Ali  Alcántara"
+    }
+   }
+  },
+  {
+   "texte": "Voilà pourquoi un million d'euros et un milliard d'euros sont si différents : le deuxième vaut mille fois le premier.",
+   "media": {
+    "video": "money bills stack",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6266655/6266655-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   }
+  },
+  {
+   "texte": "Et pour compter jusqu'à mille milliards, il faudrait plus de trente et un mille ans, bien avant l'invention de l'écriture.",
+   "media": {
+    "video": "hourglass sand falling",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/31112120/13293234_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 57,
+     "credit": "Pexels — Israyosoy S."
+    }
+   }
+  },
+  {
+   "texte": "Les grands nombres dépassent complètement notre intuition. Maintenant, tu sais.",
+   "media": {
+    "video": "stars night sky timelapse",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/40265344/17198086_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Raghav Kalia"
+    }
+   }
+  }
+ ]
+}

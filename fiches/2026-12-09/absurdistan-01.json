@@ -1,0 +1,97 @@
+{
+ "id": "2026-12-09-absurdistan-01",
+ "compte": "absurdistan",
+ "titre": "Une sonde à 125 millions perdue pour une histoire d'unités",
+ "mode": "exploite",
+ "medias": "archives",
+ "format": "actu du jour",
+ "angle": "la sonde Mars Climate Orbiter, newtons contre livres-force, comparée à une recette de cuisine",
+ "mise": "plein",
+ "voix": "vivienne",
+ "levier": "comparaison avec la vie de tous les jours",
+ "appel": "commente ton chiffre",
+ "etiquette": "C'est vrai",
+ "legende": "Une sonde de 125 millions de dollars perdue parce que deux équipes ne comptaient pas pareil. Toi, tu t'es déjà trompé d'unité ? #nasa #mars #histoirevraie #absurde",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Mars_Climate_Orbiter"
+ ],
+ "scenes": [
+  {
+   "texte": "Bienvenue en Absurdistan, où une sonde de 125 millions de dollars s'est écrasée sur Mars parce que deux équipes ne parlaient pas la même unité.",
+   "media": {
+    "wiki": "Mars Climate Orbiter",
+    "repli": "mars planet space probe",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8474610/8474610-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   },
+   "gros": "125 M$"
+  },
+  {
+   "texte": "Le 23 septembre 1999, la sonde Mars Climate Orbiter devait se mettre en orbite autour de Mars, après presque dix mois de voyage dans l'espace.",
+   "media": {
+    "wiki": "Jet Propulsion Laboratory",
+    "repli": "space laboratory engineers",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/9244517/9244517-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Mikhail Nilov"
+    }
+   }
+  },
+  {
+   "texte": "Mais le logiciel de l'entreprise Lockheed Martin donnait la poussée en livres-force, alors que la NASA faisait ses calculs en newtons.",
+   "media": {
+    "wiki": "Lockheed Martin",
+    "repli": "aerospace engineers computer",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/36828519/15603638_1080_1530_25fps.mp4",
+     "type": "video",
+     "vdur": 24,
+     "credit": "Pexels — MikeGz"
+    }
+   }
+  },
+  {
+   "texte": "Résultat, la sonde est passée bien trop bas, à environ cinquante-sept kilomètres d'altitude, alors qu'il fallait rester au-dessus de quatre-vingts.",
+   "media": {
+    "wiki": "Mars",
+    "repli": "red planet surface",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8474606/8474606-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  },
+  {
+   "texte": "C'est comme suivre une recette en tasses alors que ton ami la lit en grammes, sauf que le gâteau coûte cent vingt-cinq millions de dollars.",
+   "media": {
+    "video": "baking kitchen scale flour cups",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7964597/7964597-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Felicity Tai"
+    }
+   }
+  },
+  {
+   "texte": "Et toi, combien de fois t'es-tu trompé d'unité en cuisine ? Écris ton chiffre en commentaire. En Absurdistan, tout est vrai.",
+   "media": {
+    "video": "confused person cooking kitchen",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7015399/7015399-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Vlada Karpovich"
+    }
+   }
+  }
+ ]
+}

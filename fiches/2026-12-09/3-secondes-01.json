@@ -1,0 +1,102 @@
+{
+ "id": "2026-12-09-3-secondes-01",
+ "compte": "3-secondes",
+ "titre": "Quel animal a le plus de dents ?",
+ "mode": "exploite",
+ "medias": "mêlé",
+ "format": "quiz",
+ "angle": "quiz : requin, crocodile ou escargot, la réponse qui surprend",
+ "mise": "plein",
+ "voix": "vivienne",
+ "levier": "jeu quiz animal",
+ "appel": "aucun",
+ "etiquette": "3 secondes",
+ "legende": "Requin, crocodile ou escargot : lequel a le plus de dents ? Tu as trois secondes. #quiz #animaux #3secondes #culturegenerale",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Radula"
+ ],
+ "quiz": {
+  "question": "Quel animal a le plus de dents ?",
+  "choix": [
+   "Le requin",
+   "Le crocodile",
+   "L'escargot"
+  ],
+  "bonne": 2,
+  "chrono": 5,
+  "chrono_apres": 0
+ },
+ "scenes": [
+  {
+   "texte": "Quel animal a le plus de dents : le requin, le crocodile ou l'escargot ? Tu as trois secondes pour répondre.",
+   "media": {
+    "video": "shark swimming underwater",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/12210147/12210147-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 22,
+     "credit": "Pexels — AHSAN  UDDIN SHAN"
+    }
+   }
+  },
+  {
+   "texte": "La réponse, c'est l'escargot, avec des milliers de petites dents microscopiques, et jusqu'à plus de vingt mille chez certaines espèces.",
+   "media": {
+    "photo": "snail on leaf macro",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/36039709/pexels-photo-36039709.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Dany Goldraij"
+    }
+   }
+  },
+  {
+   "texte": "Elles sont rangées en rangées sur une langue râpeuse, la radula, et elles servent à gratter les feuilles, comme une petite râpe.",
+   "media": {
+    "wiki": "Radula",
+    "repli": "snail close up",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34399644/14573613_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 38,
+     "credit": "Pexels — Hanish D"
+    }
+   }
+  },
+  {
+   "texte": "Le requin, lui, change de dents toute sa vie, et il en perd des milliers, mais il n'en a jamais plus de quelques centaines à la fois.",
+   "media": {
+    "video": "shark teeth jaws",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6529156/6529156-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 30,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Le crocodile a environ soixante-dix dents, qu'il remplace aussi, ce qui paraît énorme à côté de nous, avec nos trente-deux.",
+   "media": {
+    "video": "crocodile open mouth",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35356743/14980213_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Sanjay Sharma"
+    }
+   }
+  },
+  {
+   "texte": "Un petit escargot de jardin bat donc tout le monde, et il ne mord même pas. T'avais trouvé en 3 secondes ?",
+   "media": {
+    "photo": "garden snail shell",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/30773589/pexels-photo-30773589.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Ed Alfonso"
+    }
+   }
+  }
+ ]
+}

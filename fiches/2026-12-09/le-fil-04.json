@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-09-le-fil-04",
+ "compte": "le-fil",
+ "titre": "The penny costs more than a penny",
+ "mode": "exploite",
+ "medias": "vidéos",
+ "format": "money explainer",
+ "angle": "then vs now : the 1792 copper cent, the zinc coin of today, the 2024 cost",
+ "mise": "plein",
+ "voix": "ava",
+ "levier": "then vs now",
+ "appel": "commente ton chiffre",
+ "etiquette": "The Brief",
+ "legende": "It cost about 3.7 cents to make a one-cent coin in 2024. How many pennies are sitting in your house right now? #penny #money #economy #history",
+ "sources": [
+  "https://www.usmint.gov"
+ ],
+ "scenes": [
+  {
+   "texte": "In 2024, it cost the U.S. Mint about 3.7 cents to make a single one-cent coin.",
+   "media": {
+    "video": "penny coin close up macro",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5651768/5651768-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   },
+   "gros": "3.7¢"
+  },
+  {
+   "texte": "That is a loss of nearly three cents on every penny, and across billions of coins, it added up to roughly eighty-five million dollars in a year.",
+   "media": {
+    "video": "coin factory minting machine",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/4841217/4841217-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 33,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Back in 1792, the first cents were big copper coins, and for a long time the metal inside was worth about as much as the coin itself.",
+   "media": {
+    "video": "old copper coins antique",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/41044290/17564366_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Ninety Seven Years"
+    }
+   }
+  },
+  {
+   "texte": "Today a penny is mostly zinc with a thin copper coating, and the metal plus the cost of making and shipping it adds up to more than its face value.",
+   "media": {
+    "video": "child piggy bank coins",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36639391/15533731_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Canshotz"
+    }
+   }
+  },
+  {
+   "texte": "In 2025, the government moved to stop making new pennies, though the ones already out there are still legal money.",
+   "media": {
+    "video": "cashier register paying cash",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/13736697/13736697-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Mizuno K"
+    }
+   }
+  },
+  {
+   "texte": "How many pennies do you think are sitting in your house right now? Put your number in the comments. That's the brief.",
+   "media": {
+    "video": "jar of coins desk",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6282147/6282147-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 26,
+     "credit": "Pexels — Monstera Production"
+    }
+   }
+  }
+ ]
+}

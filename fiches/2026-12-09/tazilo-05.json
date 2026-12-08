@@ -1,0 +1,104 @@
+{
+ "id": "2026-12-09-tazilo-05",
+ "compte": "tazilo",
+ "titre": "Lunch atop a skyscraper, 1932",
+ "mode": "libre",
+ "medias": "mêlé",
+ "format": "the photo behind the photo",
+ "angle": "the photo behind the photo: eleven men on a beam, who took it, who they were",
+ "mise": "jouet",
+ "voix": "andrew",
+ "levier": "cold open archive photo",
+ "appel": "aucun",
+ "etiquette": "Lost History",
+ "legende": "Eleven men eating lunch on a steel beam above New York in 1932. Who were they? #history #photography #newyork #archive",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Lunch_atop_a_Skyscraper"
+ ],
+ "marque": "Lost History",
+ "slogan": "The photo, the trick or the person history forgot.",
+ "scenes": [
+  {
+   "texte": "Eleven men sit on a steel beam, hundreds of feet above New York, eating lunch with their legs dangling, and it is the most famous construction photo ever taken.",
+   "media": {
+    "wiki": "Lunch atop a Skyscraper",
+    "repli": "construction workers steel beam skyscraper",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/38710363/16444806_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — yuki kiki"
+    }
+   },
+   "plan": "ecran",
+   "etiquette": "Lost History",
+   "gros": "1932"
+  },
+  {
+   "texte": "It was taken in September 1932, during the construction of Rockefeller Center, in the middle of the Great Depression.",
+   "media": {
+    "wiki": "Rockefeller Center",
+    "repli": "rockefeller center new york 1930s",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/5825804/5825804-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Charles Parker"
+    }
+   },
+   "plan": "ecran"
+  },
+  {
+   "texte": "No one knows for sure who took it, and some say Charles Ebbets, while others say that two other photographers were on the same beam.",
+   "media": {
+    "video": "steel beam construction workers skyscraper",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/28832802/12490020_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — shiva  rijal"
+    }
+   },
+   "plan": "photo"
+  },
+  {
+   "texte": "For decades, most of the men were unidentified, and a few have since been named by researchers and their families.",
+   "media": {
+    "video": "new york city skyline 1930s black and white",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/12356026/12356026-hd_720_1280_30fps.mp4",
+     "type": "video",
+     "vdur": 26,
+     "credit": "Pexels — Lillian Katrine Kofod"
+    }
+   },
+   "plan": "ecran"
+  },
+  {
+   "texte": "In 2012, a documentary called Men at Lunch went looking for them, and it traced some of the workers back to their villages in Ireland.",
+   "media": {
+    "video": "irish village countryside stone",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/37826597/16044903_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Anna Lupa"
+    }
+   },
+   "plan": "photo"
+  },
+  {
+   "texte": "Some say the photo was staged for publicity, and it may well have been, but the danger of the job was real. History is stranger than fiction.",
+   "media": {
+    "video": "skyscraper construction high steel",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/30358186/13012727_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 23,
+     "credit": "Pexels — Soumyadeep Das"
+    }
+   },
+   "plan": "ecran"
+  }
+ ]
+}

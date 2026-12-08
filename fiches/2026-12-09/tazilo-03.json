@@ -1,0 +1,94 @@
+{
+ "id": "2026-12-09-tazilo-03",
+ "compte": "tazilo",
+ "titre": "The Cottingley Fairies",
+ "mode": "exploite",
+ "medias": "mêlé",
+ "format": "history story",
+ "angle": "the twist: two cousins, five photos, cardboard cutouts, and the creator of Sherlock Holmes",
+ "mise": "plein",
+ "voix": "andrew",
+ "levier": "the twist",
+ "appel": "aucun",
+ "etiquette": "Lost History",
+ "legende": "Two cousins took photos of fairies in 1917, and the author of Sherlock Holmes believed them. #history #hoax #photography #fairies",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Cottingley_Fairies"
+ ],
+ "scenes": [
+  {
+   "texte": "In 1917, two cousins in Yorkshire, England, take a photo of fairies dancing in a garden, and some of the most respected people in Britain believe it.",
+   "media": {
+    "wiki": "Cottingley Fairies",
+    "repli": "fairies garden vintage photo",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/32583169/13893838_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — TBD Tuyên"
+    }
+   },
+   "gros": "1917"
+  },
+  {
+   "texte": "The girls were sixteen and nine, and they said they had been playing with fairies by the stream near their home in Cottingley.",
+   "media": {
+    "video": "garden stream forest girl",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8083512/8083512-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  },
+  {
+   "texte": "The creator of Sherlock Holmes, Arthur Conan Doyle, was so convinced that he wrote about the photos in a magazine in 1920, and later in a book.",
+   "media": {
+    "wiki": "Arthur Conan Doyle",
+    "repli": "victorian author portrait",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39844655/16997602_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Gönüldenbirkare"
+    }
+   }
+  },
+  {
+   "texte": "Experts found nothing wrong with the negatives, and they never saw what was really in the picture: cardboard cutouts held up with hat pins.",
+   "media": {
+    "photo": "paper cutouts cardboard scissors",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/8880059/pexels-photo-8880059.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Polina ⠀"
+    }
+   }
+  },
+  {
+   "texte": "The cousins admitted the truth in 1983, when they were old women, but Frances insisted that one of the five photos was real.",
+   "media": {
+    "video": "old camera vintage photography",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/41044292/17564339_1080_1920_33fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Ninety Seven Years"
+    }
+   }
+  },
+  {
+   "texte": "One photo, five cardboard cutouts, and a whole country that wanted to believe. History is stranger than fiction.",
+   "media": {
+    "video": "fairy forest light mist",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/27100098/12071862_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 36,
+     "credit": "Pexels — Matthias Groeneveld"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-09-le-fil-02",
+ "compte": "le-fil",
+ "titre": "NASA's new telescope: the first images from Roman",
+ "mode": "exploite",
+ "medias": "vidéos",
+ "format": "US news explained",
+ "angle": "then vs now : Hubble in 1990, Roman today, a hundred times more sky in one shot",
+ "mise": "cadre",
+ "voix": "ava",
+ "levier": "then vs now",
+ "appel": "aucun",
+ "etiquette": "The Brief",
+ "legende": "NASA just released the first images from the Roman Space Telescope, built to map a huge part of the sky. #nasa #space #telescope #science",
+ "sources": [
+  "https://www.nasa.gov"
+ ],
+ "scenes": [
+  {
+   "texte": "NASA just released the first images from its new Nancy Grace Roman Space Telescope, and they cover a huge piece of the sky.",
+   "media": {
+    "video": "space telescope stars nebula",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/30450505/13049989_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Nicola Narracci"
+    }
+   },
+   "gros": "100x"
+  },
+  {
+   "texte": "In 1990, the Hubble Space Telescope gave us a sharp look at small patches of space, and it changed astronomy for good.",
+   "media": {
+    "video": "hubble telescope orbit earth",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/27975940/12278762_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Iceberg San"
+    }
+   }
+  },
+  {
+   "texte": "Roman is built to capture about a hundred times more sky in a single shot, so it can map huge numbers of galaxies at once.",
+   "media": {
+    "video": "galaxy cluster deep space stars",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39576806/16868568_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Nicola Narracci"
+    }
+   }
+  },
+  {
+   "texte": "It will help scientists study dark energy, the mystery force that seems to be speeding up the expansion of the universe, and hunt for planets around other stars.",
+   "media": {
+    "video": "telescope mirror engineers clean room",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/18308552/18308552-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 45,
+     "credit": "Pexels — Matthias Groeneveld"
+    }
+   }
+  },
+  {
+   "texte": "So the story is simple: Hubble zoomed in, Roman zooms out, and together they give us both the detail and the big picture.",
+   "media": {
+    "video": "night sky stars time lapse",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/30039749/12886534_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Alejandro De Roa"
+    }
+   }
+  },
+  {
+   "texte": "Next time you look up at night, remember that the sky just got a lot easier to map. That's the brief.",
+   "media": {
+    "video": "stargazing couple night sky",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/9127868/9127868-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Pavel Danilyuk"
+    }
+   }
+  }
+ ]
+}

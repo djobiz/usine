@@ -1,0 +1,87 @@
+{
+ "id": "2026-12-09-tazilo-04",
+ "compte": "tazilo",
+ "titre": "Dazzle camouflage: the ships painted to be seen",
+ "mode": "explore",
+ "medias": "photos",
+ "format": "wartime trick",
+ "angle": "wartime trick: zigzag stripes against submarines, 1917; the twist that nobody could prove it worked",
+ "mise": "journal",
+ "voix": "ava",
+ "levier": "the twist",
+ "appel": "aucun",
+ "etiquette": "Lost History",
+ "legende": "In 1917, British warships were painted with wild zigzags on purpose. It sounds backwards, but it was a real trick. #history #ww1 #navy #camouflage",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Dazzle_camouflage"
+ ],
+ "scenes": [
+  {
+   "texte": "In 1917, British warships start getting painted with wild black and white zigzags, which seems like the worst camouflage idea ever.",
+   "media": {
+    "photo": "warship at sea gray",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/8585323/pexels-photo-8585323.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Ivan Xolod"
+    }
+   },
+   "gros": "1917"
+  },
+  {
+   "texte": "The problem was German submarines, which tracked ships through a periscope, and needed to guess a ship's speed and direction before firing a torpedo.",
+   "media": {
+    "photo": "submarine periscope ocean",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/31791940/pexels-photo-31791940.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — sevvalerol"
+    }
+   }
+  },
+  {
+   "texte": "An artist named Norman Wilkinson figured that if you couldn't hide a ship, you could make it hard to read, with stripes that confused its shape and course.",
+   "media": {
+    "photo": "geometric stripes black white pattern",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/41361661/pexels-photo-41361661.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Aepsean"
+    }
+   }
+  },
+  {
+   "texte": "Hundreds of artists painted designs on small wooden models, and then each full-size ship got its own unique pattern.",
+   "media": {
+    "photo": "painting artists studio brushes",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/6932157/pexels-photo-6932157.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Thirdman"
+    }
+   }
+  },
+  {
+   "texte": "Did it work? Studies at the time were mixed, but sailors said it boosted morale, and some officers believed it made torpedo aim harder.",
+   "media": {
+    "photo": "ocean ship convoy sea",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/32689689/pexels-photo-32689689.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Mauricio  Krupka Buendia"
+    }
+   }
+  },
+  {
+   "texte": "A story says Picasso claimed the idea was pure cubism. History is stranger than fiction.",
+   "media": {
+    "photo": "colorful abstract art painting",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/16415242/pexels-photo-16415242.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Steve A Johnson"
+    }
+   }
+  }
+ ]
+}

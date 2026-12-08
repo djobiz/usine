@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-09-heritier-03",
+ "compte": "heritier",
+ "titre": "Nikola Tesla, la chambre 3327",
+ "mode": "exploite",
+ "medias": "vidéos",
+ "format": "dernier jour",
+ "angle": "New York, 8 janvier 1943 : la femme de chambre ouvre la porte malgré le panneau, le vieil inventeur et ses pigeons",
+ "mise": "journal",
+ "voix": "remy",
+ "levier": "cold open travail nocturne",
+ "appel": "tague un ami",
+ "etiquette": "Le dernier jour",
+ "legende": "Le 8 janvier 1943, une femme de chambre ouvre la porte 3327 d'un hôtel de New York. Tague un ami qui allume la lumière sans penser à lui. #tesla #histoire #inventeur",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Nikola_Tesla"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 8 janvier 1943, une femme de chambre ouvre la porte de la chambre 3327 de l'hôtel New Yorker, malgré le panneau accroché depuis deux jours, et elle trouve un vieil homme mort.",
+   "media": {
+    "video": "hotel corridor door numbers",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/37572085/15921474_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Zenia Diamond"
+    }
+   },
+   "gros": "3327"
+  },
+  {
+   "texte": "Il avait quatre-vingt-six ans, il vivait dans cet hôtel depuis neuf ans, presque sans argent, avec ses pigeons comme principale compagnie.",
+   "media": {
+    "video": "pigeons feeding city park",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34678666/14698885_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Ebahir"
+    }
+   }
+  },
+  {
+   "texte": "C'est lui qui avait imaginé le courant alternatif, celui qui arrive aujourd'hui dans toutes nos prises, et pourtant il n'en tirait presque plus rien.",
+   "media": {
+    "video": "power lines electricity tower sunset",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/32555566/13882847_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — iPhone Snaps 🇨🇦"
+    }
+   }
+  },
+  {
+   "texte": "D'après plusieurs récits, il sortait la nuit pour nourrir les pigeons, loin du bruit des journées de New York, et il rentrait travailler sur ses idées.",
+   "media": {
+    "video": "new york city night street",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36741987/15570621_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Yura Forrat"
+    }
+   }
+  },
+  {
+   "texte": "Après sa mort, les autorités américaines ont saisi ses papiers, qui ont fini plus tard dans un musée de Belgrade, en Serbie.",
+   "media": {
+    "video": "museum archive documents old papers",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6549528/6549528-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 28,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   }
+  },
+  {
+   "texte": "Il avait allumé la lumière de tout un siècle, et lui s'est éteint dans une chambre d'hôtel. C'était son dernier jour.",
+   "media": {
+    "video": "light bulb glowing dark room",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/9945022/9945022-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — KoolShooters"
+    }
+   }
+  }
+ ]
+}

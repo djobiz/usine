@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-09-joba-04",
+ "compte": "joba",
+ "titre": "Mike Tyson, des centaines de millions et la faillite",
+ "mode": "exploite",
+ "medias": "mêlé",
+ "format": "grand destin d'argent",
+ "angle": "boxeur champion à 20 ans, des dizaines de millions de bourses, 23 millions de dettes en 2003",
+ "mise": "plein",
+ "voix": "vivienne",
+ "levier": "cold open génie ruiné",
+ "appel": "commente ton chiffre",
+ "etiquette": "L'argent",
+ "legende": "Des centaines de millions de dollars gagnés, puis une faillite en 2003. Gagner beaucoup n'est pas garder beaucoup. #boxe #argent #faillite #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Mike_Tyson"
+ ],
+ "scenes": [
+  {
+   "texte": "Mike Tyson a gagné plusieurs centaines de millions de dollars comme boxeur, et en 2003, il a déclaré faillite, avec vingt-trois millions de dollars de dettes.",
+   "media": {
+    "wiki": "Mike Tyson",
+    "repli": "boxer champion gloves",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/4752908/4752908-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — cottonbro studio"
+    }
+   },
+   "gros": "23 M$"
+  },
+  {
+   "texte": "À vingt ans, il devient le plus jeune champion du monde des poids lourds, et pendant des années, les bourses de ses combats se comptent en dizaines de millions.",
+   "media": {
+    "video": "boxing ring gloves",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7986031/7986031-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Annushka  Ahuja"
+    }
+   }
+  },
+  {
+   "texte": "Il dépense sans compter : des voitures de luxe, des bijoux, un grand domaine, et même des tigres de compagnie.",
+   "media": {
+    "photo": "luxury mansion pool",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/28962897/pexels-photo-28962897.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Vincent Rivaud"
+    }
+   }
+  },
+  {
+   "texte": "Il s'est aussi brouillé avec des managers et son ancien promoteur, qu'il a poursuivi en justice pour des sommes qu'il disait lui devoir.",
+   "media": {
+    "wiki": "Don King",
+    "repli": "boxing promoter portrait",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34802610/14756290_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — khezez  | خزاز"
+    }
+   }
+  },
+  {
+   "texte": "Au milieu des années 2000, il devait de l'argent aux impôts et à d'autres créanciers, et il a repris des combats pour rembourser.",
+   "media": {
+    "video": "empty pockets money worry",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7924953/7924953-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Nicola Barts"
+    }
+   }
+  },
+  {
+   "texte": "Gagner beaucoup n'a jamais voulu dire garder beaucoup. Écris ton chiffre en commentaire : combien dépenses-tu en un mois sans réfléchir ? L'argent, ça se raconte.",
+   "media": {
+    "photo": "dollar bills money stack",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/30795043/pexels-photo-30795043.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — dumitru bumbu"
+    }
+   }
+  }
+ ]
+}

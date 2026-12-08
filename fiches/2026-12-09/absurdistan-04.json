@@ -1,0 +1,98 @@
+{
+ "id": "2026-12-09-absurdistan-04",
+ "compte": "absurdistan",
+ "titre": "La nuit où la Suède a changé de côté de route",
+ "mode": "exploite",
+ "medias": "archives",
+ "format": "actu du jour",
+ "angle": "Dagen H, 3 septembre 1967 : tout un pays passe de la gauche à la droite à cinq heures du matin",
+ "mise": "cadre",
+ "voix": "remy",
+ "levier": "rappel nostalgique",
+ "appel": "tague un ami",
+ "etiquette": "C'est vrai",
+ "legende": "Le 3 septembre 1967, tout un pays a changé de côté de route en une nuit. Tu t'en souviens ? #suede #histoire #nostalgie #absurde",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Dagen_H"
+ ],
+ "scenes": [
+  {
+   "texte": "Bienvenue en Absurdistan, où le 3 septembre 1967, tout un pays a changé de côté de route en une seule nuit : la Suède.",
+   "media": {
+    "wiki": "Dagen H",
+    "repli": "sweden road traffic 1967",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/33527024/14257464_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Efrem  Efre"
+    }
+   },
+   "gros": "5 h 00"
+  },
+  {
+   "texte": "Jusque-là, les Suédois roulaient à gauche, alors que leurs voisins roulaient à droite, et les accidents près des frontières étaient fréquents.",
+   "media": {
+    "wiki": "Sweden",
+    "repli": "sweden road cars",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/35171688/14900460_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Efrem  Efre"
+    }
+   }
+  },
+  {
+   "texte": "Un référendum en 1955 avait pourtant dit non, à une très large majorité, mais le gouvernement a décidé de le faire quand même, douze ans plus tard.",
+   "media": {
+    "wiki": "Stockholm",
+    "repli": "stockholm city street",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/36762078/15579647_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Marlon Castor"
+    }
+   }
+  },
+  {
+   "texte": "Ce dimanche-là, toute la circulation s'est arrêtée à quatre heures cinquante, les conducteurs ont changé de côté, et à cinq heures pile, tout le monde roulait à droite.",
+   "media": {
+    "wiki": "Dagen H",
+    "repli": "cars driving highway",
+    "i": 1,
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/19696723/19696723-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Hafize  Balcı"
+    }
+   }
+  },
+  {
+   "texte": "Et le bilan de ce grand chamboulement a été étonnamment calme, avec même moins d'accidents que d'habitude les jours suivants, car tout le monde faisait très attention.",
+   "media": {
+    "video": "cars driving highway road",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/30106869/12912794_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 30,
+     "credit": "Pexels — David Pickup |  Advertising & Marketing  🇬🇧"
+    }
+   }
+  },
+  {
+   "texte": "Tague un ami qui n'a jamais su de quel côté de la route il fallait rouler. En Absurdistan, tout est vrai.",
+   "media": {
+    "video": "friends driving car road trip",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5967142/5967142-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 44,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "id": "2026-12-09-nocturne-04",
+ "compte": "nocturne",
+ "titre": "Pourquoi tes doigts se plissent dans le bain",
+ "mode": "explore",
+ "medias": "mêlé",
+ "format": "le corps humain",
+ "angle": "le corps humain : le système nerveux, les rigoles comme les sculptures d'un pneu",
+ "mise": "jouet",
+ "voix": "remy",
+ "levier": "pourquoi d'enfant",
+ "appel": "partage",
+ "etiquette": "Je savais pas",
+ "legende": "Pourquoi tes doigts se plissent dans l'eau ? Ce n'est pas la peau qui gonfle. Partage ça à quelqu'un qui reste trop longtemps dans son bain. #science #corps #saviezvous",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Peau_fripée"
+ ],
+ "marque": "Je savais pas",
+ "slogan": "Un fait que tu ne savais pas, expliqué en une minute.",
+ "scenes": [
+  {
+   "texte": "Pourquoi tes doigts se plissent dans le bain ? On a longtemps cru que la peau gonflait avec l'eau, mais ce n'est pas ça.",
+   "media": {
+    "video": "wrinkled fingers water bath",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7668632/7668632-hd_720_1366_24fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — Jill Burrow"
+    }
+   },
+   "plan": "ecran",
+   "etiquette": "Je savais pas"
+  },
+  {
+   "texte": "En réalité, c'est ton système nerveux qui resserre les petits vaisseaux sanguins sous la peau, après quelques minutes dans l'eau.",
+   "media": {
+    "video": "hands in water close",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/40924008/17497343_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Haziq Farooqi"
+    }
+   },
+   "plan": "ecran"
+  },
+  {
+   "texte": "Les chercheurs pensent que ces plis créent des rigoles, comme les sculptures d'un pneu de voiture sous la pluie, pour mieux évacuer l'eau.",
+   "media": {
+    "photo": "wet hands holding stones",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/7902868/pexels-photo-7902868.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — İrem Güner"
+    }
+   },
+   "plan": "photo"
+  },
+  {
+   "texte": "Résultat, tu attrapes plus facilement des objets mouillés, ce qui aurait pu être utile à nos ancêtres qui ramassaient des choses dans l'eau.",
+   "media": {
+    "video": "hand grip wet object",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/4443537/4443537-hd_720_1280_20fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Polina Tankilevitch"
+    }
+   },
+   "plan": "ecran"
+  },
+  {
+   "texte": "Et ce phénomène ne touche que les doigts et les orteils, jamais le reste du corps.",
+   "media": {
+    "video": "person bath relaxing",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6845748/6845748-hd_720_1366_30fps.mp4",
+     "type": "video",
+     "vdur": 29,
+     "credit": "Pexels — Monstera Production"
+    }
+   },
+   "plan": "photo"
+  },
+  {
+   "texte": "Partage ça à quelqu'un qui reste trop longtemps dans son bain. Maintenant, tu sais.",
+   "media": {
+    "video": "friends hands water splash",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8731178/8731178-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Katya Wolf"
+    }
+   },
+   "plan": "ecran"
+  }
+ ]
+}

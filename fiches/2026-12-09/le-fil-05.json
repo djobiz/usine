@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-09-le-fil-05",
+ "compte": "le-fil",
+ "titre": "The number of the day: 1968",
+ "mode": "explore",
+ "medias": "vidéos",
+ "format": "the number of the day",
+ "angle": "countdown 3 things shown in the mother of all demos on December 9, 1968",
+ "mise": "journal",
+ "voix": "andrew",
+ "levier": "countdown 3 things",
+ "appel": "aucun",
+ "etiquette": "The Brief",
+ "legende": "On this day in 1968, a man showed the world the mouse, video calls and links. Almost everything you tap today. #tech #history #computers #numberoftheday",
+ "sources": [
+  "https://en.wikipedia.org/wiki/The_Mother_of_All_Demos"
+ ],
+ "scenes": [
+  {
+   "texte": "The number of the day is 1968, because on this day in 1968, a man in San Francisco showed the world how we would use computers.",
+   "media": {
+    "video": "vintage computer 1960s lab",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39844654/16997598_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Gönüldenbirkare"
+    }
+   },
+   "gros": "1968"
+  },
+  {
+   "texte": "Number three on our countdown is the computer mouse, a little wooden box on wheels that Douglas Engelbart used to move a cursor across a screen.",
+   "media": {
+    "video": "computer mouse close up desk",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/19798260/19798260-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Ali  Alcántara"
+    }
+   }
+  },
+  {
+   "texte": "Number two is video conferencing, with a live video of a colleague appearing on screen while they edited the same document together.",
+   "media": {
+    "video": "video call laptop smiling",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5974755/5974755-hd_720_1366_30fps.mp4",
+     "type": "video",
+     "vdur": 27,
+     "credit": "Pexels — KATRIN  BOLOVTSOVA"
+    }
+   }
+  },
+  {
+   "texte": "And number one is hyperlinks, the clickable words that jump you from one page to another, long before the web existed.",
+   "media": {
+    "video": "web browsing links laptop",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/3627092/3627092-hd_720_1366_50fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "About a thousand people watched in a conference hall and gave a standing ovation, and the event later got the nickname the mother of all demos.",
+   "media": {
+    "video": "audience conference hall applause",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34488757/14613449_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Luis Quintero"
+    }
+   }
+  },
+  {
+   "texte": "Almost everything you tap today was shown on a stage nearly sixty years ago. That's the brief.",
+   "media": {
+    "video": "person using laptop and phone",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6517553/6517553-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  }
+ ]
+}

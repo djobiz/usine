@@ -1,0 +1,97 @@
+{
+ "id": "2026-12-09-joba-02",
+ "compte": "joba",
+ "titre": "Jacques Cœur, le marchand plus riche que le roi",
+ "mode": "exploite",
+ "medias": "archives",
+ "format": "grand destin d'argent",
+ "angle": "XVe siècle : de l'argentier de Charles VII à la prison, l'évasion et la mort à Chios",
+ "mise": "journal",
+ "voix": "vivienne",
+ "levier": "cold open génie ruiné",
+ "appel": "aucun",
+ "etiquette": "L'argent",
+ "legende": "Au XVe siècle, un marchand de Bourges est devenu plus riche que presque tous les seigneurs, puis il a tout perdu. #jacquescoeur #histoire #argent #fortune",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Jacques_C%C5%93ur"
+ ],
+ "scenes": [
+  {
+   "texte": "Au quinzième siècle, un marchand de Bourges devient plus riche que presque tous les seigneurs de France, puis il perd tout, condamné en 1453.",
+   "media": {
+    "wiki": "Jacques Cœur",
+    "repli": "medieval merchant portrait",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/4966623/4966623-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 38,
+     "credit": "Pexels — cottonbro studio"
+    }
+   },
+   "gros": "1453"
+  },
+  {
+   "texte": "Jacques Cœur prête de l'argent au roi Charles VII, qui s'en sert pour financer la reconquête de la Normandie contre les Anglais.",
+   "media": {
+    "wiki": "Charles VII of France",
+    "repli": "medieval king portrait",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/35656103/15109780_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 29,
+     "credit": "Pexels — TBD Tuyên"
+    }
+   }
+  },
+  {
+   "texte": "Il se fait construire un palais à Bourges, encore visible aujourd'hui, avec des décors qui racontent son commerce avec l'Orient.",
+   "media": {
+    "wiki": "Palais Jacques-Cœur",
+    "repli": "medieval palace bourges",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/28858941/12497306_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Philippe WEICKMANN"
+    }
+   }
+  },
+  {
+   "texte": "Mais en 1451, après la mort d'Agnès Sorel, la favorite du roi, il est accusé de l'avoir empoisonnée, puis il est arrêté.",
+   "media": {
+    "wiki": "Agnès Sorel",
+    "repli": "medieval lady portrait",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/37900521/16080483_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — Fernanda Neitzel"
+    }
+   }
+  },
+  {
+   "texte": "Ses biens sont saisis, il est condamné, et il parvient à s'évader en 1454 pour rejoindre Rome, où le pape l'accueille.",
+   "media": {
+    "video": "medieval prison stone dungeon",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/37617036/15943704_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — HÜSEYİN AVCI"
+    }
+   }
+  },
+  {
+   "texte": "Il meurt en 1456 dans l'île de Chios, en menant une expédition pour le pape. L'argent, ça se raconte.",
+   "media": {
+    "video": "old ship sailing sea",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/33789615/14342113_720_1284_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Teju"
+    }
+   }
+  }
+ ]
+}

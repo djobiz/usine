@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-09-mars-05",
+ "compte": "mars",
+ "titre": "Le Golden State Killer, retrouvé grâce à un arbre généalogique",
+ "mode": "explore",
+ "medias": "mêlé",
+ "format": "enquête en pistes",
+ "angle": "24 avril 2018 : 44 ans d'impasse, un ADN comparé aux bases de généalogie, une arrestation",
+ "mise": "cadre",
+ "voix": "remy",
+ "levier": "cold open chiffre choc",
+ "appel": "tague un ami",
+ "etiquette": "Affaire vraie",
+ "legende": "Après quarante-quatre ans d'impasse, une enquête a été résolue grâce à un arbre généalogique. Tague un ami qui adore les séries d'enquêtes. #adn #enquete #histoirevraie",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Joseph_James_DeAngelo"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 24 avril 2018, en Californie, la police arrête un ancien policier de soixante-douze ans, soupçonné d'être le Golden State Killer, après quarante-quatre ans d'impasse.",
+   "media": {
+    "wiki": "Golden State Killer",
+    "repli": "california police arrest 2018",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/7714317/7714317-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Kindel Media"
+    }
+   },
+   "gros": "44 ans"
+  },
+  {
+   "texte": "Entre 1974 et 1986, une série d'agressions et d'au moins treize meurtres avait terrorisé la Californie, sans qu'aucun suspect ne soit identifié.",
+   "media": {
+    "video": "detective files evidence board",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8369880/8369880-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 50,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Les enquêteurs avaient pourtant gardé l'ADN trouvé sur certaines scènes de crime, mais il ne correspondait à aucune personne fichée.",
+   "media": {
+    "photo": "dna laboratory test tube",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/8442560/pexels-photo-8442560.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Pavel Danilyuk"
+    }
+   }
+  },
+  {
+   "texte": "En 2018, une équipe a comparé cet ADN avec ceux de bases de généalogie en ligne, ce qui a permis de remonter peu à peu vers les cousins du suspect.",
+   "media": {
+    "wiki": "Genetic genealogy",
+    "repli": "dna family tree computer",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34868658/14775801_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Nicola Narracci"
+    }
+   }
+  },
+  {
+   "texte": "À partir de là, il a fallu construire des arbres généalogiques, éliminer les cousins un par un, puis confirmer avec un échantillon laissé par le suspect lui-même.",
+   "media": {
+    "video": "family tree documents desk",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7710492/7710492-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — kaboompics"
+    }
+   }
+  },
+  {
+   "texte": "En 2020, l'homme a plaidé coupable de treize meurtres, évitant la peine de mort. Tague un ami qui adore les séries d'enquêtes. Et ça, c'est une histoire vraie.",
+   "media": {
+    "photo": "courtroom gavel justice",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/5668484/pexels-photo-5668484.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Sora Shimazaki"
+    }
+   }
+  }
+ ]
+}

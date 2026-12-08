@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-09-mars-04",
+ "compte": "mars",
+ "titre": "Kryptos, le message de la CIA que personne n'a déchiffré",
+ "mode": "exploite",
+ "medias": "mêlé",
+ "format": "mystère jamais résolu",
+ "angle": "une sculpture de 1990, quatre messages, un dernier passage de 97 caractères resté secret",
+ "mise": "cadre",
+ "voix": "vivienne",
+ "levier": "cold open chiffre choc",
+ "appel": "partage",
+ "etiquette": "Affaire vraie",
+ "legende": "Depuis 1990, une sculpture dans la cour de la CIA cache un message que personne n'a su lire. Partage ça à ton pote le plus doué en énigmes. #kryptos #cia #mystere",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Kryptos"
+ ],
+ "scenes": [
+  {
+   "texte": "Dans la cour du siège de la CIA, en Virginie, une sculpture de cuivre cache depuis 1990 un message de quatre-vingt-dix-sept caractères que personne n'a réussi à lire.",
+   "media": {
+    "wiki": "Kryptos",
+    "repli": "copper sculpture letters code",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39400673/16776113_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Yaşar Başkurt"
+    }
+   },
+   "gros": "97"
+  },
+  {
+   "texte": "Elle s'appelle Kryptos, elle a été conçue par l'artiste Jim Sanborn et installée en novembre 1990 dans le jardin du siège de la CIA, à Langley.",
+   "media": {
+    "video": "government building trees lawn",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35585148/15079031_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Tatianaa Co"
+    }
+   }
+  },
+  {
+   "texte": "Elle porte quatre messages codés, faits de lettres gravées dans le cuivre, et les trois premiers ont été déchiffrés par des passionnés et des analystes.",
+   "media": {
+    "photo": "copper sculpture letters engraved",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/32098454/pexels-photo-32098454.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — karim Ouakkaha"
+    }
+   }
+  },
+  {
+   "texte": "L'artiste a lâché des indices au fil des années, il a révélé par exemple des mots comme « Berlin » et « clock » cachés dans le dernier passage.",
+   "media": {
+    "wiki": "Jim Sanborn",
+    "repli": "sculptor artist studio",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/6722191/6722191-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 24,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   }
+  },
+  {
+   "texte": "Des milliers de personnes, des militaires et des mathématiciens y ont consacré des années, sans jamais trouver la clé du dernier passage.",
+   "media": {
+    "video": "codebreaker typing code screen",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/12893579/12893579-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Mizuno K"
+    }
+   }
+  },
+  {
+   "texte": "Chaque année, de nouveaux passionnés s'y essaient depuis leur ordinateur. Partage ça à ton pote le plus doué en énigmes. Et ça, c'est une histoire vraie.",
+   "media": {
+    "photo": "secret message paper lock",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/7319085/pexels-photo-7319085.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  }
+ ]
+}

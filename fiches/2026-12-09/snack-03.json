@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-09-snack-03",
+ "compte": "snack",
+ "titre": "L'attention, la forme la plus rare de la générosité",
+ "mode": "exploite",
+ "medias": "vidéos",
+ "format": "idée de philo",
+ "angle": "une phrase de Simone Weil, l'exemple du repas où chacun regarde son écran",
+ "mise": "plein",
+ "voix": "vivienne",
+ "levier": "exemple du quotidien",
+ "appel": "aucun",
+ "etiquette": "Au menu",
+ "legende": "Donner son attention à quelqu'un, c'est peut-être le plus beau cadeau. Une phrase de Simone Weil. #philosophie #simoneweil #attention #citation",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Simone_Weil"
+ ],
+ "scenes": [
+  {
+   "texte": "Aujourd'hui au menu : « L'attention est la forme la plus rare et la plus pure de la générosité », une phrase de la philosophe Simone Weil.",
+   "media": {
+    "video": "person phone distracted table",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8275084/8275084-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 25,
+     "credit": "Pexels — Ron Lach"
+    }
+   }
+  },
+  {
+   "texte": "Elle veut dire que donner de l'attention à quelqu'un, vraiment, sans regarder ton téléphone, c'est un cadeau qu'on ne fait pas souvent.",
+   "media": {
+    "video": "friends talking cafe",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8522984/8522984-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 25,
+     "credit": "Pexels — Jeff Vinluan"
+    }
+   }
+  },
+  {
+   "texte": "Pense à un repas où chacun a la tête dans son écran : tout le monde est là, mais personne n'est vraiment avec les autres.",
+   "media": {
+    "video": "phone notifications dinner table",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7822022/7822022-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  },
+  {
+   "texte": "À l'inverse, quand un ami t'écoute jusqu'au bout sans te couper, tu sens tout de suite que tu comptes pour lui.",
+   "media": {
+    "video": "parent child listening talking",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7353158/7353158-hd_720_1366_30fps.mp4",
+     "type": "video",
+     "vdur": 23,
+     "credit": "Pexels — Monstera Production"
+    }
+   }
+  },
+  {
+   "texte": "Simone Weil pensait que l'attention s'apprend, comme un muscle, et qu'elle est le début de l'amour du prochain.",
+   "media": {
+    "video": "coffee table conversation",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6381008/6381008-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Liza Summer"
+    }
+   }
+  },
+  {
+   "texte": "Ce soir, essaie d'écouter quelqu'un cinq minutes sans rien faire d'autre, et tu verras ce que ça change. Bon appétit.",
+   "media": {
+    "video": "friends laughing cafe",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6602066/6602066-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 28,
+     "credit": "Pexels — Pavel Danilyuk"
+    }
+   }
+  }
+ ]
+}

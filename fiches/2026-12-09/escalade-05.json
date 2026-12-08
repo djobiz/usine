@@ -1,0 +1,175 @@
+{
+ "id": "2026-12-09-escalade-05",
+ "compte": "escalade",
+ "titre": "Six potes dans une maison à Huelva, dès 56 € par personne",
+ "mode": "exploite",
+ "medias": "photos",
+ "format": "annonce CasaGiga",
+ "angle": "humour potes : les disputes pour la meilleure chambre, la cuisine centre de la fête, l'annonce en preuve",
+ "mise": "plein",
+ "voix": "vivienne",
+ "levier": "humour potes",
+ "appel": "partage",
+ "etiquette": "Casa Giga",
+ "legende": "Six potes, une maison entière à Huelva en Andalousie, dès 56 € par personne et par nuit sur CasaGiga. #casagiga #andalousie #potes #fete #maisonagroupe",
+ "sources": [
+  "https://casagiga.com/fr/casagiga-86"
+ ],
+ "pause": 0.05,
+ "scenes": [
+  {
+   "texte": "Six potes, une maison entière à Huelva, en Andalousie, et déjà trois disputes pour savoir qui prend la meilleure chambre !",
+   "media": {
+    "casagiga": 86,
+    "i": 0,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p86_541c04bc477abc28.jpg",
+     "type": "image",
+     "credit": "CasaGiga 86"
+    }
+   },
+   "puis": [
+    {
+     "video": "friends arriving spain villa",
+     "resolu": {
+      "url": "https://videos.pexels.com/video-files/39381842/16766250_1080_1920_30fps.mp4",
+      "type": "video",
+      "vdur": 16,
+      "credit": "Pexels — Antonio Jordán Sanchis"
+     }
+    }
+   ],
+   "gros": "6",
+   "sous": "couchages"
+  },
+  {
+   "texte": "Il y a toujours celui qui prétend qu'il a réservé le premier, alors qu'il n'a même pas encore payé sa part !",
+   "media": {
+    "casagiga": 86,
+    "i": 4,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p86_5f474c05b866ad96.jpg",
+     "type": "image",
+     "credit": "CasaGiga 86"
+    }
+   },
+   "puis": [
+    {
+     "video": "friends arguing funny bedroom",
+     "resolu": {
+      "url": "https://videos.pexels.com/video-files/7821803/7821803-hd_1080_1920_30fps.mp4",
+      "type": "video",
+      "vdur": 35,
+      "credit": "Pexels — RDNE Stock project"
+     }
+    }
+   ]
+  },
+  {
+   "texte": "Une CasaGiga, c'est une grande maison qu'on loue en entier, à plusieurs, et la cuisine devient vite le vrai centre de la fête !",
+   "media": {
+    "casagiga": 86,
+    "i": 8,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p86_f6e80c14214106e8.jpg",
+     "type": "image",
+     "credit": "CasaGiga 86"
+    }
+   },
+   "puis": [
+    {
+     "video": "friends cooking paella kitchen",
+     "resolu": {
+      "url": "https://videos.pexels.com/video-files/40717576/17393409_1080_1920_60fps.mp4",
+      "type": "video",
+      "vdur": 8,
+      "credit": "Pexels — Jessica Bonafede"
+     }
+    }
+   ]
+  },
+  {
+   "texte": "Le midi, on mange dehors en parlant fort, et le soir, on refait le match de l'après-midi comme si c'était la finale !",
+   "media": {
+    "casagiga": 86,
+    "i": 12,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p86_a3b6d19fe0642ffe.jpg",
+     "type": "image",
+     "credit": "CasaGiga 86"
+    }
+   },
+   "puis": [
+    {
+     "video": "friends eating outdoors table spain",
+     "resolu": {
+      "url": "https://videos.pexels.com/video-files/6529430/6529430-hd_1080_1920_30fps.mp4",
+      "type": "video",
+      "vdur": 12,
+      "credit": "Pexels — RDNE Stock project"
+     }
+    }
+   ]
+  },
+  {
+   "texte": "Et à minuit, il y a toujours quelqu'un qui dit qu'il va se coucher, et qui reste debout jusqu'à trois heures du matin !",
+   "media": {
+    "casagiga": 86,
+    "i": 16,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p86_843f2985e9065af7.jpg",
+     "type": "image",
+     "credit": "CasaGiga 86"
+    }
+   },
+   "puis": [
+    {
+     "video": "friends laughing night terrace",
+     "resolu": {
+      "url": "https://videos.pexels.com/video-files/7645463/7645463-hd_1080_1920_24fps.mp4",
+      "type": "video",
+      "vdur": 13,
+      "credit": "Pexels — Yaroslav Shuraev"
+     }
+    }
+   ]
+  },
+  {
+   "texte": "Dès cinquante-six euros par personne et par nuit, d'après l'annonce, pour six potes et une maison rien qu'à vous !",
+   "media": {
+    "casagiga": 86,
+    "i": 19,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p86_ff70664826236098.jpg",
+     "type": "image",
+     "credit": "CasaGiga 86"
+    }
+   },
+   "puis": [
+    {
+     "video": "friends holiday happy summer",
+     "resolu": {
+      "url": "https://videos.pexels.com/video-files/8456015/8456015-hd_1080_1920_30fps.mp4",
+      "type": "video",
+      "vdur": 15,
+      "credit": "Pexels — RDNE Stock project"
+     }
+    }
+   ],
+   "gros": "56 €",
+   "sous": "par personne / nuit"
+  },
+  {
+   "texte": "Partage ça à ta bande, et dis-leur que cette fois, c'est toute la maison, pour toute la bande !",
+   "media": {
+    "video": "friends group photo happy",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/3761096/3761096-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Alexy Almond"
+    }
+   }
+  }
+ ]
+}

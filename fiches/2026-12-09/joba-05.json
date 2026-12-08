@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-09-joba-05",
+ "compte": "joba",
+ "titre": "Pourquoi le safran coûte plus cher que l'or",
+ "mode": "explore",
+ "medias": "vidéos",
+ "format": "le luxe expliqué",
+ "angle": "le luxe expliqué : 150 000 fleurs pour un kilo, trois filaments par fleur, une récolte à la main",
+ "mise": "cadre",
+ "voix": "remy",
+ "levier": "prix Nobel ou célébrité",
+ "appel": "tague un ami",
+ "etiquette": "L'argent",
+ "legende": "Un kilo de safran, c'est des dizaines de milliers de fleurs cueillies à la main. Tague un ami qui dit que c'est juste de la couleur. #safran #luxe #argent #cuisine",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Safran_(%C3%A9pice)"
+ ],
+ "scenes": [
+  {
+   "texte": "Un kilo de safran, c'est entre cent cinquante mille et deux cent mille fleurs, cueillies une par une, à la main.",
+   "media": {
+    "video": "saffron crocus flower field",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/37439698/15857127_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 35,
+     "credit": "Pexels — Piotr Wojnowski"
+    }
+   },
+   "gros": "150 000"
+  },
+  {
+   "texte": "Chaque fleur de crocus ne donne que trois filaments rouges, et la récolte ne dure que quelques semaines, en automne.",
+   "media": {
+    "video": "hands picking saffron flowers",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8848956/8848956-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Lara Jameson"
+    }
+   }
+  },
+  {
+   "texte": "Il faut les cueillir à l'aube, avant que le soleil n'abîme la fleur, puis séparer les filaments, et les faire sécher doucement.",
+   "media": {
+    "video": "drying saffron threads spices",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36326068/15405939_1080_1920_50fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Sururi Ballıdağ Director"
+    }
+   }
+  },
+  {
+   "texte": "Au final, un kilo de safran de qualité se vend souvent plusieurs milliers d'euros, ce qui en fait l'épice la plus chère du monde.",
+   "media": {
+    "video": "spices market vendor stall",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/29434198/12671467_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Ebahir"
+    }
+   }
+  },
+  {
+   "texte": "Mais une pincée suffit : quelques filaments parfument plusieurs plats, ce qui rend le prix par portion étonnamment raisonnable.",
+   "media": {
+    "video": "paella rice cooking pan",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/32797269/13981221_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Sarah O'Shea"
+    }
+   }
+  },
+  {
+   "texte": "Tague un ami qui dit que le safran, c'est juste de la couleur. L'argent, ça se raconte.",
+   "media": {
+    "video": "friends dinner table food",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6645817/6645817-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 68,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  }
+ ]
+}

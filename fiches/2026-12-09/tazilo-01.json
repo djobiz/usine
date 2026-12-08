@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-09-tazilo-01",
+ "compte": "tazilo",
+ "titre": "The Great Chicago Fire, 1871",
+ "mode": "exploite",
+ "medias": "vidéos",
+ "format": "history story",
+ "angle": "cold open on the night of October 8; wooden city, the river that didn't stop it, the cow that never was",
+ "mise": "plein",
+ "voix": "andrew",
+ "levier": "cold open disaster",
+ "appel": "aucun",
+ "etiquette": "Lost History",
+ "legende": "In 1871, a fire in a barn burned a third of Chicago in two days. And the cow story? Made up. #history #chicago #disaster #fire",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Great_Chicago_Fire"
+ ],
+ "scenes": [
+  {
+   "texte": "On the night of October 8, 1871, a fire starts in a barn in Chicago, and within two days, a third of the city's people have lost their homes.",
+   "media": {
+    "video": "city fire night flames",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/11210466/11210466-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 28,
+     "credit": "Pexels — Nothing Ahead"
+    }
+   },
+   "gros": "1871"
+  },
+  {
+   "texte": "Chicago was built mostly of wood, with wooden houses, wooden sidewalks and even wooden roads in places, so the flames had plenty to eat.",
+   "media": {
+    "video": "old wooden houses street",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/37013157/15681238_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Zeynep Coşkun"
+    }
+   }
+  },
+  {
+   "texte": "A strong wind pushed the fire north and east, and it jumped across the river, which people had thought would stop it.",
+   "media": {
+    "video": "strong wind smoke fire",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/37552904/15912191_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Mozzapics ."
+    }
+   }
+  },
+  {
+   "texte": "When it finally burned out, about three hundred people had died, and roughly a hundred thousand were homeless.",
+   "media": {
+    "video": "firefighters fire hose smoke",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5930449/5930449-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Anna Shvets"
+    }
+   }
+  },
+  {
+   "texte": "For years, people blamed a cow that kicked over a lantern in the O'Leary barn, but a reporter later admitted he made that detail up.",
+   "media": {
+    "video": "cow barn farm",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/4911096/4911096-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 22,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "The city rebuilt fast, and gave the world some of its first skyscrapers. History is stranger than fiction.",
+   "media": {
+    "video": "modern chicago skyline",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/17671629/17671629-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 22,
+     "credit": "Pexels — K"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-09-joba-01",
+ "compte": "joba",
+ "titre": "440 millions de dollars perdus en 45 minutes",
+ "mode": "exploite",
+ "medias": "mêlé",
+ "format": "finance racontée",
+ "angle": "Knight Capital, 1er août 2012 : un vieux programme réveillé par erreur",
+ "mise": "journal",
+ "voix": "remy",
+ "levier": "cold open chiffre négatif",
+ "appel": "commente ton chiffre",
+ "etiquette": "L'argent",
+ "legende": "En quarante-cinq minutes, une société de bourse a perdu 440 millions de dollars à cause d'un bug. Et toi, tu dépenses ta paie en combien de temps ? #bourse #finance #histoire #argent",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Knight_Capital_Group"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 1er août 2012, en quarante-cinq minutes, une société de bourse américaine perd quatre cent quarante millions de dollars à cause d'un bug informatique.",
+   "media": {
+    "wiki": "Knight Capital Group",
+    "repli": "stock trading screens red",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/6120121/6120121-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Nataliya Vaitkevich"
+    }
+   },
+   "gros": "-440 M$"
+  },
+  {
+   "texte": "Elle s'appelle Knight Capital, elle traitait une grande part des ordres d'actions aux États-Unis, et ce matin-là, ses ordres automatiques partent dans tous les sens.",
+   "media": {
+    "video": "stock exchange trading floor",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38431825/16320066_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Zulfugar Karimov"
+    }
+   }
+  },
+  {
+   "texte": "La cause, un ancien programme laissé sur certains serveurs, qui s'est réveillé par erreur lors d'une mise à jour, et qui s'est mis à acheter et à vendre sans s'arrêter.",
+   "media": {
+    "photo": "computer code screen error",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/41390018/pexels-photo-41390018.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Dan Davison"
+    }
+   }
+  },
+  {
+   "texte": "Des dizaines d'actions voient leur prix s'affoler, et la société se retrouve avec des positions énormes qu'elle ne peut pas payer.",
+   "media": {
+    "wiki": "New York Stock Exchange",
+    "repli": "wall street stock exchange facade",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/13801277/13801277-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Mizuno K"
+    }
+   }
+  },
+  {
+   "texte": "Pour survivre, elle a dû trouver en urgence plus de quatre cents millions de dollars auprès d'investisseurs, puis elle a été rachetée en 2013.",
+   "media": {
+    "video": "stressed trader phone desk",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8347688/8347688-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Kampus Production"
+    }
+   }
+  },
+  {
+   "texte": "Une seule ligne de code oubliée a suffi. Écris ton chiffre en commentaire : en combien de minutes dépenses-tu ta paie ? L'argent, ça se raconte.",
+   "media": {
+    "photo": "money counting bills hands",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/34862454/pexels-photo-34862454.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Jakub Zerdzicki"
+    }
+   }
+  }
+ ]
+}

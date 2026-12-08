@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-09-snack-04",
+ "compte": "snack",
+ "titre": "Un voyage de mille lieues commence par un pas",
+ "mode": "exploite",
+ "medias": "vidéos",
+ "format": "idée de philo",
+ "angle": "Lao Tseu : les petits gestes répétés, un livre, une paire de baskets",
+ "mise": "plein",
+ "voix": "remy",
+ "levier": "exemple du quotidien",
+ "appel": "abonne-toi",
+ "etiquette": "Au menu",
+ "legende": "Un voyage de mille lieues commence par un pas. Abonne-toi pour une bouchée de philo chaque jour. #philosophie #laotseu #motivation #citation",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Tao_Te_Ching"
+ ],
+ "scenes": [
+  {
+   "texte": "Aujourd'hui au menu : « Un voyage de mille lieues commence par un pas », une phrase du Tao Te King, attribuée au sage chinois Lao Tseu.",
+   "media": {
+    "video": "path walking mountain",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39450289/16801188_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Atlantic Ambience"
+    }
+   }
+  },
+  {
+   "texte": "Ça veut dire qu'un projet immense ne se réalise jamais d'un coup, mais par de tout petits gestes répétés, jour après jour.",
+   "media": {
+    "video": "runner starting morning road",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36662878/15543089_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Shulabh Singh  Chauhan"
+    }
+   }
+  },
+  {
+   "texte": "Un livre de trois cents pages, c'est d'abord une page, puis une autre, et tu n'as pas besoin de savoir comment finira le chapitre dix.",
+   "media": {
+    "video": "person writing notebook desk",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6781988/6781988-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Artem Podrez"
+    }
+   }
+  },
+  {
+   "texte": "Pour te remettre au sport, le premier pas, c'est juste d'enfiler tes baskets et de sortir cinq minutes, pas de courir un marathon.",
+   "media": {
+    "video": "gym morning running shoes",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6892539/6892539-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Kampus Production"
+    }
+   }
+  },
+  {
+   "texte": "Les sages chinois insistaient aussi sur la patience, parce que ce qui commence petit a souvent les racines les plus solides.",
+   "media": {
+    "video": "climbing steps stairs mountain",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36107368/15312554_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Airam Dato-on"
+    }
+   }
+  },
+  {
+   "texte": "Abonne-toi pour une bouchée de philo comme celle-là chaque jour, et choisis un premier pas à faire aujourd'hui. Bon appétit.",
+   "media": {
+    "video": "sunrise road walking",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/15365458/15365458-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 48,
+     "credit": "Pexels — Matthias Groeneveld"
+    }
+   }
+  }
+ ]
+}

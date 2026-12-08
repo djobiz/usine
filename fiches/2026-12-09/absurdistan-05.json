@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-09-absurdistan-05",
+ "compte": "absurdistan",
+ "titre": "Arnaques au placement : sept victimes sur dix se croyaient bien informées",
+ "mode": "explore",
+ "medias": "mêlé",
+ "format": "l'info la plus folle du jour",
+ "angle": "l'étude de l'AMF relayée cette semaine : la confiance en soi comme point faible",
+ "mise": "cadre",
+ "voix": "vivienne",
+ "levier": "comparaison avec la vie de tous les jours",
+ "appel": "commente ton chiffre",
+ "etiquette": "C'est vrai",
+ "legende": "Sept victimes d'arnaques au placement sur dix pensaient bien s'y connaître. Et toi, tu te mets combien sur dix ? #arnaque #argent #amf #absurde",
+ "sources": [
+  "https://www.amf-france.org"
+ ],
+ "scenes": [
+  {
+   "texte": "Bienvenue en Absurdistan, où le gendarme de la Bourse vient de révéler que sept victimes d'arnaques au placement sur dix pensaient bien s'y connaître.",
+   "media": {
+    "video": "person smartphone investment charts",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6799748/6799748-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Hanna Pad"
+    }
+   },
+   "gros": "7 sur 10"
+  },
+  {
+   "texte": "C'est ce que dit une étude relayée par plusieurs médias cette semaine, qui dresse aussi le profil de la personne qui se fait piéger le plus souvent.",
+   "media": {
+    "photo": "investor laptop stock chart",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/6771631/pexels-photo-6771631.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Alesia  Kozik"
+    }
+   }
+  },
+  {
+   "texte": "Donc ce ne sont pas toujours les débutants qui tombent dans le panneau, mais aussi ceux qui se sentent à l'aise avec l'argent.",
+   "media": {
+    "wiki": "Autorité des marchés financiers",
+    "repli": "financial advisor desk",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/7822027/7822027-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  },
+  {
+   "texte": "C'est un peu comme ceux qui jurent conduire mieux que la moyenne : quand on se croit à l'abri, on baisse un peu la garde.",
+   "media": {
+    "wiki": "Bourse de Paris",
+    "repli": "stock exchange building",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/5995617/5995617-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Ono  Kosuki"
+    }
+   }
+  },
+  {
+   "texte": "Tu te mets combien sur dix en connaissance de l'argent ? Écris ton chiffre en commentaire, on est curieux de voir les réponses.",
+   "media": {
+    "photo": "money coins notebook calculator",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/6927343/pexels-photo-6927343.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Polina Tankilevitch"
+    }
+   }
+  },
+  {
+   "texte": "Et souviens-toi qu'une promesse de gain sans risque est le premier signe d'arnaque. En Absurdistan, tout est vrai.",
+   "media": {
+    "video": "warning sign scam phone call",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36149629/15330440_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — GIUSEPPE DE BERGOLIS"
+    }
+   }
+  }
+ ]
+}

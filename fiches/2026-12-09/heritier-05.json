@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-09-heritier-05",
+ "compte": "heritier",
+ "titre": "Anne Frank, la dernière page du 1er août 1944",
+ "mode": "exploite",
+ "medias": "mêlé",
+ "format": "dernière nuit",
+ "angle": "Amsterdam, 1er août 1944 : la dernière page du journal, trois jours avant l'arrestation",
+ "mise": "cadre",
+ "voix": "remy",
+ "levier": "cold open destin",
+ "appel": "partage",
+ "etiquette": "Le dernier jour",
+ "legende": "Le 1er août 1944, une jeune fille de quinze ans écrit la dernière page de son journal. Partage ça à quelqu'un qui devrait le lire. #annefrank #histoire #memoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Anne_Frank"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 1er août 1944, à Amsterdam, une jeune fille de quinze ans écrit la dernière page de son journal, cachée avec sa famille depuis plus de deux ans.",
+   "media": {
+    "wiki": "Anne Frank",
+    "repli": "young girl diary old photo",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/7695489/7695489-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — ArtHouse Studio"
+    }
+   },
+   "gros": "1944"
+  },
+  {
+   "texte": "Elle s'appelle Anne Frank, et avec sept autres personnes, elle vit dans une annexe secrète, derrière une bibliothèque, au-dessus de l'entreprise de son père.",
+   "media": {
+    "video": "old canal amsterdam houses",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34704500/14709971_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Karography"
+    }
+   }
+  },
+  {
+   "texte": "Dans ce journal, elle raconte la peur, les disputes, la faim, mais aussi ses rêves, ses lectures et son envie de devenir écrivaine.",
+   "media": {
+    "photo": "old notebook diary pen",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/5402677/pexels-photo-5402677.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Yashasvi Nagda"
+    }
+   }
+  },
+  {
+   "texte": "Dans cette dernière page, elle se décrit avec lucidité, comme un paquet de contradictions, joyeuse en public et plus sérieuse en privé.",
+   "media": {
+    "wiki": "Anne Frank House",
+    "repli": "amsterdam canal house",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/40319833/17223643_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Anh Nguyen"
+    }
+   }
+  },
+  {
+   "texte": "Le 4 août 1944, la police arrête toute la cachette, et Anne est déportée, puis elle meurt au camp de Bergen-Belsen au début de 1945.",
+   "media": {
+    "video": "empty room dusty window light",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/16668194/16668194-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — K"
+    }
+   }
+  },
+  {
+   "texte": "Son père Otto, seul survivant de la famille, publiera ce journal, traduit aujourd'hui dans plus de soixante-dix langues. Partage ça à quelqu'un qui devrait le lire. Le 1er août 1944, c'était son dernier jour d'écriture.",
+   "media": {
+    "photo": "book open pages window light",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/16009675/pexels-photo-16009675.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Arturo A"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-09-absurdistan-02",
+ "compte": "absurdistan",
+ "titre": "Le prix scientifique qui récompense d'abord le n'importe quoi",
+ "mode": "libre",
+ "medias": "vidéos",
+ "format": "le prix absurde",
+ "angle": "les prix Ig Nobel : avions en papier, petite fille qui s'ennuie, vrais Nobel sur scène",
+ "mise": "journal",
+ "voix": "remy",
+ "levier": "chiffre absurde",
+ "appel": "partage",
+ "etiquette": "C'est vrai",
+ "legende": "Un prix scientifique où le public lance des avions en papier et où une petite fille arrête les discours trop longs. Et il est vrai. #ignobel #science #insolite #absurde",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Prix_Ig_Nobel"
+ ],
+ "scenes": [
+  {
+   "texte": "Bienvenue en Absurdistan, où il existe un prix scientifique qui récompense d'abord des recherches qui font rire, puis réfléchir.",
+   "media": {
+    "video": "scientist laboratory funny experiment",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8327438/8327438-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Kindel Media"
+    }
+   },
+   "gros": "1991"
+  },
+  {
+   "texte": "Ça s'appelle les prix Ig Nobel, créés en 1991 par une revue américaine, et ils sont remis chaque automne dans une grande salle de l'université Harvard.",
+   "media": {
+    "video": "university campus autumn students",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6145404/6145404-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Keira Burton"
+    }
+   }
+  },
+  {
+   "texte": "Dans le public, on lance des avions en papier sur la scène, c'est la tradition, et ce sont de vrais prix Nobel qui remettent les trophées.",
+   "media": {
+    "video": "paper airplanes flying classroom",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/15172694/15172694-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Natalia S"
+    }
+   }
+  },
+  {
+   "texte": "Et quand un orateur parle trop longtemps, une petite fille s'avance sur scène et répète qu'elle s'ennuie, jusqu'à ce qu'il se taise.",
+   "media": {
+    "video": "little girl microphone stage audience",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39375802/16763307_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 28,
+     "credit": "Pexels — eQzit"
+    }
+   }
+  },
+  {
+   "texte": "Le principe affiché de ces prix, c'est de récompenser des travaux qui font d'abord sourire, puis donnent à penser, et certains sont de la vraie science.",
+   "media": {
+    "video": "microscope researcher lab",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6130312/6130312-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  },
+  {
+   "texte": "Alors partage ça à un ami qui adore la science un peu folle. En Absurdistan, tout est vrai.",
+   "media": {
+    "video": "friends laughing phone",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6279745/6279745-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Uriel Mont"
+    }
+   }
+  }
+ ]
+}

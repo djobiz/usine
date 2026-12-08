@@ -1,0 +1,100 @@
+{
+ "id": "2026-12-09-3-secondes-03",
+ "compte": "3-secondes",
+ "titre": "Quel pays a le plus de voisins ?",
+ "mode": "libre",
+ "medias": "mêlé",
+ "format": "la devinette géante",
+ "angle": "la devinette géante : Russie, Chine ou Brésil, avec un compte à rebours de trois secondes",
+ "mise": "jouet",
+ "voix": "vivienne",
+ "levier": "jeu quiz pays",
+ "appel": "partage",
+ "etiquette": "3 secondes",
+ "legende": "Quel pays a le plus de pays voisins : la Russie, la Chine ou le Brésil ? Tu as trois secondes. #quiz #geographie #3secondes",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Liste_des_pays_par_nombre_de_voisins"
+ ],
+ "marque": "3 Secondes",
+ "slogan": "Tu as 3 secondes pour deviner.",
+ "scenes": [
+  {
+   "texte": "Quel pays du monde a le plus de pays voisins : la Russie, la Chine ou le Brésil ? Tu as trois secondes pour deviner.",
+   "media": {
+    "photo": "world map globe",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/7634861/pexels-photo-7634861.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Marina Leonova"
+    }
+   },
+   "plan": "ecran",
+   "etiquette": "3 secondes",
+   "gros": "?",
+   "chrono": 3
+  },
+  {
+   "texte": "La réponse, c'est la Chine, et aussi la Russie, avec quatorze voisins chacune, c'est le record du monde.",
+   "media": {
+    "photo": "china map flag",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/8828592/pexels-photo-8828592.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Lara Jameson"
+    }
+   },
+   "plan": "ecran",
+   "gros": "14"
+  },
+  {
+   "texte": "La Russie touche des pays comme la Norvège, la Chine, la Corée du Nord ou encore le Kazakhstan, sur un territoire qui s'étend sur onze fuseaux horaires.",
+   "media": {
+    "photo": "russia landscape snow",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/10808790/pexels-photo-10808790.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Natalie Dmay"
+    }
+   },
+   "plan": "photo"
+  },
+  {
+   "texte": "La Chine, elle, partage ses frontières avec des pays aussi différents que l'Inde, le Vietnam, la Mongolie ou le Népal.",
+   "media": {
+    "video": "great wall china mountains",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39312225/16727697_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — Aline D"
+    }
+   },
+   "plan": "ecran"
+  },
+  {
+   "texte": "Le Brésil, malgré sa taille immense, en a dix, et ça en fait le troisième de la liste, juste derrière les deux géants.",
+   "media": {
+    "photo": "brazil rainforest river",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/40437003/pexels-photo-40437003.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Pedro Hypólito"
+    }
+   },
+   "plan": "photo"
+  },
+  {
+   "texte": "Partage ça à un ami qui pense tout savoir en géographie. T'avais trouvé en 3 secondes ?",
+   "media": {
+    "video": "friends playing game phone",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6651626/6651626-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Alena Darmel"
+    }
+   },
+   "plan": "ecran"
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "id": "2026-12-09-3-secondes-02",
+ "compte": "3-secondes",
+ "titre": "Laïka, le premier être vivant en orbite",
+ "mode": "explore",
+ "medias": "photos",
+ "format": "premier de l'histoire",
+ "angle": "premier de l'histoire : le chien errant de Moscou, Spoutnik 2, 3 novembre 1957",
+ "mise": "plein",
+ "voix": "remy",
+ "levier": "jeu quiz animal",
+ "appel": "partage",
+ "etiquette": "3 secondes",
+ "legende": "Le 3 novembre 1957, un chien errant de Moscou est devenu le premier être vivant en orbite. #laika #espace #histoire #3secondes",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/La%C3%AFka"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 3 novembre 1957, un chien errant de Moscou devient le premier être vivant à tourner autour de la Terre.",
+   "media": {
+    "photo": "space rocket launch",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/41005/rocket-launch-rocket-take-off-soyuz-41005.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Pixabay"
+    }
+   },
+   "gros": "1957"
+  },
+  {
+   "texte": "Elle s'appelait Laïka, un nom qui veut dire aboyeuse en russe, et elle avait été choisie parmi des chiens des rues, car ils supportaient bien le froid et la faim.",
+   "media": {
+    "photo": "stray dog street",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/36320467/pexels-photo-36320467.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Sayeed Chowdhury"
+    }
+   }
+  },
+  {
+   "texte": "À bord de Spoutnik 2, elle voyageait dans une petite cabine, car les scientifiques voulaient savoir si un être vivant pouvait survivre en apesanteur.",
+   "media": {
+    "photo": "rocket capsule space",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/15520638/pexels-photo-15520638.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Nguyen Huy"
+    }
+   }
+  },
+  {
+   "texte": "Laïka a ouvert la voie aux vols habités, et quatre ans plus tard, en 1961, Youri Gagarine devient le premier homme dans l'espace.",
+   "media": {
+    "photo": "astronaut space helmet",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/29146237/pexels-photo-29146237.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Stephen Leonardi"
+    }
+   }
+  },
+  {
+   "texte": "Aujourd'hui, un monument à Moscou lui rend hommage, avec un chien dressé sur une fusée, à l'entrée d'un centre de recherche.",
+   "media": {
+    "photo": "monument statue dog rocket",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/10181111/pexels-photo-10181111.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Azamat Hatypov"
+    }
+   }
+  },
+  {
+   "texte": "Partage ça à un ami qui adore les chiens, et dis-lui que Laïka reste une héroïne de l'espace. T'avais trouvé en 3 secondes ?",
+   "media": {
+    "photo": "dog portrait sunset",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/10073823/pexels-photo-10073823.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Anton Kudryashov"
+    }
+   }
+  }
+ ]
+}

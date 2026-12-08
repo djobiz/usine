@@ -1,0 +1,106 @@
+{
+ "id": "2026-12-09-mars-01",
+ "compte": "mars",
+ "titre": "Le manuscrit que personne ne sait lire",
+ "mode": "libre",
+ "medias": "mêlé",
+ "format": "l'objet-mystère",
+ "angle": "le manuscrit Voynich : 240 pages dans une langue inconnue, daté du XVe siècle",
+ "mise": "jouet",
+ "voix": "remy",
+ "levier": "cold open mystère",
+ "appel": "partage",
+ "etiquette": "Affaire vraie",
+ "legende": "Un livre de 240 pages écrit dans une langue que personne n'a jamais su lire. Partage ça à ton ami le plus curieux. #voynich #mystere #histoirevraie",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Manuscrit_Voynich"
+ ],
+ "marque": "Frissons",
+ "slogan": "Une affaire vraie, racontée comme un film, sans gore.",
+ "scenes": [
+  {
+   "texte": "Un livre de deux cent quarante pages est écrit dans une langue que personne n'a jamais su lire, et cela fait plus d'un siècle qu'on essaie.",
+   "media": {
+    "wiki": "Voynich manuscript",
+    "repli": "old manuscript mysterious plants",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/27613480/12185878_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Şeyma  Gül"
+    }
+   },
+   "plan": "ecran",
+   "etiquette": "Affaire vraie",
+   "gros": "240"
+  },
+  {
+   "texte": "Il est couvert de plantes qui n'existent pas, de femmes dans des bains et de dessins d'étoiles, tracés à la main sur du parchemin.",
+   "media": {
+    "wiki": "Voynich manuscript",
+    "repli": "old manuscript drawings",
+    "i": 1,
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/27613481/12185879_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Şeyma  Gül"
+    }
+   },
+   "plan": "photo"
+  },
+  {
+   "texte": "En 2009, l'université d'Arizona a daté le parchemin du début du quinzième siècle, entre 1404 et 1438, donc ce n'est pas un faux récent.",
+   "media": {
+    "video": "old manuscript pages turning",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36864123/15617150_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Canan İldeniz"
+    }
+   },
+   "plan": "ecran"
+  },
+  {
+   "texte": "Des militaires, des cryptologues et même des programmes d'intelligence artificielle s'y sont essayés, sans que personne ne s'accorde sur une traduction.",
+   "media": {
+    "video": "codebreaker computer screen code",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/33315117/14188163_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Jakub Zerdzicki"
+    }
+   },
+   "plan": "ecran"
+  },
+  {
+   "texte": "Aujourd'hui, il dort dans une bibliothèque de l'université Yale, aux États-Unis, et tu peux le feuilleter en ligne. Partage ça à ton ami le plus curieux.",
+   "media": {
+    "wiki": "Beinecke Rare Book & Manuscript Library",
+    "repli": "university library old books",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/29582647/12732901_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Julio Lopez"
+    }
+   },
+   "plan": "photo"
+  },
+  {
+   "texte": "Personne n'a jamais prouvé ce que ce livre raconte vraiment, un code, une langue inventée ou un canular. Et ça, c'est une histoire vraie.",
+   "media": {
+    "video": "old book candle dark",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/13096728/13096728-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — beytlik"
+    }
+   },
+   "plan": "ecran"
+  }
+ ]
+}
