@@ -1,0 +1,90 @@
+{
+ "id": "2026-12-10-snack-01",
+ "compte": "snack",
+ "titre": "L'akrasia : savoir ce qu'il faut faire, et ne pas le faire",
+ "mode": "exploite",
+ "medias": "mêlé",
+ "format": "idée de philo",
+ "angle": "idée de philo : Aristote et la faiblesse de la volonté, l'exemple du téléphone avant de dormir",
+ "mise": "journal",
+ "voix": "vivienne",
+ "levier": "exemple du quotidien",
+ "appel": "partage",
+ "etiquette": "Au menu",
+ "legende": "L'akrasia, c'est savoir qu'il faut dormir et rester sur son téléphone. Partage à quelqu'un qui scrolle trop tard. #philosophie #aristote #akrasia",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Acrasie"
+ ],
+ "scenes": [
+  {
+   "texte": "Aujourd'hui au menu : l'akrasia, ce mot grec qui désigne le fait de savoir ce qu'il faut faire, et de faire autre chose.",
+   "media": {
+    "video": "person phone bed night",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/28048582/12290989_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — SHEMÁ    ."
+    }
+   }
+  },
+  {
+   "texte": "Tu le sais bien : tu dois dormir, tu as une grosse journée demain, et pourtant tu fais encore défiler ton fil pendant une heure.",
+   "media": {
+    "photo": "smartphone bed dark room",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/8037067/pexels-photo-8037067.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — SHVETS production"
+    }
+   }
+  },
+  {
+   "texte": "C'est Aristote qui l'a décrit, il y a plus de deux mille trois cents ans, en se demandant pourquoi on agit contre ce qu'on pense juste.",
+   "media": {
+    "wiki": "Aristote",
+    "repli": "aristotle bust portrait",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/27970443/12276594_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 32,
+     "credit": "Pexels — Çağrı KANMAZ"
+    }
+   }
+  },
+  {
+   "texte": "Pour lui, ce n'est pas un manque de savoir, mais un conflit entre ce que la raison veut et ce que le désir tire.",
+   "media": {
+    "video": "person hesitating decision",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/9169676/9169676-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 43,
+     "credit": "Pexels — Ron Lach"
+    }
+   }
+  },
+  {
+   "texte": "Les philosophes en tirent une leçon simple : on n'attend pas d'avoir de la volonté, on organise son environnement pour qu'elle ait moins à faire.",
+   "media": {
+    "photo": "phone charging kitchen night",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/216369/pexels-photo-216369.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Markus Spiske"
+    }
+   }
+  },
+  {
+   "texte": "Pose ton téléphone dans une autre pièce, et la raison gagnera souvent sans combattre. Bon appétit. Envoie ça à quelqu'un qui scrolle trop tard !",
+   "media": {
+    "photo": "sleeping bed morning light",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/16497538/pexels-photo-16497538.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Erofili Charkoftaki"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "id": "2026-12-10-mars-02",
+ "compte": "mars",
+ "titre": "Rennes-le-Château, le trésor du curé",
+ "mode": "exploite",
+ "medias": "archives",
+ "format": "affaire racontée",
+ "angle": "affaire racontée : le curé Saunière, ses chantiers mystérieux, et la légende d'un trésor",
+ "mise": "cadre",
+ "voix": "vivienne",
+ "levier": "question au public",
+ "appel": "commente ton chiffre",
+ "etiquette": "Affaire vraie",
+ "legende": "Un curé de village qui bâtit une tour sans qu'on sache pourquoi : trésor ou légende ? Dis-moi en commentaire. #rennesleChateau #mystere #histoirevraie",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/B%C3%A9renger_Sauni%C3%A8re"
+ ],
+ "scenes": [
+  {
+   "texte": "À Rennes-le-Château, dans l'Aude, un petit curé de village se met à bâtir une villa, une tour et des jardins, sans qu'on sache d'où vient l'argent.",
+   "media": {
+    "wiki": "Rennes-le-Château",
+    "repli": "village hilltop france old",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34648413/14685282_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Gaetan THURIN"
+    }
+   }
+  },
+  {
+   "texte": "Il s'appelle Bérenger Saunière, il est nommé en 1885 dans un village de moins de deux cents habitants, et il vit pauvrement.",
+   "media": {
+    "wiki": "Bérenger Saunière",
+    "repli": "old priest portrait",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/10485467/10485467-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 47,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "À partir de 1891, il restaure l'église, puis construit la villa Béthanie et la tour Magdala, pour des sommes qui dépassent de loin son salaire.",
+   "media": {
+    "wiki": "Tour Magdala",
+    "repli": "old tower garden france",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39825059/16986077_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Stephan Leuzinger"
+    }
+   }
+  },
+  {
+   "texte": "Les gens du pays chuchotent qu'il a trouvé des parchemins, ou un trésor des Wisigoths, ou le secret d'une grande famille.",
+   "media": {
+    "photo": "old parchment manuscript",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/38156129/pexels-photo-38156129.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Tori  D"
+    }
+   }
+  },
+  {
+   "texte": "Son évêque le convoque, lui demande des comptes, et Saunière refuse de répondre, ce qui alimente encore plus les rumeurs.",
+   "media": {
+    "wiki": "Évêque",
+    "repli": "old church interior stone",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/36955481/15656563_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Ch  Jawad"
+    }
+   }
+  },
+  {
+   "texte": "Il meurt en 1917 sans rien dire, et la légende du trésor prend son essor surtout dans les années cinquante. Et ça, c'est une histoire vraie.",
+   "media": {
+    "wiki": "Rennes-le-Château",
+    "repli": "old village stone",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/32144037/13705309_1080_1920_50fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Fatih Doğrul"
+    }
+   }
+  },
+  {
+   "texte": "Alors, trésor réel ou belle légende de village ? Dis-moi ce que tu en penses en commentaire !",
+   "media": {
+    "wiki": "Aude",
+    "repli": "aude countryside castle",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/38869419/16523548_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Stephan Leuzinger"
+    }
+   }
+  }
+ ]
+}

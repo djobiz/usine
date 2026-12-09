@@ -1,0 +1,106 @@
+{
+ "id": "2026-12-10-nocturne-03",
+ "compte": "nocturne",
+ "titre": "Non, la Grande Muraille ne se voit pas depuis l'espace",
+ "mode": "explore",
+ "medias": "mêlé",
+ "format": "le mythe démonté",
+ "angle": "le mythe démonté : l'astronaute Yang Liwei n'a rien vu à l'œil nu en 2003",
+ "mise": "plein",
+ "voix": "vivienne",
+ "levier": "mythe démonté",
+ "appel": "partage",
+ "etiquette": "Je savais pas",
+ "legende": "La Grande Muraille visible depuis l'espace ? Faux : même Yang Liwei n'a rien vu. Partage à celui qui y croyait. #mythe #espace #jesavaispas #chine",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Grande_Muraille_de_Chine"
+ ],
+ "scenes": [
+  {
+   "texte": "On te l'a répété à l'école : la Grande Muraille de Chine serait la seule construction visible depuis l'espace, et c'est faux.",
+   "media": {
+    "wiki": "Grande Muraille de Chine",
+    "repli": "great wall china aerial",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/37420073/15848221_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — 정규송 Nui MALAMA"
+    }
+   }
+  },
+  {
+   "texte": "En 2003, Yang Liwei, le premier astronaute chinois, est allé dans l'espace, et il a confié ne pas avoir vu la Muraille.",
+   "media": {
+    "wiki": "Yang Liwei",
+    "repli": "astronaut spaceship window",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/7649294/7649294-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Kindel Media"
+    }
+   }
+  },
+  {
+   "texte": "Pourtant elle est très longue, plus de vingt mille kilomètres, mais elle est étroite, de l'ordre de six ou sept mètres de large.",
+   "media": {
+    "video": "great wall china walking",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39312225/16727697_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — Aline D"
+    }
+   }
+  },
+  {
+   "texte": "Vue d'une orbite à quatre cents kilomètres, c'est comme chercher un fil de cheveux posé sur un terrain de foot.",
+   "media": {
+    "photo": "hair strand close",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/7479978/pexels-photo-7479978.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Angela Roma"
+    }
+   }
+  },
+  {
+   "texte": "En revanche, les astronautes voient bien les grandes villes, les lumières la nuit, les routes, ou les grands barrages.",
+   "media": {
+    "video": "earth city lights night from space",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/20349219/20349219-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Iceberg San"
+    }
+   }
+  },
+  {
+   "texte": "Le mythe existait même avant les premiers vols, quand personne n'avait encore pu vérifier. Maintenant, tu sais.",
+   "media": {
+    "wiki": "Grande Muraille de Chine",
+    "repli": "old great wall photo",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34232279/14507534_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Stephan Leuzinger"
+    }
+   }
+  },
+  {
+   "texte": "Partage cette vidéo à quelqu'un qui te l'a déjà sorti en soirée, il sera content d'apprendre !",
+   "media": {
+    "video": "earth rotating from space",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39433173/16792650_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — Nicola Narracci"
+    }
+   }
+  }
+ ]
+}

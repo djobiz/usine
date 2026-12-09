@@ -1,0 +1,82 @@
+{
+ "id": "2026-12-10-3-secondes-03",
+ "compte": "3-secondes",
+ "titre": "Classe les pays les plus peuplés du monde",
+ "mode": "exploite",
+ "medias": "mêlé",
+ "format": "classement",
+ "angle": "classement : Inde, Chine ou États-Unis, dans quel ordre ?",
+ "mise": "cadre",
+ "voix": "vivienne",
+ "levier": "jeu quiz pays",
+ "appel": "aucun",
+ "etiquette": "3 secondes",
+ "legende": "Inde, Chine, États-Unis : dans quel ordre ? Tu as 3 secondes pour classer les pays. #quiz #classement #pays #culturegenerale",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Liste_des_pays_par_population"
+ ],
+ "scenes": [
+  {
+   "texte": "Classe ces trois pays du plus peuplé au moins peuplé : l'Inde, la Chine et les États-Unis. Tu as trois secondes !",
+   "media": {
+    "video": "crowd busy street aerial",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35245798/14931663_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 21,
+     "credit": "Pexels — Ar Nadurata"
+    }
+   }
+  },
+  {
+   "texte": "Numéro un : l'Inde, avec environ un milliard quatre cent cinquante millions d'habitants, ce qui en fait le pays le plus peuplé depuis 2023.",
+   "media": {
+    "photo": "india street crowd",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/35167360/pexels-photo-35167360.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Himanshu Singh"
+    }
+   },
+   "gros": "1"
+  },
+  {
+   "texte": "Numéro deux : la Chine, avec environ un milliard quatre cents millions d'habitants, et elle a perdu la première place récemment.",
+   "media": {
+    "photo": "china city crowd",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/38353028/pexels-photo-38353028.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — ravencrow BI"
+    }
+   },
+   "gros": "2"
+  },
+  {
+   "texte": "Numéro trois : les États-Unis, avec environ trois cent quarante millions, soit à peine un quart de chacun des deux premiers.",
+   "media": {
+    "wiki": "Times Square",
+    "repli": "new york times square crowd",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/28962560/12529244_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Vincent Rivaud"
+    }
+   },
+   "gros": "3"
+  },
+  {
+   "texte": "Tu as bien classé les trois pays ? Ce n'est pas simple, parce qu'on s'imagine souvent que la Chine est toujours en tête. T'avais trouvé en 3 secondes ?",
+   "media": {
+    "video": "world map globe spinning",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7602132/7602132-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Marina Leonova"
+    }
+   }
+  }
+ ]
+}

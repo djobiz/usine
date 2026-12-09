@@ -1,0 +1,101 @@
+{
+ "id": "2026-12-10-snack-04",
+ "compte": "snack",
+ "titre": "L'argent ne fait pas le bonheur : vrai ou faux ?",
+ "mode": "exploite",
+ "medias": "mêlé",
+ "format": "dicton vrai ou faux",
+ "angle": "dicton vrai ou faux : ce que disent les études sur le revenu et le bien-être, sans tout trancher",
+ "mise": "journal",
+ "voix": "remy",
+ "levier": "exemple du quotidien",
+ "appel": "commente ton chiffre",
+ "etiquette": "Au menu",
+ "legende": "L'argent fait-il le bonheur ? Les études disent que ça dépend : combien te faudrait-il par mois ? Ton chiffre en commentaire. #argent #bonheur #philosophie",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Paradoxe_d%27Easterlin"
+ ],
+ "scenes": [
+  {
+   "texte": "Aujourd'hui au menu : « L'argent ne fait pas le bonheur ». Vrai ou faux ? Les chercheurs se sont posé la question pour de bon.",
+   "media": {
+    "video": "coins money hand",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8103673/8103673-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — MART  PRODUCTION"
+    }
+   }
+  },
+  {
+   "texte": "En 2010, deux chercheurs américains ont dit que le bien-être au quotidien montait avec le revenu, puis plafonnait vers soixante-quinze mille dollars par an.",
+   "media": {
+    "photo": "money bills table",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/5909821/pexels-photo-5909821.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Mais en 2021, d'autres ont trouvé que le bien-être continuait à monter avec l'argent pour beaucoup de gens, sans plafond net.",
+   "media": {
+    "photo": "person happy smiling sunny",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/4967214/pexels-photo-4967214.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — John Ric  Cabatuan"
+    }
+   }
+  },
+  {
+   "texte": "En 2023, ils ont comparé leurs résultats, et ont conclu que c'était les deux : pour la majorité, plus d'argent aide, mais pas pour tout le monde.",
+   "media": {
+    "wiki": "Daniel Kahneman",
+    "repli": "scientists charts laptop",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/7679396/7679396-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 23,
+     "credit": "Pexels — Mikhail Nilov"
+    }
+   }
+  },
+  {
+   "texte": "Pour un petit groupe de personnes déjà malheureuses, avoir plus d'argent ne change presque rien à l'humeur de la journée.",
+   "media": {
+    "photo": "person alone window",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/3029699/pexels-photo-3029699.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Felipe Cespedes"
+    }
+   }
+  },
+  {
+   "texte": "Donc le dicton n'est ni tout à fait vrai, ni tout à fait faux : l'argent aide, mais il ne suffit pas. Bon appétit.",
+   "media": {
+    "video": "family laughing dinner",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/3198251/3198251-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Et toi, combien te faudrait-il par mois pour être serein ? Écris ton chiffre en commentaire !",
+   "media": {
+    "photo": "calculator budget table",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/7580756/pexels-photo-7580756.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  }
+ ]
+}

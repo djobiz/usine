@@ -1,0 +1,105 @@
+{
+ "id": "2026-12-10-joba-03",
+ "compte": "joba",
+ "titre": "1 309 bitcoins pour un dollar : le premier prix de l'histoire",
+ "mode": "explore",
+ "medias": "vidéos",
+ "format": "l'histoire du bitcoin",
+ "angle": "cold open histoire cachée : en octobre 2009, un site fixe le premier taux de change du bitcoin d'après l'électricité",
+ "mise": "cadre",
+ "voix": "remy",
+ "levier": "cold open histoire cachée",
+ "appel": "abonne-toi",
+ "etiquette": "L'argent",
+ "legende": "En octobre 2009, un dollar valait 1 309 bitcoins. L'histoire commence là. Abonne-toi pour la suite. #bitcoin #histoire #argent #crypto",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Bitcoin"
+ ],
+ "scenes": [
+  {
+   "texte": "Mille trois cent neuf bitcoins pour un dollar : voilà le premier taux de change de l'histoire du bitcoin, fixé en octobre 2009.",
+   "media": {
+    "video": "computer screen code numbers",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5377697/5377697-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   },
+   "gros": "1 309"
+  },
+  {
+   "texte": "À l'époque, le bitcoin n'a que neuf mois, il n'a aucune valeur officielle, et personne ne sait ce qu'on peut en faire.",
+   "media": {
+    "video": "old computer desktop dark room",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8879950/8879950-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 52,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Un site, New Liberty Standard, décide donc de calculer sa valeur d'après l'électricité qu'il faut pour en produire un.",
+   "media": {
+    "video": "electric meter wires",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36688669/15552279_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — ela sultan"
+    }
+   }
+  },
+  {
+   "texte": "Le calcul tombe sur un peu moins d'un millième de dollar, donc un dollar pour mille trois cent neuf bitcoins.",
+   "media": {
+    "video": "calculator numbers close",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7055549/7055549-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Kindel Media"
+    }
+   }
+  },
+  {
+   "texte": "À partir de là, des gens commencent à échanger des bitcoins, et la première vraie vente arrivera quelques mois plus tard.",
+   "media": {
+    "video": "coins digital gold animation",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6282309/6282309-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Monstera Production"
+    }
+   }
+  },
+  {
+   "texte": "Personne n'avait imaginé cette histoire à ce moment-là, ni ce qu'elle deviendrait. L'argent, ça se raconte.",
+   "media": {
+    "video": "city skyline sunrise",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/40541144/17322160_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Nam Nguyen"
+    }
+   }
+  },
+  {
+   "texte": "Abonne-toi pour la suite de l'histoire, et pour d'autres secrets de l'argent !",
+   "media": {
+    "video": "person phone chart",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7691593/7691593-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Yan Krukau"
+    }
+   }
+  }
+ ]
+}

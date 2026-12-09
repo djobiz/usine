@@ -1,0 +1,97 @@
+{
+ "id": "2026-12-10-mars-03",
+ "compte": "mars",
+ "titre": "Al Capone tombe pour une histoire d'impôts",
+ "mode": "exploite",
+ "medias": "photos",
+ "format": "affaire racontée",
+ "angle": "le détail : l'homme intouchable de Chicago, condamné en 1931 pour fraude fiscale",
+ "mise": "plein",
+ "voix": "remy",
+ "levier": "le détail",
+ "appel": "partage",
+ "etiquette": "Affaire vraie",
+ "legende": "Al Capone, condamné en 1931 pour fraude fiscale : le détail qui a fait tomber le roi de Chicago. Tague un ami qui déteste les impôts. #alcapone #histoirevraie #chicago",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Al_Capone"
+ ],
+ "scenes": [
+  {
+   "texte": "En octobre 1931, à Chicago, un juge condamne Al Capone à onze ans de prison, et ce n'est pas pour meurtre, mais pour fraude fiscale.",
+   "media": {
+    "photo": "chicago 1930s old city",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/17530854/pexels-photo-17530854.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Blue Arauz"
+    }
+   }
+  },
+  {
+   "texte": "Capone règne alors sur la ville, avec ses casinos, ses brasseries clandestines et ses hommes de main, et la police n'arrive jamais à le toucher.",
+   "media": {
+    "photo": "vintage gangster suit hat",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/11453377/pexels-photo-11453377.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — David Huck"
+    }
+   }
+  },
+  {
+   "texte": "Les témoins se taisent, les juges hésitent, et les journaux l'appellent « l'homme qu'on ne peut pas arrêter ».",
+   "media": {
+    "photo": "old newspaper front page vintage",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/13739930/pexels-photo-13739930.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Lisa Fotios"
+    }
+   }
+  },
+  {
+   "texte": "C'est le fisc qui fait le travail : des comptables suivent ses dépenses, ses costumes, ses voitures, et prouvent qu'il n'a rien déclaré.",
+   "media": {
+    "photo": "old accounting ledger",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/8297220/pexels-photo-8297220.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Mikhail Nilov"
+    }
+   }
+  },
+  {
+   "texte": "Au procès, le jury le déclare coupable, et on l'envoie à Atlanta, puis à Alcatraz, la prison dont personne ne s'évade.",
+   "media": {
+    "photo": "alcatraz island prison",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/36223947/pexels-photo-36223947.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Clément Proust"
+    }
+   }
+  },
+  {
+   "texte": "Le roi de Chicago est tombé à cause de chiffres, pas de balles. Et ça, c'est une histoire vraie.",
+   "media": {
+    "photo": "prison cell old bars",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/10473520/pexels-photo-10473520.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Ron Lach"
+    }
+   }
+  },
+  {
+   "texte": "Envoie cette histoire à un ami qui n'a jamais ouvert son courrier des impôts !",
+   "media": {
+    "photo": "tax documents desk",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/7247414/pexels-photo-7247414.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Leeloo The First"
+    }
+   }
+  }
+ ]
+}

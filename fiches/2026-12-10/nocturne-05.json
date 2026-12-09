@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-10-nocturne-05",
+ "compte": "nocturne",
+ "titre": "Les pas d'Armstrong resteront sur la Lune pour des millions d'années",
+ "mode": "exploite",
+ "medias": "vidéos",
+ "format": "fait étonnant",
+ "angle": "la comparaison visuelle : sans vent ni pluie, une empreinte lunaire dure presque éternellement",
+ "mise": "cadre",
+ "voix": "vivienne",
+ "levier": "comparaison visuelle",
+ "appel": "aucun",
+ "etiquette": "Je savais pas",
+ "legende": "Les pas d'Armstrong sur la Lune pourraient durer des millions d'années, parce qu'il n'y a ni vent ni pluie. #lune #apollo11 #jesavaispas",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Apollo_11"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 20 juillet 1969, Neil Armstrong a laissé une empreinte de botte sur la Lune, et elle y est encore, intacte, aujourd'hui.",
+   "media": {
+    "video": "moon surface astronaut footprint",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/37003414/15676593_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Nicola Narracci"
+    }
+   }
+  },
+  {
+   "texte": "Chez nous, une empreinte dans le sable disparaît à la prochaine vague, et dans la boue, à la première pluie.",
+   "media": {
+    "video": "footprints sand beach waves",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36159100/15334247_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Ankur Khandelwal"
+    }
+   }
+  },
+  {
+   "texte": "Sur la Lune, il n'y a ni vent, ni pluie, ni mer, donc rien pour effacer une trace, à part quelques micrométéorites.",
+   "media": {
+    "video": "moon surface close craters",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36961921/15659215_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — Nicola Narracci"
+    }
+   }
+  },
+  {
+   "texte": "Les chercheurs estiment qu'une telle empreinte pourrait rester visible pendant des millions d'années.",
+   "media": {
+    "video": "earth moon space orbit",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39431915/16792076_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — Nicola Narracci"
+    }
+   }
+  },
+  {
+   "texte": "Même le drapeau planté par les astronautes est tombé depuis, mais pas les pas, qui font toujours le tour du site.",
+   "media": {
+    "video": "flag moon landing",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/16472226/16472226-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — J.  Leonard"
+    }
+   }
+  },
+  {
+   "texte": "Tes empreintes sur la plage sont parties en un instant, celles d'Armstrong dureront plus que l'humanité. Maintenant, tu sais.",
+   "media": {
+    "video": "astronaut walking moon",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7169782/7169782-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  }
+ ]
+}

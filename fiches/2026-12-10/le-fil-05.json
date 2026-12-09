@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-10-le-fil-05",
+ "compte": "le-fil",
+ "titre": "$100 a month for 30 years: what compound interest can do",
+ "mode": "exploite",
+ "medias": "vidéos",
+ "format": "money explainer",
+ "angle": "money explainer: an illustration, not a promise, of how time does most of the work",
+ "mise": "plein",
+ "voix": "andrew",
+ "levier": "explainer economy",
+ "appel": "tague un ami",
+ "etiquette": "The Brief",
+ "legende": "$100 a month for 30 years at 7 percent could grow to about $122,000, just by waiting. Not advice, just math. Tag a friend! #compoundinterest #money #savings #thebrief",
+ "sources": [
+  "https://www.investor.gov/financial-tools-calculators/calculators/compound-interest-calculator"
+ ],
+ "scenes": [
+  {
+   "texte": "A hundred dollars a month, for thirty years, could turn into about a hundred and twenty-two thousand dollars, and here is how.",
+   "media": {
+    "video": "money jar coins growing",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6282147/6282147-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 26,
+     "credit": "Pexels — Monstera Production"
+    }
+   }
+  },
+  {
+   "texte": "You only put in thirty-six thousand dollars of your own money over those thirty years.",
+   "media": {
+    "video": "person putting coins jar",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36639391/15533731_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Canshotz"
+    }
+   }
+  },
+  {
+   "texte": "The rest, more than eighty-five thousand dollars, is interest, which earns more interest on top of itself every month.",
+   "media": {
+    "video": "growing plant timelapse seedling",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/31147376/13308572_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — K"
+    }
+   }
+  },
+  {
+   "texte": "This example assumes seven percent a year, which is only an illustration, because real returns go up and down and are never guaranteed.",
+   "media": {
+    "video": "stock market screen numbers",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7579943/7579943-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   }
+  },
+  {
+   "texte": "The real lesson is time: wait ten more years to start, and you end up with about half as much.",
+   "media": {
+    "video": "hourglass sand falling",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/31112120/13293234_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 57,
+     "credit": "Pexels — Israyosoy S."
+    }
+   }
+  },
+  {
+   "texte": "It is not a promise, it is just the math of waiting. That's the brief. Tag a friend who should start early!",
+   "media": {
+    "video": "friends smartphone laughing city",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/13929633/13929633-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Mizuno K"
+    }
+   }
+  }
+ ]
+}

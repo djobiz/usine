@@ -1,0 +1,107 @@
+{
+ "id": "2026-12-10-tazilo-05",
+ "compte": "tazilo",
+ "titre": "The Great Moon Hoax of 1835",
+ "mode": "explore",
+ "medias": "archives",
+ "format": "hoax story",
+ "angle": "hoax story: a New York newspaper reports bat-winged people on the Moon, and the whole city believes it",
+ "mise": "plein",
+ "voix": "andrew",
+ "levier": "the twist",
+ "appel": "commente ton chiffre",
+ "etiquette": "Lost History",
+ "legende": "In 1835, a newspaper said bat-people lived on the Moon, and New York believed it. Which hoax fooled you? Write your number in the comments. #hoax #history #moon",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Great_Moon_Hoax"
+ ],
+ "scenes": [
+  {
+   "texte": "In August 1835, a New York newspaper told its readers that a famous astronomer had discovered bat-winged people living on the Moon.",
+   "media": {
+    "wiki": "Great Moon Hoax",
+    "repli": "great moon hoax illustration",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/36964023/15660040_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — Nicola Narracci"
+    }
+   }
+  },
+  {
+   "texte": "The paper was The Sun, and the series of six articles claimed that Sir John Herschel had seen unicorns, bison and little blue goats through a giant telescope.",
+   "media": {
+    "wiki": "John Herschel",
+    "repli": "victorian astronomer telescope",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/37723924/15999003_1080_1920_29fps.mp4",
+     "type": "video",
+     "vdur": 23,
+     "credit": "Pexels — Earth Photart"
+    }
+   }
+  },
+  {
+   "texte": "Readers loved it, the newspaper sold out every day, and it became the best-selling paper in the world.",
+   "media": {
+    "wiki": "The Sun (New York)",
+    "repli": "old newspaper press 1835",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/41343979/17724553_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 40,
+     "credit": "Pexels — Tomy R.  Putra"
+    }
+   }
+  },
+  {
+   "texte": "But Herschel was in South Africa and had never said any of it, and the real author was a reporter named Richard Adams Locke.",
+   "media": {
+    "wiki": "Richard Adams Locke",
+    "repli": "old reporter portrait",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/9391662/9391662-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 39,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "When the paper finally admitted it was a joke, most readers just laughed, and sales hardly dropped.",
+   "media": {
+    "photo": "old newspaper reading",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/41370287/pexels-photo-41370287.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Tomy R.  Putra"
+    }
+   }
+  },
+  {
+   "texte": "The hoax shows how fast a story can travel when people want to believe it. History is stranger than fiction.",
+   "media": {
+    "wiki": "Lune",
+    "repli": "moon telescope night",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/37723918/15998994_1080_1920_29fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Earth Photart"
+    }
+   }
+  },
+  {
+   "texte": "Which hoax fooled you? Write your number in the comments!",
+   "media": {
+    "photo": "moon night sky",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/5226087/pexels-photo-5226087.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Ahmet Polat"
+    }
+   }
+  }
+ ]
+}

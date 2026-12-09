@@ -1,0 +1,103 @@
+{
+ "id": "2026-12-10-heritier-04",
+ "compte": "heritier",
+ "titre": "Steve Jobs, le 9 janvier 2007 : le plus beau jour",
+ "mode": "explore",
+ "medias": "photos",
+ "format": "le plus beau jour",
+ "angle": "San Francisco, Macworld : le jour où la poche de tout le monde change, et l'argent qui suit",
+ "mise": "journal",
+ "voix": "remy",
+ "levier": "argent et destin",
+ "appel": "partage",
+ "etiquette": "Le dernier jour",
+ "legende": "Le 9 janvier 2007, Steve Jobs présente l'iPhone devant la salle de Macworld. C'était son plus beau jour. Et toi, ton premier téléphone ? #stevejobs #iphone #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/IPhone"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 9 janvier 2007, à San Francisco, un homme en col roulé noir monte sur une scène, et il va changer ce que chacun garde dans sa poche.",
+   "media": {
+    "photo": "keynote stage presentation",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/34774347/pexels-photo-34774347.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Matheus Bertelli"
+    }
+   },
+   "gros": "2007"
+  },
+  {
+   "texte": "Steve Jobs annonce trois choses : un iPod avec écran tactile, un téléphone révolutionnaire, et un appareil pour aller sur Internet.",
+   "media": {
+    "photo": "smartphone touchscreen hand",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/3756879/pexels-photo-3756879.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Sound On"
+    }
+   }
+  },
+  {
+   "texte": "Il répète la liste, et la salle comprend peu à peu qu'il ne s'agit pas de trois produits, mais d'un seul, qu'il appelle iPhone.",
+   "media": {
+    "photo": "old mobile phones collection",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/19037726/pexels-photo-19037726.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Leo Arslan"
+    }
+   }
+  },
+  {
+   "texte": "À l'époque, les téléphones avaient des touches, des petits écrans, et on ne se doutait pas qu'un stylet allait disparaître.",
+   "media": {
+    "photo": "person typing phone",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/40382716/pexels-photo-40382716.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — chidera faustina okeke"
+    }
+   }
+  },
+  {
+   "texte": "Le premier modèle sortira en juin, à quatre cent quatre-vingt-dix-neuf dollars, et l'argent d'Apple va changer d'échelle.",
+   "media": {
+    "wiki": "Apple Inc.",
+    "repli": "apple store crowd",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34381274/14565202_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Ronie Aristosa"
+    }
+   },
+   "gros": "499 $"
+  },
+  {
+   "texte": "Quelques années plus tard, l'entreprise valait plus que tout, et Jobs y était pour beaucoup, même si le plus dur restait derrière lui.",
+   "media": {
+    "photo": "people using smartphone city street",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/5488146/pexels-photo-5488146.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Vlad Fonsark"
+    }
+   }
+  },
+  {
+   "texte": "Pour lui, c'était sans doute le plus beau jour de sa carrière. C'était son dernier jour d'avant, et le plus beau de sa vie. Dis-moi en commentaire ton premier téléphone !",
+   "media": {
+    "wiki": "Steve Jobs",
+    "repli": "old computer apple",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/5082593/5082593-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 27,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  }
+ ]
+}

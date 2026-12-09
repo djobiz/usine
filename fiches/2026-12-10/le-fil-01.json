@@ -1,0 +1,85 @@
+{
+ "id": "2026-12-10-le-fil-01",
+ "compte": "le-fil",
+ "titre": "Three things the Fed's rate hike means for your wallet",
+ "mode": "libre",
+ "medias": "mêlé",
+ "format": "three things in a minute",
+ "angle": "the bonhomme jouet counts down three effects of a higher interest rate: cards, savings, loans",
+ "mise": "jouet",
+ "voix": "andrew",
+ "levier": "countdown 3 things",
+ "appel": "aucun",
+ "etiquette": "The Brief",
+ "legende": "The Fed raised rates to cool inflation: here are three things it can mean for your cards, savings and loans. #fed #money #interestrates #thebrief",
+ "sources": [
+  "https://www.federalreserve.gov/"
+ ],
+ "marque": "The Brief",
+ "slogan": "Today's story in 45 seconds, and what it means for your wallet.",
+ "scenes": [
+  {
+   "texte": "Four point two five percent: that is the new Fed rate, reportedly raised to cool inflation, and here are three things it means for you.",
+   "media": {
+    "video": "federal reserve building washington",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/16378750/16378750-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Milan Vaghasia"
+    }
+   },
+   "plan": "ecran",
+   "gros": "4.25%",
+   "etiquette": "The Fed"
+  },
+  {
+   "texte": "Number three: credit cards. Most card rates move with the Fed, so any balance you carry gets a little more expensive.",
+   "media": {
+    "video": "credit card payment close",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/4872944/4872944-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   },
+   "plan": "ecran",
+   "gros": "3",
+   "etiquette": "Cards"
+  },
+  {
+   "texte": "Number two: savings accounts. Banks usually pay a bit more on your savings when rates go up, but only if you ask.",
+   "media": {
+    "video": "person saving money piggy bank",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8369976/8369976-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   },
+   "plan": "ecran",
+   "gros": "2",
+   "etiquette": "Savings"
+  },
+  {
+   "texte": "Number one: loans. Car loans, home loans and variable rates all get pricier, so a small rate change can add up to real money.",
+   "media": {},
+   "plan": "bande",
+   "gros": "1",
+   "etiquette": "Loans"
+  },
+  {
+   "texte": "None of this is advice, just a quick way to see where the pressure lands when rates move.",
+   "media": {},
+   "plan": "bande"
+  },
+  {
+   "texte": "Three things, forty-five seconds, one rate that touches your whole month. That's the brief.",
+   "media": {},
+   "plan": "fin",
+   "sous": "Today's story, and your wallet"
+  }
+ ]
+}

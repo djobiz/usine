@@ -1,0 +1,111 @@
+{
+ "id": "2026-12-10-absurdistan-02",
+ "compte": "absurdistan",
+ "titre": "Il pleut des poissons, chaque année, au Honduras",
+ "mode": "exploite",
+ "medias": "archives",
+ "format": "actu météo",
+ "angle": "la pluie de poissons de Yoro : un phénomène que les habitants fêtent, et que les scientifiques expliquent avec prudence",
+ "mise": "plein",
+ "voix": "remy",
+ "levier": "actu proche-orient",
+ "appel": "abonne-toi",
+ "etiquette": "C'est vrai",
+ "legende": "Au Honduras, les habitants de Yoro disent qu'il pleut des poissons chaque année. Abonne-toi pour d'autres infos folles. #honduras #absurdistan #insolite",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Lluvia_de_peces"
+ ],
+ "scenes": [
+  {
+   "texte": "Bienvenue en Absurdistan, où, au Honduras, les habitants de la ville de Yoro disent que des poissons vivants tombent du ciel chaque année.",
+   "media": {
+    "wiki": "Yoro",
+    "repli": "honduras town rain storm",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/16526094/16526094-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — Niroz Shrestha"
+    }
+   }
+  },
+  {
+   "texte": "Ça s'appelle la lluvia de peces, la pluie de poissons : après une grosse tempête, on retrouve des centaines de poissons qui frétillent dans les rues.",
+   "media": {
+    "wiki": "Lluvia de peces",
+    "repli": "fish in street rain",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/26646044/11982148_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Fara Pardasi"
+    }
+   }
+  },
+  {
+   "texte": "Les habitants racontent que ça dure depuis plus d'un siècle, et la ville organise même un festival pour fêter ça.",
+   "media": {
+    "wiki": "Honduras",
+    "repli": "honduras festival crowd",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/35224732/14923517_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 21,
+     "credit": "Pexels — Ar Nadurata"
+    }
+   }
+  },
+  {
+   "texte": "Les scientifiques évoquent surtout des trombes d'eau, ces tornades qui aspirent des poissons dans un lac avant de les relâcher plus loin.",
+   "media": {
+    "wiki": "Trombe marine",
+    "repli": "waterspout sea storm",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/32719391/13948464_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Buket Ülkü"
+    }
+   }
+  },
+  {
+   "texte": "Le plus étrange, c'est que les poissons retrouvés seraient des espèces qu'on ne voit pas dans les rivières du coin.",
+   "media": {
+    "wiki": "Poisson",
+    "repli": "fish water close",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/28556377/12420185_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 59,
+     "credit": "Pexels — Engin Akyurt"
+    }
+   }
+  },
+  {
+   "texte": "Une pluie de poissons, c'est une météo qu'on ne trouve dans aucun bulletin. En Absurdistan, tout est vrai.",
+   "media": {
+    "wiki": "Orage",
+    "repli": "storm lightning sky",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/31983370/13629036_1080_1920_59fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Aryan"
+    }
+   }
+  },
+  {
+   "texte": "Dis-moi : si ça t'arrivait demain devant chez toi, tu en ferais quoi ? Abonne-toi pour d'autres infos folles !",
+   "media": {
+    "wiki": "Poisson",
+    "repli": "fish market",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/19721568/19721568-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Manoo Media"
+    }
+   }
+  }
+ ]
+}

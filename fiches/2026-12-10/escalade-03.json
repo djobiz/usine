@@ -1,0 +1,111 @@
+{
+ "id": "2026-12-10-escalade-03",
+ "compte": "escalade",
+ "titre": "Devine le prix : un château pour 35 dans l'Hérault",
+ "mode": "libre",
+ "medias": "photos",
+ "format": "le château à deviner",
+ "angle": "le château à deviner : on donne les couchages, les photos, et le prix par personne se devine en commentaire",
+ "mise": "journal",
+ "voix": "remy",
+ "levier": "prix choc château 57 couchages",
+ "appel": "commente ton chiffre",
+ "etiquette": "Casa Giga",
+ "legende": "Un château de 35 couchages dans l'Hérault : tu dirais combien par personne et par nuit ? Ton chiffre en commentaire. #casagiga #chateau #devineleprix #maisonagroupe",
+ "sources": [
+  "https://casagiga.com/fr/casagiga-104"
+ ],
+ "pause": 0.05,
+ "scenes": [
+  {
+   "texte": "[excited] Un vrai château dans l'Hérault, trente-cinq couchages, rien que pour ta bande : à ton avis, ça coûte combien par personne ?",
+   "media": {
+    "casagiga": 104,
+    "i": 0,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p104_68f713cc31513ceb.jpg",
+     "type": "image",
+     "credit": "CasaGiga 104"
+    }
+   },
+   "gros": "35",
+   "sous": "couchages"
+  },
+  {
+   "texte": "Une CasaGiga, c'est une grande maison qu'on loue en entier, à plusieurs, et celle-là est un château, avec ses grandes pièces et ses pierres anciennes !",
+   "media": {
+    "casagiga": 104,
+    "i": 2,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p104_728e2ef6b289cf1c.jpg",
+     "type": "image",
+     "credit": "CasaGiga 104"
+    }
+   }
+  },
+  {
+   "texte": "Regarde bien les photos : de quoi loger toute une famille, tous les cousins, ou une bande d'amis qui veut faire la fête !",
+   "media": {
+    "casagiga": 104,
+    "i": 5,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p104_3a4a94ef698d3f4e.jpg",
+     "type": "image",
+     "credit": "CasaGiga 104"
+    }
+   }
+  },
+  {
+   "texte": "Pense à l'hôtel : pour trente-cinq, il te faudrait quinze chambres, et jamais une grande salle où se retrouver !",
+   "media": {
+    "casagiga": 104,
+    "i": 8,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p104_be14e8254b2e10f8.jpg",
+     "type": "image",
+     "credit": "CasaGiga 104"
+    }
+   }
+  },
+  {
+   "texte": "Alors écris ton chiffre en commentaire : combien par personne et par nuit pour un château entier ?",
+   "media": {
+    "casagiga": 104,
+    "i": 10,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p104_f9167b4f6eca1f9d.jpg",
+     "type": "image",
+     "credit": "CasaGiga 104"
+    }
+   },
+   "gros": "? €",
+   "sous": "par personne / nuit"
+  },
+  {
+   "texte": "La réponse : dès cinquante-huit euros par personne et par nuit, pour tout le château !",
+   "media": {
+    "casagiga": 104,
+    "i": 12,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p104_33b2e92510c2b445.jpg",
+     "type": "image",
+     "credit": "CasaGiga 104"
+    }
+   },
+   "gros": "58 €",
+   "sous": "par personne / nuit"
+  },
+  {
+   "texte": "Toute la maison, pour toute la bande. Dis-moi ton chiffre en commentaire, je regarde qui s'est le plus approché !",
+   "media": {
+    "casagiga": 104,
+    "i": 1,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p104_39c223622df7f372.jpg",
+     "type": "image",
+     "credit": "CasaGiga 104"
+    }
+   }
+  }
+ ]
+}

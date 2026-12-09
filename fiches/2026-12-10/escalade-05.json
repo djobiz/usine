@@ -1,0 +1,121 @@
+{
+ "id": "2026-12-10-escalade-05",
+ "compte": "escalade",
+ "titre": "Un gîte à Séville pour 9 : 38 € chacun",
+ "mode": "exploite",
+ "medias": "mêlé",
+ "format": "annonce CasaGiga",
+ "angle": "annonce CasaGiga : le gîte de Séville, le prix choc par personne, les vraies photos",
+ "mise": "plein",
+ "voix": "remy",
+ "levier": "prix choc",
+ "appel": "abonne-toi",
+ "etiquette": "Casa Giga",
+ "legende": "Un gîte à Séville pour 9 amis, dès 38 € par personne et par nuit sur CasaGiga. Abonne-toi pour la prochaine ! #casagiga #seville #weekendentrepotes #maisonagroupe",
+ "sources": [
+  "https://casagiga.com/fr/casagiga-81"
+ ],
+ "pause": 0.05,
+ "scenes": [
+  {
+   "texte": "[excited] Séville, neuf potes, un gîte rien que pour vous, et trente-huit euros par personne et par nuit : c'est vraiment possible !",
+   "media": {
+    "casagiga": 81,
+    "i": 0,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p81_52d4853f804824f1.jpg",
+     "type": "image",
+     "credit": "CasaGiga 81"
+    }
+   },
+   "gros": "38 €",
+   "sous": "par personne / nuit",
+   "puis": [
+    {
+     "video": "seville spain street",
+     "repli": "street",
+     "resolu": {
+      "url": "https://videos.pexels.com/video-files/35243940/14930688_1080_1920_30fps.mp4",
+      "type": "video",
+      "vdur": 9,
+      "credit": "Pexels — Muhammed Baltakıran"
+     }
+    }
+   ]
+  },
+  {
+   "texte": "Une CasaGiga, c'est une grande maison qu'on loue en entier, à plusieurs, et la note est partagée entre tous.",
+   "media": {
+    "video": "friends laughing together home",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/9187875/9187875-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Darina Belonogova"
+    }
+   }
+  },
+  {
+   "texte": "Neuf couchages, donc pas besoin de se serrer : chacun a sa place, et le salon reste pour la bande !",
+   "media": {
+    "casagiga": 81,
+    "i": 5,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p81_5d55e126a3539aa8.jpg",
+     "type": "image",
+     "credit": "CasaGiga 81"
+    }
+   },
+   "gros": "9",
+   "sous": "couchages"
+  },
+  {
+   "texte": "Le matin, on boit le café ensemble, puis on part visiter la ville à pied, avec le soleil andalou sur la tête !",
+   "media": {
+    "video": "friends walking old town spain",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/38087167/16170756_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — K"
+    }
+   }
+  },
+  {
+   "texte": "Le soir, on rentre tous au gîte, on cuisine ensemble, et on rit jusque tard, comme une vraie famille !",
+   "media": {
+    "video": "friends cooking together kitchen",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5146949/5146949-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 33,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "À l'hôtel, neuf personnes, ça fait quatre ou cinq chambres, des petits-déjeuners payants, et personne pour partager la soirée !",
+   "media": {
+    "casagiga": 81,
+    "i": 14,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p81_5329ad3a55f5303f.jpg",
+     "type": "image",
+     "credit": "CasaGiga 81"
+    }
+   }
+  },
+  {
+   "texte": "Toute la maison, pour toute la bande. Abonne-toi pour découvrir une nouvelle maison folle chaque jour !",
+   "media": {
+    "casagiga": 81,
+    "i": 17,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p81_f42875d0716f9409.jpg",
+     "type": "image",
+     "credit": "CasaGiga 81"
+    }
+   }
+  }
+ ]
+}

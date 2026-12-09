@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-10-le-fil-04",
+ "compte": "le-fil",
+ "titre": "The number 72, and how fast your money doubles",
+ "mode": "explore",
+ "medias": "vidéos",
+ "format": "the number of the day",
+ "angle": "the number of the day: the rule of 72, divide 72 by the rate to see the years to double",
+ "mise": "cadre",
+ "voix": "ava",
+ "levier": "explainer economy",
+ "appel": "tague un ami",
+ "etiquette": "The Brief",
+ "legende": "The rule of 72: divide 72 by the rate to see how many years your money needs to double. Tag a friend who needs this. #money #compoundinterest #rulof72 #thebrief",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Rule_of_72"
+ ],
+ "scenes": [
+  {
+   "texte": "The number of the day is seventy-two, and it tells you how long your money takes to double.",
+   "media": {
+    "video": "coins stack growing money",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/3943961/3943961-hd_720_1366_50fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Here is the trick: divide seventy-two by the interest rate, and you get the number of years it needs to double.",
+   "media": {
+    "video": "calculator hands desk",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6781912/6781912-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Artem Podrez"
+    }
+   }
+  },
+  {
+   "texte": "At six percent, your money doubles in about twelve years, and at nine percent, in only eight.",
+   "media": {
+    "video": "savings account piggy bank",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8369957/8369957-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  },
+  {
+   "texte": "It works the other way too: at three percent inflation, prices double in about twenty-four years.",
+   "media": {
+    "video": "grocery prices tag supermarket",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/29369224/12652933_1080_1918_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — frank minjarez"
+    }
+   }
+  },
+  {
+   "texte": "That is why waiting costs so much more than most people think, even at a rate that looks small.",
+   "media": {
+    "video": "time lapse clock city",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/11267667/11267667-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 4,
+     "credit": "Pexels — Anton Kudryashov"
+    }
+   }
+  },
+  {
+   "texte": "One number, one division, and you can check any offer in your head. That's the brief. Tag a friend who needs to see this!",
+   "media": {
+    "video": "friends talking coffee phone",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6930960/6930960-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Mikhail Nilov"
+    }
+   }
+  }
+ ]
+}

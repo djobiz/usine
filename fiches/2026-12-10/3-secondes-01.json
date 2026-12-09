@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-10-3-secondes-01",
+ "compte": "3-secondes",
+ "titre": "Quel pays a le plus de lacs ?",
+ "mode": "exploite",
+ "medias": "mêlé",
+ "format": "quiz",
+ "angle": "quiz : Canada, Russie ou Finlande, le pays des mille lacs n'est pas celui qu'on croit",
+ "mise": "cadre",
+ "voix": "vivienne",
+ "levier": "record contre-intuitif",
+ "appel": "commente ton chiffre",
+ "etiquette": "3 secondes",
+ "legende": "Canada, Russie ou Finlande : quel pays a le plus de lacs ? Ton chiffre en commentaire. #quiz #lacs #canada #culturegenerale",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Liste_de_lacs_du_Canada"
+ ],
+ "quiz": {
+  "question": "Quel pays a le plus de lacs ?",
+  "choix": [
+   "Le Canada",
+   "La Russie",
+   "La Finlande"
+  ],
+  "bonne": 0,
+  "chrono": 5,
+  "chrono_apres": 0
+ },
+ "scenes": [
+  {
+   "texte": "Quel pays possède le plus de lacs : le Canada, la Russie ou la Finlande ? Tu as trois secondes pour répondre.",
+   "media": {
+    "video": "lake aerial forest canada",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/10357499/10357499-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — Dmitry Marchenkov"
+    }
+   }
+  },
+  {
+   "texte": "C'est le Canada, qui compte plus de deux millions de lacs, soit à peu près la moitié de tous les lacs de la planète.",
+   "media": {
+    "video": "canada lake mountains",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/10053405/10053405-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Shan Ali"
+    }
+   },
+   "gros": "2 millions"
+  },
+  {
+   "texte": "La Finlande est surnommée le pays des mille lacs, mais elle en compte environ cent quatre-vingt-huit mille, donc dix fois moins.",
+   "media": {
+    "photo": "finland lake forest",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/6420088/pexels-photo-6420088.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Eva Bronzini"
+    }
+   }
+  },
+  {
+   "texte": "Le Canada a aussi des lacs géants, comme le Grand lac de l'Ours, dont la surface rivalise avec un petit pays.",
+   "media": {
+    "photo": "great bear lake canada",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/34788590/pexels-photo-34788590.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Yogen Paudel"
+    }
+   }
+  },
+  {
+   "texte": "Tu avais pensé à la Finlande à cause de son surnom ? Beaucoup de gens font cette erreur. T'avais trouvé en 3 secondes ? Écris ton chiffre en commentaire !",
+   "media": {
+    "wiki": "Canada",
+    "repli": "canada lake sunset",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/28701499/12456438_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 22,
+     "credit": "Pexels — Артур Баженов"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "id": "2026-12-10-tazilo-04",
+ "compte": "tazilo",
+ "titre": "The Tay Bridge disaster, December 28, 1879",
+ "mode": "exploite",
+ "medias": "archives",
+ "format": "disaster story",
+ "angle": "disaster story: a train, a storm, and a bridge that fell into the Firth of Tay",
+ "mise": "cadre",
+ "voix": "ava",
+ "levier": "cold open archive photo",
+ "appel": "abonne-toi",
+ "etiquette": "Lost History",
+ "legende": "December 28, 1879: a train, a storm, and a bridge that fell. Follow for more stories from the archives. #taybridge #history #disaster",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Tay_Bridge_disaster"
+ ],
+ "scenes": [
+  {
+   "texte": "On the night of December 28, 1879, a storm hit Scotland, and a train full of passengers vanished off a bridge into the Firth of Tay.",
+   "media": {
+    "wiki": "Pont de la Tay",
+    "repli": "tay bridge old photo scotland",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/41244886/17671311_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — HÜSEYİN AVCI"
+    }
+   }
+  },
+  {
+   "texte": "The Tay Bridge was almost two miles long, the longest bridge in the world, and Queen Victoria herself had crossed it six months earlier.",
+   "media": {
+    "wiki": "Pont de la Tay",
+    "repli": "tay bridge dundee old",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/28923509/12518171_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 26,
+     "credit": "Pexels — Duy Nguyen"
+    }
+   }
+  },
+  {
+   "texte": "The train left Edinburgh with about seventy-five people on board, then crossed the bridge at around seven fifteen in the evening, in howling wind.",
+   "media": {
+    "wiki": "Pont de la Tay",
+    "repli": "old steam train 1879",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/35873067/15213798_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Monojit Dutta"
+    }
+   }
+  },
+  {
+   "texte": "Watchers on the shore saw sparks, then darkness, and then the bridge's central section, with the train, was simply gone.",
+   "media": {
+    "photo": "stormy sea night waves",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/27593123/pexels-photo-27593123.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — ABDELLAH  ZIKI"
+    }
+   }
+  },
+  {
+   "texte": "Nobody survived, and the inquiry later blamed the design and poor construction, which hadn't allowed for strong winds.",
+   "media": {
+    "wiki": "Thomas Bouch",
+    "repli": "victorian engineer portrait",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/32381343/13812108_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — TBD Tuyên"
+    }
+   }
+  },
+  {
+   "texte": "A new bridge was built beside the old stumps, which are still visible today. History is stranger than fiction.",
+   "media": {
+    "wiki": "Pont de la Tay",
+    "repli": "tay bridge today sunset",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39686973/16921735_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 29,
+     "credit": "Pexels — Hanna M"
+    }
+   }
+  },
+  {
+   "texte": "Follow for another story from the archives!",
+   "media": {
+    "photo": "old bridge scotland river",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/34429696/pexels-photo-34429696.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Angelo Capitanio"
+    }
+   }
+  }
+ ]
+}

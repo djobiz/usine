@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-10-3-secondes-05",
+ "compte": "3-secondes",
+ "titre": "Combien de langues parle-t-on dans le monde ?",
+ "mode": "explore",
+ "medias": "vidéos",
+ "format": "devine le chiffre",
+ "angle": "devine le chiffre : environ 7 000 langues, et presque la moitié en danger",
+ "mise": "cadre",
+ "voix": "vivienne",
+ "levier": "compte à rebours",
+ "appel": "aucun",
+ "etiquette": "3 secondes",
+ "legende": "Combien de langues parle-t-on dans le monde ? Tu as 3 secondes pour répondre. #quiz #langues #culturegenerale #3secondes",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Langue"
+ ],
+ "quiz": {
+  "question": "Combien de langues parle-t-on dans le monde ?",
+  "choix": [
+   "700",
+   "7 000",
+   "70 000"
+  ],
+  "bonne": 1,
+  "chrono": 5,
+  "chrono_apres": 0
+ },
+ "scenes": [
+  {
+   "texte": "Combien de langues différentes parle-t-on dans le monde : sept cents, sept mille ou soixante-dix mille ? Tu as trois secondes !",
+   "media": {
+    "video": "world people talking diverse",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8551018/8551018-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Liliana Drew"
+    }
+   }
+  },
+  {
+   "texte": "C'est environ sept mille, un chiffre qui étonne beaucoup de gens, qui pensent qu'il y en a quelques centaines.",
+   "media": {
+    "video": "crowd people faces smiling",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/30059428/12893314_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 28,
+     "credit": "Pexels — Musa Ajit"
+    }
+   },
+   "gros": "7 000"
+  },
+  {
+   "texte": "Plus de la moitié des gens parle l'une des vingt langues les plus répandues, comme le mandarin, l'espagnol ou l'anglais.",
+   "media": {
+    "video": "market people talking",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5708104/5708104-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Sam Lion"
+    }
+   }
+  },
+  {
+   "texte": "À l'autre bout, certaines langues n'ont plus que quelques locuteurs, et près de la moitié des langues sont menacées.",
+   "media": {
+    "video": "elderly woman talking village",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7712342/7712342-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  },
+  {
+   "texte": "Une langue disparaît environ toutes les deux semaines, et avec elle, une façon unique de voir le monde. T'avais trouvé en 3 secondes ?",
+   "media": {
+    "video": "old books library",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/11384843/11384843-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Sahil Sharma"
+    }
+   }
+  }
+ ]
+}

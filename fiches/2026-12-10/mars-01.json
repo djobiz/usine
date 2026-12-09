@@ -1,0 +1,104 @@
+{
+ "id": "2026-12-10-mars-01",
+ "compte": "mars",
+ "titre": "Clark Rockefeller, le faux héritier",
+ "mode": "explore",
+ "medias": "vidéos",
+ "format": "l'arnaque du siècle",
+ "angle": "l'arnaque du siècle : Christian Gerhartsreiter, un Allemand qui se fait passer pour un Rockefeller pendant trente ans",
+ "mise": "cadre",
+ "voix": "remy",
+ "levier": "le détail",
+ "appel": "commente ton chiffre",
+ "etiquette": "Affaire vraie",
+ "legende": "Pendant 30 ans, il s'est fait passer pour un Rockefeller. Combien de mensonges pour tenir si longtemps ? Ton chiffre en commentaire. #arnaque #histoirevraie #rockefeller",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Christian_Gerhartsreiter"
+ ],
+ "scenes": [
+  {
+   "texte": "En 2008, à Boston, un homme arrêté après l'enlèvement de sa fille se présente depuis trente ans comme « Clark Rockefeller », et il n'a aucun lien avec la famille.",
+   "media": {
+    "video": "boston police car night",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/10476419/10476419-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Il s'appelle en réalité Christian Gerhartsreiter, né en Allemagne, arrivé aux États-Unis à dix-sept ans avec une valise et un grand sourire.",
+   "media": {
+    "video": "airport suitcase young man",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8044788/8044788-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Vlada Karpovich"
+    }
+   }
+  },
+  {
+   "texte": "Il s'invente des noms, un accent chic, des histoires de famille, et ses voisins, ses amis et même ses employeurs le croient sans rien vérifier.",
+   "media": {
+    "video": "man suit walking city street",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5632047/5632047-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Ono  Kosuki"
+    }
+   }
+  },
+  {
+   "texte": "En 1985, un couple de San Marino, en Californie, disparaît, et l'homme vit alors dans leur maison d'amis sous un faux nom.",
+   "media": {
+    "video": "california suburban house street",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35168164/14898446_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 44,
+     "credit": "Pexels — Logan Voss"
+    }
+   }
+  },
+  {
+   "texte": "Les restes de John Sohus seront retrouvés dans le jardin en 1994, et la police finira par relier l'affaire au faux Rockefeller.",
+   "media": {
+    "video": "police tape investigation",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/10476429/10476429-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Il sera condamné en 2013 pour le meurtre de John Sohus, et sa fausse identité s'effondre. Et ça, c'est une histoire vraie.",
+   "media": {
+    "video": "prison corridor bars",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/10475372/10475372-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Ron Lach"
+    }
+   }
+  },
+  {
+   "texte": "Combien de mensonges faut-il pour construire une vie entière ? Écris ton chiffre en commentaire !",
+   "media": {
+    "video": "mirror reflection man",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6278929/6278929-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — ShotPot"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-10-snack-05",
+ "compte": "snack",
+ "titre": "Kant : ce qui a un prix, et ce qui a une dignité",
+ "mode": "libre",
+ "medias": "vidéos",
+ "format": "le mot qui change tout",
+ "angle": "le mot qui change tout : la dignité, ce qui n'a pas de prix, expliqué avec un exemple du quotidien",
+ "mise": "plein",
+ "voix": "vivienne",
+ "levier": "idée choc",
+ "appel": "commente ton chiffre",
+ "etiquette": "Au menu",
+ "legende": "Kant : ce qui a un prix peut être remplacé, ce qui a une dignité ne le peut pas. Une idée en une bouchée. #kant #dignite #philosophie",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Dignit%C3%A9"
+ ],
+ "scenes": [
+  {
+   "texte": "Aujourd'hui au menu : Kant et une idée choc : tout a un prix, sauf ce qui a une dignité.",
+   "media": {
+    "video": "price tags shop shelves",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36024524/15277043_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Airam Dato-on"
+    }
+   }
+  },
+  {
+   "texte": "Pour lui, une chose qui a un prix, un téléphone, une voiture, peut toujours être remplacée par une autre qui vaut autant.",
+   "media": {
+    "video": "smartphone store shelves",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6649434/6649434-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 30,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Mais une personne n'est pas remplaçable : tu ne peux pas échanger ta grand-mère contre deux inconnus qui valent autant.",
+   "media": {
+    "video": "grandmother granddaughter hug",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8309013/8309013-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 24,
+     "credit": "Pexels — Mikhail Nilov"
+    }
+   }
+  },
+  {
+   "texte": "C'est ce que Kant appelle la dignité : une valeur qui ne se mesure pas en argent, et que personne ne peut acheter.",
+   "media": {
+    "video": "old book philosophy pages",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36862846/15616757_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Canan İldeniz"
+    }
+   }
+  },
+  {
+   "texte": "Dans la vie de tous les jours, ça veut dire ne jamais traiter quelqu'un uniquement comme un moyen d'obtenir quelque chose.",
+   "media": {
+    "video": "team handshake office",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6931109/6931109-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Mikhail Nilov"
+    }
+   }
+  },
+  {
+   "texte": "La prochaine fois que tu hésites à utiliser quelqu'un, demande-toi s'il est pour toi un outil ou une personne. Bon appétit.",
+   "media": {
+    "video": "two people talking street",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7263309/7263309-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — MART  PRODUCTION"
+    }
+   }
+  }
+ ]
+}

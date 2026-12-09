@@ -1,0 +1,111 @@
+{
+ "id": "2026-12-10-mars-05",
+ "compte": "mars",
+ "titre": "Howard Hughes et le testament du désert",
+ "mode": "libre",
+ "medias": "archives",
+ "format": "le testament contesté",
+ "angle": "le testament contesté : une enveloppe retrouvée en 1976, un homme qui jure avoir aidé un clochard dans le désert",
+ "mise": "cadre",
+ "voix": "remy",
+ "levier": "question au public",
+ "appel": "tague un ami",
+ "etiquette": "Affaire vraie",
+ "legende": "Un testament de milliardaire retrouvé sur un bureau, un pompiste du Nevada : tu y crois ? Tague un ami pour en débattre. #howardhughes #mystere #histoirevraie",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Melvin_Dummar"
+ ],
+ "scenes": [
+  {
+   "texte": "En avril 1976, un employé de l'Église mormone de Salt Lake City découvre une enveloppe sur son bureau, avec un testament dedans.",
+   "media": {
+    "wiki": "Salt Lake City",
+    "repli": "salt lake city temple old",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/36087282/15304356_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Nicoló Monterotondo"
+    }
+   }
+  },
+  {
+   "texte": "Le document est signé Howard Hughes, le milliardaire mort quelques jours plus tôt, et il laisse un seizième de sa fortune à un inconnu.",
+   "media": {
+    "wiki": "Howard Hughes",
+    "repli": "howard hughes portrait vintage",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/20441126/20441126-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Israyosoy S."
+    }
+   }
+  },
+  {
+   "texte": "Cet inconnu s'appelle Melvin Dummar, il tient une station-service dans le Nevada, et il jure n'avoir jamais rencontré Hughes.",
+   "media": {
+    "wiki": "Nevada",
+    "repli": "nevada desert road",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/33836194/14359610_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Shafiq 🇺🇸"
+    }
+   }
+  },
+  {
+   "texte": "Puis il se souvient : en décembre 1967, il aurait pris un vieil homme blessé sur la route, et l'aurait déposé à Las Vegas.",
+   "media": {
+    "wiki": "Désert de Mojave",
+    "repli": "desert highway night",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/5614724/5614724-hd_720_1280_30fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Esmanur  Ekşi"
+    }
+   }
+  },
+  {
+   "texte": "Les juges examinent l'écriture, entendent des centaines de témoins, et en 1978, ils déclarent le testament faux.",
+   "media": {
+    "wiki": "Tribunal",
+    "repli": "old courtroom",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34536748/14633437_1080_1920_50fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — khezez  | خزاز"
+    }
+   }
+  },
+  {
+   "texte": "Pourtant Dummar n'a jamais changé de version, et il est mort en 2018 en jurant que son histoire était vraie. Et ça, c'est une histoire vraie.",
+   "media": {
+    "wiki": "Howard Hughes",
+    "repli": "old airplane aviator",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/33800545/14346448_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Giannis Brakopoulos"
+    }
+   }
+  },
+  {
+   "texte": "Et toi, tu y crois ou pas ? Tague un ami pour savoir ce qu'il en pense !",
+   "media": {
+    "wiki": "Las Vegas",
+    "repli": "las vegas vintage street",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/13784353/13784353-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Dimitri Baret"
+    }
+   }
+  }
+ ]
+}

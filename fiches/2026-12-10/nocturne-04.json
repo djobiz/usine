@@ -1,0 +1,104 @@
+{
+ "id": "2026-12-10-nocturne-04",
+ "compte": "nocturne",
+ "titre": "Non, la foudre frappe plusieurs fois au même endroit",
+ "mode": "exploite",
+ "medias": "vidéos",
+ "format": "fait étonnant",
+ "angle": "le mythe démonté : l'Empire State Building est touché plus de vingt fois par an",
+ "mise": "journal",
+ "voix": "remy",
+ "levier": "mythe démonté",
+ "appel": "partage",
+ "etiquette": "Je savais pas",
+ "legende": "La foudre ne frappe jamais deux fois au même endroit ? L'Empire State Building est touché plus de 20 fois par an. Partage ! #foudre #mythe #jesavaispas",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Foudre"
+ ],
+ "scenes": [
+  {
+   "texte": "On dit que la foudre ne frappe jamais deux fois au même endroit, mais l'Empire State Building est touché plus de vingt fois par an.",
+   "media": {
+    "video": "lightning storm city skyline",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/32410763/13825149_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 37,
+     "credit": "Pexels — joshua sanchez"
+    }
+   }
+  },
+  {
+   "texte": "Au sommet de ce gratte-ciel de New York, il y a un paratonnerre qui attire l'éclair, et pendant un orage, il peut en recevoir plusieurs en quelques minutes.",
+   "media": {
+    "video": "lightning strike tower night",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/4412494/4412494-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Anish  Ps"
+    }
+   }
+  },
+  {
+   "texte": "L'éclair ne choisit pas un endroit au hasard : il cherche le chemin le plus facile entre le nuage et le sol, donc souvent le plus haut.",
+   "media": {
+    "video": "thunderstorm clouds timelapse",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/33638648/14295170_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Larkkid Dung"
+    }
+   }
+  },
+  {
+   "texte": "Un même arbre isolé, un même clocher, une même antenne, peuvent donc recevoir la foudre des années de suite.",
+   "media": {
+    "video": "lightning tree field",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39130215/16651653_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Martin Alargent"
+    }
+   }
+  },
+  {
+   "texte": "Un gardien de parc américain, Roy Sullivan, a même été frappé sept fois dans sa vie, et il a survécu à chacune.",
+   "media": {
+    "video": "forest ranger park trail",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/25905594/11918773_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Bogdan Krupin"
+    }
+   }
+  },
+  {
+   "texte": "Le proverbe est joli, mais la météo ne le lit pas. Maintenant, tu sais.",
+   "media": {
+    "video": "lightning sky night",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/37398776/15839361_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Earth Photart"
+    }
+   }
+  },
+  {
+   "texte": "Envoie cette vidéo à celui qui l'a déjà répété avec assurance, et dis-lui de vérifier avant de parler !",
+   "media": {
+    "video": "lightning clouds dark",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/11889623/11889623-hd_720_1280_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Justin  James"
+    }
+   }
+  }
+ ]
+}

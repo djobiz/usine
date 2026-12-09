@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-10-le-fil-03",
+ "compte": "le-fil",
+ "titre": "SNAP cuts explained in 45 seconds",
+ "mode": "exploite",
+ "medias": "vidéos",
+ "format": "US news explained",
+ "angle": "SNAP, the food aid for about forty million Americans: what the proposed cuts and the state costs mean",
+ "mise": "plein",
+ "voix": "andrew",
+ "levier": "countdown 3 things",
+ "appel": "commente ton chiffre",
+ "etiquette": "The Brief",
+ "legende": "About 40 million Americans use SNAP, and the debate over cuts is heating up. What's your number? Write it in the comments. #snap #foodaid #money #thebrief",
+ "sources": [
+  "https://www.fns.usda.gov/snap/supplemental-nutrition-assistance-program"
+ ],
+ "scenes": [
+  {
+   "texte": "About forty million Americans use SNAP, the food aid program, and now states are bracing for billions of dollars in new costs.",
+   "media": {
+    "video": "grocery store shopping cart",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/4398957/4398957-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 31,
+     "credit": "Pexels — Peggy Anke"
+    }
+   }
+  },
+  {
+   "texte": "Number one: SNAP works like a debit card that can only buy groceries, and it helps families, seniors and people with low pay.",
+   "media": {
+    "video": "cashier grocery checkout card",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6540258/6540258-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 24,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   }
+  },
+  {
+   "texte": "Number two: the federal government pays for the benefits themselves, but states pay part of the cost of running the program.",
+   "media": {
+    "video": "state capitol building office",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35288165/14950008_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 26,
+     "credit": "Pexels — Stephen Leonardi"
+    }
+   }
+  },
+  {
+   "texte": "Number three: if costs shift to the states, some of them may tighten rules, shrink benefits, or ask Congress for more time.",
+   "media": {
+    "video": "calendar deadline paper desk",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6929597/6929597-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Leeloo The First"
+    }
+   }
+  },
+  {
+   "texte": "Advocates are pushing to delay the cuts, while others say the program needs tighter limits, so the debate is far from over.",
+   "media": {
+    "video": "people debating meeting room",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/40525531/17316949_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Max Medyk"
+    }
+   }
+  },
+  {
+   "texte": "Whichever side you are on, the details will decide who feels it first. That's the brief. What's your number? Tell us how many people you think rely on it.",
+   "media": {
+    "video": "supermarket shelves food",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/30703758/13137188_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — TBD Tuyên"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "id": "2026-12-10-heritier-02",
+ "compte": "heritier",
+ "titre": "Jackie Robinson, le jour où il entre sur le terrain",
+ "mode": "libre",
+ "medias": "mêlé",
+ "format": "le jour qui ouvre la porte",
+ "angle": "le bonhomme jouet raconte le premier match de Jackie Robinson, le 15 avril 1947, devant les vraies photos d'archives",
+ "mise": "jouet",
+ "voix": "remy",
+ "levier": "cold open travail nocturne",
+ "appel": "abonne-toi",
+ "etiquette": "Le dernier jour",
+ "legende": "15 avril 1947 : Jackie Robinson entre sur le terrain, et l'histoire du sport change. Abonne-toi pour le jour d'après. #jackierobinson #histoire #baseball #premierjour",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Jackie_Robinson"
+ ],
+ "marque": "Le Dernier Jour",
+ "slogan": "Le dernier, le premier ou le plus beau jour d'un destin célèbre, heure par heure.",
+ "scenes": [
+  {
+   "texte": "Le 15 avril 1947, à Brooklyn, un joueur de vingt-huit ans entre sur le terrain, et le baseball américain ne sera plus jamais pareil.",
+   "media": {
+    "wiki": "Jackie Robinson",
+    "repli": "baseball stadium vintage",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/33677081/14306634_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — Parker Filme"
+    }
+   },
+   "plan": "ecran",
+   "gros": "1947",
+   "etiquette": "Le premier jour"
+  },
+  {
+   "texte": "Il s'appelle Jackie Robinson, il porte le numéro 42, et il est le premier joueur noir de la ligue majeure depuis plus de soixante ans.",
+   "media": {
+    "wiki": "Jackie Robinson",
+    "repli": "baseball player vintage photo",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/5182918/5182918-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   },
+   "plan": "photo"
+  },
+  {
+   "texte": "Dans les tribunes, plus de vingt-six mille personnes sont venues, dont plus de la moitié sont noires, et on entend des cris dans les deux sens.",
+   "media": {},
+   "plan": "bande"
+  },
+  {
+   "texte": "Il ne marque aucun point sur ses trois premiers tours de batte, mais il court, il pousse l'équipe, et il finit par marquer lui-même un point.",
+   "media": {
+    "wiki": "Ebbets Field",
+    "repli": "old baseball stadium",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/33677080/14306633_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Parker Filme"
+    }
+   },
+   "plan": "ecran",
+   "etiquette": "Ebbets Field"
+  },
+  {
+   "texte": "Pour tenir, on lui a demandé une seule chose : ne jamais répondre aux insultes, pendant au moins une saison entière.",
+   "media": {},
+   "plan": "bande"
+  },
+  {
+   "texte": "Aujourd'hui, le numéro 42 est retiré dans toutes les équipes de la ligue, et on le célèbre chaque année le 15 avril. C'était son dernier jour dans l'ombre, et son premier dans l'histoire. Abonne-toi pour d'autres destins comme celui-là !",
+   "media": {},
+   "plan": "fin",
+   "sous": "Le premier jour d'un destin"
+  }
+ ]
+}

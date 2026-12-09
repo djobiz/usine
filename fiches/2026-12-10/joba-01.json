@@ -1,0 +1,84 @@
+{
+ "id": "2026-12-10-joba-01",
+ "compte": "joba",
+ "titre": "Coca-Cola, vendu pour 2 300 dollars",
+ "mode": "libre",
+ "medias": "mêlé",
+ "format": "le rachat du siècle",
+ "angle": "le rachat du siècle : le pharmacien d'Atlanta qui a racheté la formule pour une somme dérisoire, en jouet",
+ "mise": "jouet",
+ "voix": "remy",
+ "levier": "cold open histoire cachée",
+ "appel": "tague un ami",
+ "etiquette": "L'argent",
+ "legende": "Coca-Cola, racheté pour environ 2 300 dollars, vaut aujourd'hui plus de 200 milliards. Tague un ami qui rate les bonnes affaires. #cocacola #argent #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Coca-Cola"
+ ],
+ "marque": "Djoba",
+ "slogan": "Comment les riches ont fait, ou tout perdu, en une minute.",
+ "scenes": [
+  {
+   "texte": "Deux mille trois cents dollars : c'est environ ce qu'Asa Candler a payé, à la fin du dix-neuvième siècle, pour racheter la formule de Coca-Cola.",
+   "media": {
+    "wiki": "Asa Griggs Candler",
+    "repli": "old atlanta pharmacy",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8666764/8666764-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — cottonbro studio"
+    }
+   },
+   "plan": "ecran",
+   "gros": "2 300 $",
+   "etiquette": "Le prix de départ"
+  },
+  {
+   "texte": "À l'origine, la boisson avait été inventée à Atlanta en 1886 par John Pemberton, un pharmacien qui vendait un sirop au verre dans sa boutique.",
+   "media": {
+    "wiki": "John Pemberton",
+    "repli": "old pharmacy bottle",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8657330/8657330-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — cottonbro studio"
+    }
+   },
+   "plan": "photo"
+  },
+  {
+   "texte": "Pemberton est malade, il n'a plus d'argent, et il cède ses parts petit à petit, sans voir que la recette vaut bien plus que son sirop.",
+   "media": {},
+   "plan": "bande"
+  },
+  {
+   "texte": "Candler rachète les droits, s'occupe de la marque, et lance les coupons gratuits pour que le public goûte avant d'acheter.",
+   "media": {
+    "wiki": "Coca-Cola",
+    "repli": "old coca cola ad",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/7329844/7329844-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 27,
+     "credit": "Pexels — MART  PRODUCTION"
+    }
+   },
+   "plan": "ecran",
+   "etiquette": "La marque"
+  },
+  {
+   "texte": "Aujourd'hui, la société vaut plus de deux cents milliards de dollars, et elle vend sa boisson presque partout sur la planète.",
+   "media": {},
+   "plan": "bande",
+   "gros": "200 milliards $"
+  },
+  {
+   "texte": "Un prix dérisoire pour un empire : l'argent, ça se raconte. Tague un ami qui rate toujours les bonnes affaires !",
+   "media": {},
+   "plan": "fin",
+   "sous": "Comment les riches ont fait"
+  }
+ ]
+}

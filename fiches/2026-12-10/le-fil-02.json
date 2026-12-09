@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-10-le-fil-02",
+ "compte": "le-fil",
+ "titre": "What a government shutdown actually stops, and what keeps going",
+ "mode": "exploite",
+ "medias": "vidéos",
+ "format": "US news explained",
+ "angle": "the House passed a short-term bill to avoid a shutdown: three things that change if the money runs out",
+ "mise": "journal",
+ "voix": "ava",
+ "levier": "countdown 3 things",
+ "appel": "aucun",
+ "etiquette": "The Brief",
+ "legende": "A shutdown is not the end of everything: here are three things that stop and three that keep going. #shutdown #congress #politics101 #thebrief",
+ "sources": [
+  "https://www.usa.gov/"
+ ],
+ "scenes": [
+  {
+   "texte": "A short-term funding bill just passed the House to avoid a government shutdown, and here are three things that happen if the money runs out.",
+   "media": {
+    "video": "capitol building washington dc",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/29549360/12719952_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Nika Navi"
+    }
+   }
+  },
+  {
+   "texte": "Number one: many federal workers are sent home without pay, while others, like air traffic controllers, work with their paychecks delayed.",
+   "media": {
+    "video": "airport air traffic tower",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34435054/14590405_1080_1920_29fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — Şeyhmus Kino"
+    }
+   }
+  },
+  {
+   "texte": "Number two: national parks, museums and some services close or slow down, and passport and permit offices can fall behind.",
+   "media": {
+    "video": "national park entrance sign",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8552235/8552235-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  },
+  {
+   "texte": "Number three: the things that keep going include Social Security checks, the mail, and the military, which are funded another way.",
+   "media": {
+    "video": "mail carrier delivering letters",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6868891/6868891-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Kindel Media"
+    }
+   }
+  },
+  {
+   "texte": "Past shutdowns have lasted days and sometimes more than a month, so it matters whether Congress finds a deal on time.",
+   "media": {
+    "video": "calendar pages flipping",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35332817/14970411_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Cis14_04 09"
+    }
+   }
+  },
+  {
+   "texte": "So you now know what a shutdown stops, and what it doesn't. That's the brief.",
+   "media": {
+    "video": "capitol dome sunset",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35175552/14902156_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Teju"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,98 @@
+{
+ "id": "2026-12-10-snack-03",
+ "compte": "snack",
+ "titre": "Térence : rien de ce qui est humain ne m'est étranger",
+ "mode": "exploite",
+ "medias": "archives",
+ "format": "citation expliquée",
+ "angle": "citation expliquée : le vers d'une pièce de théâtre latine, écrit vers 163 avant notre ère",
+ "mise": "cadre",
+ "voix": "vivienne",
+ "levier": "exemple du quotidien",
+ "appel": "aucun",
+ "etiquette": "Au menu",
+ "legende": "« Rien de ce qui est humain ne m'est étranger » : la phrase de Térence expliquée en une minute. #terence #citation #philosophie",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/T%C3%A9rence"
+ ],
+ "scenes": [
+  {
+   "texte": "Aujourd'hui au menu : « Je suis homme, et rien de ce qui est humain ne m'est étranger », une phrase vieille de plus de deux mille ans.",
+   "media": {
+    "wiki": "Térence",
+    "repli": "terence ancient roman",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39310478/16726912_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Mahmut Yılmaz"
+    }
+   }
+  },
+  {
+   "texte": "Elle est de Térence, un auteur de théâtre romain, né en Afrique du Nord, qui était arrivé à Rome comme esclave.",
+   "media": {
+    "wiki": "Rome antique",
+    "repli": "ancient rome ruins",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/41474649/17785539_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — Kenan Turguç"
+    }
+   }
+  },
+  {
+   "texte": "Dans sa pièce, un vieux père la prononce pour dire à son voisin qu'il a le droit de s'inquiéter pour lui.",
+   "media": {
+    "wiki": "Théâtre romain",
+    "repli": "roman theatre stone",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/29390112/12659601_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Rose TheGuide"
+    }
+   }
+  },
+  {
+   "texte": "Cette phrase est devenue une règle de vie : tout ce que vivent les autres, la joie, le deuil, la honte, je peux le comprendre.",
+   "media": {
+    "wiki": "Manuscrit",
+    "repli": "old manuscript latin text",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/27613481/12185879_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Şeyma  Gül"
+    }
+   }
+  },
+  {
+   "texte": "Dans la vie de tous les jours, ça veut dire écouter quelqu'un avant de le juger, parce qu'un jour tu seras à sa place.",
+   "media": {
+    "wiki": "Humanisme",
+    "repli": "medieval library books",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/29633065/12750587_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Karography"
+    }
+   }
+  },
+  {
+   "texte": "Une seule phrase, et tout un art de vivre ensemble. Bon appétit.",
+   "media": {
+    "wiki": "Rome",
+    "repli": "old rome street",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/38405564/16307834_1080_1918_30fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Ch  Jawad"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "id": "2026-12-10-joba-04",
+ "compte": "joba",
+ "titre": "21 millions : le chiffre qui limite le bitcoin",
+ "mode": "exploite",
+ "medias": "photos",
+ "format": "histoire du bitcoin",
+ "angle": "le chiffre géant : le plafond de bitcoins programmé dès l'origine, et la date de la dernière pièce",
+ "mise": "cadre",
+ "voix": "vivienne",
+ "levier": "chiffre géant",
+ "appel": "commente ton chiffre",
+ "etiquette": "L'argent",
+ "legende": "Le bitcoin est plafonné à 21 millions d'unités : combien en reste-t-il à créer ? Ton chiffre en commentaire. #bitcoin #crypto #argent",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Bitcoin"
+ ],
+ "scenes": [
+  {
+   "texte": "Vingt et un millions : c'est le nombre maximal de bitcoins qui existeront jamais, un plafond écrit dans le code dès le départ.",
+   "media": {
+    "photo": "gold coin bitcoin",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/6764554/pexels-photo-6764554.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Alesia  Kozik"
+    }
+   },
+   "gros": "21 millions"
+  },
+  {
+   "texte": "Presque vingt millions ont déjà été créés, et les derniers seront produits très lentement, jusque vers l'an 2140.",
+   "media": {
+    "photo": "digital numbers code screen",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/9464856/pexels-photo-9464856.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Andrey Kirsanov"
+    }
+   }
+  },
+  {
+   "texte": "Leur créateur, qui signe sous le nom de Satoshi Nakamoto, a voulu une monnaie qu'aucun gouvernement ne puisse imprimer à volonté.",
+   "media": {
+    "photo": "old coins money",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/31513716/pexels-photo-31513716.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Gizemtoş 🕊️"
+    }
+   }
+  },
+  {
+   "texte": "C'est la rareté qui fait une partie de son histoire, et qui explique pourquoi certains le comparent à de l'or numérique.",
+   "media": {
+    "photo": "gold bars stack",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/29336323/pexels-photo-29336323.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Sergei Starostin"
+    }
+   }
+  },
+  {
+   "texte": "Beaucoup de bitcoins sont aussi perdus pour toujours, parce que leurs propriétaires ont oublié leur code ou leur clé.",
+   "media": {
+    "photo": "lost key lock",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/7641991/pexels-photo-7641991.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Alena Darmel"
+    }
+   }
+  },
+  {
+   "texte": "Autrement dit, il y en aura toujours moins que vingt et un millions en circulation. L'argent, ça se raconte. Écris ton chiffre en commentaire : combien en possèdes-tu ?",
+   "media": {
+    "photo": "phone wallet coin",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/6771985/pexels-photo-6771985.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Alesia  Kozik"
+    }
+   }
+  }
+ ]
+}

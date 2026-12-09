@@ -1,0 +1,98 @@
+{
+ "id": "2026-12-10-heritier-03",
+ "compte": "heritier",
+ "titre": "Hillary et Tenzing, quinze minutes sur le toit du monde",
+ "mode": "exploite",
+ "medias": "photos",
+ "format": "premier jour",
+ "angle": "29 mai 1953, 11 h 30 : le premier jour au sommet de l'Everest, raconté pas à pas",
+ "mise": "plein",
+ "voix": "vivienne",
+ "levier": "cold open poète disparu",
+ "appel": "tague un ami",
+ "etiquette": "Le dernier jour",
+ "legende": "Le 29 mai 1953, Hillary et Tenzing restent quinze minutes au sommet de l'Everest. Tague un ami qui n'abandonne jamais. #everest #hillary #tenzing #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Edmund_Hillary"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 29 mai 1953, à onze heures trente du matin, deux hommes posent le pied sur le point le plus haut de la Terre.",
+   "media": {
+    "photo": "everest summit snow",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/5199309/pexels-photo-5199309.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — INFINITY ADVENTURE NEPAL"
+    }
+   },
+   "gros": "11 h 30"
+  },
+  {
+   "texte": "Edmund Hillary, un apiculteur néo-zélandais de trente-trois ans, et Tenzing Norgay, un Sherpa de trente-neuf ans qui rêvait de ce sommet depuis l'enfance.",
+   "media": {
+    "photo": "mountaineer snow portrait",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/37540638/pexels-photo-37540638.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Canan İldeniz"
+    }
+   }
+  },
+  {
+   "texte": "Ils sont partis de très haut, d'un camp à plus de huit mille mètres, avec des bouteilles d'oxygène qui s'épuisent et un vent qui les gifle.",
+   "media": {
+    "photo": "mountain climbers snow ridge",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/4385864/pexels-photo-4385864.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Mathias Reding"
+    }
+   }
+  },
+  {
+   "texte": "Ils ne restent que quinze minutes tout là-haut, juste le temps de photographier les vallées dans tous les sens.",
+   "media": {
+    "photo": "mountain summit snow flag",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/14729718/pexels-photo-14729718.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Samrat Maharjan"
+    }
+   }
+  },
+  {
+   "texte": "Hillary prend une photo de Tenzing, qui plante son piolet, et Tenzing, lui, enfouit dans la neige du chocolat et des biscuits en offrande aux dieux.",
+   "media": {
+    "photo": "ice axe snow summit",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/38468354/pexels-photo-38468354.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Никита  Шелайкин"
+    }
+   }
+  },
+  {
+   "texte": "Puis il faut redescendre, et c'est là que beaucoup d'alpinistes se perdent, mais eux reviennent sains et saufs dans leur camp.",
+   "media": {
+    "photo": "snow mountain clouds sunrise",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/34723838/pexels-photo-34723838.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — chang"
+    }
+   }
+  },
+  {
+   "texte": "Avant eux, personne n'avait jamais vu le monde d'aussi haut. C'était son dernier jour au pied de la montagne, et son premier sur le toit du monde. Envoie cette histoire à un ami qui n'abandonne jamais !",
+   "media": {
+    "photo": "everest clouds snow",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/41431305/pexels-photo-41431305.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Siddhartha Sen"
+    }
+   }
+  }
+ ]
+}

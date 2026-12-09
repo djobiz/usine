@@ -1,0 +1,111 @@
+{
+ "id": "2026-12-10-heritier-01",
+ "compte": "heritier",
+ "titre": "Marie Curie, le premier cours à la Sorbonne",
+ "mode": "exploite",
+ "medias": "archives",
+ "format": "premier jour",
+ "angle": "5 novembre 1906 : la première femme professeure à la Sorbonne reprend le cours de son mari, mort sept mois plus tôt",
+ "mise": "journal",
+ "voix": "remy",
+ "levier": "cold open destin",
+ "appel": "partage",
+ "etiquette": "Le dernier jour",
+ "legende": "Le 5 novembre 1906, Marie Curie reprend le cours de Pierre à la Sorbonne, à la phrase près. Tague quelqu'un qui doit se lancer. #mariecurie #histoire #sorbonne",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Marie_Curie"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 5 novembre 1906, à treize heures trente, Marie Curie entre dans l'amphithéâtre de la Sorbonne, et toute la salle retient son souffle.",
+   "media": {
+    "wiki": "Marie Curie",
+    "repli": "woman scientist laboratory old",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8447700/8447700-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 23,
+     "credit": "Pexels — MART  PRODUCTION"
+    }
+   },
+   "gros": "1906"
+  },
+  {
+   "texte": "Son mari Pierre est mort dans un accident de rue sept mois plus tôt, et c'est elle qu'on a chargée de reprendre son cours de physique.",
+   "media": {
+    "wiki": "Pierre Curie",
+    "repli": "old paris street rain",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34298567/14530737_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 32,
+     "credit": "Pexels — SHOX ART"
+    }
+   }
+  },
+  {
+   "texte": "C'est la première fois qu'une femme enseigne à la Sorbonne, et les journalistes se pressent au fond, certains venus voir une veuve en larmes.",
+   "media": {
+    "wiki": "Sorbonne",
+    "repli": "old university lecture hall",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/37451040/15861436_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — This And No Internet 25"
+    }
+   }
+  },
+  {
+   "texte": "Elle ne dit pas un mot de son deuil, ni merci, et reprend la leçon exactement à la phrase où Pierre l'avait laissée.",
+   "media": {
+    "wiki": "Marie Curie",
+    "repli": "old manuscript writing",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/7977563/7977563-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  },
+  {
+   "texte": "Elle parle des progrès de la physique, puis de la radioactivité, sans une larme, et la salle comprend que le cours continue.",
+   "media": {
+    "video": "university lecture hall students",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/37451039/15861386_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — This And No Internet 25"
+    }
+   }
+  },
+  {
+   "texte": "Cinq ans plus tard, elle recevra un second prix Nobel, le premier à être gagné deux fois, par une seule personne.",
+   "media": {
+    "wiki": "Prix Nobel de chimie 1911",
+    "repli": "nobel medal gold",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/6532231/6532231-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Nataliya Vaitkevich"
+    }
+   }
+  },
+  {
+   "texte": "Reprendre le travail là où il s'était arrêté, voilà ce qu'elle a fait. C'était son dernier jour de veuve silencieuse, et son premier de professeure. Envoie cette histoire à quelqu'un qui doute de lui.",
+   "media": {
+    "wiki": "Marie Curie",
+    "repli": "laboratory microscope",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8771135/8771135-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 18,
+     "credit": "Pexels — Gustavo Fring"
+    }
+   }
+  }
+ ]
+}

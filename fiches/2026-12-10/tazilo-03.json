@@ -1,0 +1,102 @@
+{
+ "id": "2026-12-10-tazilo-03",
+ "compte": "tazilo",
+ "titre": "Machu Picchu, the day Hiram Bingham climbed up",
+ "mode": "exploite",
+ "medias": "mêlé",
+ "format": "discovery story",
+ "angle": "discovery story: July 24, 1911, a local boy guides an explorer to the lost city in the clouds",
+ "mise": "plein",
+ "voix": "andrew",
+ "levier": "cold open archive photo",
+ "appel": "partage",
+ "etiquette": "Lost History",
+ "legende": "In 1911, an explorer followed a boy up a mountain and found a city in the clouds. Share with a friend who loves adventure. #machupicchu #history #lostcity",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Machu_Picchu"
+ ],
+ "scenes": [
+  {
+   "texte": "On July 24, 1911, an explorer from Yale climbed a steep mountain in Peru, and found a city in the clouds that few outsiders knew.",
+   "media": {
+    "video": "machu picchu clouds mountains",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5904599/5904599-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Imani Williams"
+    }
+   }
+  },
+  {
+   "texte": "His name was Hiram Bingham, and he was looking for the lost Inca capital, with a local farmer and a young boy as his guides.",
+   "media": {
+    "wiki": "Hiram Bingham",
+    "repli": "explorer 1911 mountain",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34700249/14707993_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Sergio Raffa"
+    }
+   }
+  },
+  {
+   "texte": "The boy led him up through the jungle and steep stone terraces, and Bingham saw walls so perfect that he could barely believe it.",
+   "media": {
+    "photo": "machu picchu terraces stone",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/15684889/pexels-photo-15684889.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Jair Romero"
+    }
+   }
+  },
+  {
+   "texte": "The local farmers already knew the site, since families had been farming the old terraces, but the world didn't.",
+   "media": {
+    "video": "peru farmers andes",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/33325188/14190695_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Pablo Gabriel Dávalos Arregui"
+    }
+   }
+  },
+  {
+   "texte": "Bingham's photographs, published in National Geographic in 1913, made Machu Picchu famous all over the world.",
+   "media": {
+    "photo": "national geographic old photo peru",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/7140854/pexels-photo-7140854.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Gilmer Diaz Estela"
+    }
+   }
+  },
+  {
+   "texte": "The city is now one of the most visited places in South America, and it was lost for centuries. History is stranger than fiction.",
+   "media": {
+    "video": "machu picchu sunrise",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35911705/15233725_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Dulce Panebra"
+    }
+   }
+  },
+  {
+   "texte": "Share this with a friend who loves a good adventure!",
+   "media": {
+    "photo": "peru mountain llama",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/33423804/pexels-photo-33423804.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Susan  Flores"
+    }
+   }
+  }
+ ]
+}

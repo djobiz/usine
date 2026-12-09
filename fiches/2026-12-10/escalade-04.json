@@ -1,0 +1,104 @@
+{
+ "id": "2026-12-10-escalade-04",
+ "compte": "escalade",
+ "titre": "30 potes en Corrèze : l'hôtel contre la maison",
+ "mode": "exploite",
+ "medias": "mêlé",
+ "format": "annonce CasaGiga",
+ "angle": "le bonhomme jouet présente le calcul hôtel contre CasaGiga devant les vraies photos de la maison corrézienne",
+ "mise": "jouet",
+ "voix": "elevenlabs:manon",
+ "levier": "calcul hôtel contre CasaGiga",
+ "appel": "partage",
+ "etiquette": "Casa Giga",
+ "legende": "30 potes, une grande maison en Corrèze, dès 48 € par personne et par nuit : fais le calcul contre l'hôtel ! #casagiga #correze #maisonagroupe #weekendentrepotes",
+ "sources": [
+  "https://casagiga.com/fr/casagiga-37"
+ ],
+ "marque": "Casa Giga",
+ "slogan": "La maison entière, pour toute la bande, au prix par personne.",
+ "pause": 0.05,
+ "scenes": [
+  {
+   "texte": "Trente potes, une grande maison en Corrèze, et dès quarante-huit euros par personne et par nuit : le bonhomme jouet fait le calcul !",
+   "media": {
+    "casagiga": 37,
+    "i": 0,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p37_4aab555e67fca695.jpg",
+     "type": "image",
+     "credit": "CasaGiga 37"
+    }
+   },
+   "plan": "villa",
+   "gros": "30",
+   "sous": "couchages"
+  },
+  {
+   "texte": "Et elle existe en vrai : la voilà, une vraie annonce trouvée sur CasaGiga, une grande maison louée en entier à plusieurs.",
+   "media": {
+    "casagiga": 37,
+    "i": 3,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p37_a5e9bf63c58ee604.jpg",
+     "type": "image",
+     "credit": "CasaGiga 37"
+    }
+   },
+   "plan": "ecran",
+   "etiquette": "La vraie maison"
+  },
+  {
+   "texte": "À l'hôtel, pour trente personnes, il faut quinze chambres, et chacun se retrouve enfermé dans la sienne.",
+   "media": {},
+   "plan": "hotel",
+   "comparer": [
+    "Casa Giga",
+    "48 €",
+    "Hôtel",
+    "100 € +"
+   ],
+   "sous": "par personne / nuit"
+  },
+  {
+   "texte": "Ici, tout le monde se retrouve dans le salon, et le soir on mange tous à la grande table.",
+   "media": {
+    "casagiga": 37,
+    "i": 7,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p37_56f0964396eb30d5.jpg",
+     "type": "image",
+     "credit": "CasaGiga 37"
+    }
+   },
+   "plan": "photo"
+  },
+  {
+   "texte": "Et pour les soirées, rien ne vaut un jardin où la bande peut rire sans déranger personne.",
+   "media": {
+    "video": "friends backyard party night",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/32636779/13917033_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Burak Bahadır  Büyükkılınç"
+    }
+   },
+   "plan": "ecran",
+   "etiquette": "La fête"
+  },
+  {
+   "texte": "Toute la maison, pour toute la bande. Partage cette vidéo au pote qui cherche encore le bon plan !",
+   "media": {},
+   "plan": "fin",
+   "sous": "La maison entière, pour toute la bande"
+  }
+ ],
+ "voix_edge": "vivienne",
+ "eleven": {
+  "voice_id": "m5U7XCsc8v988k2RJAqN",
+  "nom": "Manon - voix française spontanée",
+  "modele": "eleven_v3",
+  "dossier": "voix/escalade-04"
+ }
+}

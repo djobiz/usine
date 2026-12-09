@@ -1,0 +1,101 @@
+{
+ "id": "2026-12-10-joba-05",
+ "compte": "joba",
+ "titre": "50, 25, 12,5, 6,25, 3,125 : le halving du bitcoin",
+ "mode": "exploite",
+ "medias": "archives",
+ "format": "histoire du bitcoin",
+ "angle": "le chiffre géant : la récompense des mineurs divisée par deux tous les quatre ans environ",
+ "mise": "plein",
+ "voix": "remy",
+ "levier": "chiffre géant",
+ "appel": "aucun",
+ "etiquette": "L'argent",
+ "legende": "50, 25, 12,5, 6,25, 3,125 : l'histoire du bitcoin, c'est une division par deux tous les quatre ans. #bitcoin #halving #argent",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Halving"
+ ],
+ "scenes": [
+  {
+   "texte": "Cinquante bitcoins : c'est ce que gagnait un mineur à chaque bloc validé en 2009, et c'est divisé par deux régulièrement.",
+   "media": {
+    "wiki": "Bitcoin",
+    "repli": "bitcoin physical coin gold",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8370540/8370540-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   },
+   "gros": "50"
+  },
+  {
+   "texte": "En 2012, la récompense passe à vingt-cinq, puis à douze et demi en 2016, puis à six virgule vingt-cinq en 2020.",
+   "media": {
+    "wiki": "Minage de bitcoins",
+    "repli": "mining rig computers",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/34280528/14523166_1080_1920_50fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Gladin  Joseph"
+    }
+   },
+   "gros": "25"
+  },
+  {
+   "texte": "En avril 2024, elle tombe à trois virgule cent vingt-cinq, c'est ce qu'on appelle le halving, la division par deux.",
+   "media": {
+    "wiki": "Bitcoin",
+    "repli": "bitcoin chart screen",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/37676204/15972793_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Jakub Zerdzicki"
+    }
+   },
+   "gros": "3,125"
+  },
+  {
+   "texte": "Ce mécanisme est prévu dans le code dès l'origine, et il explique pourquoi les bitcoins arrivent de plus en plus lentement.",
+   "media": {
+    "wiki": "Satoshi Nakamoto",
+    "repli": "hooded figure silhouette",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/19157961/19157961-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Rafael Fernanz"
+    }
+   }
+  },
+  {
+   "texte": "Tous les quatre ans, à peu près, c'est un rendez-vous que le monde de la finance regarde de près.",
+   "media": {
+    "wiki": "Cryptomonnaie",
+    "repli": "crypto coins desk",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8369982/8369982-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 25,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  },
+  {
+   "texte": "Ce calendrier de division par deux est le fil rouge de toute l'histoire du bitcoin. L'argent, ça se raconte.",
+   "media": {
+    "wiki": "Bitcoin",
+    "repli": "bitcoin atm sign",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8551021/8551021-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Liliana Drew"
+    }
+   }
+  }
+ ]
+}

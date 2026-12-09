@@ -1,0 +1,81 @@
+{
+ "id": "2026-12-10-absurdistan-03",
+ "compte": "absurdistan",
+ "titre": "20 millions de milliards de fourmis, 2,5 millions chacun",
+ "mode": "explore",
+ "medias": "mêlé",
+ "format": "le chiffre qui ne veut rien dire",
+ "angle": "le chiffre qui ne veut rien dire : les fourmis de la planète, en jouet, devant l'écran du présentateur",
+ "mise": "jouet",
+ "voix": "vivienne",
+ "levier": "rappel nostalgique",
+ "appel": "abonne-toi",
+ "etiquette": "C'est vrai",
+ "legende": "Vingt millions de milliards de fourmis sur Terre : ça fait 2,5 millions chacun. Abonne-toi pour d'autres chiffres fous. #fourmis #absurdistan #nature #insolite",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Fourmi"
+ ],
+ "marque": "Absurdistan",
+ "slogan": "L'info la plus folle du jour, et elle est vraie.",
+ "scenes": [
+  {
+   "texte": "Bienvenue en Absurdistan, où des chercheurs ont calculé qu'il y a vingt millions de milliards de fourmis sur Terre.",
+   "media": {
+    "video": "ants colony macro",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/37546818/15909679_720_1558_30fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Zarrina Khojimuratova"
+    }
+   },
+   "plan": "ecran",
+   "gros": "20 millions de milliards",
+   "etiquette": "Les fourmis"
+  },
+  {
+   "texte": "Pour que ça ait un sens, divise ce chiffre par les huit milliards d'humains, et tu obtiens deux millions et demi de fourmis par personne.",
+   "media": {},
+   "plan": "bande",
+   "gros": "2,5 millions",
+   "sous": "de fourmis par humain"
+  },
+  {
+   "texte": "Autrement dit, quand tu te réveilles, il y a déjà deux millions et demi de fourmis qui travaillent pour toi, enfin, pour elles.",
+   "media": {
+    "video": "ants walking leaf",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/11832740/11832740-hd_720_1280_30fps.mp4",
+     "type": "video",
+     "vdur": 22,
+     "credit": "Pexels — Justin  James"
+    }
+   },
+   "plan": "ecran",
+   "etiquette": "Au travail"
+  },
+  {
+   "texte": "Ce calcul vient d'une grande étude parue en 2022, qui a rassemblé près de cinq cents travaux venus du monde entier.",
+   "media": {
+    "photo": "ants macro close",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/33184483/pexels-photo-33184483.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Neeraj Anoop"
+    }
+   },
+   "plan": "photo"
+  },
+  {
+   "texte": "Si on les pesait toutes ensemble, elles pèseraient plus lourd que tous les oiseaux et tous les mammifères sauvages réunis.",
+   "media": {},
+   "plan": "bande"
+  },
+  {
+   "texte": "Un chiffre pareil ne veut plus rien dire, mais il est vrai. En Absurdistan, tout est vrai. Abonne-toi pour d'autres chiffres qui donnent le vertige !",
+   "media": {},
+   "plan": "fin",
+   "sous": "L'info la plus folle du jour"
+  }
+ ]
+}

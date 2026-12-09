@@ -1,0 +1,138 @@
+{
+ "id": "2026-12-10-escalade-01",
+ "compte": "escalade",
+ "titre": "L'EVG de Théo dans un mas de 14 en Ardèche",
+ "mode": "explore",
+ "medias": "vidéos",
+ "format": "grossier EVG",
+ "angle": "grossier EVG vécu à la première personne : la bande, le mas, les vraies photos puis la fête",
+ "mise": "plein",
+ "voix": "elevenlabs:manon",
+ "levier": "soirée vécue 1re personne",
+ "appel": "partage",
+ "etiquette": "Casa Giga",
+ "legende": "Un EVG à quatorze dans un mas de l'Ardèche, dès 48 € par personne et par nuit sur CasaGiga. Partage à celui qui doit se marier ! #casagiga #evg #ardeche #maisonagroupe",
+ "sources": [
+  "https://casagiga.com/fr/casagiga-68"
+ ],
+ "pause": 0.05,
+ "scenes": [
+  {
+   "texte": "[excited] Mec, l'EVG de Théo, on l'a fait dans un mas de l'Ardèche pour quatorze, et franchement on s'est mis une misère de ouf !",
+   "media": {
+    "casagiga": 68,
+    "i": 0,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p68_6a85722c70421a4f.jpg",
+     "type": "image",
+     "credit": "CasaGiga 68"
+    }
+   },
+   "puis": [
+    {
+     "video": "friends party dancing night",
+     "repli": "night",
+     "resolu": {
+      "url": "https://videos.pexels.com/video-files/6174521/6174521-hd_1080_1920_30fps.mp4",
+      "type": "video",
+      "vdur": 18,
+      "credit": "Pexels — RDNE Stock project"
+     }
+    }
+   ]
+  },
+  {
+   "texte": "Une CasaGiga, c'est une grande maison qu'on loue en entier, à plusieurs, et là c'était tout le mas rien que pour nous, sans personne pour râler !",
+   "media": {
+    "video": "friends arriving vacation house luggage",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7128356/7128356-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 42,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Le premier soir, on a bouffé comme des porcs autour de la grande tablée, et Théo a fini par danser sur une chaise !",
+   "media": {
+    "video": "friends dinner party laughing table",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6961521/6961521-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 25,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "[laughs] Y avait le pote qui dort jamais, celui qui perd tout au baby-foot, et le relou qui gardait la playlist toute la nuit !",
+   "media": {
+    "video": "friends playing foosball",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7986558/7986558-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 26,
+     "credit": "Pexels — Mikhail Nilov"
+    }
+   }
+  },
+  {
+   "texte": "Le lendemain, piscine, barbecue, pétanque, et des gueules de bois qu'on a soignées à l'apéro, parce que ce qui se passe en CasaGiga reste en CasaGiga !",
+   "media": {
+    "video": "friends barbecue garden summer",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8775224/8775224-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Julia M Cameron"
+    }
+   }
+  },
+  {
+   "texte": "Et le prix, c'est dès quarante-huit euros par personne et par nuit, donc même le pote fauché a pu venir !",
+   "media": {
+    "casagiga": 68,
+    "i": 20,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p68_baadc43b0acead25.jpg",
+     "type": "image",
+     "credit": "CasaGiga 68"
+    }
+   },
+   "gros": "48 €",
+   "sous": "par personne / nuit"
+  },
+  {
+   "texte": "Le grand mas, les chambres pour tout le monde, la terrasse, bref un EVG qu'on n'oubliera jamais !",
+   "media": {
+    "video": "pool party friends",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7293547/7293547-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Kindel Media"
+    }
+   }
+  },
+  {
+   "texte": "Toute la maison, pour toute la bande. Envoie cette vidéo au futur marié de ta bande, et dis-lui qu'il n'a plus d'excuse !",
+   "media": {
+    "casagiga": 68,
+    "i": 1,
+    "resolu": {
+     "url": "https://casagiga.com/storage/properties/p68_2e58777ae842de88.jpg",
+     "type": "image",
+     "credit": "CasaGiga 68"
+    }
+   }
+  }
+ ],
+ "voix_edge": "remy",
+ "eleven": {
+  "voice_id": "m5U7XCsc8v988k2RJAqN",
+  "nom": "Manon - voix française spontanée",
+  "modele": "eleven_v3",
+  "dossier": "voix/escalade-01"
+ }
+}

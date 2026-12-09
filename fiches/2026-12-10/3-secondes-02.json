@@ -1,0 +1,82 @@
+{
+ "id": "2026-12-10-3-secondes-02",
+ "compte": "3-secondes",
+ "titre": "Combien de temps met la lumière du Soleil à nous atteindre ?",
+ "mode": "exploite",
+ "medias": "vidéos",
+ "format": "jeu interactif",
+ "angle": "jeu interactif : un chiffre géant, 8 minutes et 20 secondes, comparé à un trajet du quotidien",
+ "mise": "cadre",
+ "voix": "remy",
+ "levier": "chiffre géant",
+ "appel": "aucun",
+ "etiquette": "3 secondes",
+ "legende": "Combien de temps met la lumière du Soleil pour arriver jusqu'à nous ? Tu as 3 secondes. #quiz #soleil #3secondes",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Vitesse_de_la_lumi%C3%A8re"
+ ],
+ "scenes": [
+  {
+   "texte": "Combien de temps met la lumière du Soleil pour arriver jusqu'à la Terre ? Tu as trois secondes pour deviner !",
+   "media": {
+    "video": "sun rising sky clouds",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/39507149/16830961_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 26,
+     "credit": "Pexels — Raaif Mohammed"
+    }
+   },
+   "chrono": 3
+  },
+  {
+   "texte": "Huit minutes et vingt secondes : c'est le temps que met un rayon pour parcourir cent cinquante millions de kilomètres.",
+   "media": {
+    "video": "sun solar flare animation",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/40247704/17190445_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Nicola Narracci"
+    }
+   },
+   "gros": "8 min 20 s"
+  },
+  {
+   "texte": "Autrement dit, quand tu regardes le Soleil, tu le vois comme il était il y a huit minutes, pas comme il est maintenant.",
+   "media": {
+    "video": "sunset beach waves",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/16650621/16650621-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 16,
+     "credit": "Pexels — bayraktarart"
+    }
+   }
+  },
+  {
+   "texte": "Et si le Soleil s'éteignait d'un coup, on ne s'en apercevrait qu'après huit minutes de plus, le temps de faire une pause café.",
+   "media": {
+    "video": "coffee cup break table",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/41380429/17743864_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Yuliya Duzhaya"
+    }
+   }
+  },
+  {
+   "texte": "La lumière voyage à trois cent mille kilomètres par seconde, mais l'espace est tellement grand que même elle a besoin de temps. T'avais trouvé en 3 secondes ?",
+   "media": {
+    "video": "stars space speed light",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/37652488/15960774_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Nicola Narracci"
+    }
+   }
+  }
+ ]
+}

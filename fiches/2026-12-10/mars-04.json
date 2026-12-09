@@ -1,0 +1,111 @@
+{
+ "id": "2026-12-10-mars-04",
+ "compte": "mars",
+ "titre": "L'homme au masque de fer, mort sous un nom d'emprunt",
+ "mode": "exploite",
+ "medias": "archives",
+ "format": "affaire racontée",
+ "angle": "mystère jamais résolu : le prisonnier masqué de la Bastille, décédé le 19 novembre 1703",
+ "mise": "plein",
+ "voix": "vivienne",
+ "levier": "question au public",
+ "appel": "abonne-toi",
+ "etiquette": "Affaire vraie",
+ "legende": "Un prisonnier masqué, un nom effacé, un secret jamais livré. Abonne-toi pour d'autres mystères. #massquedefer #mystere #histoirevraie #bastille",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Homme_au_masque_de_fer"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 19 novembre 1703, un prisonnier meurt à la Bastille, et personne, à Paris, ne connaît vraiment son visage ni son nom.",
+   "media": {
+    "wiki": "Bastille",
+    "repli": "bastille prison old",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/30308829/12992572_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 4,
+     "credit": "Pexels — Ravi Kant"
+    }
+   }
+  },
+  {
+   "texte": "On l'a transféré de prison en prison pendant trente-quatre ans, toujours avec un gardien qui reçoit l'ordre de le tuer s'il parle.",
+   "media": {
+    "wiki": "Pignerol",
+    "repli": "old fortress stone alps",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/35575425/15074823_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Mauro Morandini"
+    }
+   }
+  },
+  {
+   "texte": "Quand il se déplace, il porte un masque, mais pas en fer : c'est un masque en velours noir, selon les témoignages de l'époque.",
+   "media": {
+    "wiki": "Masque de fer",
+    "repli": "old black velvet mask",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/9750537/9750537-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — Mikhail Nilov"
+    }
+   }
+  },
+  {
+   "texte": "Voltaire écrit que c'est un frère de Louis XIV, et Dumas imagine un jumeau du roi, mais ce sont des histoires sans preuve.",
+   "media": {
+    "wiki": "Louis XIV",
+    "repli": "louis xiv portrait",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/32651824/13921847_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — David Pickup |  Advertising & Marketing  🇬🇧"
+    }
+   }
+  },
+  {
+   "texte": "Les historiens pensent aujourd'hui qu'il s'appelait Eustache Dauger, un valet, mais les archives restent muettes sur son vrai crime.",
+   "media": {
+    "wiki": "Archives",
+    "repli": "old archives documents",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/6549528/6549528-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 28,
+     "credit": "Pexels — Tima Miroshnichenko"
+    }
+   }
+  },
+  {
+   "texte": "Il a été enterré sous un faux nom, et aucun papier n'a jamais dit ce qu'il savait. Et ça, c'est une histoire vraie.",
+   "media": {
+    "wiki": "Bastille",
+    "repli": "old stone corridor prison",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/9704546/9704546-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 29,
+     "credit": "Pexels — Muhammed Zeki Aygur"
+    }
+   }
+  },
+  {
+   "texte": "Abonne-toi pour découvrir une autre affaire que personne n'a jamais résolue !",
+   "media": {
+    "wiki": "Bastille",
+    "repli": "bastille old drawing",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/39513188/16833489_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Lena Myatnaya"
+    }
+   }
+  }
+ ]
+}

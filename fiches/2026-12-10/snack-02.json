@@ -1,0 +1,81 @@
+{
+ "id": "2026-12-10-snack-02",
+ "compte": "snack",
+ "titre": "Aristote et tes followers",
+ "mode": "explore",
+ "medias": "mêlé",
+ "format": "le philosophe face à aujourd'hui",
+ "angle": "le philosophe face à aujourd'hui : les trois sortes d'amitié (utile, plaisir, vertu) face aux réseaux sociaux",
+ "mise": "jouet",
+ "voix": "remy",
+ "levier": "idée choc",
+ "appel": "abonne-toi",
+ "etiquette": "Au menu",
+ "legende": "Aristote distingue trois sortes d'amitié : et toi, combien en as-tu de la troisième ? Abonne-toi pour d'autres philosophes. #aristote #amitie #philosophie",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Philia"
+ ],
+ "marque": "Le Snack du Coin",
+ "slogan": "Une grande idée en une bouchée, avec un exemple de ta vie.",
+ "scenes": [
+  {
+   "texte": "Aujourd'hui au menu : Aristote, qui aurait eu beaucoup de choses à dire sur le nombre de followers que tu as.",
+   "media": {
+    "wiki": "Aristote",
+    "repli": "aristotle statue greek",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/30905876/13213758_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Yetkin Ağaç"
+    }
+   },
+   "plan": "ecran",
+   "etiquette": "Aristote"
+  },
+  {
+   "texte": "Il distingue trois sortes d'amitié : celle qui sert, celle qui plaît, et celle qui se fonde sur la vertu, la plus rare.",
+   "media": {},
+   "plan": "bande"
+  },
+  {
+   "texte": "L'amitié qui sert, c'est un contact utile, comme un collègue ou un voisin ; celle qui plaît, c'est un copain de soirée.",
+   "media": {
+    "video": "friends party fun",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/4684328/4684328-hd_720_1366_50fps.mp4",
+     "type": "video",
+     "vdur": 33,
+     "credit": "Pexels — cottonbro studio"
+    }
+   },
+   "plan": "ecran",
+   "etiquette": "Plaisir"
+  },
+  {
+   "texte": "La troisième, c'est celle où tu aimes l'autre pour ce qu'il est, pas pour ce qu'il t'apporte, et elle demande du temps.",
+   "media": {
+    "video": "two friends walking talking",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6565353/6565353-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Tim Douglas"
+    }
+   },
+   "plan": "ecran",
+   "etiquette": "Vertu"
+  },
+  {
+   "texte": "Pour Aristote, on ne peut pas avoir beaucoup de vrais amis, parce que l'amitié se partage, elle ne se multiplie pas comme des abonnés.",
+   "media": {},
+   "plan": "bande"
+  },
+  {
+   "texte": "Alors, avant de compter tes followers, compte les personnes à qui tu pourrais téléphoner à trois heures du matin. Bon appétit. Abonne-toi pour d'autres philosophes !",
+   "media": {},
+   "plan": "fin",
+   "sous": "Une grande idée en une bouchée"
+  }
+ ]
+}

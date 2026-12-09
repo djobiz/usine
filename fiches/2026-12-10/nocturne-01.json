@@ -1,0 +1,102 @@
+{
+ "id": "2026-12-10-nocturne-01",
+ "compte": "nocturne",
+ "titre": "Il y a plus d'arbres sur Terre que d'étoiles dans la Voie lactée",
+ "mode": "exploite",
+ "medias": "mêlé",
+ "format": "fait étonnant",
+ "angle": "fait étonnant : trois mille milliards d'arbres contre quelques centaines de milliards d'étoiles",
+ "mise": "plein",
+ "voix": "vivienne",
+ "levier": "comparaison visuelle",
+ "appel": "commente ton chiffre",
+ "etiquette": "Je savais pas",
+ "legende": "Plus d'arbres sur Terre que d'étoiles dans la Voie lactée : tu en connaissais le chiffre ? Ton chiffre en commentaire. #nature #arbres #jesavaispas #espace",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Arbre"
+ ],
+ "scenes": [
+  {
+   "texte": "Il y a plus d'arbres sur Terre que d'étoiles dans notre galaxie, et ce n'est pas une blague, c'est un comptage de chercheurs.",
+   "media": {
+    "video": "forest from above fog",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34787287/14751872_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — just a hobby"
+    }
+   }
+  },
+  {
+   "texte": "En 2015, une équipe a compté environ trois mille milliards d'arbres sur la planète, soit plus de quatre cents arbres par humain.",
+   "media": {
+    "photo": "forest canopy aerial",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/16159072/pexels-photo-16159072.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Luis Flores"
+    }
+   },
+   "gros": "3 000 milliards"
+  },
+  {
+   "texte": "Dans la Voie lactée, on estime plutôt entre cent et quatre cents milliards d'étoiles, donc dix fois moins que nos arbres.",
+   "media": {
+    "video": "milky way stars night sky",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/33475549/14241100_1080_1622_30fps.mp4",
+     "type": "video",
+     "vdur": 19,
+     "credit": "Pexels — Ahmet Gürün"
+    }
+   }
+  },
+  {
+   "texte": "Pour imaginer, chaque étoile de notre galaxie aurait dix arbres à elle, et il en resterait encore pour tout le monde.",
+   "media": {
+    "photo": "galaxy stars sky",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/38947445/pexels-photo-38947445.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Yoka"
+    }
+   }
+  },
+  {
+   "texte": "Ces arbres respirent pour nous : ils absorbent du carbone, retiennent la pluie, et abritent des millions d'espèces.",
+   "media": {
+    "video": "tree leaves sunlight forest",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34474109/14607656_1080_1920_120fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — C1 Superstar"
+    }
+   }
+  },
+  {
+   "texte": "La mauvaise nouvelle, c'est qu'on en coupe environ quinze milliards chaque année, bien plus que ce qu'on replante. Maintenant, tu sais.",
+   "media": {
+    "video": "deforestation logging forest",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34299406/14531163_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Gizem Gökce"
+    }
+   }
+  },
+  {
+   "texte": "Alors, à ton avis, combien d'arbres y a-t-il par habitant ? Écris ton chiffre en commentaire !",
+   "media": {
+    "photo": "forest sunlight path",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/28531119/pexels-photo-28531119.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Lora  Rikky"
+    }
+   }
+  }
+ ]
+}

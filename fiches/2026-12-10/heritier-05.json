@@ -1,0 +1,107 @@
+{
+ "id": "2026-12-10-heritier-05",
+ "compte": "heritier",
+ "titre": "Gandhi, 17 h 17 à Birla House",
+ "mode": "exploite",
+ "medias": "vidéos",
+ "format": "dernier jour",
+ "angle": "30 janvier 1948 : le dernier jour d'un homme de soixante-dix-huit ans, minute par minute",
+ "mise": "cadre",
+ "voix": "remy",
+ "levier": "cold open heure",
+ "appel": "commente ton chiffre",
+ "etiquette": "Le dernier jour",
+ "legende": "Le 30 janvier 1948, à 17 h 17, Gandhi s'avance vers sa prière du soir. Quel âge avait-il ? Ton chiffre en commentaire. #gandhi #histoire #inde",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Mohandas_Karamchand_Gandhi"
+ ],
+ "scenes": [
+  {
+   "texte": "Le 30 janvier 1948, à dix-sept heures dix-sept, à New Delhi, un vieil homme de soixante-dix-huit ans traverse un jardin en s'appuyant sur deux jeunes femmes.",
+   "media": {
+    "video": "india old street walking",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/18818432/18818432-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Vikesh zen"
+    }
+   },
+   "gros": "17 h 17"
+  },
+  {
+   "texte": "Il s'appelle Gandhi, et il est en retard pour la prière du soir, ce qui le contrarie, lui qui avait horreur de faire attendre.",
+   "media": {
+    "video": "delhi garden evening",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35460013/15023319_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Traveliing_ arman"
+    }
+   }
+  },
+  {
+   "texte": "Ce jour-là, il a parlé avec le ministre Patel, mangé de la chèvre et bu du jus de légumes, comme chaque soir de ces dernières semaines.",
+   "media": {
+    "video": "delhi evening street",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34766759/14739264_1080_1920_59fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Anshu Kumar"
+    }
+   }
+  },
+  {
+   "texte": "Autour de lui, des centaines de fidèles attendent, et il leur sourit, joint les mains pour les saluer, et avance vers l'estrade.",
+   "media": {
+    "video": "crowd india gathering",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35314078/14961172_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Samar Layek"
+    }
+   }
+  },
+  {
+   "texte": "C'est à ce moment-là qu'un homme sort de la foule, et tire trois fois. Gandhi murmure, dit-on, « Hé Ram », et s'effondre.",
+   "media": {
+    "wiki": "Mahatma Gandhi",
+    "repli": "candle vigil india",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/40772104/17413858_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Kuiyibo Campos"
+    }
+   }
+  },
+  {
+   "texte": "Le lendemain, des millions d'Indiens suivent son cortège funèbre, et la radio annonce que la lumière s'est éteinte.",
+   "media": {
+    "video": "india funeral procession river",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36091399/15306470_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Official  Youth"
+    }
+   }
+  },
+  {
+   "texte": "Un homme sans armée avait fait plier un empire. C'était son dernier jour. Quel âge avait-il ? Écris ton chiffre en commentaire !",
+   "media": {
+    "wiki": "Mahatma Gandhi",
+    "repli": "india sunset",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/15524356/15524356-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — Harshal Patel"
+    }
+   }
+  }
+ ]
+}

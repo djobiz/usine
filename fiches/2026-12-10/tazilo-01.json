@@ -1,0 +1,98 @@
+{
+ "id": "2026-12-10-tazilo-01",
+ "compte": "tazilo",
+ "titre": "The Dead Sea Scrolls, found by a stone",
+ "mode": "exploite",
+ "medias": "archives",
+ "format": "discovery story",
+ "angle": "discovery story: a shepherd throws a rock into a cave in 1947 and hears pottery break",
+ "mise": "plein",
+ "voix": "andrew",
+ "levier": "cold open archive photo",
+ "appel": "partage",
+ "etiquette": "Lost History",
+ "legende": "A shepherd, a lost goat, and a stone thrown into a cave: how the Dead Sea Scrolls were found. Share this with a history fan. #deadseascrolls #history #lostHistory",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Dead_Sea_Scrolls"
+ ],
+ "scenes": [
+  {
+   "texte": "In 1947, a young Bedouin shepherd threw a stone into a cave near the Dead Sea, and he heard the sound of breaking pottery.",
+   "media": {
+    "wiki": "Dead Sea Scrolls",
+    "repli": "qumran cave desert",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/16646053/16646053-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Enes Burak ÇEVİK"
+    }
+   }
+  },
+  {
+   "texte": "Inside the cave stood clay jars, and inside the jars were scrolls of old parchment, wrapped in cloth and hidden for almost two thousand years.",
+   "media": {
+    "wiki": "Dead Sea Scrolls",
+    "repli": "ancient scroll parchment",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/5986566/5986566-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 20,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "They were first sold to a dealer in Bethlehem, and for a while nobody knew what they really were.",
+   "media": {
+    "wiki": "Bethlehem",
+    "repli": "old bethlehem street",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/12124836/12124836-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 11,
+     "credit": "Pexels — Numan Gilgil"
+    }
+   }
+  },
+  {
+   "texte": "Scholars soon realized they included some of the oldest known copies of the books of the Hebrew Bible.",
+   "media": {
+    "wiki": "Qumran",
+    "repli": "qumran ruins desert",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/11336190/11336190-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Kashif Shah"
+    }
+   }
+  },
+  {
+   "texte": "In the following years, searchers found hundreds of scrolls in eleven caves, and the writing was older than anything we had.",
+   "media": {
+    "wiki": "Qumran",
+    "repli": "dead sea cliffs",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/16979063/16979063-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 27,
+     "credit": "Pexels — Samir Smier"
+    }
+   }
+  },
+  {
+   "texte": "It all started with a shepherd looking for a lost goat, who threw a stone. History is stranger than fiction.",
+   "media": {
+    "wiki": "Dead Sea",
+    "repli": "dead sea shore sunset",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/11209287/11209287-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — dabatepatvideos"
+    }
+   }
+  }
+ ]
+}

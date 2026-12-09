@@ -1,0 +1,105 @@
+{
+ "id": "2026-12-10-joba-02",
+ "compte": "joba",
+ "titre": "Combien rapporte un prix Nobel ?",
+ "mode": "exploite",
+ "medias": "vidéos",
+ "format": "combien ça coûte vraiment",
+ "angle": "combien ça coûte vraiment : le 10 décembre, la remise des prix, la somme et la médaille",
+ "mise": "plein",
+ "voix": "vivienne",
+ "levier": "prix Nobel ou célébrité",
+ "appel": "tague un ami",
+ "etiquette": "L'argent",
+ "legende": "Un prix Nobel, c'est environ 11 millions de couronnes suédoises, mais pas que. Tague un ami qui en rêve. #nobel #argent #combiencacoute",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Prix_Nobel"
+ ],
+ "scenes": [
+  {
+   "texte": "Onze millions de couronnes suédoises, soit à peu près un million d'euros : voilà ce que touche un lauréat du prix Nobel.",
+   "media": {
+    "video": "stockholm sweden city night",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/34508982/14621511_1440_1800_25fps.mp4",
+     "type": "video",
+     "vdur": 45,
+     "credit": "Pexels — Sam Hochi Cheung"
+    }
+   },
+   "gros": "11 millions"
+  },
+  {
+   "texte": "Chaque année, la cérémonie a lieu le 10 décembre, parce que c'est le jour de la mort d'Alfred Nobel, en 1896.",
+   "media": {
+    "video": "award ceremony stage gold",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7005913/7005913-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  },
+  {
+   "texte": "Nobel était un inventeur qui a fait fortune avec la dynamite, et il a laissé presque tout son argent pour créer ces prix.",
+   "media": {
+    "video": "gold coins money pile",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/33212388/14153622_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 32,
+     "credit": "Pexels — Tim Friedrich Weber"
+    }
+   }
+  },
+  {
+   "texte": "Mais ce que le lauréat reçoit, c'est aussi une médaille en or et un diplôme, et la matière de la médaille vaut très peu comparée à la somme.",
+   "media": {
+    "video": "gold medal close",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6532222/6532222-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Nataliya Vaitkevich"
+    }
+   }
+  },
+  {
+   "texte": "La somme peut être partagée entre deux ou trois lauréats, donc chacun ne reçoit pas toujours le million complet.",
+   "media": {
+    "video": "three people applauding stage",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/6939974/6939974-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 42,
+     "credit": "Pexels — Pavel Danilyuk"
+    }
+   }
+  },
+  {
+   "texte": "Le vrai prix, c'est la célébrité, qui ouvre des portes, des conférences et des financements pour toute une vie. L'argent, ça se raconte.",
+   "media": {
+    "video": "scientist laboratory microscope",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8771142/8771142-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Gustavo Fring"
+    }
+   }
+  },
+  {
+   "texte": "Tague un ami qui rêve d'en gagner un, ou qui serait déjà content d'avoir son diplôme !",
+   "media": {
+    "video": "friends laughing university",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/7683403/7683403-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — RDNE Stock project"
+    }
+   }
+  }
+ ]
+}

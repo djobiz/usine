@@ -1,0 +1,112 @@
+{
+ "id": "2026-12-10-absurdistan-04",
+ "compte": "absurdistan",
+ "titre": "1946 : un signal radar rebondit sur la Lune",
+ "mode": "exploite",
+ "medias": "archives",
+ "format": "actu du jour",
+ "angle": "vous vous souvenez de : le 10 janvier 1946, l'armée américaine capte l'écho de la Lune après 2,5 secondes",
+ "mise": "plein",
+ "voix": "remy",
+ "levier": "actu mémoire",
+ "appel": "partage",
+ "etiquette": "C'est vrai",
+ "legende": "En 1946, un signal radar a rebondi sur la Lune et il est revenu en 2,5 secondes. Partage à un fan d'espace. #lune #1946 #absurdistan #histoire",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Projet_Diana"
+ ],
+ "scenes": [
+  {
+   "texte": "Bienvenue en Absurdistan, où en 1946, l'armée américaine a envoyé un signal radar vers la Lune, et la Lune a répondu.",
+   "media": {
+    "wiki": "Projet Diana",
+    "repli": "radar antenna 1946 army",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/28846361/12493708_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Alejandro De Roa"
+    }
+   }
+  },
+  {
+   "texte": "Le 10 janvier 1946, à Fort Monmouth dans le New Jersey, des ingénieurs pointent une grande antenne vers le ciel, et attendent.",
+   "media": {
+    "wiki": "Fort Monmouth",
+    "repli": "old military antenna",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/29450498/12677813_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 29,
+     "credit": "Pexels — Matthias Groeneveld"
+    }
+   }
+  },
+  {
+   "texte": "Le signal met un peu plus de deux secondes et demie pour aller jusqu'à la Lune et revenir, et ils captent un faible écho.",
+   "media": {
+    "wiki": "Lune",
+    "repli": "moon night sky",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/32873862/14011446_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 17,
+     "credit": "Pexels — Septimiu Lupea"
+    }
+   },
+   "gros": "2,5 s"
+  },
+  {
+   "texte": "C'est la première fois que l'homme touche un autre monde, même sans y aller, avec une simple onde radio.",
+   "media": {
+    "wiki": "Radar",
+    "repli": "old radar screen",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/14585469/14585469-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Vasilis Karkalas"
+    }
+   }
+  },
+  {
+   "texte": "Pour la petite histoire, la Lune est à plus de trois cent quatre-vingt mille kilomètres de nous.",
+   "media": {
+    "wiki": "Lune",
+    "repli": "full moon close",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/18202294/18202294-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Enes Salih Gökçek"
+    }
+   }
+  },
+  {
+   "texte": "Onze ans avant Spoutnik, des militaires avaient déjà tapé à la porte de la Lune. En Absurdistan, tout est vrai.",
+   "media": {
+    "wiki": "Spoutnik 1",
+    "repli": "old satellite",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/28760951/12470283_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Alejandro De Roa"
+    }
+   }
+  },
+  {
+   "texte": "Vous vous souvenez de ce que vous faisiez en 1946 ? Partagez cette histoire avec quelqu'un qui aime l'espace !",
+   "media": {
+    "wiki": "Lune",
+    "repli": "moon rocket",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/7649284/7649284-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Kindel Media"
+    }
+   }
+  }
+ ]
+}

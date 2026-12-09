@@ -1,0 +1,472 @@
+{
+ "escalade": [
+  {
+   "n": "01",
+   "mode": "explore",
+   "format": "grossier EVG",
+   "levier": "soirée vécue 1re personne",
+   "mise": "plein",
+   "medias": "vidéos",
+   "appel": "partage"
+  },
+  {
+   "n": "02",
+   "mode": "exploite",
+   "format": "calcul hôtel contre maison",
+   "levier": "prix par personne piscine",
+   "mise": "plein",
+   "medias": "mêlé",
+   "appel": "tague un ami"
+  },
+  {
+   "n": "03",
+   "mode": "libre",
+   "format": "libre",
+   "levier": "prix choc château 57 couchages",
+   "mise": "journal",
+   "medias": "photos",
+   "appel": "commente ton chiffre"
+  },
+  {
+   "n": "04",
+   "mode": "exploite",
+   "format": "annonce CasaGiga",
+   "levier": "calcul hôtel contre CasaGiga",
+   "mise": "jouet",
+   "medias": "mêlé",
+   "appel": "partage"
+  },
+  {
+   "n": "05",
+   "mode": "exploite",
+   "format": "annonce CasaGiga",
+   "levier": "prix choc",
+   "mise": "plein",
+   "medias": "mêlé",
+   "appel": "abonne-toi"
+  }
+ ],
+ "heritier": [
+  {
+   "n": "01",
+   "mode": "exploite",
+   "format": "premier jour",
+   "levier": "cold open destin",
+   "mise": "journal",
+   "medias": "archives",
+   "appel": "partage"
+  },
+  {
+   "n": "02",
+   "mode": "libre",
+   "format": "libre",
+   "levier": "cold open travail nocturne",
+   "mise": "jouet",
+   "medias": "mêlé",
+   "appel": "abonne-toi"
+  },
+  {
+   "n": "03",
+   "mode": "exploite",
+   "format": "premier jour",
+   "levier": "cold open poète disparu",
+   "mise": "plein",
+   "medias": "photos",
+   "appel": "tague un ami"
+  },
+  {
+   "n": "04",
+   "mode": "explore",
+   "format": "le plus beau jour",
+   "levier": "argent et destin",
+   "mise": "journal",
+   "medias": "photos",
+   "appel": "partage"
+  },
+  {
+   "n": "05",
+   "mode": "exploite",
+   "format": "dernier jour",
+   "levier": "cold open heure",
+   "mise": "cadre",
+   "medias": "vidéos",
+   "appel": "commente ton chiffre"
+  }
+ ],
+ "absurdistan": [
+  {
+   "n": "01",
+   "mode": "exploite",
+   "format": "actu du jour",
+   "levier": "indignation drôle",
+   "mise": "plein",
+   "medias": "archives",
+   "appel": "commente ton chiffre"
+  },
+  {
+   "n": "02",
+   "mode": "exploite",
+   "format": "actu météo",
+   "levier": "actu proche-orient",
+   "mise": "plein",
+   "medias": "archives",
+   "appel": "abonne-toi"
+  },
+  {
+   "n": "03",
+   "mode": "explore",
+   "format": "le chiffre qui ne veut rien dire",
+   "levier": "rappel nostalgique",
+   "mise": "jouet",
+   "medias": "mêlé",
+   "appel": "abonne-toi"
+  },
+  {
+   "n": "04",
+   "mode": "exploite",
+   "format": "actu du jour",
+   "levier": "actu mémoire",
+   "mise": "plein",
+   "medias": "archives",
+   "appel": "partage"
+  },
+  {
+   "n": "05",
+   "mode": "libre",
+   "format": "libre",
+   "levier": "vrai ou faux",
+   "mise": "journal",
+   "medias": "vidéos",
+   "appel": "commente ton chiffre"
+  }
+ ],
+ "nocturne": [
+  {
+   "n": "01",
+   "mode": "exploite",
+   "format": "fait étonnant",
+   "levier": "comparaison visuelle",
+   "mise": "plein",
+   "medias": "mêlé",
+   "appel": "commente ton chiffre"
+  },
+  {
+   "n": "02",
+   "mode": "libre",
+   "format": "libre",
+   "levier": "comparaison visuelle",
+   "mise": "jouet",
+   "medias": "mêlé",
+   "appel": "aucun"
+  },
+  {
+   "n": "03",
+   "mode": "explore",
+   "format": "le mythe démonté",
+   "levier": "mythe démonté",
+   "mise": "plein",
+   "medias": "mêlé",
+   "appel": "partage"
+  },
+  {
+   "n": "04",
+   "mode": "exploite",
+   "format": "fait étonnant",
+   "levier": "mythe démonté",
+   "mise": "journal",
+   "medias": "vidéos",
+   "appel": "partage"
+  },
+  {
+   "n": "05",
+   "mode": "exploite",
+   "format": "fait étonnant",
+   "levier": "comparaison visuelle",
+   "mise": "cadre",
+   "medias": "vidéos",
+   "appel": "aucun"
+  }
+ ],
+ "mars": [
+  {
+   "n": "01",
+   "mode": "explore",
+   "format": "l'arnaque du siècle",
+   "levier": "le détail",
+   "mise": "cadre",
+   "medias": "vidéos",
+   "appel": "commente ton chiffre"
+  },
+  {
+   "n": "02",
+   "mode": "exploite",
+   "format": "affaire racontée",
+   "levier": "question au public",
+   "mise": "cadre",
+   "medias": "archives",
+   "appel": "commente ton chiffre"
+  },
+  {
+   "n": "03",
+   "mode": "exploite",
+   "format": "affaire racontée",
+   "levier": "le détail",
+   "mise": "plein",
+   "medias": "photos",
+   "appel": "partage"
+  },
+  {
+   "n": "04",
+   "mode": "exploite",
+   "format": "affaire racontée",
+   "levier": "question au public",
+   "mise": "plein",
+   "medias": "archives",
+   "appel": "abonne-toi"
+  },
+  {
+   "n": "05",
+   "mode": "libre",
+   "format": "libre",
+   "levier": "question au public",
+   "mise": "cadre",
+   "medias": "archives",
+   "appel": "tague un ami"
+  }
+ ],
+ "le-fil": [
+  {
+   "n": "01",
+   "mode": "libre",
+   "format": "libre",
+   "levier": "countdown 3 things",
+   "mise": "jouet",
+   "medias": "mêlé",
+   "appel": "aucun"
+  },
+  {
+   "n": "02",
+   "mode": "exploite",
+   "format": "US news explained",
+   "levier": "countdown 3 things",
+   "mise": "journal",
+   "medias": "vidéos",
+   "appel": "aucun"
+  },
+  {
+   "n": "03",
+   "mode": "exploite",
+   "format": "US news explained",
+   "levier": "countdown 3 things",
+   "mise": "plein",
+   "medias": "vidéos",
+   "appel": "commente ton chiffre"
+  },
+  {
+   "n": "04",
+   "mode": "explore",
+   "format": "the number of the day",
+   "levier": "explainer economy",
+   "mise": "cadre",
+   "medias": "vidéos",
+   "appel": "tague un ami"
+  },
+  {
+   "n": "05",
+   "mode": "exploite",
+   "format": "money explainer",
+   "levier": "explainer economy",
+   "mise": "plein",
+   "medias": "vidéos",
+   "appel": "tague un ami"
+  }
+ ],
+ "joba": [
+  {
+   "n": "01",
+   "mode": "libre",
+   "format": "libre",
+   "levier": "cold open histoire cachée",
+   "mise": "jouet",
+   "medias": "mêlé",
+   "appel": "tague un ami"
+  },
+  {
+   "n": "02",
+   "mode": "exploite",
+   "format": "combien ça coûte vraiment",
+   "levier": "prix Nobel ou célébrité",
+   "mise": "plein",
+   "medias": "vidéos",
+   "appel": "tague un ami"
+  },
+  {
+   "n": "03",
+   "mode": "explore",
+   "format": "l'histoire du bitcoin",
+   "levier": "cold open histoire cachée",
+   "mise": "cadre",
+   "medias": "vidéos",
+   "appel": "abonne-toi"
+  },
+  {
+   "n": "04",
+   "mode": "exploite",
+   "format": "histoire du bitcoin",
+   "levier": "chiffre géant",
+   "mise": "cadre",
+   "medias": "photos",
+   "appel": "commente ton chiffre"
+  },
+  {
+   "n": "05",
+   "mode": "exploite",
+   "format": "histoire du bitcoin",
+   "levier": "chiffre géant",
+   "mise": "plein",
+   "medias": "archives",
+   "appel": "aucun"
+  }
+ ],
+ "tazilo": [
+  {
+   "n": "01",
+   "mode": "exploite",
+   "format": "discovery story",
+   "levier": "cold open archive photo",
+   "mise": "plein",
+   "medias": "archives",
+   "appel": "partage"
+  },
+  {
+   "n": "02",
+   "mode": "libre",
+   "format": "libre",
+   "levier": "cold open archive photo",
+   "mise": "jouet",
+   "medias": "mêlé",
+   "appel": "aucun"
+  },
+  {
+   "n": "03",
+   "mode": "exploite",
+   "format": "discovery story",
+   "levier": "cold open archive photo",
+   "mise": "plein",
+   "medias": "mêlé",
+   "appel": "partage"
+  },
+  {
+   "n": "04",
+   "mode": "exploite",
+   "format": "disaster story",
+   "levier": "cold open archive photo",
+   "mise": "cadre",
+   "medias": "archives",
+   "appel": "abonne-toi"
+  },
+  {
+   "n": "05",
+   "mode": "explore",
+   "format": "hoax story",
+   "levier": "the twist",
+   "mise": "plein",
+   "medias": "archives",
+   "appel": "commente ton chiffre"
+  }
+ ],
+ "3-secondes": [
+  {
+   "n": "01",
+   "mode": "exploite",
+   "format": "quiz",
+   "levier": "record contre-intuitif",
+   "mise": "cadre",
+   "medias": "mêlé",
+   "appel": "commente ton chiffre"
+  },
+  {
+   "n": "02",
+   "mode": "exploite",
+   "format": "jeu interactif",
+   "levier": "chiffre géant",
+   "mise": "cadre",
+   "medias": "vidéos",
+   "appel": "aucun"
+  },
+  {
+   "n": "03",
+   "mode": "exploite",
+   "format": "classement",
+   "levier": "jeu quiz pays",
+   "mise": "cadre",
+   "medias": "mêlé",
+   "appel": "aucun"
+  },
+  {
+   "n": "04",
+   "mode": "libre",
+   "format": "libre",
+   "levier": "jeu quiz pays",
+   "mise": "jouet",
+   "medias": "mêlé",
+   "appel": "tague un ami"
+  },
+  {
+   "n": "05",
+   "mode": "explore",
+   "format": "devine le chiffre",
+   "levier": "compte à rebours",
+   "mise": "cadre",
+   "medias": "vidéos",
+   "appel": "aucun"
+  }
+ ],
+ "snack": [
+  {
+   "n": "01",
+   "mode": "exploite",
+   "format": "idée de philo",
+   "levier": "exemple du quotidien",
+   "mise": "journal",
+   "medias": "mêlé",
+   "appel": "partage"
+  },
+  {
+   "n": "02",
+   "mode": "explore",
+   "format": "le philosophe face à aujourd'hui",
+   "levier": "idée choc",
+   "mise": "jouet",
+   "medias": "mêlé",
+   "appel": "abonne-toi"
+  },
+  {
+   "n": "03",
+   "mode": "exploite",
+   "format": "citation expliquée",
+   "levier": "exemple du quotidien",
+   "mise": "cadre",
+   "medias": "archives",
+   "appel": "aucun"
+  },
+  {
+   "n": "04",
+   "mode": "exploite",
+   "format": "dicton vrai ou faux",
+   "levier": "exemple du quotidien",
+   "mise": "journal",
+   "medias": "mêlé",
+   "appel": "commente ton chiffre"
+  },
+  {
+   "n": "05",
+   "mode": "libre",
+   "format": "libre",
+   "levier": "idée choc",
+   "mise": "plein",
+   "medias": "vidéos",
+   "appel": "commente ton chiffre"
+  }
+ ]
+}

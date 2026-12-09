@@ -1,0 +1,82 @@
+{
+ "id": "2026-12-10-nocturne-02",
+ "compte": "nocturne",
+ "titre": "Ton cœur a rempli 80 piscines olympiques",
+ "mode": "libre",
+ "medias": "mêlé",
+ "format": "le fait à l'échelle",
+ "angle": "le fait à l'échelle : le sang pompé en quatre-vingts ans, compté en piscines, avec le bonhomme jouet",
+ "mise": "jouet",
+ "voix": "remy",
+ "levier": "comparaison visuelle",
+ "appel": "aucun",
+ "etiquette": "Je savais pas",
+ "legende": "Ton cœur pompe assez de sang en une vie pour remplir environ 80 piscines olympiques. Tu le savais ? #coeur #corpshumain #jesavaispas",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/C%C5%93ur"
+ ],
+ "marque": "Je savais pas",
+ "slogan": "Un fait que tu ne savais pas, expliqué en une minute.",
+ "scenes": [
+  {
+   "texte": "Ton cœur, en quatre-vingts ans, pompe assez de sang pour remplir environ quatre-vingts piscines olympiques.",
+   "media": {
+    "video": "swimming pool olympic aerial",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/9044228/9044228-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 15,
+     "credit": "Pexels — Kindel Media"
+    }
+   },
+   "plan": "ecran",
+   "gros": "80",
+   "sous": "piscines olympiques",
+   "etiquette": "Ton cœur"
+  },
+  {
+   "texte": "Chaque jour, il envoie environ sept mille litres de sang dans tout ton corps, sans jamais te demander ton avis.",
+   "media": {},
+   "plan": "bande",
+   "gros": "7 000 L",
+   "sous": "par jour"
+  },
+  {
+   "texte": "Sur toute une vie, ça fait plus de deux cents millions de litres, et chaque piscine olympique en contient deux millions et demi.",
+   "media": {
+    "video": "heart beating animation",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/15462802/15462802-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 60,
+     "credit": "Pexels — Pachon in Motion"
+    }
+   },
+   "plan": "ecran",
+   "etiquette": "Le calcul"
+  },
+  {
+   "texte": "Et pendant ce temps, ton cœur bat environ cent mille fois par jour, même quand tu dors, même quand tu oublies qu'il existe.",
+   "media": {
+    "photo": "heart hands love",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/15680429/pexels-photo-15680429.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Paolo Botio"
+    }
+   },
+   "plan": "photo"
+  },
+  {
+   "texte": "C'est un muscle qui fait tout ça sans jamais se reposer plus d'une fraction de seconde entre deux battements.",
+   "media": {},
+   "plan": "bande"
+  },
+  {
+   "texte": "Maintenant, tu sais. Alors la prochaine fois que tu nages, pense à lui : il en a déjà rempli des dizaines.",
+   "media": {},
+   "plan": "fin",
+   "sous": "Un fait que tu ne savais pas"
+  }
+ ]
+}

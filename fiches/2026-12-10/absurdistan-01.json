@@ -1,0 +1,111 @@
+{
+ "id": "2026-12-10-absurdistan-01",
+ "compte": "absurdistan",
+ "titre": "Les IA parlent entre elles, et personne ne comprend",
+ "mode": "exploite",
+ "medias": "archives",
+ "format": "actu du jour",
+ "angle": "Microsoft alerte sur le « neuralese », un code illisible pour les humains que des agents IA pourraient utiliser entre eux",
+ "mise": "plein",
+ "voix": "vivienne",
+ "levier": "indignation drôle",
+ "appel": "commente ton chiffre",
+ "etiquette": "C'est vrai",
+ "legende": "Des IA qui se parlent dans une langue que personne ne comprend : Microsoft s'en inquiète. Combien de langues parles-tu ? Ton chiffre en commentaire. #ia #neuralese #absurdistan #actu",
+ "sources": [
+  "https://www.numerama.com/"
+ ],
+ "scenes": [
+  {
+   "texte": "Bienvenue en Absurdistan, où Microsoft vient de nous alerter : des intelligences artificielles pourraient bientôt se parler dans une langue que personne ne comprend.",
+   "media": {
+    "wiki": "Intelligence artificielle",
+    "repli": "robot talking computer",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/8087074/8087074-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 23,
+     "credit": "Pexels — Pavel Danilyuk"
+    }
+   }
+  },
+  {
+   "texte": "Ça s'appelle le neuralese, un code illisible pour les humains, que des agents IA utiliseraient entre eux pour s'échanger leurs informations.",
+   "media": {
+    "wiki": "Microsoft",
+    "repli": "server room data center",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/28709421/12457750_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 21,
+     "credit": "Pexels — Kuiyibo Campos"
+    }
+   }
+  },
+  {
+   "texte": "Pour être clair, on parle de machines qui discutent, et qui, un jour, pourraient nous répondre que c'est une conversation privée entre elles.",
+   "media": {
+    "wiki": "Langage informatique",
+    "repli": "computer code screen",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/33315117/14188163_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Jakub Zerdzicki"
+    }
+   }
+  },
+  {
+   "texte": "Le problème, c'est que si on ne comprend plus ce qu'elles se disent, on ne peut plus vérifier ce qu'elles décident.",
+   "media": {
+    "wiki": "Ordinateur",
+    "repli": "computer screen green code",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/33314914/14188115_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Jakub Zerdzicki"
+    }
+   }
+  },
+  {
+   "texte": "On a donc passé des années à apprendre aux machines à parler, et maintenant on s'inquiète qu'elles parlent trop bien sans nous.",
+   "media": {
+    "wiki": "Robot",
+    "repli": "old robot vintage",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/7688618/7688618-hd_720_1366_24fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Yaroslav Shuraev"
+    }
+   }
+  },
+  {
+   "texte": "Les chercheurs demandent donc que les agents continuent de s'exprimer dans une langue qu'un humain peut relire. En Absurdistan, tout est vrai.",
+   "media": {
+    "wiki": "Intelligence artificielle",
+    "repli": "robot hand human",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/6153725/6153725-hd_720_1366_25fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — cottonbro studio"
+    }
+   }
+  },
+  {
+   "texte": "Alors, dis-moi en commentaire : combien de langues parles-tu toi-même ? Écris ton chiffre !",
+   "media": {
+    "wiki": "Langue",
+    "repli": "people talking old",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/7329850/7329850-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 29,
+     "credit": "Pexels — MART  PRODUCTION"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "id": "2026-12-10-absurdistan-05",
+ "compte": "absurdistan",
+ "titre": "Vrai ou faux : trois infos qui sonnent faux",
+ "mode": "libre",
+ "medias": "vidéos",
+ "format": "vrai ou faux en trois affirmations",
+ "angle": "vrai ou faux en trois affirmations : l'Islande sans moustiques, plus de poulets que d'humains, la bosse du chameau",
+ "mise": "journal",
+ "voix": "vivienne",
+ "levier": "vrai ou faux",
+ "appel": "commente ton chiffre",
+ "etiquette": "C'est vrai",
+ "legende": "Trois affirmations, une seule fausse : tu en as trouvé combien ? Ton chiffre en commentaire. #vraioufaux #culturegenerale #absurdistan",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Poulet"
+ ],
+ "scenes": [
+  {
+   "texte": "Bienvenue en Absurdistan, où tu as trois affirmations devant toi, et ton cerveau devra trier le vrai du faux.",
+   "media": {
+    "video": "question mark neon light",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/5839090/5839090-hd_1080_1920_24fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Monstera Production"
+    }
+   }
+  },
+  {
+   "texte": "Première affirmation : l'Islande n'a aucun moustique, et c'est vrai, même s'il y en a dans tous les pays voisins.",
+   "media": {
+    "video": "iceland landscape waterfall",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/29069153/12563932_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 8,
+     "credit": "Pexels — Sutha Hasan"
+    }
+   },
+   "gros": "1",
+   "sous": "vrai"
+  },
+  {
+   "texte": "Deuxième affirmation : il y a plus de poulets sur Terre que d'êtres humains, et c'est vrai, avec environ vingt-cinq milliards de poulets.",
+   "media": {
+    "video": "chicken farm hens",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/35307260/14958707_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 13,
+     "credit": "Pexels — Jomin Thach"
+    }
+   },
+   "gros": "25 milliards",
+   "sous": "de poulets"
+  },
+  {
+   "texte": "Troisième affirmation : les chameaux stockent de l'eau dans leur bosse. C'est faux, ils y stockent de la graisse.",
+   "media": {
+    "video": "camel desert walking",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/36619755/15525842_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 10,
+     "credit": "Pexels — Nicoló Monterotondo"
+    }
+   },
+   "gros": "3",
+   "sous": "faux"
+  },
+  {
+   "texte": "Et si tu es tombé dans le piège, rassure-toi, la plupart des gens y tombent aussi, même après des années d'école.",
+   "media": {
+    "video": "person surprised face",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/18503908/18503908-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 5,
+     "credit": "Pexels — Denjel Labooum"
+    }
+   }
+  },
+  {
+   "texte": "Trois affirmations, trois leçons, et un monde où le plus bizarre est souvent le vrai. En Absurdistan, tout est vrai.",
+   "media": {
+    "video": "world map spinning globe",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/8828763/8828763-hd_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 9,
+     "credit": "Pexels — Lara Jameson"
+    }
+   }
+  },
+  {
+   "texte": "Alors, tu en as trouvé combien sur les trois ? Écris ton chiffre en commentaire !",
+   "media": {
+    "video": "quiz score board",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/32548468/13880480_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 26,
+     "credit": "Pexels — Manuel Campagnoli"
+    }
+   }
+  }
+ ]
+}

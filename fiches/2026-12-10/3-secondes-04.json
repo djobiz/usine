@@ -1,0 +1,75 @@
+{
+ "id": "2026-12-10-3-secondes-04",
+ "compte": "3-secondes",
+ "titre": "Quel drapeau n'est pas un rectangle ?",
+ "mode": "libre",
+ "medias": "mêlé",
+ "format": "devine le pays",
+ "angle": "le bonhomme jouet pose la question : quel pays a le seul drapeau national qui n'est pas rectangulaire ?",
+ "mise": "jouet",
+ "voix": "remy",
+ "levier": "jeu quiz pays",
+ "appel": "tague un ami",
+ "etiquette": "3 secondes",
+ "legende": "Un seul drapeau n'est pas rectangulaire : tu as trouvé en 3 secondes ? Tague un ami pour voir s'il trouve. #quiz #drapeau #nepal #3secondes",
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Drapeau_du_N%C3%A9pal"
+ ],
+ "marque": "3 Secondes",
+ "slogan": "Tu as 3 secondes pour deviner.",
+ "scenes": [
+  {
+   "texte": "Un seul pays au monde a un drapeau qui n'est ni un rectangle, ni un carré. Devine lequel, tu as trois secondes !",
+   "media": {
+    "video": "flags waving many countries",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/15965166/15965166-hd_1080_1920_60fps.mp4",
+     "type": "video",
+     "vdur": 6,
+     "credit": "Pexels — Th2city Santana"
+    }
+   },
+   "plan": "ecran",
+   "etiquette": "Quel drapeau ?",
+   "chrono": 3
+  },
+  {
+   "texte": "C'est le Népal, dont le drapeau est formé de deux triangles superposés, un rouge cramoisi avec un bord bleu.",
+   "media": {
+    "photo": "nepal flag",
+    "resolu": {
+     "url": "https://images.pexels.com/photos/14189950/pexels-photo-14189950.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+     "type": "image",
+     "credit": "Pexels — Zomlien Neihsiel"
+    }
+   },
+   "plan": "photo",
+   "gros": "Népal"
+  },
+  {
+   "texte": "Le Népal est un pays de l'Himalaya, où se trouve le mont Everest, et son drapeau suit des règles de construction écrites dans sa constitution.",
+   "media": {
+    "video": "nepal mountains himalaya",
+    "resolu": {
+     "url": "https://videos.pexels.com/video-files/41258295/17678509_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 12,
+     "credit": "Pexels — Nishess Shakya"
+    }
+   },
+   "plan": "ecran",
+   "etiquette": "Himalaya"
+  },
+  {
+   "texte": "Tous les autres pays ont un drapeau rectangulaire, ou presque carré, comme la Suisse et le Vatican.",
+   "media": {},
+   "plan": "bande"
+  },
+  {
+   "texte": "Alors, tu avais pensé à un autre pays ? T'avais trouvé en 3 secondes ? Tague un ami pour voir s'il trouve !",
+   "media": {},
+   "plan": "fin",
+   "sous": "Tu as 3 secondes pour deviner"
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "id": "2026-12-10-tazilo-02",
+ "compte": "tazilo",
+ "titre": "Cher Ami, the pigeon that saved 194 soldiers",
+ "mode": "libre",
+ "medias": "mêlé",
+ "format": "the animal hero",
+ "angle": "the animal hero: the bonhomme jouet tells the October 1918 story in front of real archive photos",
+ "mise": "jouet",
+ "voix": "ava",
+ "levier": "cold open archive photo",
+ "appel": "aucun",
+ "etiquette": "Lost History",
+ "legende": "A wounded pigeon, a lost battalion, and a message that saved almost 200 men. Follow for more forgotten heroes. #cherami #worldwar1 #history",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Cher_Ami"
+ ],
+ "marque": "Lost History",
+ "slogan": "The photo, the trick or the person history forgot.",
+ "scenes": [
+  {
+   "texte": "In October 1918, in the forests of France, a pigeon named Cher Ami flew through gunfire to save almost two hundred trapped American soldiers.",
+   "media": {
+    "wiki": "Cher Ami",
+    "repli": "pigeon world war one",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/26616837/11975095_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 68,
+     "credit": "Pexels — Çağrı KANMAZ"
+    }
+   },
+   "plan": "ecran",
+   "gros": "194",
+   "etiquette": "Cher Ami"
+  },
+  {
+   "texte": "The soldiers, known as the Lost Battalion, were surrounded in the Argonne Forest, and their own artillery was firing on them by mistake.",
+   "media": {
+    "wiki": "Bataillon perdu",
+    "repli": "world war one forest soldiers",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/9466136/9466136-hd_1080_1920_25fps.mp4",
+     "type": "video",
+     "vdur": 14,
+     "credit": "Pexels — Mikhail Nilov"
+    }
+   },
+   "plan": "photo"
+  },
+  {
+   "texte": "They wrote a message, put it in a small canister on the pigeon's leg, and sent it into the air.",
+   "media": {},
+   "plan": "bande"
+  },
+  {
+   "texte": "Cher Ami was shot in the chest, blinded in one eye, and left with a leg hanging by a tendon, but she kept flying.",
+   "media": {
+    "wiki": "Cher Ami",
+    "repli": "old war bird",
+    "repli_resolu": {
+     "url": "https://videos.pexels.com/video-files/32326488/13789388_1080_1920_30fps.mp4",
+     "type": "video",
+     "vdur": 7,
+     "credit": "Pexels — Shafiq 🇺🇸"
+    }
+   },
+   "plan": "ecran",
+   "etiquette": "La mission"
+  },
+  {
+   "texte": "She delivered the message, the shelling stopped, and around one hundred and ninety-four men were able to get out alive.",
+   "media": {},
+   "plan": "bande"
+  },
+  {
+   "texte": "She even received a French medal for bravery. History is stranger than fiction. Follow us for another forgotten hero!",
+   "media": {},
+   "plan": "fin",
+   "sous": "The photo history forgot"
+  }
+ ]
+}
