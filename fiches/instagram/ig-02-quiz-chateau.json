@@ -1,0 +1,75 @@
+{
+ "id": "2026-12-10-ig-02-quiz-chateau",
+ "compte": "escalade",
+ "mise": "quiz",
+ "voix": "elevenlabs:lucas",
+ "pause": 0.05,
+ "tempo": 1.12,
+ "sources": [],
+ "titre": "Devine le prix de ce château pour 57",
+ "format": "jeu devine le prix",
+ "angle": "le prix qui choque, réponse en commentaire",
+ "appel": "commente ta réponse",
+ "etiquette": "DEVINE LE PRIX",
+ "legende": "Un vrai château dans la Sarthe, loué en entier pour 57 personnes : cheminées géantes, billard, piscine, 12 hectares. Tu avais dit combien ? Réponds en commentaire et tague celui qui ne paie jamais sa part 👇 Annonce complète : CasaGiga 2803, lien en bio. #chateau #weekendentrepotes #anniversaire #evg #casagiga",
+ "quiz": {
+  "question": "Ce château pour 57 : combien par personne et par nuit ?",
+  "choix": [
+   "35 €",
+   "80 €",
+   "250 €"
+  ],
+  "bonne": 1,
+  "chrono": 5,
+  "chrono_apres": 0
+ },
+ "scenes": [
+  {
+   "texte": "[excited] Ce château, tu peux le louer en entier avec ta bande. Cinquante-sept personnes y dorment. Combien ça coûte, par personne et par nuit ? Tu as cinq secondes !",
+   "media": {
+    "casagiga": 2803,
+    "i": 1
+   }
+  },
+  {
+   "texte": "[excited] Quatre-vingts euros ! Pour un vrai château, avec ses cheminées géantes et son billard.",
+   "media": {
+    "casagiga": 2803,
+    "i": 3
+   },
+   "gros": "80 €",
+   "sous": "par personne / nuit"
+  },
+  {
+   "texte": "Vingt chambres, une piscine, douze hectares de parc, et une salle de fête pour cent personnes.",
+   "media": {
+    "casagiga": 2803,
+    "i": 2
+   },
+   "gros": "20",
+   "sous": "chambres"
+  },
+  {
+   "texte": "Le grand banquet tous ensemble, le petit-déjeuner au soleil, comme des seigneurs.",
+   "media": {
+    "casagiga": 2803,
+    "i": 5
+   }
+  },
+  {
+   "texte": "Dis en commentaire ce que tu avais répondu, et tague celui qui ne paie jamais sa part !",
+   "media": {
+    "casagiga": 2803,
+    "i": 8
+   }
+  }
+ ],
+ "voix_edge": "vivienne",
+ "eleven": {
+  "voice_id": "QEZnlKYcLy9N2ierwPEc",
+  "nom": "Lucas - Dynamic, young, fresh",
+  "modele": "eleven_v3",
+  "dossier": "voix/ig-02-quiz-chateau"
+ },
+ "ySous": 1300
+}

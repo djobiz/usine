@@ -20,6 +20,7 @@ export type Props = {
   scenes: Scene[];
   theme: { couleur: string; fond: string };
   etiquette?: string;
+  ySous?: number; // position des sous-titres imposée (avatar en bas : sous-titres en haut)
   quiz?: { question: string; choix: string[]; bonne: number; chrono_debut: number; chrono_fin: number };
 };
 
@@ -159,7 +160,7 @@ export const Usine: React.FC<Props> = (p) => {
   const journal = p.mise === "journal";
   const cadre = p.mise === "cadre";
   const filtre = journal ? "sepia(.55) contrast(1.08)" : undefined;
-  const ySous = cadre ? 1180 : journal ? 1240 : p.mise === "quiz" ? 1560 : 1120;
+  const ySous = p.ySous ?? (cadre ? 1180 : journal ? 1240 : p.mise === "quiz" ? 1560 : 1120);
   return (
     <AbsoluteFill style={{ background: journal ? "#F2EBDD" : cadre ? p.theme.fond : "#000" }}>
       {p.scenes.map((s, i) => {

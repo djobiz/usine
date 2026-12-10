@@ -1,0 +1,111 @@
+{
+ "id": "2026-12-10-ig-01-concours",
+ "compte": "escalade",
+ "mise": "plein",
+ "voix": "elevenlabs:lucas",
+ "pause": 0.05,
+ "tempo": 1.12,
+ "sources": [],
+ "titre": "Gagne un week-end pour toute ta bande",
+ "format": "concours",
+ "angle": "survolté, la mécanique en 2 gestes, le seuil qui pousse au partage",
+ "appel": "tague un ami",
+ "etiquette": "JEU-CONCOURS",
+ "legende": "🎉 JEU-CONCOURS : un week-end pour toute ta bande (jusqu'à 30) dans une grande maison de groupe à la campagne, près de Toulouse.\nPour jouer : 1) abonne-toi au compte ; 2) commente en taguant le pote que tu emmènes (1 commentaire = 1 participation, 10 max).\n🔓 Le tirage se débloque à 1 000 abonnés. Jeu gratuit, sans obligation d'achat, réservé aux majeurs résidant en France métropolitaine, jusqu'au 31/03/2027 23 h 59 (Paris). Règlement complet : lien en bio.\nCette promotion n'est ni organisée, ni sponsorisée, ni gérée par Instagram ou Meta, qui ne sont pas associés au jeu. Organisateur : DJOBA VENTURES (CasaGiga).\n#jeuconcours #concours #weekendentrepotes #maisondegroupe #casagiga",
+ "scenes": [
+  {
+   "texte": "[excited] Stop, stop ! On t'offre un week-end entier, pour toute ta bande, dans une Casa Giga !",
+   "media": {
+    "casagiga": 1,
+    "i": 21
+   },
+   "puis": [
+    {
+     "video": "friends pool party night",
+     "repli": "pool party"
+    }
+   ]
+  },
+  {
+   "texte": "Une maison rien que pour vous, jusqu'à trente personnes, en pleine campagne, près de Toulouse.",
+   "media": {
+    "casagiga": 1,
+    "i": 24
+   },
+   "gros": "30",
+   "sous": "potes",
+   "puis": [
+    {
+     "video": "friends walking countryside laughing",
+     "repli": "friends countryside"
+    }
+   ]
+  },
+  {
+   "texte": "Ping-pong, poker, foot, trampoline, cinéma : vous ne dormez pas de la nuit !",
+   "media": {
+    "casagiga": 1,
+    "i": 13
+   },
+   "puis": [
+    {
+     "video": "friends playing table tennis",
+     "repli": "table tennis"
+    }
+   ]
+  },
+  {
+   "texte": "Pour jouer, c'est simple. Un : abonne-toi au compte.",
+   "media": {
+    "casagiga": 1,
+    "i": 8
+   },
+   "gros": "1",
+   "sous": "abonne-toi"
+  },
+  {
+   "texte": "Deux : tague en commentaire le pote que tu emmènes. Un commentaire, une chance.",
+   "media": {
+    "casagiga": 1,
+    "i": 5
+   },
+   "gros": "2",
+   "sous": "tague ton pote",
+   "puis": [
+    {
+     "video": "friends dinner party cheers",
+     "repli": "dinner party"
+    }
+   ]
+  },
+  {
+   "texte": "[excited] Et le tirage se débloque à mille abonnés ! Alors partage à toute ta bande : plus vous êtes, plus vite on y est.",
+   "media": {
+    "casagiga": 1,
+    "i": 3
+   },
+   "gros": "1 000",
+   "sous": "abonnés = tirage",
+   "puis": [
+    {
+     "video": "group friends cheering celebration",
+     "repli": "celebration"
+    }
+   ]
+  },
+  {
+   "texte": "C'est gratuit, sans rien acheter, le règlement est dans la bio. Allez, tague ton pote maintenant !",
+   "media": {
+    "casagiga": 1,
+    "i": 32
+   }
+  }
+ ],
+ "voix_edge": "vivienne",
+ "eleven": {
+  "voice_id": "QEZnlKYcLy9N2ierwPEc",
+  "nom": "Lucas - Dynamic, young, fresh",
+  "modele": "eleven_v3",
+  "dossier": "voix/ig-01-concours"
+ }
+}

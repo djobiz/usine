@@ -316,6 +316,7 @@ def fabriquer(fiche_path):
     props = {"duree": round(t, 3), "audio": f"{eid}/voix.m4a", "mise": voulue, "scenes": scenes,
              "theme": {"couleur": fi.get("couleur") or c["couleur"], "fond": c["fond"]}, "etiquette": fi.get("etiquette")}
     if q_info: props["quiz"] = q_info
+    if fi.get("ySous"): props["ySous"] = int(fi["ySous"])   # Instagram : la légende couvre le bas (quiz : 1300)
     OUT.mkdir(exist_ok=True)
     dst = OUT / f"{eid}.mp4"
     repli = None

@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-10-ig-03-types-de-potes",
+ "compte": "escalade",
+ "mise": "plein",
+ "voix": "elevenlabs:lucas",
+ "pause": 0.05,
+ "tempo": 1.12,
+ "sources": [],
+ "titre": "Les 5 potes qu'il y a dans TOUS les week-ends en grande maison",
+ "format": "délire de fête",
+ "angle": "les personnages qu'on reconnaît, un peu grossier, on se tague",
+ "appel": "tague un ami",
+ "etiquette": "WEEK-END ENTRE POTES",
+ "legende": "Dans chaque week-end entre potes, il y a toujours ces cinq-là 😂 Tague-les (on sait que tu les connais). La maison du jour : 20 couchages en Dordogne avec piscine, dès 43 €/pers./nuit, CasaGiga 2957, lien en bio. #weekendentrepotes #potes #humour #maisonavecpiscine #casagiga",
+ "scenes": [
+  {
+   "texte": "[excited] Dans chaque week-end entre potes, dans une grande maison, il y a toujours ces cinq-là. Tague-les !",
+   "media": {
+    "casagiga": 2957,
+    "i": 1
+   },
+   "puis": [
+    {
+     "video": "friends arriving party house",
+     "repli": "friends party"
+    }
+   ]
+  },
+  {
+   "texte": "Un : celui qui saute dans la piscine tout habillé, à trois heures du matin.",
+   "gros": "1",
+   "media": {
+    "video": "man jumping into swimming pool",
+    "repli": "jump pool"
+   }
+  },
+  {
+   "texte": "Deux : celle qui prend l'enceinte en otage et ne passe que ses sons.",
+   "gros": "2",
+   "media": {
+    "video": "woman dancing party music",
+    "repli": "dancing party"
+   }
+  },
+  {
+   "texte": "[laughs] Trois : le roi autoproclamé du barbecue, qui crame tout mais refuse qu'on l'aide.",
+   "gros": "3",
+   "media": {
+    "video": "man grilling barbecue smoke",
+    "repli": "barbecue"
+   }
+  },
+  {
+   "texte": "Quatre : le ronfleur. Tout le monde le sait, et personne ne veut dormir dans sa chambre.",
+   "gros": "4",
+   "media": {
+    "video": "man sleeping snoring couch",
+    "repli": "sleeping man"
+   }
+  },
+  {
+   "texte": "Et cinq : celui qui a tout organisé, et qui a trouvé la maison sur Casa Giga.",
+   "gros": "5",
+   "media": {
+    "casagiga": 2957,
+    "i": 2
+   },
+   "puis": [
+    {
+     "video": "friends toast cheers celebration",
+     "repli": "cheers"
+    }
+   ]
+  },
+  {
+   "texte": "Une maison pour vingt, piscine comprise, dès quarante-trois euros par personne. Et toi, t'es lequel des cinq ? Dis-le en commentaire !",
+   "media": {
+    "casagiga": 2957,
+    "i": 0
+   },
+   "gros": "43 €",
+   "sous": "par personne / nuit"
+  }
+ ],
+ "voix_edge": "vivienne",
+ "eleven": {
+  "voice_id": "QEZnlKYcLy9N2ierwPEc",
+  "nom": "Lucas - Dynamic, young, fresh",
+  "modele": "eleven_v3",
+  "dossier": "voix/ig-03-types-de-potes"
+ }
+}

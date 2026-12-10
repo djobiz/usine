@@ -1,0 +1,104 @@
+{
+ "id": "2026-12-10-ig-04-avatar-julien",
+ "compte": "escalade",
+ "titre": "J'ai transformé une ferme de 1948 en maison de fête",
+ "format": "avatar Julien",
+ "angle": "l'aveu IA en accroche, le parcours vrai, le concept CasaGiga",
+ "appel": "abonne-toi",
+ "etiquette": "MON HISTOIRE",
+ "texte": "Je ne me filme jamais. Là, c'est mon avatar IA… mais l'histoire est vraie. En 2024, j'ai acheté une vieille ferme de mille neuf cent quarante-huit, à une heure de Toulouse, et j'en ai fait une maison de fête pour trente personnes. Piscine, jacuzzi, ping-pong, poker. En un an, plus de cinquante groupes y sont passés : des anniversaires, des bandes de potes, des familles entières. Et j'ai compris un truc : un groupe ne cherche pas un hôtel. Il cherche une maison où toute la bande tient. Alors j'ai créé Casa Jiga : toutes les maisons géantes, au même endroit. Abonne-toi : je te montre les plus folles.",
+ "legende": "Je ne me filme jamais : voici mon avatar IA (l'histoire, elle, est vraie). En 2024, une vieille ferme près de Toulouse est devenue une maison de fête pour 30. Plus de 50 groupes en un an. Alors j'ai créé CasaGiga : les maisons géantes qu'on loue en entier, toutes au même endroit. Abonne-toi, je te montre les plus folles. — Julien #casagiga #entrepreneur #maisondefete #weekendentrepotes #ia",
+ "plans": [
+  {
+   "mot": "Je ne me filme",
+   "media": {
+    "casagiga": 1,
+    "i": 36
+   }
+  },
+  {
+   "mot": "En 2024",
+   "media": {
+    "casagiga": 1,
+    "i": 21
+   }
+  },
+  {
+   "mot": "et j'en ai fait",
+   "media": {
+    "casagiga": 1,
+    "i": 31
+   }
+  },
+  {
+   "mot": "Piscine",
+   "media": {
+    "casagiga": 1,
+    "i": 18
+   }
+  },
+  {
+   "mot": "jacuzzi",
+   "media": {
+    "casagiga": 1,
+    "i": 38
+   }
+  },
+  {
+   "mot": "ping-pong",
+   "media": {
+    "casagiga": 1,
+    "i": 13
+   }
+  },
+  {
+   "mot": "poker",
+   "media": {
+    "casagiga": 1,
+    "i": 8
+   }
+  },
+  {
+   "mot": "En un an",
+   "media": {
+    "video": "friends birthday party house night",
+    "repli": "house party"
+   }
+  },
+  {
+   "mot": "Et j'ai compris",
+   "media": {
+    "casagiga": 1,
+    "i": 5
+   }
+  },
+  {
+   "mot": "Il cherche une maison",
+   "media": {
+    "video": "group of friends dinner outdoor",
+    "repli": "friends dinner"
+   }
+  },
+  {
+   "mot": "Alors j'ai créé",
+   "media": {
+    "casagiga": 2803,
+    "i": 1
+   }
+  },
+  {
+   "mot": "toutes les maisons",
+   "media": {
+    "casagiga": 2957,
+    "i": 1
+   }
+  },
+  {
+   "mot": "Abonne-toi",
+   "media": {
+    "casagiga": 2803,
+    "i": 0
+   }
+  }
+ ]
+}
