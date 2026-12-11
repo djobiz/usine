@@ -38,7 +38,7 @@
    `REMOTION_CHROME=/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell`) ;
    la fête : `python3 /home/user/vie/fabrique/remotion/fete.py <spec.json>` puis `python3 essais.py essais/<id> --rendu --sans-drive`.
    Chaque fiche porte `"jour": "AAAA-MM-JJ"` et `"heure": "HH:MM"` (Paris) : `casa_programmer.py` les lit. ElevenLabs :
-   seulement si `voix_eleven.py` le permet (garde de 1 500 caractères), sinon une voix Edge.
+   seulement si `voix_eleven.py` le permet (garde de 1 500 caractères), sinon pas de voix (texte et musique), jamais une voix Edge (Julien, 11/12).
 7. **Regarder chaque vidéo avant de la programmer** : la planche (`ffmpeg -i v.mp4 -vf fps=2/3,scale=270:-1,tile=6x4`)
    et l'image à 0,5 s : l'accroche se lit-elle dans la 1re seconde ? une faute ? un texte qui en chevauche un autre ? le
    prix juste ? Corriger et refaire tant que ce n'est pas propre.
