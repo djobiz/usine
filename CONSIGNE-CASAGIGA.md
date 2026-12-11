@@ -4,8 +4,8 @@
 > réparties sur 24 h (24 h ÷ le nombre de vidéos, Julien 11/12 : 4 vidéos = une toutes les 6 h), jamais de rafale, tous les formats en parallèle**, chacune pensée pour la viralité (accroche dans
 > la 1re seconde, une raison de partager ou de commenter, une boucle). Lue par la tâche Claude de la nuit (1 h – 3 h, heure
 > de Maurice). L'usine de masse (`CONSIGNE.md`, `usine.yml`) reste **éteinte** : tout se fait ici, dans le conteneur,
-> sans GitHub Actions. Durée visée : 40 min. Rien de payant en plus (ElevenLabs : seulement s'il reste plus de 1 500
-> caractères ; Grok/fal : jamais sans le « go » de Julien).
+> sans GitHub Actions. Durée visée : 40 min. Rien de payant en plus (ElevenLabs : jamais de voix gratuite, voir en bas ;
+> vidéo IA payante (fal/Kling/Veo) : dans l'enveloppe du patron CasaGiga, au plus 1 clip par jour).
 
 ## Le déroulé
 
@@ -61,7 +61,11 @@ générateur `vie/fabrique/remotion/fete.py` (spec d'exemple `fete/fete-001.json
   « à partir de »), le prompt Grok prêt à coller (la scène qui prend vie, la bande dedans). Le ☀️ la met dans l'ordre du
   jour. Julien l'anime dans Grok et dépose le clip à la racine du Drive ; la nuit suivante, le prendre (rclone
   `gdrive_docs:`), le monter (accroche, prix, étiquette IA) et le programmer comme une des vidéos du jour.
-- **La veille, le dimanche** : ce qui est sorti dans la semaine (nouveaux outils vidéo IA, Remotion et ses modèles 3D,
-  modèles d'image et de voix, nouveautés TikTok/Instagram, formats qui explosent chez les comptes de location et de
-  voyage) : une ligne par nouveauté utile dans `vie/creation/veille.md`, avec la source ; le ☀️ du lundi la dit à Julien.
-  Julien veut l'apprendre de Claude, pas l'inverse (il a trouvé la 3D Remotion lui-même).
+- **Pas de veille ici** : la veille des nouveautés (outils vidéo IA, Remotion, TikTok, Instagram) est celle de Themascan
+  (`vie/veille/prompt.md`, le dimanche) ; une nouveauté utile à CasaGiga passe par elle, jamais par une tâche de plus.
+- **ElevenLabs : jamais de voix gratuite** (Julien, 11/12/2026). Sous 3 000 caractères restants, une ligne « 🔋 Recharger
+  ElevenLabs » dans `vie/TODO.md` au lendemain (le ☀️ la dit) ; à sec, faire des vidéos sans voix (texte, musique) plutôt
+  qu'une voix gratuite.
+- **Élargir sans cesse** (Julien, 11/12/2026) : pas seulement Julien ni des vraies photos ; des fruits ou objets qui font la
+  grosse fête dans une CasaGiga (la mode), des scènes IA réalistes (comique, sérieux, romantique, sentimental, une famille
+  qui se retrouve), et tout format neuf qu'on imagine ; une idée neuve par semaine au moins entre au catalogue de la spec.
