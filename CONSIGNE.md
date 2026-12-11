@@ -1,6 +1,6 @@
 # La consigne de nuit — écrire les fiches du jour (la cadence : `python3 usine/cadence.py <jour>`)
 
-> **⛔ USINE ARRÊTÉE le 10/12/2026 par Julien** (*« tu laisses tout tomber »*) : le robot `usine.yml` est désactivé et la tâche de nuit éteinte. Ne rien fabriquer ni programmer tant qu'il n'a pas dit de reprendre (`djobiz/vie`, `specs/usine-videos.md`).
+> **⛔ USINE ARRÊTÉE le 10/12/2026 par Julien** (*« tu laisses tout tomber »*) : le robot `usine.yml` est désactivé et la tâche de nuit éteinte. Ne rien fabriquer ni programmer tant qu'il n'a pas dit de reprendre (`djobiz/vie`, `specs/usine-videos.md`). **Seule exception, depuis le 11/12/2026 : le TikTok CasaGiga (@casagiga.fr), relancé par Julien, se fait par `CONSIGNE-CASAGIGA.md`.**
 
 > Lue en entier par la tâche Claude de la nuit (1 h – 3 h, heure de Maurice). C'est le **seul** travail de Claude dans
 > l'usine : le rendu et l'envoi tournent seuls en GitHub Actions dès que les fiches sont poussées.

@@ -1,0 +1,73 @@
+{
+ "jour": "2026-12-12",
+ "id": "2026-12-12-casa-04-jouet-devine-vaucluse",
+ "compte": "escalade",
+ "heure": "21:30",
+ "mise": "jouet",
+ "voix": "vivienne",
+ "titre": "Devine le prix : une maison pour 58 dans le Vaucluse",
+ "format": "jeu devine le prix (3D jouet)",
+ "angle": "la maison en jouet, puis la vraie en preuve",
+ "appel": "commente ton chiffre",
+ "etiquette": "Devine le prix !",
+ "marque": "Casa Giga",
+ "slogan": "Toute la maison, pour toute la bande.",
+ "legende": "Une maison entière pour 58 dans le Vaucluse, avec piscine, salle de fête et trampoline : tu dirais combien par personne et par nuit ? Ton chiffre en commentaire, et tague celui qui ne paie jamais sa part 👇 #devineleprix #maisondegroupe #provence #weekendentrepotes #casagiga",
+ "sources": [
+  "CasaGiga 3705, relevée en base le 11/12/2026 : gîte, Vaucluse, 58 couchages, à partir de 40 €/pers./nuit, piscine, salle de fête, trampoline ; photos de l'annonce"
+ ],
+ "scenes": [
+  {
+   "texte": "Une maison entière avec piscine, salle de fête et trampoline, pour cinquante-huit personnes, quelque part dans le Vaucluse.",
+   "media": {
+    "casagiga": 3705,
+    "i": 10
+   },
+   "plan": "villa",
+   "gros": "58",
+   "sous": "couchages"
+  },
+  {
+   "texte": "Et elle existe en vrai : c'est une vraie annonce sur CasaGiga.",
+   "media": {
+    "casagiga": 3705,
+    "i": 0
+   },
+   "plan": "ecran",
+   "etiquette": "La vraie maison"
+  },
+  {
+   "texte": "Alors, combien par personne et par nuit, si vous êtes cinquante-huit ? Écris ton chiffre en commentaire !",
+   "plan": "bande",
+   "gros": "? €",
+   "sous": "par personne",
+   "chrono": 3,
+   "bulle": "Ton chiffre en commentaire",
+   "media": {}
+  },
+  {
+   "texte": "La réponse : à partir de quarante euros chacun, pour toute la maison, piscine comprise.",
+   "plan": "fete",
+   "gros": "40 €",
+   "sous": "par personne / nuit",
+   "media": {}
+  },
+  {
+   "texte": "Une CasaGiga, c'est ça : une grande maison louée en entier, et la note partagée entre tous.",
+   "media": {
+    "casagiga": 3705,
+    "i": 12
+   },
+   "plan": "ecran",
+   "etiquette": "Le principe"
+  },
+  {
+   "texte": "Tu avais dit combien ? Dis-le en commentaire, et tague celui qui ne paie jamais sa part ! Toute la maison, pour toute la bande.",
+   "media": {
+    "casagiga": 3705,
+    "i": 3
+   },
+   "plan": "photo"
+  }
+ ]
+}

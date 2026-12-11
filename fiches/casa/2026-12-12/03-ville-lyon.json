@@ -1,0 +1,73 @@
+{
+ "jour": "2026-12-12",
+ "id": "2026-12-12-casa-03-ville-lyon",
+ "compte": "escalade",
+ "heure": "18:30",
+ "mise": "cadre",
+ "voix": "remy",
+ "pause": 0.08,
+ "titre": "Une maison pour 45 près de Lyon",
+ "format": "une ville, une maison (recherche TikTok)",
+ "angle": "le mot cherché dit et écrit dès la 1re seconde",
+ "appel": "enregistre",
+ "etiquette": "MAISON POUR 45 PRÈS DE LYON",
+ "legende": "Une maison pour 45 près de Lyon 🏰 Un château des monts du Lyonnais, rien que pour ta bande : piscine, parc, grande salle de réception, chapelle privée. À partir de 69 € par personne la nuit. Enregistre-la pour ton prochain week-end, et dis-moi en commentaire la prochaine ville 👇 #lyon #maisonpour45 #weekendentrepotes #mariage #casagiga",
+ "sources": [
+  "CasaGiga 2903, relevée en base le 11/12/2026 : château, Rhône, 45 couchages, à partir de 69 €/pers./nuit, ville la plus proche Lyon ; chapelle au-dessus du porche (description de l'annonce, 21/11/2026) ; photos de l'annonce"
+ ],
+ "scenes": [
+  {
+   "texte": "Tu cherches une maison pour quarante-cinq personnes près de Lyon ? Regarde celle-là.",
+   "media": {
+    "casagiga": 2903,
+    "i": 1
+   },
+   "gros": "45",
+   "sous": "près de Lyon"
+  },
+  {
+   "texte": "Un château dans les monts du Lyonnais, rien que pour ta bande.",
+   "media": {
+    "casagiga": 2903,
+    "i": 4
+   }
+  },
+  {
+   "texte": "Une piscine, un grand parc,",
+   "media": {
+    "casagiga": 2903,
+    "i": 0
+   }
+  },
+  {
+   "texte": "et une grande salle de réception pour la fête.",
+   "media": {
+    "casagiga": 2903,
+    "i": 3
+   }
+  },
+  {
+   "texte": "Une chapelle privée au-dessus du porche, et des chambres pour tout le monde.",
+   "media": {
+    "casagiga": 2903,
+    "i": 2
+   }
+  },
+  {
+   "texte": "Tout ça, à partir de soixante-neuf euros par personne et par nuit.",
+   "media": {
+    "casagiga": 2903,
+    "i": 14
+   },
+   "gros": "69 €",
+   "sous": "par personne / nuit"
+  },
+  {
+   "texte": "Enregistre-la pour ton prochain week-end, et dis-moi en commentaire la prochaine ville !",
+   "media": {
+    "casagiga": 2903,
+    "i": 9
+   }
+  }
+ ]
+}

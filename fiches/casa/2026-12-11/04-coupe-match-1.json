@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-11-casa-04-coupe-match-1",
+ "mise": "duel",
+ "jour": "2026-12-11",
+ "heure": "22:00",
+ "format": "la Coupe des CasaGiga",
+ "appel": "commente A ou B",
+ "accroche": "Laquelle tu prends ? 🤔",
+ "interdits": [
+  "Servanches",
+  "Montredon"
+ ],
+ "legende": "🏆 Coupe des CasaGiga, match 1 ! A : une maison avec piscine en Dordogne, 20 couchages, à partir de 43 €/pers. B : un gîte en pierre dans le Tarn, 25 couchages, à partir de 26 €/pers. Une seule passe au tour suivant : écris A ou B en commentaire 👇 Résultat demain. #weekendentrepotes #maisondegroupe #gite #piscine #casagiga",
+ "photos": [
+  {
+   "casagiga": 2957,
+   "i": 1
+  },
+  {
+   "casagiga": 2957,
+   "i": 2
+  },
+  {
+   "casagiga": 3822,
+   "i": 0
+  },
+  {
+   "casagiga": 3822,
+   "i": 2
+  },
+  {
+   "casagiga": 2957,
+   "i": 0
+  },
+  {
+   "casagiga": 3822,
+   "i": 12
+  }
+ ],
+ "data": {
+  "manche": "🏆 COUPE DES CASAGIGA · MATCH 1",
+  "appel": "A ou B ? Vote en commentaire 👇",
+  "A": {
+   "titre": "Maison avec piscine · Dordogne",
+   "pers": 20,
+   "prix": 43,
+   "ph0": 0
+  },
+  "B": {
+   "titre": "Gîte en pierre · Tarn",
+   "pers": 25,
+   "prix": 26,
+   "ph0": 2
+  }
+ },
+ "lignes": [
+  {
+   "texte": "Coupe des CasaGiga, match un ! Deux vraies maisons, une seule passe au tour suivant.",
+   "voix": "remy",
+   "vue": "les2"
+  },
+  {
+   "texte": "En A : une maison avec piscine en Dordogne, vingt couchages,",
+   "voix": "remy",
+   "vue": "A",
+   "ph": 0
+  },
+  {
+   "texte": "à partir de quarante-trois euros par personne la nuit.",
+   "voix": "remy",
+   "vue": "A",
+   "ph": 1
+  },
+  {
+   "texte": "En B : un gîte en pierre dans le Tarn, vingt-cinq couchages, ping-pong et baby-foot,",
+   "voix": "remy",
+   "vue": "B",
+   "ph": 2
+  },
+  {
+   "texte": "et à partir de vingt-six euros seulement.",
+   "voix": "remy",
+   "vue": "B",
+   "ph": 3
+  },
+  {
+   "texte": "Tu choisis laquelle pour ta bande ? Écris A ou B en commentaire. Résultat demain !",
+   "voix": "remy",
+   "vue": "vote"
+  }
+ ]
+}

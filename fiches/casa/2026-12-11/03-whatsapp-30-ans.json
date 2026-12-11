@@ -1,0 +1,180 @@
+{
+ "id": "2026-12-11-casa-03-whatsapp-30-ans",
+ "mise": "whatsapp",
+ "jour": "2026-12-11",
+ "heure": "19:00",
+ "format": "le groupe WhatsApp",
+ "appel": "envoie-la à ton groupe",
+ "accroche": "On est 40… on dort où ? 💀",
+ "interdits": [
+  "Saint-Martin",
+  "Fressengeas"
+ ],
+ "legende": "Ce groupe, on l'a tous vécu 😭 40 personnes, une maison entière en Dordogne : piscine couverte, jacuzzi, sauna, à partir de 25 € chacun la nuit. Envoie-la à ton groupe (et tague le Kevin de la bande 🔊) #anniversaire #30ans #weekendentrepotes #maisondegroupe #casagiga",
+ "photos": [
+  {
+   "casagiga": 4035,
+   "i": 2
+  },
+  {
+   "casagiga": 4035,
+   "i": 1
+  },
+  {
+   "casagiga": 4035,
+   "i": 4
+  }
+ ],
+ "data": {
+  "groupe": "Les 30 ans de Léa",
+  "icone": "🎂",
+  "sous": "Kevin, Sarah, Max et 37 autres",
+  "membres": [
+   "Kevin",
+   "Sarah",
+   "Max",
+   "Léa"
+  ],
+  "heure": [
+   "21:02",
+   "21:03",
+   "21:03",
+   "21:04",
+   "21:04",
+   "21:07",
+   "21:07",
+   "21:07",
+   "21:08",
+   "21:08",
+   "21:09",
+   "21:09",
+   "21:10",
+   "21:10",
+   "21:10",
+   "21:11"
+  ],
+  "fin1": "Envoie-la à ton groupe 👇",
+  "fin2": "Toute la maison, toute la bande"
+ },
+ "lignes": [
+  {
+   "de": "Kevin",
+   "texte": "Bon. Les 30 ans de Léa. On est 40. On dort où ? 😅",
+   "voix": "remy",
+   "son": "ding",
+   "pause": 0.05
+  },
+  {
+   "de": "Sarah",
+   "texte": "Hôtel : 140 € la chambre 💀",
+   "voix": "vivienne",
+   "son": "ding",
+   "pause": 0.05
+  },
+  {
+   "de": "Max",
+   "texte": "Airbnb : 4 apparts dans 4 rues différentes 🙃",
+   "voix": "antoine",
+   "son": "ding",
+   "pause": 0.05
+  },
+  {
+   "de": "Kevin",
+   "texte": "Moi je ramène l'enceinte 🔊",
+   "voix": "remy",
+   "son": "ding",
+   "pause": 0.05
+  },
+  {
+   "de": "Sarah",
+   "texte": "Kevin, personne t'a demandé",
+   "voix": "vivienne",
+   "son": "ding",
+   "pause": 0.05
+  },
+  {
+   "de": "Léa",
+   "moi": true,
+   "texte": "Attendez. J'ai trouvé 👀",
+   "voix": "yvette",
+   "son": "ding",
+   "pause": 0.05
+  },
+  {
+   "de": "Léa",
+   "moi": true,
+   "photo": 0,
+   "duree": 0.8,
+   "son": "ding",
+   "pause": 0.05
+  },
+  {
+   "de": "Léa",
+   "moi": true,
+   "photo": 1,
+   "duree": 0.8,
+   "son": "ding",
+   "pause": 0.05
+  },
+  {
+   "de": "Léa",
+   "moi": true,
+   "photo": 2,
+   "duree": 0.8,
+   "son": "ding",
+   "pause": 0.05
+  },
+  {
+   "de": "Max",
+   "texte": "C'est un hôtel ça ?",
+   "voix": "antoine",
+   "son": "ding",
+   "pause": 0.05
+  },
+  {
+   "de": "Léa",
+   "moi": true,
+   "texte": "Non. Une maison entière, rien que pour nous. Piscine couverte, jacuzzi, sauna.",
+   "voix": "yvette",
+   "son": "ding",
+   "pause": 0.05
+  },
+  {
+   "de": "Sarah",
+   "texte": "Ok mais combien 😬",
+   "voix": "vivienne",
+   "son": "ding",
+   "pause": 0.05
+  },
+  {
+   "de": "Léa",
+   "moi": true,
+   "texte": "À partir de 25 € chacun la nuit",
+   "voix": "yvette",
+   "son": "ding",
+   "pause": 0.05
+  },
+  {
+   "de": "Kevin",
+   "texte": "25 ??? 😳",
+   "ecran": "25 ??? 😳",
+   "voix": "remy",
+   "son": "ding",
+   "pause": 0.05
+  },
+  {
+   "de": "Max",
+   "texte": "Je fais ma valise",
+   "ecran": "JE FAIS MA VALISE 🧳",
+   "voix": "antoine",
+   "son": "ding",
+   "pause": 0.05
+  },
+  {
+   "final": true,
+   "duree": 2.6,
+   "pause": 0.05
+  }
+ ],
+ "vitesse": "+22%"
+}

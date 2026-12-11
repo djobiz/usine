@@ -1,0 +1,102 @@
+{
+ "jour": "2026-12-12",
+ "id": "2026-12-12-casa-02-pov-mariage",
+ "compte": "escalade",
+ "heure": "15:00",
+ "mise": "plein",
+ "voix": "elevenlabs:manon",
+ "tempo": 1.1,
+ "pause": 0.06,
+ "titre": "POV : le mariage de ton frère",
+ "format": "POV (le concept par la situation)",
+ "angle": "images de la vraie maison puis des gens qui la vivent (vidéos libres)",
+ "appel": "envoie-la à celui qui se marie",
+ "etiquette": "POV : LE MARIAGE DE TON FRÈRE",
+ "legende": "POV : tu cherchais un hôtel pour le mariage de ton frère… 💍 Un domaine entier en Dordogne pour 58 : piscine chauffée, jacuzzi avec vue, une grande tente guinguette pour danser. À partir de 82 € par personne la nuit. Envoie-la à celui qui se marie 👇 #mariage #pov #dordogne #maisondegroupe #casagiga",
+ "sources": [
+  "CasaGiga 3667, relevée en base le 11/12/2026 : domaine, Dordogne, 58 couchages, à partir de 82 €/pers./nuit, piscine chauffée, jacuzzi, bar extérieur ; photos de l'annonce ; vidéos de gens : Pexels"
+ ],
+ "scenes": [
+  {
+   "texte": "[excited] POV : tu cherchais un hôtel pour le mariage de ton frère… et tu tombes sur ça.",
+   "media": {
+    "casagiga": 3667,
+    "i": 0
+   },
+   "gros": "POV"
+  },
+  {
+   "texte": "Un domaine entier en Dordogne, rien que pour la famille : cinquante-huit couchages !",
+   "media": {
+    "casagiga": 3667,
+    "i": 6
+   },
+   "gros": "58",
+   "sous": "couchages",
+   "puis": [
+    {
+     "video": "wedding guests dancing"
+    }
+   ]
+  },
+  {
+   "texte": "La piscine chauffée, pour le lendemain de la fête,",
+   "media": {
+    "casagiga": 3667,
+    "i": 5
+   },
+   "puis": [
+    {
+     "video": "friends jumping into swimming pool"
+    }
+   ]
+  },
+  {
+   "texte": "le jacuzzi avec vue, pour les témoins,",
+   "media": {
+    "casagiga": 3667,
+    "i": 2
+   },
+   "puis": [
+    {
+     "video": "friends toasting champagne"
+    }
+   ]
+  },
+  {
+   "texte": "et la grande tente guinguette, pour danser jusqu'au bout de la nuit !",
+   "media": {
+    "casagiga": 3667,
+    "i": 8
+   },
+   "puis": [
+    {
+     "video": "people dancing party lights night"
+    }
+   ]
+  },
+  {
+   "texte": "[excited] Et tout ça, à partir de quatre-vingt-deux euros par personne et par nuit, pour tout le domaine.",
+   "media": {
+    "casagiga": 3667,
+    "i": 3
+   },
+   "gros": "82 €",
+   "sous": "par personne / nuit"
+  },
+  {
+   "texte": "Envoie-la à celui qui se marie. Toute la maison, pour toute la famille.",
+   "media": {
+    "casagiga": 3667,
+    "i": 1
+   }
+  }
+ ],
+ "voix_edge": "remy",
+ "eleven": {
+  "voice_id": "m5U7XCsc8v988k2RJAqN",
+  "nom": "Manon - voix française spontanée",
+  "modele": "eleven_v3",
+  "dossier": "voix/02-pov-mariage"
+ }
+}

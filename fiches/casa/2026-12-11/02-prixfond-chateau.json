@@ -1,0 +1,16 @@
+{"id":"2026-12-11-casa-02-prixfond-chateau","mise":"prixfond","jour":"2026-12-11","heure":"15:30",
+ "format":"le prix qui fond","appel":"commente combien vous êtes",
+ "accroche":"Un château rien que pour toi ?",
+ "interdits":["Fontenay","Vègre"],
+ "legende":"Un château entier pour 57 personnes, dans la Sarthe : seul, c'est environ 4 560 € la nuit. À 57, à partir de 80 € chacun 🏰 Cheminées géantes, billard, salle de fête. Vous êtes combien ? Dis-le en commentaire, je te trouve la maison qui va avec 👇 #chateau #weekendentrepotes #anniversaire #maisondegroupe #casagiga",
+ "photos":[{"casagiga":2803,"i":1},{"casagiga":2803,"i":0},{"casagiga":2803,"i":2},{"casagiga":2803,"i":3},{"casagiga":2803,"i":5},{"casagiga":2803,"i":8},{"casagiga":2803,"i":10}],
+ "data":{"titre":"CHÂTEAU · 57 COUCHAGES · SARTHE","max":57,"total":4560,"appel":"Vous êtes combien ? 👇"},
+ "lignes":[
+  {"texte":"Ce château pour cinquante-sept, si tu y vas tout seul : environ quatre mille cinq cent soixante euros la nuit.","voix":"remy","n":1,"ph":0},
+  {"texte":"Tu ramènes ta copine : deux mille deux cent quatre-vingts.","voix":"remy","n":2,"ph":1},
+  {"texte":"À cinq : neuf cent douze.","voix":"remy","n":5,"ph":2},
+  {"texte":"À dix : quatre cent cinquante-six.","voix":"remy","n":10,"ph":3},
+  {"texte":"À vingt : deux cent vingt-huit.","voix":"remy","n":20,"ph":4},
+  {"texte":"À trente : cent cinquante-deux.","voix":"remy","n":30,"ph":5},
+  {"texte":"Et à cinquante-sept, le château plein : à partir de quatre-vingts euros chacun ! Cheminées géantes, billard, salle de fête. Vous êtes combien ? Dis-le en commentaire !","voix":"remy","n":57,"ph":6,"final":true}
+ ]}
