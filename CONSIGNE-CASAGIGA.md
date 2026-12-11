@@ -5,7 +5,7 @@
 > la 1re seconde, une raison de partager ou de commenter, une boucle). Lue par la tâche Claude de la nuit (1 h – 3 h, heure
 > de Maurice). L'usine de masse (`CONSIGNE.md`, `usine.yml`) reste **éteinte** : tout se fait ici, dans le conteneur,
 > sans GitHub Actions. Durée visée : 40 min. Rien de payant en plus (ElevenLabs : jamais de voix gratuite, voir en bas ;
-> vidéo IA payante (fal/Kling/Veo) : dans l'enveloppe du patron CasaGiga, au plus 1 clip par jour).
+> vidéo IA réaliste : par le Grok de Julien, jamais un générateur payant, Julien 11/12).
 
 ## Le déroulé
 
@@ -56,9 +56,9 @@ générateur `vie/fabrique/remotion/fete.py` (spec d'exemple `fete/fete-001.json
 
 ## En plus, chaque nuit (Julien, 11/12/2026)
 
-- **La photo du jour à animer** : choisir une vraie photo d'annonce CasaGiga (belle, sans nom ni enseigne) et écrire dans
+- **Le clip Grok du jour** (photo qui prend vie, scène IA réaliste, fruits en fête… ; tout le réaliste passe par le Grok déjà payé de Julien) : choisir une vraie photo d'annonce CasaGiga (belle, sans nom ni enseigne) et écrire dans
   `vie/creation/photo-du-jour.md` (écrasé chaque nuit) : le lien direct de la photo, la maison (département, places,
-  « à partir de »), le prompt Grok prêt à coller (la scène qui prend vie, la bande dedans). Le ☀️ la met dans l'ordre du
+  « à partir de »), le prompt Grok prêt à coller (la scène, son registre : comique, romantique, famille…, la bande dedans). Le ☀️ la met dans l'ordre du
   jour. Julien l'anime dans Grok et dépose le clip à la racine du Drive ; la nuit suivante, le prendre (rclone
   `gdrive_docs:`), le monter (accroche, prix, étiquette IA) et le programmer comme une des vidéos du jour.
 - **Pas de veille ici** : la veille des nouveautés (outils vidéo IA, Remotion, TikTok, Instagram) est celle de Themascan
