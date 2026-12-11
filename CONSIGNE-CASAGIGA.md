@@ -1,7 +1,7 @@
 # La consigne de nuit CasaGiga — les vidéos du lendemain pour TikTok @casagiga.fr
 
 > Décision de Julien du 11/12/2026 (`djobiz/vie`, `specs/projet-instagram-casagiga.md` §5, §8) : **3 à 5 vidéos par jour,
-> au moins 3 h d'écart, jamais de rafale, tous les formats en parallèle**, chacune pensée pour la viralité (accroche dans
+> réparties sur 24 h (24 h ÷ le nombre de vidéos, Julien 11/12 : 4 vidéos = une toutes les 6 h), jamais de rafale, tous les formats en parallèle**, chacune pensée pour la viralité (accroche dans
 > la 1re seconde, une raison de partager ou de commenter, une boucle). Lue par la tâche Claude de la nuit (1 h – 3 h, heure
 > de Maurice). L'usine de masse (`CONSIGNE.md`, `usine.yml`) reste **éteinte** : tout se fait ici, dans le conteneur,
 > sans GitHub Actions. Durée visée : 40 min. Rien de payant en plus (ElevenLabs : seulement s'il reste plus de 1 500
@@ -14,7 +14,7 @@
 2. **Le jour visé** = demain (Paris). Si `fiches/casa/<jour>/` a déjà 4 fiches programmées (`journal/envois.jsonl`) : fini.
 3. **Le relevé** : `python3 usine/bilan.py > /dev/null` puis lire `bilan/<aujourd'hui>.md`, partie escalade : vues, vue
    complète, partages, commentaires par format. Une ligne par leçon nette dans `vie/specs/algo-tiktok.md`.
-4. **Les 4 vidéos du lendemain, 4 formats différents**, aux heures **11:30, 15:00, 18:30, 21:30** (Paris). Le tour :
+4. **Les 4 vidéos du lendemain, 4 formats différents**, aux heures **03:30, 09:30, 15:30, 21:30** (Paris : 24 h ÷ 4, Julien 11/12 ; à 5 vidéos, une toutes les 4 h 48). Le tour :
    - **toujours 1 jeu participatif** (recette de Mars) : « La fête des abonnés », épisode N+1 (2D couleur, `vie/fabrique/remotion`,
      générateur `fete.py` ci-dessous) : `python3 usine/commentaires.py "La fête des abonnés, jour N"` donne les prénoms ;
      l'épisode les affiche (« LA LISTE : 7 / 81 »), lit les prénoms à voix haute, un seul levier par épisode, tourné d'un
@@ -53,3 +53,15 @@
 Exemples complets : `fiches/casa/2026-12-11/` (prix qui fond, WhatsApp, Coupe) et `fiches/casa/2026-12-12/` (POV,
 une ville une maison, 3D jouet) ; la fête : `vie/fabrique/remotion/essais/cg-fete-abonnes-001-la-liste/` et son
 générateur `vie/fabrique/remotion/fete.py` (spec d'exemple `fete/fete-001.json`).
+
+## En plus, chaque nuit (Julien, 11/12/2026)
+
+- **La photo du jour à animer** : choisir une vraie photo d'annonce CasaGiga (belle, sans nom ni enseigne) et écrire dans
+  `vie/creation/photo-du-jour.md` (écrasé chaque nuit) : le lien direct de la photo, la maison (département, places,
+  « à partir de »), le prompt Grok prêt à coller (la scène qui prend vie, la bande dedans). Le ☀️ la met dans l'ordre du
+  jour. Julien l'anime dans Grok et dépose le clip à la racine du Drive ; la nuit suivante, le prendre (rclone
+  `gdrive_docs:`), le monter (accroche, prix, étiquette IA) et le programmer comme une des vidéos du jour.
+- **La veille, le dimanche** : ce qui est sorti dans la semaine (nouveaux outils vidéo IA, Remotion et ses modèles 3D,
+  modèles d'image et de voix, nouveautés TikTok/Instagram, formats qui explosent chez les comptes de location et de
+  voyage) : une ligne par nouveauté utile dans `vie/creation/veille.md`, avec la source ; le ☀️ du lundi la dit à Julien.
+  Julien veut l'apprendre de Claude, pas l'inverse (il a trouvé la 3D Remotion lui-même).
