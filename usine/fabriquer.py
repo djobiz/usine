@@ -227,7 +227,11 @@ def fabriquer(fiche_path):
     # voix ElevenLabs : faite d'avance par la tâche de nuit (usine/voix_eleven.py), posée à côté de la fiche
     eleven = Path(fiche_path).parent / (fi.get("eleven") or {}).get("dossier", "-") if nom_voix.startswith("elevenlabs:") else None
     if eleven and not all((eleven / f"v{k}.{x}").exists() for k in range(len(fi["scenes"])) for x in ("mp3", "json")):
-        print("  voix ElevenLabs absente : voix Edge"); eleven = None
+        eleven = None
+    if place == "escalade" and not eleven:
+        # CasaGiga : jamais de voix gratuite (Julien, 11/12/2026). Avant, on retombait ici en silence sur Edge.
+        raise RuntimeError(f"REFUSÉ : {eid} n'a pas sa voix ElevenLabs (lancer usine/voix_eleven.py ; crédit ?) : aucune voix Edge pour CasaGiga")
+    if not eleven: print("  voix Edge (gratuite)")
     if nom_voix not in VOIX:
         nom_voix_edge = fi.get("voix_edge") if fi.get("voix_edge") in VOIX else c["voix"][0]
         if not eleven: nom_voix = nom_voix_edge
@@ -343,7 +347,13 @@ def fabriquer(fiche_path):
     r = {"id": eid, "compte": place, "video": str(dst.relative_to(RACINE)), "duree": props["duree"], "voix": nom_voix,
          "mise": mise, "credits": credits}
     if repli: r["mise_voulue"], r["repli"] = voulue, repli
+    marquer_voix(dst, f"elevenlabs:{fi['eleven']['voice_id']}" if eleven else f"edge:{voix}")
     return r
+
+
+def marquer_voix(video, moteur):
+    """À côté de la vidéo, la voix vraiment dite (`<id>.voix`) : casa_programmer.py refuse toute vidéo CasaGiga sans « elevenlabs »."""
+    Path(video).with_suffix(".voix").write_text(moteur + "\n")
 
 
 # ---------------- le rendu Remotion ----------------

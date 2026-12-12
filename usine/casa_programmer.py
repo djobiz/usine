@@ -6,7 +6,8 @@ rafale) sur Upload-Post : TikTok @casagiga.fr (place `escalade`), plus le Reel I
     python3 usine/casa_programmer.py <fiche.json> <video.mp4> [--essai]
 
 L'heure vient de la fiche (`jour`, `heure`, heure de Paris). Refuse : une heure passée, moins de 3 h d'une autre vidéo
-CasaGiga déjà programmée, plus de 5 le même jour. Écrit journal/envois.jsonl (une ligne, état programmé ou échec).
+CasaGiga déjà programmée, plus de 5 le même jour, et **toute vidéo dont la voix n'est pas ElevenLabs** (Julien, 11/12/2026 :
+jamais de voix gratuite ; preuve : `<video>.voix` écrit par fabriquer.py / casa.py, ou la voix de l'épisode pour la fête). Écrit journal/envois.jsonl (une ligne, état programmé ou échec).
 """
 import json, os, subprocess, sys
 from datetime import datetime, timedelta, timezone
@@ -46,10 +47,26 @@ def deja():
     return out
 
 
+def voix_payante(fi, video):
+    """La serrure de la voix : renvoie le moteur si ElevenLabs, sinon arrête tout (avant, une vidéo en Edge partait en silence)."""
+    if fi.get("episode"):   # la fête des abonnés : un épisode de vie/fabrique/remotion/essais
+        ep = json.loads((Path("/home/user") / fi["episode"] / "episode.json").read_text())
+        v = ep.get("voix") or {}
+        moteur = "edge" if v.get("moteur") == "edge" else f"elevenlabs:{v.get('id')}"
+    else:
+        marque = video.with_suffix(".voix")
+        moteur = marque.read_text().strip() if marque.exists() else "inconnue (pas de .voix à côté de la vidéo)"
+    if not moteur.startswith("elevenlabs:"):
+        sys.exit(f"REFUSÉ : {fi['id']} a la voix « {moteur} » : jamais de voix gratuite sur CasaGiga (Julien, 11/12/2026). "
+                 "Refaire la voix avec ElevenLabs (usine/voix_eleven.py, casa.py) ; crédit vide → Julien recharge.")
+    return moteur
+
+
 def main():
     a = sys.argv[1:]; essai = "--essai" in a
     fi = json.loads(Path(a[0]).read_text()); video = Path(a[1])
     eid = fi["id"]
+    moteur = voix_payante(fi, video)
     t = datetime.fromisoformat(f"{fi['jour']}T{fi['heure']}").replace(tzinfo=PARIS)
     if t < datetime.now(timezone.utc) + timedelta(minutes=15): sys.exit(f"REFUSÉ : {t:%d/%m %H:%M} est passé")
     autres = [(i, x) for i, x in deja() if i != eid]
@@ -78,7 +95,7 @@ def main():
         rep["instagram"] = api(*a2)
     ligne = {"id": eid, "compte": "escalade", "tiktok": "@casagiga.fr", "creneau": t.isoformat(timespec="minutes"),
              "le": datetime.now(timezone.utc).isoformat(timespec="minutes"), "etat": etat, "mise": fi.get("mise"),
-             "format": fi.get("format"), "appel": fi.get("appel"), "debut_legende": fi["legende"][:60], "instagram": ig,
+             "format": fi.get("format"), "appel": fi.get("appel"), "voix": moteur, "debut_legende": fi["legende"][:60], "instagram": ig,
              "reponse": {k: str(rep.get(k))[:300] for k in ("request_id", "job_id", "scheduled_post_id", "message", "error", "brut", "instagram") if rep.get(k)}}
     if not essai:
         JOURNAL.parent.mkdir(exist_ok=True)

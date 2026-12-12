@@ -37,8 +37,12 @@
    `python3 usine/voix_eleven.py <fiche> --essai` puis `python3 usine/fabriquer.py <fiche>` (plein, cadre, jouet ; la 3D :
    `REMOTION_CHROME=/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell`) ;
    la fête : `python3 /home/user/vie/fabrique/remotion/fete.py <spec.json>` puis `python3 essais.py essais/<id> --rendu --sans-drive`.
-   Chaque fiche porte `"jour": "AAAA-MM-JJ"` et `"heure": "HH:MM"` (Paris) : `casa_programmer.py` les lit. ElevenLabs :
-   seulement si `voix_eleven.py` le permet (garde de 1 500 caractères), sinon pas de voix (texte et musique), jamais une voix Edge (Julien, 11/12).
+   Chaque fiche porte `"jour": "AAAA-MM-JJ"` et `"heure": "HH:MM"` (Paris) : `casa_programmer.py` les lit. **La voix :
+   toujours ElevenLabs, jamais Edge** (Julien, 11/12) ; c'est verrouillé (12/12) : `voix_eleven.py`, `casa.py` et la fête
+   (`fete.py`, Lucas eleven_v3) disent tout en ElevenLabs ; sans clé ou sans crédit ils s'arrêtent en erreur,
+   `fabriquer.py` refuse une fiche CasaGiga sans sa voix ElevenLabs et `casa_programmer.py` refuse toute vidéo dont la voix
+   n'est pas ElevenLabs (le fichier `out/<id>.voix`). Une vidéo refusée pour le crédit ne se fait pas : la ligne « 🔋 »
+   ci-dessous, rien d'autre.
 7. **Regarder chaque vidéo avant de la programmer** : la planche (`ffmpeg -i v.mp4 -vf fps=2/3,scale=270:-1,tile=6x4`)
    et l'image à 0,5 s : l'accroche se lit-elle dans la 1re seconde ? une faute ? un texte qui en chevauche un autre ? le
    prix juste ? Corriger et refaire tant que ce n'est pas propre.
@@ -64,8 +68,8 @@ générateur `vie/fabrique/remotion/fete.py` (spec d'exemple `fete/fete-001.json
 - **Pas de veille ici** : la veille des nouveautés (outils vidéo IA, Remotion, TikTok, Instagram) est celle de Themascan
   (`vie/veille/prompt.md`, le dimanche) ; une nouveauté utile à CasaGiga passe par elle, jamais par une tâche de plus.
 - **ElevenLabs : jamais de voix gratuite** (Julien, 11/12/2026). Sous 3 000 caractères restants, une ligne « 🔋 Recharger
-  ElevenLabs » dans `vie/TODO.md` au lendemain (le ☀️ la dit) ; à sec, faire des vidéos sans voix (texte, musique) plutôt
-  qu'une voix gratuite.
+  ElevenLabs » dans `vie/TODO.md` au lendemain (le ☀️ la dit). À sec, les scripts refusent : moins de vidéos ce jour-là,
+  jamais une voix gratuite. Format de sortie : `mp3_44100_128` (le 192 exige l'offre Creator).
 - **Élargir sans cesse** (Julien, 11/12/2026) : pas seulement Julien ni des vraies photos ; des fruits ou objets qui font la
   grosse fête dans une CasaGiga (la mode), des scènes IA réalistes (comique, sérieux, romantique, sentimental, une famille
   qui se retrouve), et tout format neuf qu'on imagine ; une idée neuve par semaine au moins entre au catalogue de la spec.

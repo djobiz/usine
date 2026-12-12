@@ -7,12 +7,14 @@ fait halluciner les gens). Remplace le tour des voix du 05/12 (une vidéo jouet 
 
 Les voix se testent (A/B, 07/12/2026 : voir POOL) ; Lucas en tête (« Dynamic, young, fresh », français) sur eleven_v3, le
 modèle qui joue les émotions : le texte peut porter des balises [excited], [laughs], [whispers] (dites, pas affichées ;
-la voix Edge de secours les retire). Toutes les fiches `escalade` du jour passent en ElevenLabs, dans l'ordre, tant que
-le crédit tient ; les autres restent en voix Edge. Chaque scène est dite par /v1/text-to-speech/{voice}/with-timestamps
+plus de voix Edge pour CasaGiga, Julien 11/12/2026). Toutes les fiches `escalade` du jour passent en ElevenLabs ; s'il
+manque la clé, le crédit ou qu'un appel échoue, le script s'arrête en erreur (code 1) : jamais de repli sur une voix
+gratuite (fabriquer.py et casa_programmer.py refusent aussi). Chaque scène est dite par /v1/text-to-speech/{voice}/with-timestamps
 (« Casa Jiga » pour la voix) → fiches/<jour>/voix/<fiche>/v<k>.mp3 et v<k>.json (les mots horodatés, balises retirées) ;
-la fiche prend `"voix": "elevenlabs:lucas"` et fabriquer.py utilise ces fichiers (Edge s'ils manquent).
-Garde-fou : /v1/user/subscription d'abord ; sous 1 500 caractères de marge, plus rien n'est fait et une ligne
-« crédit ElevenLabs épuisé » va au JOURNAL.md (Julien recharge ou prend une offre ; jamais rien qui débite une carte).
+la fiche prend `"voix": "elevenlabs:lucas"` et fabriquer.py utilise ces fichiers (s'ils manquent sur une fiche CasaGiga, il refuse).
+Garde-fou : /v1/user/subscription d'abord ; si le compte peut dépasser (facturé), 1 500 caractères de marge ; sinon
+(pay-as-you-go sans dépassement) jusqu'au dernier caractère. Crédit insuffisant : une ligne « crédit ElevenLabs épuisé »
+au JOURNAL.md et code 1 (Julien recharge ou prend une offre ; jamais rien qui débite une carte).
 """
 import base64, json, os, re, sys, urllib.request
 from datetime import date
@@ -60,7 +62,7 @@ def choisir_voix(rng, g):
         k = min(len(vs) for vs in g.values())
         best = rng.choice([c for c, vs in g.items() if len(vs) == k])
     return next(v for v in POOL if v["court"] == best)
-MINIMUM = 1500
+MINIMUM = 1500   # la marge, seulement si un dépassement pourrait être facturé
 
 if os.path.exists("/root/.ccr/ca-bundle.crt") and not os.environ.get("SSL_CERT_FILE"):
     os.environ["SSL_CERT_FILE"] = "/root/.ccr/ca-bundle.crt"
@@ -108,11 +110,41 @@ def journal(ligne):
 
 
 def reste_credit():
+    """Les caractères qu'on peut encore dépenser sans rien payer de plus (marge déjà retirée)."""
     sub = api("/user/subscription")
     reste = int(sub.get("character_limit", 0)) - int(sub.get("character_count", 0))
     if sub.get("can_extend_character_limit") or sub.get("allowed_to_extend_character_limit") or sub.get("max_character_limit_extension"):
         reste -= MINIMUM   # un dépassement pourrait être facturé : on garde une marge (jamais rien qui débite une carte)
     return reste
+
+
+def exiger(besoin, quoi):
+    """La serrure (Julien, 11/12/2026 : jamais de voix gratuite sur CasaGiga) : clé et crédit, sinon arrêt en erreur."""
+    if not os.environ.get("ELEVEN_LABS_API_KEY"):
+        sys.exit(f"REFUSÉ : pas de clé ElevenLabs ici ({quoi}) ; aucune voix gratuite pour CasaGiga")
+    reste = reste_credit()
+    if besoin > reste:
+        msg = (f"- **{date.today():%d/%m/%Y}** — Crédit ElevenLabs épuisé : {quoi} demande {besoin} caractères, il en reste "
+               f"{reste}. Aucune voix gratuite : la vidéo ne se fait pas. **Julien : recharger ElevenLabs.**")
+        journal(msg)
+        sys.exit("REFUSÉ : " + msg)
+    return reste
+
+
+def dire_texte(texte, voix, mp3, cache=None):
+    """Une phrase dite par ElevenLabs (avec horodatage) → mp3 et les mots {t, d, f}. `cache` : un .json à côté (pas repayé)."""
+    if cache and Path(cache).exists() and Path(mp3).exists():
+        return json.loads(Path(cache).read_text())
+    r = api(f"/text-to-speech/{voix['voice_id']}/with-timestamps?output_format=mp3_44100_128",
+            {"text": texte, "model_id": MODELE, "voice_settings": {"stability": 0.5, "similarity_boost": 0.8, "style": 0.6}})
+    Path(mp3).write_bytes(base64.b64decode(r["audio_base64"]))
+    mots = mots_horodates(r.get("alignment") or r["normalized_alignment"])
+    if cache: Path(cache).write_text(json.dumps(mots, ensure_ascii=False))
+    return mots
+
+
+def voix_court(c):
+    return next(v for v in POOL if v["court"] == c)
 
 
 def dire(f, fi, voix=None):
@@ -124,10 +156,7 @@ def dire(f, fi, voix=None):
     dossier.mkdir(parents=True, exist_ok=True)
     try:
         for k, t in enumerate(textes):
-            r = api(f"/text-to-speech/{voix['voice_id']}/with-timestamps?output_format=mp3_44100_128",
-                    {"text": t, "model_id": MODELE, "voice_settings": {"stability": 0.5, "similarity_boost": 0.8, "style": 0.6}})
-            (dossier / f"v{k}.mp3").write_bytes(base64.b64decode(r["audio_base64"]))
-            (dossier / f"v{k}.json").write_text(json.dumps(mots_horodates(r.get("alignment") or r["normalized_alignment"]), ensure_ascii=False))
+            dire_texte(t, voix, dossier / f"v{k}.mp3", dossier / f"v{k}.json")
     except Exception as e:
         for x in dossier.glob("*"): x.unlink()
         dossier.rmdir()
@@ -142,33 +171,36 @@ def dire(f, fi, voix=None):
 def main():
     a = sys.argv[1:]
     cible = Path(a[0]); essai = "--essai" in a
-    if not os.environ.get("ELEVEN_LABS_API_KEY"): sys.exit("pas de clé ElevenLabs ici : tout reste en voix Edge")
+    if not os.environ.get("ELEVEN_LABS_API_KEY"): sys.exit("REFUSÉ : pas de clé ElevenLabs ici ; aucune voix gratuite pour CasaGiga")
     fichiers = [cible] if cible.suffix == ".json" else sorted(cible.glob("*.json"))
     fiches = [(f, json.loads(f.read_text())) for f in fichiers]
     cibles = [(f, fi) for f, fi in fiches if fi.get("compte") == "escalade" and not str(fi.get("voix", "")).startswith("elevenlabs:")]
     if not cibles: print("aucune fiche Casa Giga à dire : rien à faire"); return
     import random
     rng, g = random.Random(cible.name), scores_voix()
-    reste, faites, manque = reste_credit(), [], []
+    reste, faites, manque, ratees = reste_credit(), [], [], []
     for f, fi in cibles:
         besoin = sum(len(pour_la_voix(s["texte"])) for s in fi["scenes"]) + 10
-        if reste - besoin < MINIMUM: manque.append(fi["id"]); continue
+        if besoin > reste: manque.append(fi["id"]); continue
         try:
-            v = choisir_voix(rng, g)
+            v = voix_court(fi["voix_eleven"]) if fi.get("voix_eleven") else choisir_voix(rng, g)
             n = dire(f, fi, v)
         except RuntimeError as e:
-            print(f"{fi['id']} : {e} ; reste en voix Edge"); continue
+            print(f"{fi['id']} : {e}"); ratees.append(fi["id"]); continue
         reste -= n; faites.append(fi["id"])
         print(f"{fi['id']} : voix {v['nom']} ({n} caractères ; il en reste ~{reste})")
     if manque:
-        msg = (f"- **{date.today():%d/%m/%Y}** — Crédit ElevenLabs épuisé : {len(manque)} vidéo(s) Casa Giga restent en voix Edge "
-               f"(il reste ~{reste} caractères). **Julien : recharger le crédit ElevenLabs ou prendre une offre** (rien n'a été payé automatiquement).")
+        msg = (f"- **{date.today():%d/%m/%Y}** — Crédit ElevenLabs épuisé : {len(manque)} vidéo(s) CasaGiga sans voix, donc pas faites "
+               f"({', '.join(manque)} ; il reste ~{reste} caractères). Aucune voix gratuite. **Julien : recharger ElevenLabs** (rien n'a été payé automatiquement).")
         print(msg)
-        if not essai: journal(msg)
+        journal(msg)   # même en --essai : c'était le trou du 11/12 (la panne de crédit ne laissait aucune trace)
     if faites and not essai:
         tour = json.loads(TOUR.read_text()) if TOUR.exists() else {"utilisees": []}
         tour["utilisees"] += [{"jour": cible.name, "fiche": x} for x in faites]
         TOUR.write_text(json.dumps(tour, ensure_ascii=False, indent=1))
+    if manque or ratees:
+        sys.exit(f"REFUSÉ : {len(manque) + len(ratees)} fiche(s) CasaGiga sans voix ElevenLabs ({', '.join(manque + ratees)}) : "
+                 "ni fabriquer ni programmer (jamais de voix gratuite)")
 
 
 if __name__ == "__main__":
