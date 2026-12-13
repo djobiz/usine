@@ -1,0 +1,95 @@
+{
+ "id": "2026-12-13-casa-02-prixfond-finistere",
+ "mise": "prixfond",
+ "jour": "2026-12-13",
+ "heure": "16:30",
+ "format": "le prix qui fond",
+ "appel": "commente combien vous êtes",
+ "accroche": "Seul : 1 225 €. À 49 ? 😳",
+ "interdits": [
+  "Primelin"
+ ],
+ "legende": "Une maison entière pour 49 personnes au bout de la Bretagne, dans le Finistère : seul, c'est environ 1 225 € la nuit. À 49, à partir de 25 € chacun 🌊 Salle de fête, tireuse à bière, ping-pong, baby-foot, vélos. Vous êtes combien ? Dis-le en commentaire, je te trouve la maison qui va avec 👇 #bretagne #finistere #weekendentrepotes #maisondegroupe #casagiga",
+ "photos": [
+  {
+   "casagiga": 43,
+   "i": 0
+  },
+  {
+   "casagiga": 43,
+   "i": 13
+  },
+  {
+   "casagiga": 43,
+   "i": 3
+  },
+  {
+   "casagiga": 43,
+   "i": 1
+  },
+  {
+   "casagiga": 43,
+   "i": 11
+  },
+  {
+   "casagiga": 43,
+   "i": 7
+  },
+  {
+   "casagiga": 43,
+   "i": 2
+  }
+ ],
+ "data": {
+  "titre": "MAISON · 49 COUCHAGES · FINISTÈRE",
+  "max": 49,
+  "total": 1225,
+  "appel": "Vous êtes combien ? 👇"
+ },
+ "lignes": [
+  {
+   "texte": "Cette maison pour quarante-neuf, si tu y vas tout seul : environ mille deux cent vingt-cinq euros la nuit.",
+   "voix": "remy",
+   "n": 1,
+   "ph": 0
+  },
+  {
+   "texte": "Tu ramènes ta copine : six cent treize.",
+   "voix": "remy",
+   "n": 2,
+   "ph": 1
+  },
+  {
+   "texte": "À cinq : deux cent quarante-cinq.",
+   "voix": "remy",
+   "n": 5,
+   "ph": 2
+  },
+  {
+   "texte": "À dix : cent vingt-trois.",
+   "voix": "remy",
+   "n": 10,
+   "ph": 3
+  },
+  {
+   "texte": "À vingt : soixante et un.",
+   "voix": "remy",
+   "n": 20,
+   "ph": 4
+  },
+  {
+   "texte": "À trente : quarante et un.",
+   "voix": "remy",
+   "n": 30,
+   "ph": 5
+  },
+  {
+   "texte": "Et à quarante-neuf, la maison pleine : à partir de vingt-cinq euros chacun ! Salle de fête, tireuse à bière, ping-pong, baby-foot. Vous êtes combien ? Dis-le en commentaire !",
+   "voix": "remy",
+   "n": 49,
+   "ph": 6,
+   "final": true
+  }
+ ],
+ "reel": true
+}

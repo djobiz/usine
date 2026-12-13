@@ -1,0 +1,179 @@
+{
+ "id": "2026-12-13-casa-03-whatsapp-promo-10-ans",
+ "mise": "whatsapp",
+ "jour": "2026-12-13",
+ "heure": "21:30",
+ "format": "le groupe WhatsApp",
+ "appel": "envoie-la à ton groupe",
+ "accroche": "On est 60… on dort où ? 💀",
+ "interdits": [
+  "Baugé"
+ ],
+ "legende": "Les retrouvailles de la promo, on l'a tous vécu 😭 60 personnes, un vrai château dans le Maine-et-Loire, rien que pour vous : scène, sono, tireuse à bière, un parc avec étang. À partir de 27 € chacun la nuit. Envoie-la au groupe de ta promo (et tague celui qui dit toujours « je verrai » 👀) #retrouvailles #promo #chateau #weekendentrepotes #maisondegroupe #casagiga",
+ "photos": [
+  {
+   "casagiga": 52,
+   "i": 0
+  },
+  {
+   "casagiga": 52,
+   "i": 7
+  },
+  {
+   "casagiga": 52,
+   "i": 1
+  }
+ ],
+ "data": {
+  "groupe": "Promo 2016 · 10 ans 🎓",
+  "icone": "🎓",
+  "sous": "Thomas, Inès, Hugo et 57 autres",
+  "membres": [
+   "Thomas",
+   "Inès",
+   "Hugo",
+   "Camille"
+  ],
+  "heure": [
+   "22:14",
+   "22:14",
+   "22:15",
+   "22:15",
+   "22:16",
+   "22:18",
+   "22:18",
+   "22:18",
+   "22:18",
+   "22:19",
+   "22:19",
+   "22:20",
+   "22:20",
+   "22:21",
+   "22:21",
+   "22:22"
+  ],
+  "fin1": "Envoie-la à ton groupe 👇",
+  "fin2": "Toute la maison, toute la promo"
+ },
+ "lignes": [
+  {
+   "de": "Thomas",
+   "texte": "Bon. Les 10 ans de la promo. On est 60. On dort où ? 😅",
+   "voix": "remy",
+   "son": "ding",
+   "pause": 0.05
+  },
+  {
+   "de": "Inès",
+   "texte": "Hôtel : 60 personnes, 3 hôtels différents 💀",
+   "voix": "vivienne",
+   "son": "ding",
+   "pause": 0.05
+  },
+  {
+   "de": "Hugo",
+   "texte": "Moi je verrai 🙃",
+   "voix": "antoine",
+   "son": "ding",
+   "pause": 0.05
+  },
+  {
+   "de": "Thomas",
+   "texte": "Hugo, ça fait 10 ans que tu « verras »",
+   "voix": "remy",
+   "son": "ding",
+   "pause": 0.05
+  },
+  {
+   "de": "Inès",
+   "texte": "Et on fait la soirée où ? Dans le hall de l'hôtel ?",
+   "voix": "vivienne",
+   "son": "ding",
+   "pause": 0.05
+  },
+  {
+   "de": "Camille",
+   "texte": "Attendez. J'ai trouvé 👀",
+   "voix": "yvette",
+   "son": "ding",
+   "pause": 0.05,
+   "moi": true
+  },
+  {
+   "de": "Camille",
+   "moi": true,
+   "photo": 0,
+   "duree": 0.8,
+   "son": "ding",
+   "pause": 0.05
+  },
+  {
+   "de": "Camille",
+   "moi": true,
+   "photo": 1,
+   "duree": 0.8,
+   "son": "ding",
+   "pause": 0.05
+  },
+  {
+   "de": "Camille",
+   "moi": true,
+   "photo": 2,
+   "duree": 0.8,
+   "son": "ding",
+   "pause": 0.05
+  },
+  {
+   "de": "Hugo",
+   "texte": "C'est un château ça ?",
+   "voix": "antoine",
+   "son": "ding",
+   "pause": 0.05
+  },
+  {
+   "de": "Camille",
+   "texte": "Oui. Un vrai château, rien que pour nous. Scène, sono, tireuse à bière, et un parc avec un étang.",
+   "voix": "yvette",
+   "son": "ding",
+   "pause": 0.05,
+   "moi": true
+  },
+  {
+   "de": "Inès",
+   "texte": "Ok mais combien 😬",
+   "voix": "vivienne",
+   "son": "ding",
+   "pause": 0.05
+  },
+  {
+   "de": "Camille",
+   "texte": "À partir de 27 € chacun la nuit",
+   "voix": "yvette",
+   "son": "ding",
+   "pause": 0.05,
+   "moi": true
+  },
+  {
+   "de": "Thomas",
+   "texte": "27 ??? 😳",
+   "voix": "remy",
+   "son": "ding",
+   "pause": 0.05,
+   "ecran": "27 ??? 😳"
+  },
+  {
+   "de": "Hugo",
+   "texte": "Bon. Je viens.",
+   "voix": "antoine",
+   "son": "ding",
+   "pause": 0.05,
+   "ecran": "BON. JE VIENS. 🧳"
+  },
+  {
+   "final": true,
+   "duree": 2.6,
+   "pause": 0.05
+  }
+ ],
+ "vitesse": "+22%"
+}
