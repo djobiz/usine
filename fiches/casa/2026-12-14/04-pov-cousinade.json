@@ -1,0 +1,102 @@
+{
+ "jour": "2026-12-14",
+ "id": "2026-12-14-casa-04-pov-cousinade",
+ "compte": "escalade",
+ "heure": "21:30",
+ "mise": "plein",
+ "voix": "elevenlabs:manon",
+ "tempo": 1.1,
+ "pause": 0.06,
+ "titre": "POV : c'est toi qui organises la cousinade",
+ "format": "POV (le concept par la situation)",
+ "angle": "images de la vraie maison puis des gens qui la vivent (vidéos libres)",
+ "appel": "tague le cousin qui ne vient jamais",
+ "etiquette": "POV : TU ORGANISES LA COUSINADE",
+ "legende": "POV : cette année, c'est toi qui organises la cousinade 😅 33 cousins, une seule adresse : deux gîtes côte à côte en Dordogne (chaque famille chez elle, tout le monde ensemble), deux piscines chauffées, une grange pour la fête. À partir de 35 € par personne la nuit. Tague le cousin qui ne vient jamais 👇 #cousinade #famille #dordogne #maisondegroupe #casagiga",
+ "sources": [
+  "CasaGiga 3648, relevée sur sa page le 13/12/2026 : active, domaine, Dordogne, 33 couchages, à partir de 35 €/pers./nuit (pour 33) ; description : deux gîtes mitoyens indépendants, 14 chambres, deux piscines privées chauffées (avril-septembre), grange restaurée en salle de réception (avril-octobre), pétanque, ping-pong, barbecue, cousinades citées ; photos de l'annonce (pas la 1 : filigrane d'agence ; pas la 0 ni la 13 : des gens ; pas la 2 : panneau au portail) ; vidéos de gens : Pexels"
+ ],
+ "scenes": [
+  {
+   "texte": "[excited] POV : cette année, c'est toi qui organises la cousinade… et tu tombes sur ça.",
+   "media": {
+    "casagiga": 3648,
+    "i": 3
+   },
+   "gros": "POV"
+  },
+  {
+   "texte": "Deux gîtes côte à côte en Dordogne : trente-trois couchages, chaque famille chez elle !",
+   "media": {
+    "casagiga": 3648,
+    "i": 7
+   },
+   "gros": "33",
+   "sous": "couchages",
+   "puis": [
+    {
+     "video": "big family reunion hugging"
+    }
+   ]
+  },
+  {
+   "texte": "Deux piscines chauffées, pour les petits cousins,",
+   "media": {
+    "casagiga": 3648,
+    "i": 5
+   },
+   "puis": [
+    {
+     "video": "kids jumping into swimming pool"
+    }
+   ]
+  },
+  {
+   "texte": "une grande tablée pour le déjeuner qui dure jusqu'à cinq heures,",
+   "media": {
+    "casagiga": 3648,
+    "i": 4
+   },
+   "puis": [
+    {
+     "video": "family dinner outdoor long table"
+    }
+   ]
+  },
+  {
+   "texte": "et la grange pour danser, même tonton !",
+   "media": {
+    "casagiga": 3648,
+    "i": 9
+   },
+   "puis": [
+    {
+     "video": "family dancing party"
+    }
+   ]
+  },
+  {
+   "texte": "[excited] Et tout ça, à partir de trente-cinq euros par personne et par nuit.",
+   "media": {
+    "casagiga": 3648,
+    "i": 10
+   },
+   "gros": "35 €",
+   "sous": "par personne / nuit"
+  },
+  {
+   "texte": "Tague le cousin qui ne vient jamais. Cette année, il n'a plus d'excuse.",
+   "media": {
+    "casagiga": 3648,
+    "i": 15
+   }
+  }
+ ],
+ "voix_edge": "remy",
+ "eleven": {
+  "voice_id": "m5U7XCsc8v988k2RJAqN",
+  "nom": "Manon - voix française spontanée",
+  "modele": "eleven_v3",
+  "dossier": "voix/04-pov-cousinade"
+ }
+}

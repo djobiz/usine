@@ -1,0 +1,38 @@
+{
+ "id": "2026-12-14-casa-01-coupe-match-2",
+ "mise": "duel",
+ "jour": "2026-12-14",
+ "heure": "03:30",
+ "format": "la Coupe des CasaGiga",
+ "appel": "commente A ou B",
+ "accroche": "Zéro vote. Alors le prix a tranché 😬",
+ "interdits": ["Auch", "Armagnac"],
+ "sources": [
+  "Match 1 (11/12) : aucun commentaire A/B (commentaires.py, 13/12 22 h 50), vues non remontées : le moins cher passe (B, Tarn, 26 €).",
+  "CasaGiga 3822 relevée sur sa page le 13/12/2026 : active, gîte, Tarn, 25 couchages, à partir de 26 €/pers./nuit (pour 25), domaine de pierre perché, salle commune. Photos 0, 9, 2.",
+  "CasaGiga 3250 relevée sur sa page le 13/12/2026 : active, domaine, Gers, 20 couchages, à partir de 40 €/pers./nuit (pour 20), piscine privée (mai-octobre), jacuzzi et spa, salle de réception 60 convives, billard. Photos 6, 3, 14 (pas la 1 : enseigne au portail)."
+ ],
+ "legende": "🏆 Coupe des CasaGiga, match 2 ! Au match 1, zéro vote… alors c'est le prix qui a tranché : le gîte du Tarn passe (25 couchages, à partir de 26 €/pers.). Face à lui, un domaine dans le Gers : 20 couchages, piscine, jacuzzi, salle de fête pour 60, à partir de 40 €/pers. Cette fois, c'est toi qui choisis : écris A ou B en commentaire 👇 Résultat demain. #weekendentrepotes #maisondegroupe #gite #piscine #casagiga",
+ "photos": [
+  {"casagiga": 3822, "i": 0},
+  {"casagiga": 3822, "i": 9},
+  {"casagiga": 3250, "i": 6},
+  {"casagiga": 3250, "i": 3},
+  {"casagiga": 3822, "i": 2},
+  {"casagiga": 3250, "i": 14}
+ ],
+ "data": {
+  "manche": "🏆 COUPE DES CASAGIGA · MATCH 2",
+  "appel": "A ou B ? Vote en commentaire 👇",
+  "A": {"titre": "Gîte en pierre · Tarn", "pers": 25, "prix": 26, "ph0": 0},
+  "B": {"titre": "Domaine avec piscine · Gers", "pers": 20, "prix": 40, "ph0": 2}
+ },
+ "lignes": [
+  {"texte": "Coupe des CasaGiga, match deux ! Au match un, zéro vote. Alors c'est le prix qui a tranché.", "voix": "remy", "vue": "les2"},
+  {"texte": "En A, le tenant du titre : le gîte en pierre du Tarn, vingt-cinq couchages,", "voix": "remy", "vue": "A", "ph": 0},
+  {"texte": "à partir de vingt-six euros par personne la nuit.", "voix": "remy", "vue": "A", "ph": 1},
+  {"texte": "En B, le challenger : un domaine dans le Gers, vingt couchages, piscine et jacuzzi,", "voix": "remy", "vue": "B", "ph": 2},
+  {"texte": "salle de fête pour soixante, à partir de quarante euros.", "voix": "remy", "vue": "B", "ph": 3},
+  {"texte": "Cette fois, c'est toi qui choisis. Écris A ou B en commentaire. Résultat demain !", "voix": "remy", "vue": "vote"}
+ ]
+}

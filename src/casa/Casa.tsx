@@ -260,13 +260,13 @@ const Duel: React.FC<{ p: CasaProps }> = ({ p }) => {
           borderRadius: 16, border: "4px solid #FFE600" }}>{p.data.manche}</span>
       </div>
       {vue === "vote" ? (
-        <div style={{ position: "absolute", top: 1180, left: 60, right: 60, textAlign: "center", transform: `scale(${s})` }}>
+        <div style={{ position: "absolute", top: 1380, left: 60, right: 60, textAlign: "center", transform: `scale(${s})` }}>
           <span style={{ background: "#FFE600", color: "#000", fontFamily: `${M}, ${EMO}`, fontWeight: 900, fontSize: 70, padding: "18px 34px",
             borderRadius: 22, lineHeight: 1.6, boxDecorationBreak: "clone", WebkitBoxDecorationBreak: "clone" }}>{p.data.appel}</span>
         </div>
       ) : null}
       {vue === "A" || vue === "B" ? <Sous lignes={p.lignes} y={1610} taille={58} /> : null}
-      <Accroche txt={p.accroche} jusqua={2.2} top={1180} />
+      <Accroche txt={p.accroche} jusqua={2.2} top={1380} />
     </AbsoluteFill>
   );
 };

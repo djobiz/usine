@@ -1,0 +1,81 @@
+{
+ "jour": "2026-12-14",
+ "id": "2026-12-14-casa-03-ville-annecy",
+ "compte": "escalade",
+ "heure": "15:30",
+ "reel": true,
+ "mise": "cadre",
+ "voix": "elevenlabs:leo",
+ "pause": 0.08,
+ "titre": "Une maison pour 20 près d'Annecy",
+ "format": "une ville, une maison (recherche TikTok)",
+ "angle": "le mot cherché dit et écrit dès la 1re seconde",
+ "appel": "enregistre",
+ "etiquette": "MAISON POUR 20 PRÈS D'ANNECY",
+ "legende": "Une maison pour 20 près d'Annecy 🏔️ Un chalet de Savoie sur 5 hectares, face aux montagnes : jacuzzi dehors (même sous la neige), salle de fête avec sono, piste de danse et scène, une salle de bain par chambre. À partir de 63 € par personne la nuit. Enregistre-la pour ton prochain week-end à la montagne, et dis-moi en commentaire la prochaine ville 👇 #annecy #savoie #chalet #weekendentrepotes #casagiga",
+ "sources": [
+  "CasaGiga 450, relevée sur sa page le 13/12/2026 : active, maison avec piscine, Savoie, 20 couchages, à partir de 63 €/pers./nuit (pour 20), ville la plus proche Annecy ; description : domaine de cinq hectares avec vue sur les montagnes, salle de fête avec sonorisation professionnelle, piste de danse et scène, espace réception 80 places, jacuzzi, pétanque, plancha, salle de bain dans chaque chambre ; photos de l'annonce (planche relue : pas de filigrane d'un autre site)"
+ ],
+ "scenes": [
+  {
+   "texte": "Tu cherches une maison pour vingt personnes près d'Annecy ? Regarde celle-là.",
+   "media": {
+    "casagiga": 450,
+    "i": 1
+   },
+   "gros": "20",
+   "sous": "près d'Annecy"
+  },
+  {
+   "texte": "Un chalet en Savoie, sur cinq hectares, face aux montagnes.",
+   "media": {
+    "casagiga": 450,
+    "i": 3
+   }
+  },
+  {
+   "texte": "Le jacuzzi dehors, même sous la neige.",
+   "media": {
+    "casagiga": 450,
+    "i": 0
+   }
+  },
+  {
+   "texte": "Une salle de fête avec sono, piste de danse et scène.",
+   "media": {
+    "casagiga": 450,
+    "i": 8
+   }
+  },
+  {
+   "texte": "Et une salle de bain pour chaque chambre.",
+   "media": {
+    "casagiga": 450,
+    "i": 10
+   }
+  },
+  {
+   "texte": "Tout ça, à partir de soixante-trois euros par personne et par nuit.",
+   "media": {
+    "casagiga": 450,
+    "i": 13
+   },
+   "gros": "63 €",
+   "sous": "par personne / nuit"
+  },
+  {
+   "texte": "Enregistre-la pour ton prochain week-end à la montagne, et dis-moi en commentaire la prochaine ville !",
+   "media": {
+    "casagiga": 450,
+    "i": 2
+   }
+  }
+ ],
+ "voix_edge": "remy",
+ "eleven": {
+  "voice_id": "jsScnYkNNda9Q1NES5nn",
+  "nom": "Léo - Energetic & Engaging",
+  "modele": "eleven_v3",
+  "dossier": "voix/03-ville-annecy"
+ }
+}
