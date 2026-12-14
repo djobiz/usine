@@ -1,0 +1,85 @@
+{
+ "jour": "2026-12-15",
+ "id": "2026-12-15-casa-03-jeu-reve-duel-1",
+ "compte": "escalade",
+ "heure": "21:30",
+ "mise": "jouet",
+ "pause": 0.08,
+ "titre": "Le jeu : on construit la CasaGiga de tes rêves, duel 1",
+ "format": "On construit la CasaGiga de tes rêves (jeu participatif 3D, recette de Mars)",
+ "angle": "la règle dite dans les 3 premières secondes ; un duel A/B par jour ; ton prénom sur la porte",
+ "appel": "commente A ou B, tague le pote qui choisirait l'autre",
+ "etiquette": "LE JEU : TA CASAGIGA DE RÊVE 🏗️",
+ "marque": "Casa Giga",
+ "slogan": "Toute la maison, pour toute la bande.",
+ "legende": "🏗️ LE JEU : on construit ensemble la CasaGiga de tes rêves. Chaque jour un duel, tu votes en commentaire, le gagnant entre dans la maison. À la fin, je te montre la vraie CasaGiga qui lui ressemble le plus, et un prénom tiré au sort parmi ceux qui ont voté va sur la porte 🚪 Duel 1 : A, la piscine ; B, la grande salle avec baby-foot. Écris A ou B 👇 et tague le pote qui choisirait l'autre. Un jeu de Julien Becuwe 🧢 #casagiga #jeu #weekendentrepotes #maisondegroupe",
+ "sources": [
+  "Décision de Julien du 14/12/2026 (vie, specs/projet-instagram-casagiga.md, « Le jeu des abonnés, à refaire ») : refaire le jeu comme ceux de Mars, en 3D, la règle dite dès les premières secondes ; idée « on construit la CasaGiga de vos rêves » (un duel par jour, la vraie maison la plus proche dévoilée à la fin) + « ton prénom sur la porte » (tirage parmi les abonnés) ; Julien toujours présent, casquette noire, son nom écrit.",
+  "Option A, la piscine : CasaGiga 3004 (Indre-et-Loire, active), photo 1, relevée sur sa page le 14/12/2026.",
+  "Option B, la grande salle avec baby-foot : CasaGiga 2995 (Yonne, active), photo 14, relevée sur sa page le 14/12/2026.",
+  "Aucun prix dit : aucune maison n'est vendue dans cet épisode.",
+  "Scène 1 (la villa jouet) : photo 0 de CasaGiga 2995 en fond (exigée par fabriquer.py), aucune maison nommée."
+ ],
+ "scenes": [
+  {
+   "texte": "Le jeu : on construit ensemble la CasaGiga de tes rêves. Chaque jour, un duel, et c'est toi qui votes.",
+   "plan": "villa",
+   "gros": "LE JEU",
+   "sous": "ta CasaGiga de rêve",
+   "media": {
+    "casagiga": 2995,
+    "i": 0
+   }
+  },
+  {
+   "texte": "À la fin, je te montre la vraie maison qui lui ressemble le plus. Et un prénom, tiré parmi ceux qui ont voté, va sur la porte.",
+   "plan": "bande",
+   "gros": "TON PRÉNOM",
+   "sous": "sur la porte 🚪",
+   "media": {}
+  },
+  {
+   "texte": "Duel numéro un. A : la piscine.",
+   "media": {
+    "casagiga": 3004,
+    "i": 1
+   },
+   "plan": "ecran",
+   "etiquette": "A : LA PISCINE 🏊",
+   "gros": "A"
+  },
+  {
+   "texte": "B : la grande salle, avec le baby-foot.",
+   "media": {
+    "casagiga": 2995,
+    "i": 14
+   },
+   "plan": "ecran",
+   "etiquette": "B : LA GRANDE SALLE ⚽",
+   "gros": "B"
+  },
+  {
+   "texte": "Alors, A ou B ? Écris-le en commentaire. Demain, on construit avec le gagnant.",
+   "plan": "bande",
+   "gros": "A ou B ?",
+   "sous": "en commentaire",
+   "chrono": 3,
+   "bulle": "A ou B en commentaire",
+   "media": {}
+  },
+  {
+   "texte": "Et tague le pote qui choisirait l'autre ! Un jeu de Julien Becuwe. Toute la maison, pour toute la bande.",
+   "plan": "fin",
+   "etiquette": "UN JEU DE JULIEN BECUWE 🧢",
+   "media": {}
+  }
+ ],
+ "voix_edge": null,
+ "voix": "elevenlabs:leo",
+ "eleven": {
+  "voice_id": "jsScnYkNNda9Q1NES5nn",
+  "nom": "Léo - Energetic & Engaging",
+  "modele": "eleven_v3",
+  "dossier": "voix/03-jeu-reve-duel-1"
+ }
+}

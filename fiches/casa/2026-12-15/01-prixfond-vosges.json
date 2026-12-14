@@ -1,0 +1,38 @@
+{
+ "id": "2026-12-15-casa-01-prixfond-vosges",
+ "mise": "prixfond",
+ "jour": "2026-12-15",
+ "heure": "05:30",
+ "format": "le prix qui fond",
+ "appel": "commente combien vous êtes",
+ "accroche": "Seul : 1 024 €. À 32 ? 😳",
+ "interdits": ["Portieux", "Pilan", "Verrerie"],
+ "sources": [
+  "CasaGiga 3597 relevée sur sa page le 14/12/2026 (23 h, Paris) : active, domaine, Vosges, ville la plus proche Nancy, 32 couchages, 14 chambres, à partir de 32 €/pers./nuit (pour 32), soit 1 024 € la nuit la maison entière ; trois gîtes, salle de fête 60 m² (30 places assises), cheminée, pétanque, ping-pong, baby-foot ; piscine intérieure, spa et sauna en supplément (donc pas mis en avant). Photos 8, 11, 14, 7, 9, 17, 12 (pas la 20 à 22 : piscine et spa en supplément) (pas la 1 : nom du gîte et du village écrits dessus ; pas la 10 : enseigne)."
+ ],
+ "legende": "Une maison entière pour 32 dans les Vosges, entre Épinal et Nancy : seul, c'est environ 1 024 € la nuit. À 32, à partir de 32 € chacun 🌲 14 chambres, salle de fête, cheminée, ping-pong, baby-foot. Vous êtes combien ? Dis-le en commentaire, je te trouve la maison qui va avec 👇 #vosges #weekendentrepotes #maisondegroupe #gite #casagiga",
+ "photos": [
+  {"casagiga": 3597, "i": 8},
+  {"casagiga": 3597, "i": 11},
+  {"casagiga": 3597, "i": 14},
+  {"casagiga": 3597, "i": 7},
+  {"casagiga": 3597, "i": 9},
+  {"casagiga": 3597, "i": 17},
+  {"casagiga": 3597, "i": 12}
+ ],
+ "data": {
+  "titre": "DOMAINE · 32 COUCHAGES · VOSGES",
+  "max": 32,
+  "total": 1024,
+  "appel": "Vous êtes combien ? 👇"
+ },
+ "lignes": [
+  {"texte": "Ce domaine pour trente-deux, si tu y vas tout seul : environ mille vingt-quatre euros la nuit.", "voix": "remy", "n": 1, "ph": 0},
+  {"texte": "Tu ramènes ta copine : cinq cent douze.", "voix": "remy", "n": 2, "ph": 1},
+  {"texte": "À cinq : deux cent cinq.", "voix": "remy", "n": 5, "ph": 2},
+  {"texte": "À dix : cent deux.", "voix": "remy", "n": 10, "ph": 3},
+  {"texte": "À vingt : cinquante et un.", "voix": "remy", "n": 20, "ph": 4},
+  {"texte": "À vingt-cinq : quarante et un.", "voix": "remy", "n": 25, "ph": 5},
+  {"texte": "Et à trente-deux, la maison pleine : à partir de trente-deux euros chacun ! Quatorze chambres, salle de fête, cheminée. Vous êtes combien ? Dis-le en commentaire !", "voix": "remy", "n": 32, "ph": 6, "final": true}
+ ]
+}

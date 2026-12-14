@@ -1,0 +1,91 @@
+{
+ "jour": "2026-12-15",
+ "id": "2026-12-15-casa-04-jouet-devine-vendee",
+ "compte": "escalade",
+ "heure": "21:30",
+ "mise": "jouet",
+ "pause": 0.08,
+ "titre": "Devine le prix : une maison pour 19 en Vendée",
+ "format": "jeu devine le prix (3D jouet)",
+ "angle": "la maison en jouet, puis la vraie en preuve, et un prix qui surprend",
+ "appel": "commente ton chiffre",
+ "etiquette": "Devine le prix !",
+ "marque": "Casa Giga",
+ "slogan": "Toute la maison, pour toute la bande.",
+ "legende": "Une maison en pierre pour 19 en Vendée, sur 9 hectares avec un ruisseau et un ancien moulin à eau, une pièce de vie de 80 m² et une grande table pour tout le monde : tu dirais combien par personne et par nuit ? Ton chiffre en commentaire, puis regarde jusqu'au bout 👇 (séjour d'une semaine) #devineleprix #vendee #maisondegroupe #weekendentrepotes #casagiga",
+ "sources": [
+  "CasaGiga 111 relevée sur sa page le 14/12/2026 (23 h, Paris) : active, gîte, Vendée, ville la plus proche Nantes, 19 couchages, 8 chambres, à partir de 19 €/pers./nuit (pour 19), 7 nuits minimum ; description : demeure en pierre éco-rénovée en 2025, domaine de 9 hectares traversé par un ruisseau, ancien moulin à eau, pièce de vie de 80 m², terrasse de 65 m² avec pergola, poêle à bois, grande table. Photos 1, 0, 2, 4, 6 (planche relue : filigrane casagiga.com seulement)."
+ ],
+ "scenes": [
+  {
+   "texte": "Une maison en pierre pour dix-neuf personnes, sur neuf hectares, avec un ruisseau et un ancien moulin à eau, quelque part en Vendée.",
+   "media": {
+    "casagiga": 111,
+    "i": 1
+   },
+   "plan": "villa",
+   "gros": "19",
+   "sous": "couchages"
+  },
+  {
+   "texte": "Et elle existe en vrai : c'est une vraie annonce sur CasaGiga.",
+   "media": {
+    "casagiga": 111,
+    "i": 0
+   },
+   "plan": "ecran",
+   "etiquette": "La vraie maison"
+  },
+  {
+   "texte": "Une pièce de vie de quatre-vingts mètres carrés, et une table pour tout le monde.",
+   "media": {
+    "casagiga": 111,
+    "i": 2
+   },
+   "plan": "ecran",
+   "etiquette": "La grande table"
+  },
+  {
+   "texte": "Alors, combien par personne et par nuit, si vous êtes dix-neuf ? Écris ton chiffre en commentaire !",
+   "plan": "bande",
+   "gros": "? €",
+   "sous": "par personne",
+   "chrono": 3,
+   "bulle": "Ton chiffre en commentaire",
+   "media": {}
+  },
+  {
+   "texte": "La réponse : à partir de dix-neuf euros chacun la nuit, pour toute la maison.",
+   "plan": "fete",
+   "gros": "19 €",
+   "sous": "par personne / nuit",
+   "media": {}
+  },
+  {
+   "texte": "Une CasaGiga, c'est ça : une grande maison louée en entier, et la note partagée entre tous.",
+   "media": {
+    "casagiga": 111,
+    "i": 4
+   },
+   "plan": "ecran",
+   "etiquette": "Le principe"
+  },
+  {
+   "texte": "Tu avais dit combien ? Dis-le en commentaire, et tague celui qui ne paie jamais sa part ! Toute la maison, pour toute la bande.",
+   "media": {
+    "casagiga": 111,
+    "i": 6
+   },
+   "plan": "photo"
+  }
+ ],
+ "voix_edge": null,
+ "voix": "elevenlabs:leo",
+ "eleven": {
+  "voice_id": "jsScnYkNNda9Q1NES5nn",
+  "nom": "Léo - Energetic & Engaging",
+  "modele": "eleven_v3",
+  "dossier": "voix/04-jouet-devine-vendee"
+ },
+ "reserve": "Faite et rendue la nuit du 14 au 15/12/2026, pas programmée (essai à 3 par jour). À reprendre : changer jour, heure et id, revérifier l'annonce 111 (prix, statut), regarder la vidéo avant de la programmer."
+}

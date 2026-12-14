@@ -1,0 +1,91 @@
+{
+ "jour": "2026-12-15",
+ "id": "2026-12-15-casa-02-ta-bande-isere",
+ "compte": "escalade",
+ "heure": "13:30",
+ "reel": true,
+ "mise": "cadre",
+ "pause": 0.08,
+ "titre": "Ta bande, ton budget : 15 en Isère",
+ "format": "Ta bande, ton budget (réponse à un commentaire)",
+ "angle": "la demande d'un abonné lue dès la 1re seconde, puis la maison trouvée et le prix honnête à son nombre",
+ "appel": "commente ta ville et ton nombre",
+ "etiquette": "« ON EST 15, EN ISÈRE » 👀",
+ "legende": "Réponse à @malolo644 qui cherche pour 15 vers Saint-Laurent-du-Pont (38) 🏔️ Pas pile là, mais en Isère, près de Grenoble, aux portes du Vercors : un corps de ferme avec vue sur les montagnes, salle de fête de 90 m² avec piste de danse, une table pour tout le monde (et deux ânes). À 15, environ 70 € chacun la nuit ; elle prend jusqu'à 26 : remplie, à partir de 40 € par personne (2 nuits minimum). Ta ville et ton nombre en commentaire, je te trouve la tienne 👇 #isere #grenoble #vercors #weekendentrepotes #casagiga",
+ "sources": [
+  "Commentaire de malolo644 sous « Une maison pour 20 près d'Annecy » (14/12/2026, relevé par commentaires.py le 14/12 à 23 h Paris) : « C'est 15 personnes à saint-Laurent-du-Pont dans le 38 stp ».",
+  "CasaGiga 1824 relevée sur sa page le 14/12/2026 : active, gîte, Isère, ville la plus proche Grenoble, 26 couchages, 8 chambres, à partir de 40 €/pers./nuit (pour 26), soit 1 040 € la nuit la maison entière, donc ~69 € chacun à 15 ; 2 nuits minimum ; description : corps de ferme aux portes du Vercors, vue sur les montagnes, salle de réception 90 m² avec piste de danse et podium, piscine (avril-octobre, pas mise en avant en décembre). Seule vraie annonce CasaGiga de l'Isère sur le site (les autres de la page département sont des partenaires). Photos 0, 7, 33, 3, 9, 32, 31, 2 (planche relue : filigrane casagiga.com seulement ; pas la 30 : enseigne « Grand Maison »)."
+ ],
+ "scenes": [
+  {
+   "texte": "On m'a demandé en commentaire : une maison pour quinze, vers Saint-Laurent-du-Pont, en Isère. Regarde.",
+   "media": {
+    "casagiga": 1824,
+    "i": 0
+   },
+   "gros": "15",
+   "sous": "en Isère ?"
+  },
+  {
+   "texte": "Pas pile à Saint-Laurent-du-Pont, mais en Isère, près de Grenoble, aux portes du Vercors.",
+   "media": {
+    "casagiga": 1824,
+    "i": 7
+   }
+  },
+  {
+   "texte": "Une salle de fête de quatre-vingt-dix mètres carrés, avec piste de danse et podium.",
+   "media": {
+    "casagiga": 1824,
+    "i": 33
+   }
+  },
+  {
+   "texte": "Une table pour tout le monde.",
+   "media": {
+    "casagiga": 1824,
+    "i": 3
+   }
+  },
+  {
+   "texte": "Et deux ânes, en bonus.",
+   "media": {
+    "casagiga": 1824,
+    "i": 9
+   }
+  },
+  {
+   "texte": "À quinze, c'est environ soixante-dix euros chacun la nuit.",
+   "media": {
+    "casagiga": 1824,
+    "i": 32
+   },
+   "gros": "70 €",
+   "sous": "à 15 / pers. / nuit"
+  },
+  {
+   "texte": "Mais elle prend jusqu'à vingt-six : remplie, c'est à partir de quarante euros par personne.",
+   "media": {
+    "casagiga": 1824,
+    "i": 31
+   },
+   "gros": "40 €",
+   "sous": "à 26 / pers. / nuit"
+  },
+  {
+   "texte": "Toi aussi : ta ville et ton nombre en commentaire, je te trouve la maison !",
+   "media": {
+    "casagiga": 1824,
+    "i": 2
+   }
+  }
+ ],
+ "voix_edge": null,
+ "voix": "elevenlabs:leo",
+ "eleven": {
+  "voice_id": "jsScnYkNNda9Q1NES5nn",
+  "nom": "Léo - Energetic & Engaging",
+  "modele": "eleven_v3",
+  "dossier": "voix/02-ta-bande-isere"
+ }
+}

@@ -96,7 +96,8 @@ const POTES: (Perso & { groupe: string })[] = BASE.map((b, k) => ({
   ...b, haut: b.haut ?? COUL[k % COUL.length], cheveux: CHEV[(k * 7) % CHEV.length], peau: PEAU[(k * 3) % PEAU.length],
   bas: [C.marine, "#4A5BD4", "#fff", C.nuit][(k * 5) % 4], graine: k,
 }));
-const PRESENTATEUR: Perso = { x: 0, z: 0, haut: C.corail, bas: C.marine, cheveux: "#2B2B2B", peau: "#F2B98E", casquette: C.jaune, graine: 3 };
+// le présentateur, c'est Julien : toujours sa casquette noire (Julien, 14/12/2026, spec CasaGiga « Julien dans les vidéos »)
+const PRESENTATEUR: Perso = { x: 0, z: 0, haut: C.corail, bas: C.marine, cheveux: "#2B2B2B", peau: "#F2B98E", casquette: "#111111", graine: 3 };
 
 // ------------------------------------------------------------------ l'écran géant (le vrai média dans le décor)
 const couvrir = (tex: THREE.Texture, ia: number, ea: number) => {   // « object-fit: cover » sur la texture
