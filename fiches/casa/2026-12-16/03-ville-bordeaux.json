@@ -1,0 +1,82 @@
+{
+ "jour": "2026-12-16",
+ "id": "2026-12-16-casa-03-ville-bordeaux",
+ "compte": "escalade",
+ "heure": "21:30",
+ "reel": true,
+ "mise": "cadre",
+ "voix": "elevenlabs:leo",
+ "pause": 0.08,
+ "titre": "Une maison pour 16 près de Bordeaux",
+ "format": "une ville, une maison (recherche TikTok)",
+ "angle": "le mot cherché dit et écrit dès la 1re seconde",
+ "appel": "enregistre",
+ "etiquette": "MAISON POUR 16 PRÈS DE BORDEAUX",
+ "legende": "Une maison pour 16 près de Bordeaux 🍇 Un château du XVIIIe au milieu des vignes, à 20 minutes de Bordeaux : piscine privée, 4 hectares, quatre salons avec baby-foot et billard, une terrasse de 400 m² pour la soirée, et même une tireuse à bière. À partir de 71 € par personne la nuit. Enregistre-la pour ton prochain week-end entre potes, et dis-moi en commentaire la prochaine ville 👇 Dénichée par Julien Becuwe 🧢 #bordeaux #gironde #chateau #weekendentrepotes #casagiga",
+ "sources": [
+  "CasaGiga 51, relevée le 15/12/2026 (base CasaGiga) : active, Gironde, 16 couchages, à partir de 71 €/pers./nuit (display_price_person), ville la plus proche Bordeaux ; description du propriétaire : château du XVIIIe au cœur du vignoble bordelais, à 20 minutes de Bordeaux, 4 salons, 5 chambres, billard, baby-foot, ping-pong, piscine privée, terrain de 4 hectares, terrasse de 400 m² ; équipements : sonorisation, soirées dansantes autorisées, tireuse à bière ; commune jamais dite ; planche relue : pas de filigrane d'un autre site."
+ ],
+ "scenes": [
+  {
+   "texte": "Tu cherches une maison pour seize personnes près de Bordeaux ? Regarde celle-là.",
+   "media": {
+    "casagiga": 51,
+    "i": 0
+   },
+   "gros": "16",
+   "sous": "près de Bordeaux"
+  },
+  {
+   "texte": "Un château du dix-huitième, au milieu des vignes, à vingt minutes de Bordeaux.",
+   "media": {
+    "casagiga": 51,
+    "i": 1
+   }
+  },
+  {
+   "texte": "Quatre hectares de parc, rien que pour vous.",
+   "media": {
+    "casagiga": 51,
+    "i": 9
+   }
+  },
+  {
+   "texte": "Quatre salons, un baby-foot et un billard.",
+   "media": {
+    "casagiga": 51,
+    "i": 4
+   }
+  },
+  {
+   "texte": "Une terrasse de quatre cents mètres carrés pour la soirée, et même une tireuse à bière.",
+   "media": {
+    "casagiga": 51,
+    "i": 10
+   }
+  },
+  {
+   "texte": "Tout ça, à partir de soixante et onze euros par personne et par nuit.",
+   "media": {
+    "casagiga": 51,
+    "i": 3
+   },
+   "gros": "71 €",
+   "sous": "par personne / nuit"
+  },
+  {
+   "texte": "Enregistre-la pour ton prochain week-end entre potes, et dis-moi en commentaire la prochaine ville ! Une CasaGiga dénichée par Julien Becuwe.",
+   "media": {
+    "casagiga": 51,
+    "i": 5
+   }
+  }
+ ],
+ "voix_edge": null,
+ "voix_eleven": "leo",
+ "eleven": {
+  "voice_id": "jsScnYkNNda9Q1NES5nn",
+  "nom": "Léo - Energetic & Engaging",
+  "modele": "eleven_v3",
+  "dossier": "voix/03-ville-bordeaux"
+ }
+}

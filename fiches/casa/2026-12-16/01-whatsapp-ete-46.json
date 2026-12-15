@@ -1,0 +1,174 @@
+{
+ "id": "2026-12-16-casa-01-whatsapp-ete-46",
+ "compte": "escalade",
+ "mise": "whatsapp",
+ "jour": "2026-12-16",
+ "heure": "05:30",
+ "format": "le groupe WhatsApp",
+ "appel": "envoie-la à ton groupe",
+ "accroche": "On est 46… on part où cet été ? 💀",
+ "interdits": [],
+ "legende": "Organiser les vacances à 46, on l'a tous vécu 😭 Une maison entière en Dordogne, rien que pour vous : piscine de 95 m², jacuzzi, pétanque, un bar dehors et 10 salles de bain. À partir de 33 € chacun la nuit. Envoie-la à ton groupe (et tague celui qui dit toujours « je verrai » 👀) Trouvée par Julien Becuwe, le fondateur 🧢 #vacancesentrepotes #dordogne #piscine #weekendentrepotes #maisondegroupe #casagiga",
+ "sources": [
+  "CasaGiga 2915, relevée le 15/12/2026 (base CasaGiga et home_details) : active, Dordogne, 46 couchages, à partir de 33 €/pers./nuit (display_price_person), piscine privée extérieure 95 m² ouverte de mai à septembre (d'où « cet été »), jacuzzi, pétanque, ping-pong, bar extérieur, 10 salles de bain ; planche relue : pas de filigrane d'un autre site ; photos 3 (piscine), 14 (jacuzzi), 1 (bar dehors).",
+  "Julien dans les vidéos (14/12/2026) : celui qui trouve la maison s'appelle Julien, son nom écrit à la carte de fin et dans la légende."
+ ],
+ "photos": [
+  {
+   "casagiga": 2915,
+   "i": 3
+  },
+  {
+   "casagiga": 2915,
+   "i": 14
+  },
+  {
+   "casagiga": 2915,
+   "i": 1
+  }
+ ],
+ "data": {
+  "groupe": "Vacances 2027 ☀️",
+  "icone": "☀️",
+  "sous": "Sarah, Mehdi, Lucie et 43 autres",
+  "membres": [
+   "Sarah",
+   "Mehdi",
+   "Lucie",
+   "Julien"
+  ],
+  "heure": [
+   "06:12",
+   "06:12",
+   "06:13",
+   "06:13",
+   "06:14",
+   "06:15",
+   "06:15",
+   "06:15",
+   "06:16",
+   "06:16",
+   "06:17",
+   "06:17",
+   "06:18",
+   "06:18",
+   "06:19"
+  ],
+  "fin1": "Envoie-la à ton groupe 👇",
+  "fin2": "par Julien Becuwe 🧢"
+ },
+ "lignes": [
+  {
+   "de": "Sarah",
+   "texte": "Bon. Cet été on part TOUS ensemble. On est 46 😅",
+   "voix": "vivienne",
+   "son": "ding",
+   "pause": 0.05
+  },
+  {
+   "de": "Mehdi",
+   "texte": "46 ?? Même un camping va nous refuser 💀",
+   "voix": "antoine",
+   "son": "ding",
+   "pause": 0.05
+  },
+  {
+   "de": "Lucie",
+   "texte": "Moi je veux une piscine. Pas négociable 🙃",
+   "voix": "yvette",
+   "son": "ding",
+   "pause": 0.05
+  },
+  {
+   "de": "Mehdi",
+   "texte": "Et 46 personnes pour une seule salle de bain ? Jamais.",
+   "voix": "antoine",
+   "son": "ding",
+   "pause": 0.05
+  },
+  {
+   "de": "Julien",
+   "texte": "Attendez. J'ai trouvé 👀",
+   "voix": "gerard",
+   "son": "ding",
+   "pause": 0.05,
+   "moi": true
+  },
+  {
+   "de": "Julien",
+   "son": "ding",
+   "pause": 0.05,
+   "moi": true,
+   "photo": 0,
+   "duree": 0.8
+  },
+  {
+   "de": "Julien",
+   "son": "ding",
+   "pause": 0.05,
+   "moi": true,
+   "photo": 1,
+   "duree": 0.8
+  },
+  {
+   "de": "Julien",
+   "son": "ding",
+   "pause": 0.05,
+   "moi": true,
+   "photo": 2,
+   "duree": 0.8
+  },
+  {
+   "de": "Lucie",
+   "texte": "Attends, c'est une piscine de 95 m² ça ?",
+   "voix": "yvette",
+   "son": "ding",
+   "pause": 0.05
+  },
+  {
+   "de": "Julien",
+   "texte": "Oui. Rien que pour nous. Un jacuzzi, la pétanque, un bar dehors, et dix salles de bain.",
+   "voix": "gerard",
+   "son": "ding",
+   "pause": 0.05,
+   "moi": true
+  },
+  {
+   "de": "Mehdi",
+   "texte": "Ok mais combien 😬",
+   "voix": "antoine",
+   "son": "ding",
+   "pause": 0.05
+  },
+  {
+   "de": "Julien",
+   "texte": "À partir de 33 € chacun la nuit",
+   "voix": "gerard",
+   "son": "ding",
+   "pause": 0.05,
+   "moi": true
+  },
+  {
+   "de": "Sarah",
+   "texte": "33 ??? 😳",
+   "voix": "vivienne",
+   "son": "ding",
+   "pause": 0.05,
+   "ecran": "33 ??? 😳"
+  },
+  {
+   "de": "Mehdi",
+   "texte": "Bon. Je pose mes congés.",
+   "voix": "antoine",
+   "son": "ding",
+   "pause": 0.05,
+   "ecran": "JE POSE MES CONGÉS 🧳"
+  },
+  {
+   "final": true,
+   "duree": 2.6,
+   "pause": 0.05
+  }
+ ],
+ "vitesse": "+22%"
+}
