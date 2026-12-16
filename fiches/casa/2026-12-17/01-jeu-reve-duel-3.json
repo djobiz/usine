@@ -1,0 +1,84 @@
+{
+ "jour": "2026-12-17",
+ "id": "2026-12-17-casa-01-jeu-reve-duel-3",
+ "compte": "escalade",
+ "heure": "05:30",
+ "mise": "jouet",
+ "pause": 0.08,
+ "titre": "Le jeu : on construit la CasaGiga de tes rêves, duel 3",
+ "format": "On construit la CasaGiga de tes rêves (jeu participatif 3D, recette de Mars)",
+ "angle": "la règle dite dans les 3 premières secondes ; un duel A/B par jour ; ton prénom sur la porte",
+ "appel": "commente A ou B, tague le pote qui choisirait l'autre",
+ "etiquette": "LE JEU : TA CASAGIGA DE RÊVE 🏗️",
+ "marque": "Casa Giga",
+ "slogan": "Toute la maison, pour toute la bande.",
+ "legende": "🏗️ LE JEU : on construit ensemble la CasaGiga de tes rêves. Chaque jour un duel, tu votes en commentaire, le gagnant entre dans la maison. À la fin, je te montre la vraie CasaGiga qui lui ressemble le plus, et un prénom tiré au sort parmi ceux qui ont voté va sur la porte 🚪 Duel 1 : la piscine ✅ Duel 2 : le bain chaud sous les étoiles ✅ Duel 3 : A, la salle d'arcade ; B, le grand feu de cheminée. Écris A ou B 👇 et tague le pote qui choisirait l'autre. Un jeu de Julien Becuwe 🧢 #casagiga #jeu #weekendentrepotes #maisondegroupe",
+ "sources": [
+  "Duel 2 (16/12, 13:30) relevé le 16/12 à 22 h 45 (Paris) : 725 vues, 4 likes, aucun commentaire (commentaires.py « 🏗️ LE JEU ») ; sans vote, A (le bain chaud) entre par défaut, comme la piscine au duel 1 ; aucun vote n'est inventé : la vidéo dit « le bain chaud entre dans la maison », jamais « vous avez voté ».",
+  "Option A, la salle d'arcade : CasaGiga 39 (Eure, active), photo 11 (bornes d'arcade), planche relue le 16/12/2026.",
+  "Option B, le grand feu de cheminée : CasaGiga 4023 (Savoie, active, équipement cheminée), photo 13, planche relue le 16/12/2026.",
+  "Scène 1 : photo 1 de CasaGiga 39 en fond, aucune maison nommée ; aucun prix dit."
+ ],
+ "scenes": [
+  {
+   "texte": "Le jeu : on construit ensemble la CasaGiga de tes rêves. Chaque jour, un duel, et c'est toi qui votes.",
+   "plan": "villa",
+   "gros": "LE JEU",
+   "sous": "ta CasaGiga de rêve",
+   "media": {
+    "casagiga": 39,
+    "i": 1
+   }
+  },
+  {
+   "texte": "Déjà dans la maison : la piscine, et le bain chaud sous les étoiles !",
+   "plan": "jacuzzi",
+   "gros": "DÉJÀ ✅",
+   "sous": "piscine + bain chaud",
+   "media": {}
+  },
+  {
+   "texte": "Duel numéro trois. A : la salle d'arcade, pour les soirées jeux.",
+   "media": {
+    "casagiga": 39,
+    "i": 11
+   },
+   "plan": "ecran",
+   "etiquette": "A : LA SALLE D'ARCADE 🕹️",
+   "gros": "A"
+  },
+  {
+   "texte": "B : le grand feu de cheminée, pour les soirées d'hiver.",
+   "media": {
+    "casagiga": 4023,
+    "i": 13
+   },
+   "plan": "ecran",
+   "etiquette": "B : LE FEU DE CHEMINÉE 🔥",
+   "gros": "B"
+  },
+  {
+   "texte": "Alors, A ou B ? Écris-le en commentaire. À la fin, un prénom tiré parmi ceux qui ont voté va sur la porte.",
+   "plan": "bande",
+   "gros": "A ou B ?",
+   "sous": "en commentaire",
+   "chrono": 3,
+   "bulle": "A ou B en commentaire",
+   "media": {}
+  },
+  {
+   "texte": "Et tague le pote qui choisirait l'autre ! Un jeu de Julien Becuwe. Toute la maison, pour toute la bande.",
+   "plan": "fin",
+   "etiquette": "UN JEU DE JULIEN BECUWE 🧢",
+   "media": {}
+  }
+ ],
+ "voix": "elevenlabs:manon",
+ "voix_edge": null,
+ "eleven": {
+  "voice_id": "m5U7XCsc8v988k2RJAqN",
+  "nom": "Manon - voix française spontanée",
+  "modele": "eleven_v3",
+  "dossier": "voix/01-jeu-reve-duel-3"
+ }
+}

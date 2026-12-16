@@ -1,0 +1,175 @@
+{
+ "id": "2026-12-17-casa-03-whatsapp-hiver-43",
+ "compte": "escalade",
+ "mise": "whatsapp",
+ "jour": "2026-12-17",
+ "heure": "21:30",
+ "format": "le groupe WhatsApp",
+ "appel": "envoie-la à ton groupe",
+ "accroche": "43 potes, 2 degrés 🥶",
+ "interdits": [],
+ "legende": "Partir à 43 en plein hiver, mission impossible ? 🥶 Une maison entière en Ariège, près de Toulouse, rien que pour vous : piscine couverte chauffée à 28 °C, deux spas, billard, piste de danse, home cinéma et la vue sur les Pyrénées. À partir de 60 € chacun la nuit. Envoie-la à ton groupe (et tague celui qui a toujours froid 👀) Trouvée par Julien Becuwe, le fondateur 🧢 #ariege #hiver #piscinechauffee #weekendentrepotes #maisondegroupe #casagiga",
+ "sources": [
+  "CasaGiga 107, relevée le 16/12/2026 (base CasaGiga et home_details) : active, Ariège, ville la plus proche Toulouse, 43 couchages, à partir de 60 €/pers./nuit (display_price_person, pour 43), piscine intérieure chauffée à 28 °C (chauffée de septembre à juin, donc en décembre), deux spas, billard, piste de danse, home cinéma, cheminée, vue sur les Pyrénées ; planche relue : pas de filigrane d'un autre site ; photos 1 (la piscine couverte), 13 (le spa, vide ; pas la 2 : des clientes dedans), 3 (le billard).",
+  "Julien dans les vidéos (14/12/2026) : celui qui trouve la maison s'appelle Julien, son nom écrit à la carte de fin et dans la légende."
+ ],
+ "photos": [
+  {
+   "casagiga": 107,
+   "i": 1
+  },
+  {
+   "casagiga": 107,
+   "i": 13
+  },
+  {
+   "casagiga": 107,
+   "i": 3
+  }
+ ],
+ "data": {
+  "groupe": "Week-end d'hiver ❄️",
+  "icone": "❄️",
+  "sous": "Inès, Karim, Chloé et 40 autres",
+  "membres": [
+   "Inès",
+   "Karim",
+   "Chloé",
+   "Julien"
+  ],
+  "heure": [
+   "21:42",
+   "21:42",
+   "21:43",
+   "21:43",
+   "21:44",
+   "21:45",
+   "21:45",
+   "21:45",
+   "21:46",
+   "21:46",
+   "21:47",
+   "21:47",
+   "21:48",
+   "21:48",
+   "21:49"
+  ],
+  "fin1": "Envoie-la à ton groupe 👇",
+  "fin2": "par Julien Becuwe 🧢"
+ },
+ "lignes": [
+  {
+   "de": "Inès",
+   "texte": "Bon. Week-end tous ensemble cet hiver. On est 43 😅",
+   "voix": "vivienne",
+   "son": "ding",
+   "pause": 0.05
+  },
+  {
+   "de": "Karim",
+   "texte": "Il fait 2 degrés dehors. On va faire quoi, à 43 ? 🥶",
+   "voix": "antoine",
+   "son": "ding",
+   "pause": 0.05
+  },
+  {
+   "de": "Chloé",
+   "texte": "Moi je veux me baigner. Même en décembre 🙃",
+   "voix": "yvette",
+   "son": "ding",
+   "pause": 0.05
+  },
+  {
+   "de": "Karim",
+   "texte": "Une piscine en hiver ? Tu rêves.",
+   "voix": "antoine",
+   "son": "ding",
+   "pause": 0.05
+  },
+  {
+   "de": "Julien",
+   "texte": "Attendez. J'ai trouvé 👀",
+   "voix": "gerard",
+   "son": "ding",
+   "pause": 0.05,
+   "moi": true
+  },
+  {
+   "de": "Julien",
+   "son": "ding",
+   "pause": 0.05,
+   "moi": true,
+   "photo": 0,
+   "duree": 0.8
+  },
+  {
+   "de": "Julien",
+   "son": "ding",
+   "pause": 0.05,
+   "moi": true,
+   "photo": 1,
+   "duree": 0.8
+  },
+  {
+   "de": "Julien",
+   "son": "ding",
+   "pause": 0.05,
+   "moi": true,
+   "photo": 2,
+   "duree": 0.8
+  },
+  {
+   "de": "Chloé",
+   "texte": "Attends, c'est une piscine couverte ça ?",
+   "voix": "yvette",
+   "son": "ding",
+   "pause": 0.05
+  },
+  {
+   "de": "Julien",
+   "texte": "Chauffée à 28 degrés. Rien que pour nous. Deux spas, un billard, une piste de danse, et la vue sur les Pyrénées.",
+   "voix": "gerard",
+   "son": "ding",
+   "pause": 0.05,
+   "moi": true
+  },
+  {
+   "de": "Karim",
+   "texte": "Ok mais combien 😬",
+   "voix": "antoine",
+   "son": "ding",
+   "pause": 0.05
+  },
+  {
+   "de": "Julien",
+   "texte": "À partir de 60 € chacun la nuit",
+   "voix": "gerard",
+   "son": "ding",
+   "pause": 0.05,
+   "moi": true
+  },
+  {
+   "de": "Inès",
+   "texte": "Près de Toulouse en plus ??? 😳",
+   "voix": "vivienne",
+   "son": "ding",
+   "pause": 0.05,
+   "ecran": "PRÈS DE TOULOUSE ??? 😳"
+  },
+  {
+   "de": "Karim",
+   "texte": "Bon. Je sors le maillot.",
+   "voix": "antoine",
+   "son": "ding",
+   "pause": 0.05,
+   "ecran": "JE SORS LE MAILLOT 🩱"
+  },
+  {
+   "final": true,
+   "duree": 2.6,
+   "pause": 0.05
+  }
+ ],
+ "vitesse": "+22%",
+ "reel": true
+}

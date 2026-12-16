@@ -1,0 +1,96 @@
+{
+ "id": "2026-12-17-casa-02-prixfond-seine-et-marne",
+ "compte": "escalade",
+ "mise": "prixfond",
+ "jour": "2026-12-17",
+ "heure": "13:30",
+ "format": "le prix qui fond",
+ "appel": "commente combien vous êtes",
+ "accroche": "Seul : 2 835 €. À 81 ? 😳",
+ "interdits": [],
+ "sources": [
+  "CasaGiga 3057 relevée le 16/12/2026 (base CasaGiga et home_details) : active, domaine, Seine-et-Marne, près de Paris, 81 couchages (max_guests), 31 chambres, à partir de 35 €/pers./nuit (display_price_person, pour 81), soit 2 835 € la nuit la maison entière ; grange du XVIIIe, parc de 5 hectares, salle de réception de 100 places, piste de danse, billard, karaoké, home cinéma. Planche relue : photos 1 (vue du ciel), 19 (l'arbre aux guirlandes), 9 et 4 (les grandes tablées), 3, 7 (le portail), 5 ; pas la 20 (signature d'un photographe)."
+ ],
+ "legende": "Un domaine entier pour 81 près de Paris, en Seine-et-Marne : seul, c'est environ 2 835 € la nuit. À 81, à partir de 35 € chacun 🌳 31 chambres, une salle de réception de 100 places, piste de danse, karaoké, billard, un parc de 5 hectares. Vous êtes combien ? Dis-le en commentaire, je te trouve la maison qui va avec 👇 Trouvée par Julien Becuwe 🧢 #paris #seineetmarne #weekendentrepotes #maisondegroupe #cousinade #casagiga",
+ "photos": [
+  {
+   "casagiga": 3057,
+   "i": 1
+  },
+  {
+   "casagiga": 3057,
+   "i": 19
+  },
+  {
+   "casagiga": 3057,
+   "i": 9
+  },
+  {
+   "casagiga": 3057,
+   "i": 3
+  },
+  {
+   "casagiga": 3057,
+   "i": 4
+  },
+  {
+   "casagiga": 3057,
+   "i": 7
+  },
+  {
+   "casagiga": 3057,
+   "i": 5
+  }
+ ],
+ "data": {
+  "titre": "81 COUCHAGES · PRÈS DE PARIS",
+  "max": 81,
+  "total": 2835,
+  "appel": "Vous êtes combien ? 👇"
+ },
+ "lignes": [
+  {
+   "texte": "Ce domaine pour quatre-vingt-un, si tu y vas tout seul : environ deux mille huit cent trente-cinq euros la nuit.",
+   "voix": "remy",
+   "n": 1,
+   "ph": 0
+  },
+  {
+   "texte": "Tu ramènes ta copine : mille quatre cent dix-huit.",
+   "voix": "remy",
+   "n": 2,
+   "ph": 1
+  },
+  {
+   "texte": "À cinq : cinq cent soixante-sept.",
+   "voix": "remy",
+   "n": 5,
+   "ph": 2
+  },
+  {
+   "texte": "À dix : deux cent quatre-vingt-quatre.",
+   "voix": "remy",
+   "n": 10,
+   "ph": 3
+  },
+  {
+   "texte": "À vingt : cent quarante-deux.",
+   "voix": "remy",
+   "n": 20,
+   "ph": 4
+  },
+  {
+   "texte": "À quarante : soixante et onze.",
+   "voix": "remy",
+   "n": 40,
+   "ph": 5
+  },
+  {
+   "texte": "Et à quatre-vingt-un, la maison pleine : à partir de trente-cinq euros chacun ! Trente et une chambres, piste de danse, karaoké. Vous êtes combien ? Dis-le en commentaire !",
+   "voix": "remy",
+   "n": 81,
+   "ph": 6,
+   "final": true
+  }
+ ]
+}

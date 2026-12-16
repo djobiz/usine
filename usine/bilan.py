@@ -82,7 +82,9 @@ def main():
         for k in CALIBRAGE:
             if not e.get(k) and fi.get(k): e[k] = fi[k]
     for e in envois:
-        h = next((h for h in hist if h.get("profile_username") == e["compte"] and h.get("platform") == "tiktok"
+        rid = (e.get("reponse") or {}).get("request_id")   # d'abord l'identifiant d'envoi : deux légendes peuvent commencer pareil (le jeu)
+        h = next((h for h in hist if rid and h.get("request_id") == rid and h.get("platform") == "tiktok"), None) or \
+            next((h for h in hist if h.get("profile_username") == e["compte"] and h.get("platform") == "tiktok"
                   and (h.get("post_title") or "")[:60] == e.get("debut_legende")), None)
         if not h:
             lignes.append({**e, "vues": None, "statut": "pas encore en ligne" if datetime.fromisoformat(e["creneau"]) > maintenant else "introuvable"})
